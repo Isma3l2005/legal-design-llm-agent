@@ -1,0 +1,19 @@
+[project]
+name = "legal-design-agent"
+version = "0.1.0"
+description = "Sovereign Legal Design RAG Agent"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.30.0",
+    "qdrant-client>=1.7.0",
+    "ollama>=0.1.0",
+    "pypdf>=4.0.0",
+    "python-dotenv>=1.0.0",
+    "pandas>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.3.0",
+]
