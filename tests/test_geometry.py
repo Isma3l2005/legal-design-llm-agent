@@ -514,6 +514,12 @@ def test_obligation_matrix_renders_all_columns():
     # No content clips off the page width
     right_edges = [x + w for x, _, w, _ in _rects(svg)]
     assert max(right_edges) <= MG + CW, f"obligation matrix clips off page by {max(right_edges) - (MG + CW):.1f}px"
+    # Text must also stay within the page: the column widths must sum to CW,
+    # otherwise the duty/deadline/status text is drawn past the right margin
+    # (the rects above are always CW-wide, so they never catch this).
+    text_xs = [x for x, _, _ in _texts(svg)]
+    assert max(text_xs) <= MG + CW, \
+        f"obligation matrix text overflows page by {max(text_xs) - (MG + CW):.1f}px"
 
 
 def test_obligation_matrix_renders_through_render_folio():

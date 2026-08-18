@@ -706,10 +706,12 @@ def _dg_obligation_matrix(spec):
         ("deadline", "Échéance", "Due"),
         ("status", "État", "Status"),
     ]
-    # Column widths: duty is dominant, status is narrow.
+    # Column widths: duty is dominant, status is narrow. The remaining width
+    # is split between the TWO "other" columns (obligor + obligee), so each
+    # gets half — otherwise the row overflows the content width (CW).
     duty_w, due_w, status_w = 300, 110, 90
     fixed = due_w + status_w
-    other = max(1, CW - duty_w - fixed)
+    other = max(1, (CW - duty_w - fixed) // 2)
     cw = [other, other, duty_w, due_w, status_w]
     hd = [_l10n("fr", c[0]) for c in cols]
     els = [_rect(MG, 0, CW, 24, fill=P["dark"])]
