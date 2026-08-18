@@ -452,7 +452,17 @@ def get_corpus():
 try:
     qd, ollama = get_corpus()
 except Exception as e:
-    st.error(f"Erreur de chargement du corpus: {_safe_error(e)}")
+    # Qdrant local mode is single-writer: a second app instance (or a stale
+    # process from a previous run) holds the storage lock. Surface a clear,
+    # actionable message instead of the raw Qdrant error.
+    if "already accessed by another instance" in str(e) or "AlreadyLocked" in str(e):
+        st.error(
+            "Le corpus est déjà ouvert par une autre instance de l'application. "
+            "Fermez l'autre fenêtre/processus (ou exécutez `pkill -f streamlit`), "
+            "puis rechargez cette page."
+        )
+    else:
+        st.error(f"Erreur de chargement du corpus: {_safe_error(e)}")
     st.stop()
 
 # Load corpus silently for counts
