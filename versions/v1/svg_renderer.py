@@ -1,0 +1,1061 @@
+# svg_renderer.py — Legal Design Agent, A4 deterministic renderer
+"""
+Two modes:
+  - "concept"  -> 1 page
+  - "contract" -> folio <= 5 pages (review <=2, overview 1, visuals <=2)
+
+Governor:
+  - LLM proposes ranked visuals + 1 mermaid overview (parsed to native spec)
+  - Code probes, packs by HEIGHT, caps, and footnotes what was dropped
+  - Overflow is structurally impossible
+"""
+import re
+import base64
+import urllib.request
+import xml.sax.saxutils as _xu
+
+# ── Palette & typography ────────────────────────────────────────────────
+A4_W, A4_H = 794, 1123
+MG = 56                    # wider margin for legal-document look
+CW = A4_W - 2 * MG
+USABLE_Y_TOP = 158
+USABLE_Y_BOT = 1020
+USABLE = USABLE_Y_BOT - USABLE_Y_TOP
+
+# Minimalist modern legal: SF Pro / Helvetica Neue for body,
+# NY/Georgia serif only for the title (the single "law" cue).
+SANS = "-apple-system, 'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif"
+SERIF = "'New York', 'Charter', Georgia, serif"
+
+# Monochromatic + ONE deep accent. Sharp. No pastels.
+# All text colors meet WCAG AA (>=4.5:1) on their backgrounds; UI/graphic
+# colors meet >=3:1. `mute` and `arrow` were darkened from #787D85/#9AA0AA
+# which failed contrast on white.
+P = {
+    "bg":     "#FFFFFF",   # pure white
+    "ink":    "#0F1015",   # near-black ink
+    "body":   "#3A3D44",   # body copy (10.9:1 on white)
+    "mute":   "#5A6472",   # captions (6.0:1 on white, AA)
+    "rule":   "#E6E7EB",   # hairlines
+    "card":   "#FAFAFB",   # section cards (very light, near-white)
+    "edge":   "#E2E4E9",   # card borders
+    "dark":   "#1A1C23",   # footer/dark accents
+    "law":    "#1F3A5F",   # THE accent: deep law navy
+    "ok":     "#1F3A5F",   # minimal — same navy
+    "warn":   "#5D6C7E",   # steel gray (5.4:1 on white, AA)
+    "bad":    "#9B1C1C",   # deep red only for high risk (the only "color")
+    "party":  "#F4F5F7",   # soft gray block
+    "out":    "#F8F9FA",   # even softer
+    "fleur":  "#0F1015",
+    "alt":    "#F5F6F8",   # barely-there alt row
+    "arrow":  "#6B7280",   # arrows: quiet gray (4.8:1 on white, UI-AA)
+}
+
+CAPS = {
+    "max_sections": 8, "max_visuals": 6,
+    "review_pages": 2, "visual_pages": 2, "visuals_per_page": 3,
+    "visual_items": 12, "mermaid_nodes": 14,
+    "max_total_pages": 5,
+}
+
+# ── SVG primitives ──────────────────────────────────────────────────────
+_CTRL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
+
+
+def _e(s):
+    s = _CTRL.sub(" ", str(s))
+    return _xu.escape(s, {'"': "&quot;", "'": "&apos;"})
+
+
+def _truncate(s, max_chars):
+    s = _CTRL.sub(" ", str(s or "")).strip()
+    if len(s) <= max_chars:
+        return s
+    if max_chars <= 1:
+        return s[:max_chars]
+    return s[:max_chars - 1] + "…"
+
+
+def _as_dict(obj):
+    """Defensive: accept dict or Pydantic model, always return a plain dict."""
+    if obj is None:
+        return {}
+    if hasattr(obj, "model_dump"):
+        return obj.model_dump(mode="json", by_alias=True)
+    if isinstance(obj, dict):
+        return obj
+    return {}
+
+def _spaced(s):
+    """Spread letters of each word with single spaces (real chars, not SVG letter-spacing).
+    "RÉSUMÉ" -> "R É S U M É"; "POINTS DE VIGILANCE" -> "P O I N T S  D E  V I G I L A N C E".
+    Uses actual space characters so cairosvg keeps the PDF text layer searchable
+    and copy-pasteable (SVG letter-spacing makes cairosvg emit isolated glyphs)."""
+    return "  ".join(" ".join(word) for word in str(s).split(" "))
+
+def _label_clean(s, max_chars=32):
+    """Sanitize LLM-supplied labels so renderer output is robust to messy input.
+    Strips newlines/tabs/pipes, splits glued digit-letter runs ("180jours" -> "180 jours"),
+    collapses whitespace, and caps length. Guarantees no label can break the SVG or
+    overflow a node even if the model drifts from the prompt constraints."""
+    s = re.sub(r'[\n\r\t|]+', ' ', str(s or ""))
+    s = re.sub(r'-{3,}', ' ', s)
+    s = re.sub(r'\s*(&)\s*', r' \1 ', s)
+    s = re.sub(r'(\d)([a-zà-ÿ])', r'\1 \2', s)
+    s = re.sub(r'\s+', ' ', s).strip()
+    return s[:max_chars]
+
+def _t(x, y, s, fs, fill, fam=SANS, bold=False, ls=None, anchor=None, italic=False):
+    # ls= is accepted for backward compat but intentionally NOT emitted: SVG
+    # letter-spacing breaks cairosvg's PDF text layer (each glyph placed
+    # individually => unsearchable PDF). Use _spaced() in the caller instead.
+    attrs = f' x="{x}" y="{y}" font-family="{fam}" font-size="{fs}" fill="{fill}"'
+    if bold: attrs += ' font-weight="bold"'
+    if anchor: attrs += f' text-anchor="{anchor}"'
+    if italic: attrs += ' font-style="italic"'
+    return f"<text{attrs}>{_e(s)}</text>"
+
+def _rect(x, y, w, h, rx=0, fill=None, stroke=None, sw=0):
+    fill = fill or P["card"]
+    s = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fill}"'
+    if stroke:
+        s += f' stroke="{stroke}" stroke-width="{sw or 1.5}"'
+    return s + "/>"
+
+def _line(x1, y1, x2, y2, stroke=None, sw=1.5):
+    stroke = stroke or P["rule"]
+    return f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{stroke}" stroke-width="{sw}"/>'
+
+def _fleuron(x, y):
+    r = f'<rect x="-3.2" y="-16" width="6.4" height="32" rx="3.2" fill="{P["fleur"]}"/>'
+    return (f'<g transform="translate({x},{y})">{r}'
+            f'{r[:-2]} transform="rotate(45)"/>'
+            f'{r[:-2]} transform="rotate(90)"/>'
+            f'{r[:-2]} transform="rotate(135)"/></g>')
+
+def _wrap(text, fs, max_w, fam=SANS):
+    char_w = fs * 0.60 if "Georgia" in fam else fs * 0.55
+    mc = max(8, int(max_w / char_w))
+
+    words = []
+    for w in str(text or "").split():
+        w = _CTRL.sub(" ", w).strip()
+        if not w:
+            continue
+        while len(w) > mc:
+            words.append(w[:mc])
+            w = w[mc:]
+        words.append(w)
+
+    out, cur = [], ""
+    for w in words:
+        t = f"{cur} {w}".strip()
+        if len(t) <= mc:
+            cur = t
+        else:
+            if cur:
+                out.append(cur)
+            cur = w
+    if cur:
+        out.append(cur)
+    return out or [""]
+
+DEFS = (f'<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" '
+        f'markerWidth="6" markerHeight="6" orient="auto">'
+        f'<path d="M0,0 L10,5 L0,10 Z" fill="{P["arrow"]}"/></marker></defs>')
+
+# ── Page chrome ─────────────────────────────────────────────────────────
+# ── Sentinel deprecated — no longer used ─────────────────────────────────────
+# _PAGE_SENTINEL kept for backward compat but not used in render_folio
+_PAGE_SENTINEL = "\u0001PAGE_NUM\u0001"
+
+def _page_chrome(title, subtitle="", plate_label="", page=None, total=None, footnote_text=None):
+    """Minimalist A4 chrome. No ornaments, one accent rule, sharp typography."""
+    elems = [f'<rect width="{A4_W}" height="{A4_H}" fill="{P["bg"]}"/>']
+
+    # Strong title: larger serif, all-caps, with a thin accent rule under it.
+    title_w = CW - (170 if plate_label else 0)
+    fs = 32
+    while fs > 22 and len(_wrap(title, fs, title_w)) > 1:
+        fs -= 2
+    title_lines = _wrap(title, fs, title_w)
+    title_line = title_lines[0] if title_lines else ""
+    max_title_chars = max(10, int(title_w / (fs * 0.55)))
+    title_line = _truncate(title_line, max_title_chars).upper()
+    elems.append(_t(MG, 74, title_line, fs, P["ink"], SERIF, bold=True))
+
+    # Accent rule under the title — the single signature strip.
+    elems.append(_rect(MG, 92, 56, 3, rx=0, fill=P["law"]))
+
+    if subtitle:
+        elems.append(_t(MG, 118, _truncate(subtitle, 96), 13, P["body"], fam=SANS))
+
+    # Plate label — uppercase, small, top-right, low-contrast
+    if plate_label:
+        elems.append(_t(A4_W - MG, 32, _spaced(plate_label.upper()), 9, P["mute"], SANS, bold=True, anchor="end"))
+
+    # Hairline rule above footer area
+    elems.append(_line(MG, 1020, MG + CW, 1020, stroke=P["rule"], sw=1))
+
+    if footnote_text:
+        lines = _wrap(footnote_text, 10, CW)[:2]
+        for i, ln in enumerate(lines):
+            elems.append(_t(MG, 996 + i * 13, _truncate(ln, 150), 10, P["mute"], italic=True))
+
+    # Footer: minimal — left: document type marker; right: page count.
+    if page is not None and total is not None:
+        elems.append(_t(MG, 1044,
+                        "Confidentiel — Analyse générée, ne constitue pas un avis juridique",
+                        9, P["mute"]))
+        elems.append(_t(A4_W - MG, 1044, f"{page} / {total}",
+                        10, P["body"], SANS, bold=True, anchor="end"))
+    elif page is not None:
+        elems.append(_t(MG, 1044,
+                        "Confidentiel — Analyse générée, ne constitue pas un avis juridique",
+                        9, P["mute"]))
+        elems.append(_t(A4_W - MG, 1044, f"{page}",
+                        10, P["body"], SANS, bold=True, anchor="end"))
+    return elems
+
+def _assemble(elems):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {A4_W} {A4_H}">'
+            f'{DEFS}{"".join(elems)}</svg>')
+
+# ── Block helpers ───────────────────────────────────────────────────────
+def _draw_section(n, sec, y_start):
+    """Section with a sharp numbered marker bar (law-navy accent), quiet rule, tight text."""
+    sec = _as_dict(sec)
+    full_pl = _wrap(sec.get("text", ""), 13, CW - 20)
+    max_text_lines = 16
+    pl = full_pl[:max_text_lines]
+    if len(full_pl) > max_text_lines and pl:
+        pl[-1] += "…"
+
+    kps = [kp for kp in sec.get("key_points", []) if kp and str(kp).strip()]
+    bl = []
+    used_lines = 0
+    max_kp_lines = 10
+    for kp in kps:
+        lines = _wrap(kp, 12, CW - 40)[:2]
+        if used_lines + len(lines) > max_kp_lines:
+            remaining = max_kp_lines - used_lines
+            if remaining <= 0:
+                break
+            lines = lines[:remaining]
+            if lines:
+                lines[-1] += "…"
+        bl.append(lines)
+        used_lines += len(lines)
+
+    title_h = 28
+    h = title_h + 16 * 1 + 18 * len(pl) + 6 + sum(len(l) for l in bl) * 20 + 14
+    section_title = f"{n:02d} — {str(sec.get('title', ''))}"
+    section_title = _truncate(section_title, 64)
+
+    els = [
+        # Sharp number marker: vertical accent bar on the left
+        _rect(MG, y_start - 1, 2, 14, fill=P["law"]),
+        _t(MG + 10, y_start + 11, section_title, 14, P["ink"], SANS, bold=True),
+        # Hairline under the section title
+        _line(MG, y_start + 20, MG + CW, y_start + 20, stroke=P["rule"], sw=0.75),
+    ]
+    yy = y_start + 36
+    for ln in pl:
+        els.append(_t(MG, yy, ln, 13, P["body"]))
+        yy += 18
+    yy += 4
+    for kp_lines in bl:
+        for j, ln in enumerate(kp_lines):
+            if j == 0:
+                # Sharp hyphens instead of dots
+                els.append(_t(MG + 2, yy, "—", 11, P["law"], bold=True))
+            els.append(_t(MG + 22, yy, ln, 12, P["body"]))
+            yy += 20
+    return h, els
+
+
+def _draw_risk_chips(chips, y_start):
+    """Risk chips as full-width rows — each label is shown in full, never
+    truncated. A small accent dot + the label on one line, wrapped to 2 lines
+    only if the label is genuinely longer than the content width. This keeps
+    legal vigilance points readable and never cuts a word."""
+    if not chips:
+        return 0, []
+    els = [_t(MG, y_start, "POINTS DE VIGILANCE", 10, P["mute"], SANS, bold=True)]
+    yy = y_start + 24
+    row_h = 24
+    for chip in chips[:8]:
+        chip = _as_dict(chip)
+        lab = _label_clean(chip.get("label", ""), 80)
+        lvl = chip.get("level", "medium")
+        # Restrained: same navy for low/medium, deep red only for high
+        accent = P["law"] if lvl in ("low", "medium") else P["bad"]
+        # Wrap the label to the content width (dot + 12px gap + text)
+        lines = _wrap(lab, 12, CW - 30)[:2]
+        # Draw a thin rule under each row for a clean, structured list
+        els.append(_line(MG, yy + 20, MG + CW, yy + 20, stroke=P["rule"], sw=0.75))
+        els.append(f'<circle cx="{MG + 6}" cy="{yy + 8}" r="3.4" fill="{accent}"/>')
+        for j, ln in enumerate(lines):
+            els.append(_t(MG + 20, yy + 12 + j * 16, ln, 12, P["ink"]))
+        yy += row_h + (16 if len(lines) > 1 else 0)
+    height = yy - y_start + 6
+    return height, els
+
+# ── Typed SVG diagrams ──────────────────────────────────────────────────
+def _dg_flowchart(spec):
+    """Layered graph layout (simplified Sugiyama) with orthogonal routing.
+    Defensive: accepts edges with 'from'/'to' OR 'from_node'/'to_node' keys.
+    Drops edges referencing missing nodes; dedupes node ids.
+    """
+    spec = _as_dict(spec)
+    raw_nodes = (spec.get("nodes") or [])[:CAPS["visual_items"]]
+    nodes, seen = [], set()
+    for i, n in enumerate(raw_nodes):
+        n = _as_dict(n)
+        nid = str(n.get("id") or f"N{i}")
+        if nid in seen:
+            continue
+        seen.add(nid)
+        nodes.append({"id": nid, "label": n.get("label", nid), "role": n.get("role", "action")})
+    if not nodes:
+        return 0, ""
+    raw_edges = spec.get("edges") or []
+    edges = []
+    for e in raw_edges:
+        e = _as_dict(e)
+        a = str(e.get("from") or e.get("from_node") or "")
+        b = str(e.get("to") or e.get("to_node") or "")
+        if a in seen and b in seen:
+            edges.append({"from": a, "to": b, "label": e.get("label", "")})
+
+    BW, BH, GX, GY = 180, 48, 30, 50
+    node_map = {n["id"]: n for n in nodes}
+    ids = [n["id"] for n in nodes]
+    children = {i: [] for i in ids}
+    parents = {i: [] for i in ids}
+    for e in edges:
+        a, b = e["from"], e["to"]
+        children[a].append(b)
+        parents[b].append(a)
+
+    # Edge fan-out/in counts — diverging edges label each target's drop, converging edges label each source's drop.
+    src_count, tgt_count = {}, {}
+    for e in edges:
+        src_count[e["from"]] = src_count.get(e["from"], 0) + 1
+        tgt_count[e["to"]] = tgt_count.get(e["to"], 0) + 1
+
+    # Step 1: longest-path layering with cycle guard
+    layers = {}
+    def assign(v, stack):
+        if v in layers or v in stack:
+            return layers.get(v, 0)
+        stack.add(v)
+        deep = 0
+        for p in parents[v]:
+            assign(p, stack)
+            deep = max(deep, layers.get(p, 0) + 1)
+        stack.discard(v)
+        layers[v] = deep
+        return deep
+    for n in ids:
+        assign(n, set())
+    for n in ids:
+        layers.setdefault(n, 0)
+
+    by_layer = {}
+    for nid, lv in layers.items():
+        by_layer.setdefault(lv, []).append(nid)
+
+    # Step 2: barycenter crossing minimization (up + down sweeps)
+    order = {lv: list(ns) for lv, ns in by_layer.items()}
+    max_layer = max(order) if order else 0
+
+    def bary(node_ids, neighbour_layer):
+        nb = order.get(neighbour_layer, [])
+        out = []
+        for nid in node_ids:
+            conns = parents[nid] if neighbour_layer < layers.get(nid, 0) else children[nid]
+            pos = [nb.index(c) for c in conns if c in nb]
+            out.append((nid, sum(pos) / len(pos) if pos else 0.0))
+        out.sort(key=lambda t: t[1])
+        return [t[0] for t in out]
+
+    for _ in range(4):
+        for lv in range(1, max_layer + 1):
+            order[lv] = bary(order[lv], lv - 1)
+        for lv in range(max_layer - 1, -1, -1):
+            order[lv] = bary(order[lv], lv + 1)
+
+    # Step 3: adaptive box width so the widest layer always fits in CW
+    positions = {}
+    for lv in sorted(order):
+        ns = order[lv]
+        n = len(ns)
+        bw = max(24, min(BW, (CW - (n - 1) * GX) // n))
+        lw = n * bw + (n - 1) * GX
+        start_x = MG + (CW - lw) // 2
+        for i, nid in enumerate(ns):
+            positions[nid] = (start_x + i * (bw + GX), lv * (BH + GY), bw)
+
+    # Step 4: render nodes
+    els = []
+    for nid in ids:
+        if nid not in positions:
+            continue
+        x, y, w = positions[nid]
+        role = node_map[nid].get("role", "action")
+        if role == "question":
+            els.append(_rect(x, y, w, BH, rx=10, fill=P["card"], stroke=P["law"], sw=1.5))
+        else:
+            fill = P["party"] if role == "party" else P["out"] if role == "outcome" else P["card"]
+            els.append(_rect(x, y, w, BH, rx=10, fill=fill, stroke=P["edge"]))
+        label = _label_clean(node_map[nid].get("label", ""), 48)
+        lines = _wrap(label, 12, w - 20)[:2]
+        max_chars = max(4, (w - 20) // 6)
+        for i, ln in enumerate(lines):
+            els.append(_t(x + w // 2, y + 20 + i * 16, _truncate(ln, max_chars), 12, P["ink"], anchor="middle"))
+
+    # Step 5: orthogonal edge routing (Manhattan: down → across → down)
+    for e in edges:
+        a, b = e["from"], e["to"]
+        if a not in positions or b not in positions:
+            continue
+        x1, y1, w1 = positions[a]
+        x2, y2, w2 = positions[b]
+        sx, sy = x1 + w1 // 2, y1 + BH
+        tx, ty = x2 + w2 // 2, y2
+        if y2 <= y1 + BH:
+            y_mid = y1 + BH + 22
+        else:
+            y_mid = sy + (ty - sy) // 2
+        els.append(
+            f'<path d="M {sx} {sy} L {sx} {y_mid} L {tx} {y_mid} L {tx} {ty}" '
+            f'fill="none" stroke="{P["arrow"]}" stroke-width="1.5" marker-end="url(#arr)"/>'
+        )
+        if e.get("label"):
+            lab = _label_clean(e["label"], 24)
+            if len(lab) >= 2:
+                if src_count.get(a, 0) > 1:
+                    lx, anchor = tx, "middle"
+                    if abs(lx - sx) < 10:
+                        lx, anchor = sx + 6, "start"
+                elif tgt_count.get(b, 0) > 1:
+                    lx, anchor = sx + 6, "start"
+                else:
+                    lx, anchor = (sx + tx) // 2, "middle"
+                els.append(_t(lx, y_mid - 6, lab, 10, P["mute"], anchor=anchor))
+
+    h = (max_layer + 1) * (BH + GY) + 12
+    return h, "".join(els)
+
+def _dg_timeline(spec):
+    ms = spec.get("milestones", [])[:10]
+    if not ms: return 0, ""
+    x0, x1, n = MG + 60, MG + CW - 60, len(ms)
+    step = (x1 - x0) / (n - 1) if n > 1 else 0
+    lab_w = max(60, min(130, step - 12))
+    # Stagger when crowded: forced on for 9+ milestones, conditional otherwise.
+    # 7 milestones (step ~95, lab_w ~83) -> no stagger. 9+ -> forced stagger.
+    stagger = 12 if (n > 8 or lab_w > step - 12) else 0
+    els = [_line(x0, 40, x1, 40, stroke=P["arrow"], sw=2)]
+    for i, m in enumerate(ms):
+        x = x0 if n == 1 else x0 + i * step
+        st = m.get("status", "future")
+        col = P["ok"] if st == "past" else P["warn"] if st == "current" else P["bad"]
+        els.append(f'<circle cx="{x}" cy="40" r="6" fill="{col}"/>')
+        els.append(_t(x, 62, m.get("date", ""), 10, P["body"], anchor="middle", bold=True))
+        yoff = stagger if i % 2 else 0
+        for j, ln in enumerate(_wrap(m.get("label", ""), 8, lab_w)[:2]):
+            els.append(_t(x, 77 + yoff + j * 11, ln, 8, P["mute"], anchor="middle"))
+    return 100 + stagger, "".join(els)
+
+def _dg_risk(spec):
+    risks = spec.get("risks", [])[:CAPS["visual_items"]]
+    buckets = {"low": [], "medium": [], "high": []}
+    for r in risks:
+        buckets.setdefault(r.get("level", "medium"), []).append(r)
+    cw = (CW - 40) / 3
+    els, bottom = [], 44
+    for i, (k, lab, col) in enumerate([("low", "Faible", P["ok"]),
+                                       ("medium", "Mod\u00e9r\u00e9", P["warn"]),
+                                       ("high", "\u00c9lev\u00e9", P["bad"])]):
+        x = MG + i * (cw + 20)
+        bucket = buckets.get(k, [])
+        # Empty column: light rule fill with DARK text (near-white text on the
+        # light fill was invisible at ~1.2:1). Populated columns keep the
+        # accent fill with light text.
+        if bucket:
+            header_fill = col
+            header_text_col = "#FFF8F2"
+        else:
+            header_fill = P["rule"]
+            header_text_col = P["body"]
+        els.append(_rect(x, 0, cw, 26, rx=6, fill=header_fill))
+        els.append(_t(x + cw // 2, 17, lab, 12, header_text_col, anchor="middle", bold=True))
+        yy = 40
+        for r in bucket:
+            els.append(f'<circle cx="{x + 5}" cy="{yy - 3}" r="3" fill="{col}"/>')
+            for j, ln in enumerate(_wrap(r.get("concept", ""), 10, cw - 14)[:2]):
+                els.append(_t(x + 12, yy + j * 13, ln, 10, P["body"]))
+            yy += len(_wrap(r.get("concept", ""), 10, cw - 14)[:2]) * 13 + 2
+            if r.get("description"):
+                dl = _wrap(r["description"], 9, cw - 14)[:2]
+                for j, ln in enumerate(dl):
+                    els.append(_t(x + 12, yy + j * 12, ln, 9, P["mute"]))
+                yy += len(dl) * 12
+            if r.get("deadline"):
+                els.append(_t(x + 12, yy + 10, r["deadline"], 9, P["mute"], italic=True))
+                yy += 12
+            yy += 10
+        bottom = max(bottom, yy)
+    return bottom + 8, "".join(els)
+
+def _dg_table(spec):
+    hd, rows = spec.get("headers", []), spec.get("rows", [])[:10]
+    nc, cw = max(1, len(hd)), CW / max(1, len(hd))
+    els = [_rect(MG, 0, CW, 26, fill=P["dark"])]
+    for i, h in enumerate(hd):
+        els.append(_t(MG + i * cw + 10, 18, _label_clean(h), 11, "#F0EEE2", bold=True))
+    yy = 26
+    for ri, row in enumerate(rows):
+        # Wrap each cell to up to 2 lines with ellipsis; row height = tallest cell
+        wrapped = []
+        for c in row[:nc]:
+            lines = _wrap(str(c), 11, cw - 20)
+            if len(lines) > 2:
+                lines = lines[:2]
+                lines[-1] += " \u2026"
+            wrapped.append(lines)
+        row_h = 12 + (max(len(l) for l in wrapped) if wrapped else 1) * 14
+        els.append(_rect(MG, yy, CW, row_h, fill=P["card"] if ri % 2 == 0 else P["alt"]))
+        for i, lines in enumerate(wrapped):
+            for j, ln in enumerate(lines):
+                els.append(_t(MG + i * cw + 10, yy + 15 + j * 14, ln, 11, P["body"]))
+        yy += row_h
+    return yy + 8, "".join(els)
+
+def _dg_org(spec):
+    ents = spec.get("entities", [])[:CAPS["visual_items"]]
+    if not ents: return 0, ""
+    BW, BH = 220, 46
+    els = []
+    roots = [e for e in ents if not e.get("parent")]
+    children = [e for e in ents if e.get("parent")]
+    role_col = lambda r: {"buyer": P["law"], "seller": P["ok"], "target": P["warn"], "escrow": P["mute"]}.get(r, P["card"])
+
+    # FLAT LAYOUT: peers (contract parties) when no parent-child hierarchy.
+    # The LLM correctly omits "parent" for parallel parties (Cedant / Cessionnaire
+    # / Cible / Escrow). Without this, all roots stacked at the same (x,y).
+    # Adaptive box width: 4 entities at BW=220 would be 940px > CW=690, so shrink
+    # boxes to fit (same rule as _dg_flowchart) — no entity clips off the page.
+    if not children:
+        n = len(roots)
+        gap = 20
+        bw = min(BW, (CW - (n - 1) * gap) // n)
+        total_w = n * bw + (n - 1) * gap
+        start_x = MG + (CW - total_w) // 2
+        for i, r in enumerate(roots):
+            x = start_x + i * (bw + gap)
+            rc = role_col(r.get("role"))
+            els.append(_rect(x, 20, bw, BH, rx=8, fill=P["card"], stroke=rc, sw=2))
+            els.append(_t(x + bw // 2, 40, _wrap(r.get("name", ""), 11, bw - 16)[0], 12, P["ink"], anchor="middle", bold=True))
+            els.append(_t(x + bw // 2, 56, (r.get("role", "") or "").upper(), 9, rc, anchor="middle", bold=True))
+        return BH + 40, "".join(els)
+
+    # HIERARCHICAL LAYOUT (actual org charts with parent -> children)
+    # Distribute multiple roots horizontally so they never overlap at one x.
+    n_roots = len(roots)
+    if n_roots:
+        gap = 20
+        bw = min(BW, (CW - (n_roots - 1) * gap) // n_roots)
+        total_w = n_roots * bw + (n_roots - 1) * gap
+        start_x = MG + (CW - total_w) // 2
+        for i, r in enumerate(roots):
+            x = start_x + i * (bw + gap)
+            rc = role_col(r.get("role"))
+            els.append(_rect(x, 0, bw, BH, rx=8, fill=P["party"], stroke=rc, sw=2))
+            els.append(_t(x + bw // 2, 28, r.get("name", ""), 13, P["ink"], anchor="middle", bold=True))
+    n = len(children)
+    if n:
+        gap = max(24, min(220, (CW - n * BW) / (n + 1)))
+        for i, c in enumerate(children):
+            x = MG + gap + i * (BW + gap)
+            rc = role_col(c.get("role"))
+            els.append(_rect(x, 80, BW, BH, rx=8, fill=P["card"], stroke=rc, sw=2))
+            els.append(_t(x + BW // 2, 100, c.get("name", ""), 12, P["ink"], anchor="middle", bold=True))
+            els.append(_t(x + BW // 2, 116, c.get("role", ""), 10, rc, anchor="middle"))
+            els.append(f'<line x1="{MG + CW // 2}" y1="{BH}" x2="{x + BW // 2}" y2="80" stroke="{P["arrow"]}" stroke-width="1.2" marker-end="url(#arr)"/>')
+    h = 80 + BH + 10 if children else BH + 10
+    return h, "".join(els)
+
+def _dg_decision_tree(spec):
+    # A decision tree IS a layered flowchart (question/outcome roles, Oui/Non
+    # edge labels). Reuse _dg_flowchart: depth layering, crossing minimization,
+    # adaptive width, orthogonal routing. No more crossing diagonals or overlaps.
+    # The role == "question" styling in _dg_flowchart gives question nodes the
+    # law-colored border, so the tree still reads as a tree.
+    return _dg_flowchart(spec)
+
+def _dg_checklist(spec):
+    items = spec.get("items", [])[:CAPS["visual_items"]]
+    if not items: return 0, ""
+    els = []
+    yy = 0
+    for item in items:
+        checked = item.get("checked", False)
+        box_fill = P["ok"] if checked else "#fff"
+        box_stroke = P["ok"] if checked else P["edge"]
+        els.append(_rect(MG, yy, 18, 18, rx=3, fill=box_fill, stroke=box_stroke, sw=1.5))
+        if checked:
+            els.append(f'<path d="M {MG+4} {yy+9} L {MG+7} {yy+13} L {MG+14} {yy+5}" stroke="#fff" stroke-width="2" fill="none"/>')
+        label = item.get("label", "")
+        lines = _wrap(label, 12, CW - 40)
+        for i, ln in enumerate(lines[:2]):
+            els.append(_t(MG + 28, yy + 14 + i * 16, ln, 12, P["body"]))
+        if item.get("deadline"):
+            els.append(_t(MG + CW, yy + 14, item["deadline"], 11, P["mute"], anchor="end"))
+        yy += max(28, 18 + len(lines[:2]) * 16) + 8
+    return yy + 8, "".join(els)
+
+def _dg_waterfall(spec):
+    """Waterfall: ONLY render if all values are real numbers.
+    If any value is a placeholder ([MONTANT], text), return 0 to signal drop."""
+    bars = spec.get("bars", [])[:CAPS["visual_items"]]
+    if not bars: return 0, ""
+    # Require ALL values to be real numbers
+    for b in bars:
+        v = b.get("value")
+        if not isinstance(v, (int, float)):
+            return 0, ""  # signal: don't render, let governor drop it
+    # NUMERIC MODE: all values are real
+    els = []
+    bw_bar = CW / max(1, len(bars))
+    bar_w = min(100, bw_bar - 12)
+    max_val = max(abs(b.get("value", 0)) for b in bars) or 1
+    chart_h = 180
+    base_y = chart_h + 20
+    for i, bar in enumerate(bars):
+        val = bar.get("value", 0)
+        label = bar.get("label", "")
+        kind = bar.get("type", "neutral")
+        bx = MG + i * bw_bar + (bw_bar - bar_w) // 2
+        col = {"base": P["law"], "positive": P["ok"], "negative": P["bad"], "total": P["dark"], "neutral": P["mute"]}.get(kind, P["mute"])
+        h = int(abs(val) / max_val * chart_h)
+        if kind == "negative":
+            by = base_y
+            els.append(_rect(bx, by, bar_w, h, rx=4, fill=col))
+            els.append(_t(bx + bar_w // 2, by + h + 16, f"-{abs(val)}", 11, P["bad"], anchor="middle", bold=True))
+        else:
+            by = base_y - h
+            els.append(_rect(bx, by, bar_w, h, rx=4, fill=col))
+            val_label = f"+{val}" if kind == "positive" else str(val)
+            els.append(_t(bx + bar_w // 2, by - 6, val_label, 11, col, anchor="middle", bold=True))
+        for j, ln in enumerate(_wrap(label, 10, bar_w)[:2]):
+            els.append(_t(bx + bar_w // 2, base_y + 32 + j * 12, ln, 10, P["body"], anchor="middle"))
+    els.append(_line(MG, base_y, MG + CW, base_y, stroke=P["rule"], sw=1.5))
+    return chart_h + 70, "".join(els)
+
+DIAGRAM_REGISTRY = {
+    "flowchart": _dg_flowchart, "timeline": _dg_timeline,
+    "risk_matrix": _dg_risk, "table": _dg_table, "org_chart": _dg_org,
+    "decision_tree": _dg_decision_tree, "checklist": _dg_checklist,
+    "waterfall": _dg_waterfall,
+}
+
+def _probe(visual):
+    t = visual.get("type")
+    fn = DIAGRAM_REGISTRY.get(t)
+    if not fn: return None, None
+    spec = visual.get("spec", {}) or {}
+    items = (spec.get("nodes") or spec.get("milestones") or spec.get("risks")
+             or spec.get("rows") or spec.get("entities") or spec.get("items")
+             or spec.get("bars"))
+    if not items or not isinstance(items, list) or len(items) > CAPS["visual_items"]:
+        return None, None
+    try:
+        h, rendered = fn(spec)
+    except Exception:
+        return None, None
+    if not (40 < h < USABLE - 60): return None, None
+    return h, rendered
+
+# ── Mermaid overview: parse into native spec for PDF-safe rendering ───
+def _mermaid_to_spec(code):
+    """Parse a mermaid flowchart into native flowchart spec (no foreignObject)."""
+    nodes, edges, order = {}, [], []
+    seen_order = set()
+    line_pat = re.compile(
+        r'^\s*(\w+)(?:\s*(?:\[([^\]]*)\]|\{([^}]*)\}|\(([^)]*)\)))?\s*'
+        r'-->\s*(?:\|([^|]*)\|)?\s*'
+        r'(\w+)(?:\s*(?:\[([^\]]*)\]|\{([^}]*)\}|\(([^)]*)\)))?'
+    )
+    for line in code.splitlines()[1:]:
+        m = line_pat.match(line.strip())
+        if not m: continue
+        a_id, a_br, a_br2, a_par, edge_lbl, b_id, b_br, b_br2, b_par = m.groups()
+        a_lab = a_br or a_br2 or a_par
+        b_lab = b_br or b_br2 or b_par
+        for nid, nlab in ((a_id, a_lab), (b_id, b_lab)):
+            if nid not in nodes:
+                nodes[nid] = nlab or nid
+            if nid not in seen_order:
+                order.append(nid)
+                seen_order.add(nid)
+        edges.append({"from": a_id, "to": b_id, "label": (edge_lbl or "").strip()})
+    return {
+        "nodes": [{"id": i, "label": nodes[i], "role": "action"} for i in order],
+        "edges": edges,
+    }
+
+def _validate_mermaid(code):
+    if not code or not isinstance(code, str): return None
+    code = "\n".join(l for l in code.splitlines() if l.strip())
+    if not re.match(r"^(flowchart|graph|timeline)\b", code): return None
+    if code.count("-->") > CAPS["mermaid_nodes"]: return None
+    if len(code) > 1800: return None
+    return code
+
+# ── Governor: pack by HEIGHT ───────────────────────────────────────────
+def _visual_block_height(v, h):
+    """Real block height consumed by a visual on the VISUELS page.
+    = diagram label (24) + optional 'why' line (20) + diagram (h) + bottom gap (40).
+    """
+    v = _as_dict(v)
+    return h + 24 + 40 + (20 if v.get("why") else 0)
+
+
+def pack_visuals(visuals, max_pages=None):
+    """Pack visuals into pages by real rendered height. Overflow is impossible —
+    visuals exceeding capacity are routed to `dropped`."""
+    if max_pages is None:
+        max_pages = CAPS["visual_pages"]
+    visuals = visuals or []
+    if max_pages <= 0:
+        return [], list(visuals)
+
+    pages, cur, cur_h, dropped = [], [], 0, []
+    vs = sorted(
+        [_as_dict(v) for v in visuals if _as_dict(v)],
+        key=lambda v: v.get("priority", 9),
+    )[:CAPS["max_visuals"]]
+
+    for v in vs:
+        h, rendered = _probe(v)
+        if h is None:
+            dropped.append(v)
+            continue
+        inc = _visual_block_height(v, h)
+        # Guard: a single visual taller than the usable zone is dropped,
+        # not allowed to bust the page.
+        if inc > USABLE:
+            dropped.append(v)
+            continue
+        if cur and cur_h + inc > USABLE:
+            pages.append(cur)
+            cur, cur_h = [], 0
+        if len(pages) >= max_pages:
+            dropped.append(v)
+            continue
+        cur.append((v, h, rendered))
+        cur_h += inc
+
+    if cur and len(pages) < max_pages:
+        pages.append(cur)
+    elif cur:
+        for v, _, _ in cur:
+            dropped.append(v)
+
+    return pages, dropped
+
+# ── Plate builders (single-pass, no double-rebuild) ────────────────────
+def _build_review_pages(result, total_pages, footnote_text=None):
+    """Build the REVUE section pages in one pass.
+    Returns (pages: List[str], dropped_section_titles: List[str])."""
+    title = result.get("title", "Document juridique")
+    subtitle = result.get("subtitle", "Analyse simplifiée — vue pour le client")
+    sections = result.get("sections", [])[:CAPS["max_sections"]]
+    chips = result.get("risk_chips", [])
+    dropped_section_titles: List[str] = []
+
+    pages = []
+    page_n = 1
+    is_last = (page_n == total_pages)
+    ft = footnote_text if is_last else None
+    els = _page_chrome(title, subtitle, plate_label=f"REVUE · page {page_n}",
+                       page=page_n, total=total_pages, footnote_text=ft)
+    y = USABLE_Y_TOP
+
+    # Summary block
+    summary = result.get("summary", "")
+    if summary:
+        full_lines = _wrap(summary, 13, CW - 40)
+        max_lines = max(2, int((USABLE - 140) / 18))
+        lines = full_lines[:max_lines]
+        if len(full_lines) > max_lines and lines:
+            lines[-1] += "…"
+        h = 46 + 18 * len(lines)
+        els.append(_rect(MG, y, CW, h, rx=12, fill=P["card"], stroke=P["edge"]))
+        els.append(_t(MG + 20, y + 24, "RÉSUMÉ", 12, P["law"], bold=True))
+        for i, ln in enumerate(lines):
+            els.append(_t(MG + 20, y + 44 + 18 * i, ln, 13, P["body"]))
+        y += h + 26
+
+    # Risk chips on page 1 (if space)
+    if page_n == 1 and chips:
+        ch, chip_els = _draw_risk_chips(chips, y)
+        if y + ch < USABLE_Y_BOT - 60:
+            els.extend(chip_els)
+            y += ch + 34
+
+    # Sections, packed to fit
+    for n, sec in enumerate(sections, 1):
+        h, sec_els = _draw_section(n, sec, y)
+        if y + h > USABLE_Y_BOT - 30:
+            # Flush current page
+            is_last = (page_n == total_pages)
+            ft = footnote_text if is_last else None
+            # Rebuild footer/chrome of THIS page with current els — easiest:
+            # store els, replace chrome on flush
+            pages.append(_assemble(els))
+            if page_n >= CAPS["review_pages"]:
+                for dn, dsec in enumerate(sections[n - 1:], start=n):
+                    dropped_section_titles.append(dsec.get("title", f"Section {dn}"))
+                page_n += 1
+                els = []
+                break
+            page_n += 1
+            is_last = (page_n == total_pages)
+            ft = footnote_text if is_last else None
+            els = _page_chrome(title, subtitle, plate_label=f"REVUE · page {page_n}",
+                               page=page_n, total=total_pages, footnote_text=ft)
+            y = USABLE_Y_TOP
+            h, sec_els = _draw_section(n, sec, y)
+        els.extend(sec_els)
+        y += h
+
+    # Flush last page if it has ANY content beyond bare chrome
+    if els:
+        # A chrome-only page has ~6 elements (bg, fleuron, title, subtitle, plate, 2 lines, footer)
+        chrome_floor = 8
+        if len(els) > chrome_floor or not pages:
+            pages.append(_assemble(els))
+    if not pages:
+        # Defensive: never return empty — emit a single chrome page
+        els = _page_chrome(title, subtitle, plate_label="REVUE · page 1",
+                           page=1, total=total_pages,
+                           footnote_text=footnote_text if 1 == total_pages else None)
+        pages.append(_assemble(els))
+
+    return pages, dropped_section_titles
+
+
+def _build_overview_page(overview_spec, page, total, footnote_text=None):
+    """Render overview using native flowchart spec — with vertical scale-to-fit."""
+    els = _page_chrome("VUE D'ENSEMBLE",
+                       "Architecture du contrat — schéma global",
+                       plate_label="OVERVIEW", page=page, total=total,
+                       footnote_text=footnote_text)
+    if overview_spec and overview_spec.get("nodes"):
+        h, rendered = _dg_flowchart(overview_spec)
+        if h:
+            avail_h = USABLE - 40
+            y_offset = USABLE_Y_TOP + 10
+            if h > avail_h:
+                # Scale down uniformly so the diagram always fits the page.
+                # Scale around the left-margin origin (x=MG): the diagram is
+                # laid out from x=MG, so a bare scale() would shift it right by
+                # MG*(1-scale). Compose translate(MG) scale translate(-MG) so
+                # the left margin is preserved.
+                scale = avail_h / h
+                els.append(
+                    f'<g transform="translate({MG},{y_offset}) scale({scale:.3f}) translate({-MG},0)">{rendered}</g>'
+                )
+            else:
+                els.append(f'<g transform="translate(0,{y_offset})">{rendered}</g>')
+        else:
+            els.append(_t(MG, 400, "(spec vide)", 13, P["mute"], italic=True))
+    else:
+        els.append(_t(MG, 400, "Diagramme disponible dans l'application.",
+                      13, P["mute"], italic=True))
+    return _assemble(els)
+
+
+def _build_visuals_page(packed, page, total, footnote_text=None):
+    els = _page_chrome("ANNEXES VISUELLES", "Diagrammes et tableaux explicatifs",
+                       plate_label=f"VISUELS · page {page}", page=page, total=total,
+                       footnote_text=footnote_text)
+    y = USABLE_Y_TOP
+    for v, h, rendered in packed:
+        label = v.get("type", "diagramme").replace("_", " ").upper()
+        els.append(_t(MG, y, f"DIAGRAMME · {label}", 12, P["law"], bold=True))
+        y += 24
+        if v.get("why"):
+            els.append(_t(MG + 4, y, _wrap(v["why"], 11, CW - 8)[0], 11, P["mute"], italic=True))
+            y += 20
+        els.append(f'<g transform="translate(0,{y})">{rendered}</g>')
+        y += h + 40
+    return _assemble(els)
+
+
+def _dup_of_overview(v, ov):
+    """Detect if a visual is a duplicate of the overview flowchart (>60% label overlap)."""
+    v = _as_dict(v)
+    ov = _as_dict(ov)
+    if v.get("type") != "flowchart" or not ov:
+        return False
+    a = {n.get("label", "").lower().strip() for n in (ov.get("nodes") or [])}
+    b = {n.get("label", "").lower().strip() for n in _as_dict(v.get("spec", {})).get("nodes", [])}
+    return len(b & a) / max(1, len(b)) > 0.6
+
+
+def render_folio(result):
+    """Single-pass folio builder. Returns (pages, dropped_visuals, mermaid_failed).
+    Hard cap: total pages never exceeds CAPS['max_total_pages']."""
+    result = _as_dict(result)
+    mode = result.get("mode", "contract")
+    if mode == "concept":
+        return [_concept_page(result)], [], False
+
+    overview_spec = _as_dict(result.get("overview_flowchart"))
+    # Deduplicate: drop any visual that's a near-duplicate of the overview
+    visuals = [v for v in result.get("visuals", []) if not _dup_of_overview(v, overview_spec)]
+    has_overview = bool(overview_spec and overview_spec.get("nodes"))
+
+    # Budget: review(2) + overview(0|1) + visuals(<=2) <= max_total_pages(5)
+    max_visual_pages = max(
+        0, CAPS["max_total_pages"] - CAPS["review_pages"] - (1 if has_overview else 0)
+    )
+    packed_pages, dropped_visuals = pack_visuals(visuals, max_pages=max_visual_pages)
+
+    # PRE-COMPUTE total pages BEFORE building review — this is what makes
+    # page numbering deterministic (1 pass, no rebuild)
+    review_count_estimate = CAPS["review_pages"]  # governor cap
+    total_pages_estimate = review_count_estimate + (1 if has_overview else 0) + len(packed_pages)
+
+    # Footnote text for last page if anything was/will be dropped
+    footnote_parts = []
+    if dropped_visuals:
+        footnote_parts.append(
+            "Visuels omis : " + ", ".join(_as_dict(v).get("type", "?") for v in dropped_visuals[:5])
+        )
+    # We pre-build with estimate; actual page count may be less if review is short.
+    # Compute total_pages conservatively (cap at estimate).
+    total_pages = total_pages_estimate
+
+    # 1. Build review pages FIRST with the pre-computed total
+    review_pages, dropped_sections = _build_review_pages(
+        result, total_pages=total_pages, footnote_text=None  # footnote only on final page
+    )
+
+    # Recompute actual total now that review pages are known
+    actual_total = len(review_pages) + (1 if has_overview else 0) + len(packed_pages)
+    # If review came in SHORTER than the estimate, we must rebuild review chrome
+    # (page footers show page/total). Rebuild review with correct total.
+    if actual_total != total_pages:
+        total_pages = actual_total
+        review_pages, dropped_sections = _build_review_pages(
+            result, total_pages=total_pages, footnote_text=None
+        )
+
+    # Append dropped sections to footnote
+    if dropped_sections:
+        footnote_parts.insert(0, "Sections omises : " + ", ".join(dropped_sections[:3]))
+    footnote_text = None
+    if footnote_parts:
+        footnote_text = " · ".join(footnote_parts) + " — consultables dans la version interactive."
+
+    # 2. Rebuild the LAST page with footnote if needed
+    pages = list(review_pages)
+    last_idx = total_pages - 1
+
+    # If last page is the last review page, rebuild with footnote. Otherwise
+    # the overview/visuals page will carry it. Since review visuals are added
+    # AFTER, compute which page index equals total_pages:
+    if has_overview:
+        overview_page_idx = len(review_pages)  # 0-indexed position of overview
+        # Append overview
+        is_last_overview = (overview_page_idx == total_pages - 1)
+        pages.append(_build_overview_page(
+            overview_spec,
+            page=overview_page_idx + 1,
+            total=total_pages,
+            footnote_text=footnote_text if is_last_overview else None,
+        ))
+    for i, packed in enumerate(packed_pages):
+        page_num = len(review_pages) + (1 if has_overview else 0) + i + 1
+        is_last = (page_num == total_pages)
+        pages.append(_build_visuals_page(
+            packed, page=page_num, total=total_pages,
+            footnote_text=footnote_text if is_last else None,
+        ))
+
+    # If last page overall is a review page (no overview, no visuals), rebuild it with footnote
+    if not has_overview and not packed_pages and footnote_text and pages:
+        # Rebuild the last review page: rerun review builder with footnote on last page
+        review_pages, dropped_sections = _build_review_pages(
+            result, total_pages=total_pages, footnote_text=footnote_text
+        )
+        pages = list(review_pages)
+
+    # HARD CAP: never exceed the governor limit
+    if len(pages) > CAPS["max_total_pages"]:
+        # Truncate visuals from the end (review + overview are required)
+        pages = pages[:CAPS["max_total_pages"]]
+
+    return pages, dropped_visuals, False
+
+
+
+
+def _concept_page(result):
+    title = result.get("title", "Notion juridique")
+    subtitle = result.get("subtitle", "Explication en langage clair")
+    els = _page_chrome(title, subtitle, plate_label="CONCEPT", page=1, total=1)
+    y = USABLE_Y_TOP
+    expl = result.get("concept_explanation") or result.get("summary") or ""
+    lines = _wrap(expl, 14, CW - 40)
+    h = 50 + 20 * len(lines)
+    els.append(_rect(MG, y, CW, h, rx=12, fill=P["card"], stroke=P["edge"]))
+    els.append(_t(MG + 20, y + 26, "EN CLAIR", 12, P["law"], bold=True))
+    for i, ln in enumerate(lines):
+        els.append(_t(MG + 20, y + 46 + 20 * i, ln, 14, P["body"]))
+    y += h + 26
+    kps = result.get("key_points", [])[:6]
+    if kps:
+        els.append(_t(MG, y, "POINTS CL\u00c9S", 12, P["law"], bold=True))
+        y += 22
+        for kp in kps:
+            els.append(f'<circle cx="{MG+5}" cy="{y-4}" r="3" fill="{P["law"]}"/>')
+            els.append(_t(MG + 15, y, _wrap(kp, 13, CW - 20)[0], 13, P["body"]))
+            y += 22
+        y += 10
+    arts = result.get("related_articles", [])[:4]
+    if arts:
+        els.append(_t(MG, y, "FONDEMENTS", 12, P["law"], bold=True))
+        y += 22
+        for a in arts:
+            txt = f"{a.get('code', '')} \u00b7 article {a.get('article', '')}" if a.get("code") else f"article {a.get('article', '')}"
+            els.append(_t(MG + 4, y, txt, 12, P["law"], SERIF, italic=True))
+            y += 20
+    vis = result.get("visual")
+    if vis:
+        h, rendered = _probe(vis)
+        if h and y + h + 30 < USABLE_Y_BOT:
+            label = vis.get("type", "diagramme").replace("_", " ").upper()
+            els.append(_t(MG, y, f"DIAGRAMME \u00b7 {label}", 12, P["law"], bold=True))
+            y += 20
+            els.append(f'<g transform="translate(0,{y})">{rendered}</g>')
+    return _assemble(els)
+
+# ── Legacy ─────────────────────────────────────────────────────────────
+def render_a4_plate(result):
+    pages, _, _ = render_folio(result)
+    return pages[0] if pages else _assemble(_page_chrome("Erreur", ""))
+
+def render_visual(visual):
+    h, rendered = _probe(visual) or (0, "")
+    if not rendered:
+        return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200"></svg>'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {A4_W} {max(240, h+40)}">'
+            f'{DEFS}<rect width="{A4_W}" height="{max(240,h+40)}" fill="{P["bg"]}"/>'
+            f'<g transform="translate({MG},20)">{rendered}</g></svg>')

@@ -28,9 +28,17 @@ venv/
 ENV/
 env/
 .venv
+.venv*
+!.venv.example
 
 # Qdrant local data (DO NOT COMMIT VECTOR DBs)
 qdrant_data/
+
+# Raw source PDFs (large, external originals)
+data/raw_pdfs/
+
+# Legacy / archived files we do not ship
+archive/
 
 # IDE
 .vscode/
@@ -43,6 +51,10 @@ qdrant_data/
 *.log
 output_test_*.txt
 temp_upload.pdf
+
+# Reference / non-app PDFs and large binaries (not part of the deliverable)
+*.pdf
+!mock_*.pdf
 
 # OS metadata
 .DS_Store

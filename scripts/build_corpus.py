@@ -27,6 +27,7 @@ from pypdf import PdfReader
 
 # ── Configuration ─────────────────────────────────────────────────────────
 MIN_BODY_LENGTH = 80  # Chars. Cross-references die here.
+MAX_BODY_LENGTH = 8000  # Chars. Annexes / schedules get truncated and flagged.
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 RAW_PDF_DIR = PROJECT_ROOT / "data" / "raw_pdfs"
@@ -45,6 +46,17 @@ ARTICLE_HEADING_RE = re.compile(
     r"(?:\s+(?:bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies))?)",
     re.IGNORECASE | re.MULTILINE,
 )
+
+
+# Legislative numbering patterns by code. Used to reject annex/regulatory noise
+# that appears as bare integer article numbers in Légifrance consolidated PDFs.
+CODE_NUMBERING_RULES: dict[str, list[re.Pattern]] = {
+    "Code civil": [re.compile(r"^\d+$"), re.compile(r"^\d+-\d+$")],
+    "Code de commerce": [
+        # Legislative articles use L, R, A, D prefixes
+        re.compile(r"^[LRAD]\d+(?:-\d+)*(?:bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies)?$", re.IGNORECASE),
+    ],
+}
 
 # Légifrance / DILA noise to strip from text bodies
 NOISE_PATTERNS = [
@@ -119,6 +131,10 @@ def extract_articles_from_text(text: str, code_name: str) -> list[dict]:
         if len(body) < MIN_BODY_LENGTH:
             continue
 
+        # Truncate annexes / schedules that run into the next article
+        if len(body) > MAX_BODY_LENGTH:
+            body = body[:MAX_BODY_LENGTH].rsplit(" ", 1)[0] + " […]"
+
         articles.append({
             "code": code_name,
             "article": article_num,
@@ -138,7 +154,7 @@ def extract_text_from_pdf(pdf_path: Path) -> str:
     return "\n".join(parts)
 
 
-def load_articles_from_json(json_path: Path, code_name: str | None = None) -> list[dict]:
+def load_articles_from_json(json_path: Path, code_name=None) -> list:
     """Re-validate legacy JSON extracts through the same strict filters."""
     entries = json.loads(json_path.read_text(encoding="utf-8"))
     articles = []
@@ -150,6 +166,11 @@ def load_articles_from_json(json_path: Path, code_name: str | None = None) -> li
 
         art_num = normalize_article_number(str(e.get("article", "")))
         code = code_name or e.get("code", infer_code_name(json_path))
+
+        # Truncate annexes / schedules
+        if len(body) > MAX_BODY_LENGTH:
+            body = body[:MAX_BODY_LENGTH].rsplit(" ", 1)[0] + " […]"
+
         articles.append({
             "code": code,
             "article": art_num,
@@ -159,9 +180,17 @@ def load_articles_from_json(json_path: Path, code_name: str | None = None) -> li
     return articles
 
 
-def gather_sources() -> list[tuple[str, list[dict]]]:
+def is_valid_article_number(code_name: str, article_num: str) -> bool:
+    """Check if an article number matches the expected legislative numbering."""
+    rules = CODE_NUMBERING_RULES.get(code_name)
+    if not rules:
+        return True  # Unknown code: accept everything
+    return any(rule.match(article_num) for rule in rules)
+
+
+def gather_sources() -> list:
     """Discover available source files and extract articles from each."""
-    sources: list[tuple[str, list[dict]]] = []
+    sources = []
 
     # 1. PDFs (primary source)
     if RAW_PDF_DIR.exists():
@@ -169,6 +198,8 @@ def gather_sources() -> list[tuple[str, list[dict]]]:
             code_name = infer_code_name(pdf_path)
             text = extract_text_from_pdf(pdf_path)
             articles = extract_articles_from_text(text, code_name)
+            # Apply legislative-numbering filter
+            articles = [a for a in articles if is_valid_article_number(a["code"], a["article"])]
             sources.append((pdf_path.name, articles))
 
     # 2. Raw text files
@@ -177,6 +208,7 @@ def gather_sources() -> list[tuple[str, list[dict]]]:
             code_name = infer_code_name(txt_path)
             text = txt_path.read_text(encoding="utf-8")
             articles = extract_articles_from_text(text, code_name)
+            articles = [a for a in articles if is_valid_article_number(a["code"], a["article"])]
             sources.append((txt_path.name, articles))
 
     # 3. Legacy JSON fallback
@@ -184,12 +216,13 @@ def gather_sources() -> list[tuple[str, list[dict]]]:
         for json_path in sorted(RAW_JSON_DIR.glob("*.json")):
             code_name = infer_code_name(json_path)
             articles = load_articles_from_json(json_path, code_name=code_name)
+            articles = [a for a in articles if is_valid_article_number(a["code"], a["article"])]
             sources.append((json_path.name, articles))
 
     if not sources:
         print(
             "❌ No sources found. Place PDFs in data/raw_pdfs/, .txt files in data/raw_texts/, "
-            "or legacy JSON files in data/raw/.",
+            "or legacy JSON files in data/raw/. Or run scripts/fetch_legifrance_corpus.py if you have API credentials.",
             file=sys.stderr,
         )
         sys.exit(1)
@@ -208,7 +241,7 @@ def build_corpus() -> list[dict]:
         all_articles.extend(articles)
 
     # Deduplicate by (code, article); keep the longest body when duplicate article numbers collide.
-    dedup_map: dict[tuple[str, str], dict] = {}
+    dedup_map = {}
     for art in all_articles:
         key = (art["code"], art["article"])
         existing = dedup_map.get(key)
@@ -228,7 +261,7 @@ def build_corpus() -> list[dict]:
     return clean_corpus
 
 
-def test_corpus_integrity(corpus: list[dict] | None = None) -> bool:
+def test_corpus_integrity(corpus=None) -> bool:
     """Mathematically prove the corpus is free of the known poison."""
     if corpus is None:
         corpus = json.loads(OUT_FILE.read_text(encoding="utf-8"))
