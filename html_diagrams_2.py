@@ -520,12 +520,75 @@ def _nested(spec, uid):
     return _svg(uid, 800, y + 10, "".join(els))
 
 
+def _org(spec, uid):
+    """Org chart: entities with parent links. Flat (parallel parties, no
+    parent) renders side-by-side; hierarchical delegates to _tree."""
+    ents = (spec.get("entities") or [])[:9]
+    if not ents:
+        return ""
+    roots = [e for e in ents if not e.get("parent")]
+    children = [e for e in ents if e.get("parent")]
+    role_col = {"buyer": ACCENT, "seller": OK, "target": WARN, "escrow": MUTED}
+    if not children:
+        # FLAT: parallel parties side by side (the common contract case).
+        n = len(roots)
+        gap = 20
+        bw = min(160, (700 - (n - 1) * gap) // n)
+        total_w = n * bw + (n - 1) * gap
+        start_x = (800 - total_w) // 2
+        els = []
+        for i, r in enumerate(roots):
+            x = start_x + i * (bw + gap)
+            rc = role_col.get(r.get("role"), INK)
+            els.append(_rect(x, 20, bw, 46, rx=8, fill="#FFFFFF", stroke=rc, sw=1))
+            els.append(_t(x + bw // 2, 40, _e(r.get("name", r.get("id", ""))), 12, INK, bold=True, anchor="middle"))
+            els.append(_t(x + bw // 2, 56, _e((r.get("role", "") or "").upper()), 9, rc, bold=True, anchor="middle"))
+        return _svg(uid, 800, 90, "".join(els))
+    # HIERARCHICAL: parent -> children, delegate to _tree.
+    nodes = [{"id": e.get("id"), "label": e.get("name", e.get("id")),
+              "parent": e.get("parent")} for e in ents]
+    return _tree({"nodes": nodes}, uid)
+
+
+def _om(spec, uid):
+    """Obligation matrix (CLM): rows = obligations, status color-encoded."""
+    rows = (spec.get("obligations") or [])[:9]
+    if not rows:
+        return ""
+    headers = ["Débiteur", "Créancier", "Obligation", "Échéance", "État"]
+    nc = 5
+    cw = 700 // nc
+    els = []
+    els.append(_rect(50, 20, nc * cw, 28, rx=4, fill=INK))
+    for i, h in enumerate(headers):
+        els.append(_t(50 + i * cw + 10, 38, _e(h), 11, "#F0EEE2", bold=True))
+    yy = 48
+    status_col = {"done": OK, "complete": OK, "pending": WARN,
+                  "active": WARN, "overdue": BAD}
+    for ri, r in enumerate(rows):
+        rh = 30
+        els.append(_rect(50, yy, nc * cw, rh, rx=0,
+                         fill="#FFFFFF" if ri % 2 == 0 else ACCENT_TINT))
+        vals = [r.get("obligor", ""), r.get("obligee", ""), r.get("duty", ""),
+                r.get("deadline", ""), r.get("status", "")]
+        for i, c in enumerate(vals):
+            if i == 4:
+                st = str(c).strip().lower()
+                col = status_col.get(st, MUTED)
+                els.append(_t(50 + i * cw + 10, yy + 20, _e((c or "—").upper()[:12]), 10, col, bold=True))
+            else:
+                els.append(_t(50 + i * cw + 10, yy + 20, _e(c), 11, INK))
+        yy += rh
+    return _svg(uid, 800, yy + 10, "".join(els))
+
+
 _REGISTRY = {
     "flowchart": _fc, "decision_tree": _fc, "timeline": _tl, "risk_matrix": _rm,
     "checklist": _ck, "table": _tb, "waterfall": _wf, "tree": _tree,
     "layers": _layers, "pyramid": _pyramid, "quadrant": _quadrant,
     "state": _state, "process": _process, "swimlane": _swimlane,
     "gantt": _gantt, "nested": _nested,
+    "org_chart": _org, "obligation_matrix": _om,
 }
 
 

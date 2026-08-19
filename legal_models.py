@@ -69,7 +69,7 @@ class OverviewFlowchart(BaseLLMModel):
 
 class VisualSpec(BaseLLMModel):
     type: str = Field(
-        description="One of: flowchart, timeline, risk_matrix, table, org_chart, decision_tree, checklist, waterfall, obligation_matrix"
+        description="One of: flowchart, timeline, risk_matrix, table, org_chart, decision_tree, checklist, waterfall, obligation_matrix, tree, layers, pyramid, quadrant, state, process, swimlane, gantt, nested"
     )
     anchor: int = Field(default=1, ge=1)
     priority: int = Field(default=1, ge=1, le=9)
@@ -94,6 +94,8 @@ class ContractSynthesis(BaseLLMModel):
             "flowchart", "timeline", "risk_matrix", "table",
             "org_chart", "decision_tree", "checklist", "waterfall",
             "obligation_matrix",
+            "tree", "layers", "pyramid", "quadrant", "state",
+            "process", "swimlane", "gantt", "nested",
         }
         for visual in v:
             if visual.type not in valid_types:

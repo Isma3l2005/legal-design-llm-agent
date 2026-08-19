@@ -876,11 +876,242 @@ def _dg_waterfall(spec):
     els.append(_line(MG, base_y, MG + CW, base_y, stroke=P["rule"], sw=1.5))
     return chart_h + 70, "".join(els)
 
+# ── Diagram-design types (ported from the diagram-design taxonomy) ────────
+# tree, layers, pyramid, quadrant, state, process, swimlane, gantt, nested.
+# Each follows the diagram-design rules: shape carries type, one navy accent
+# reserved for focal elements, hairline borders (default sw=1.5), 4px-grid
+# coordinates.
+
+def _dg_tree(spec):
+    """Tree: parent → children hierarchy. spec: {nodes:[{id,label,parent}]}."""
+    nodes = (spec.get("nodes") or [])[:CAPS["visual_items"]]
+    if not nodes: return 0, ""
+    BW, BH, GX, GY = 180, 40, 24, 48
+    by_parent = {}
+    for n in nodes:
+        by_parent.setdefault(n.get("parent"), []).append(n)
+    roots = by_parent.pop(None, []) or by_parent.pop("", [])
+    if not roots:
+        roots = [n for n in nodes if n.get("parent") is None]
+    if not roots:
+        roots = [nodes[0]]
+    els = []
+    def place(n, x, y, depth):
+        els.append(_rect(x, y, BW, BH, rx=6, fill=P["card"], stroke=P["edge"]))
+        els.append(_t(x + BW // 2, y + 24, _label_clean(n.get("label", ""), 40), 11, P["ink"], anchor="middle"))
+        kids = by_parent.get(n.get("id"), [])[:4]
+        if kids:
+            kx = x - (len(kids) - 1) * (BW + GX) // 2
+            for k in kids:
+                els.append(_line(x + BW // 2, y + BH, kx + BW // 2, y + BH + GY, stroke=P["arrow"]))
+                place(k, kx, y + BH + GY, depth + 1)
+                kx += BW + GX
+    place(roots[0], MG + (CW - BW) // 2, 0, 0)
+    return 4 * (BH + GY) + 20, "".join(els)
+
+
+def _dg_layers(spec):
+    """Layer stack: stacked abstractions. spec: {layers:[{label,sub,accent}]}."""
+    layers = (spec.get("layers") or [])[:8]
+    if not layers: return 0, ""
+    els = []
+    y = 0
+    for i, l in enumerate(layers):
+        h = 44
+        accent = l.get("accent") or (i == 0)
+        fill = P["law"] if accent else P["card"]
+        text_col = "#FFFFFF" if accent else P["ink"]
+        els.append(_rect(MG, y, CW, h, rx=6, fill=fill, stroke=P["edge"]))
+        els.append(_t(MG + 20, y + 24, _label_clean(l.get("label", ""), 60), 12, text_col, bold=accent))
+        if l.get("sub"):
+            els.append(_t(MG + CW - 20, y + 24, _label_clean(l["sub"], 30), 10, P["mute"] if not accent else "#D9D5CC", anchor="end"))
+        y += h + 8
+    return y, "".join(els)
+
+
+def _dg_pyramid(spec):
+    """Pyramid/funnel: ranked hierarchy. spec: {levels:[{label,value,accent}]}."""
+    levels = (spec.get("levels") or [])[:6]
+    if not levels: return 0, ""
+    els = []
+    y = 0
+    n = len(levels)
+    for i, lv in enumerate(levels):
+        w = CW * (1 - 0.12 * i)
+        x = MG + (CW - w) // 2
+        h = 40
+        accent = lv.get("accent") or (i == 0)
+        fill = P["law"] if accent else P["card"]
+        text_col = "#FFFFFF" if accent else P["ink"]
+        els.append(_rect(x, y, w, h, rx=4, fill=fill, stroke=P["edge"]))
+        els.append(_t(x + w // 2, y + 24, _label_clean(lv.get("label", ""), 50), 11, text_col, anchor="middle", bold=accent))
+        y += h + 6
+    return y, "".join(els)
+
+
+def _dg_quadrant(spec):
+    """Quadrant/2x2: two-axis positioning. spec: {quadrants:[{label,desc,accent}], items:[{label,x,y}]}."""
+    qs = (spec.get("quadrants") or [])[:4]
+    items = (spec.get("items") or [])[:8]
+    if not qs: return 0, ""
+    els = []
+    qw = (CW - 20) // 2
+    qh = 90
+    for i, q in enumerate(qs[:4]):
+        x = MG + (i % 2) * (qw + 20)
+        y = (i // 2) * (qh + 20)
+        accent = q.get("accent")
+        fill = P["law"] if accent else P["card"]
+        text_col = "#FFFFFF" if accent else P["ink"]
+        els.append(_rect(x, y, qw, qh, rx=8, fill=fill, stroke=P["edge"]))
+        els.append(_t(x + 16, y + 24, _label_clean(q.get("label", ""), 30), 12, text_col, bold=accent))
+        if q.get("desc"):
+            els.append(_t(x + 16, y + 48, _label_clean(q["desc"], 40), 10, P["mute"] if not accent else "#D9D5CC"))
+    for it in items:
+        px = MG + (it.get("x", 0.5)) * CW
+        py = (it.get("y", 0.5)) * (2 * qh + 20)
+        els.append(f'<circle cx="{px}" cy="{py}" r="4" fill="{P["law"]}"/>')
+        els.append(_t(px + 8, py + 4, _label_clean(it.get("label", ""), 24), 10, P["ink"]))
+    return 2 * qh + 20, "".join(els)
+
+
+def _dg_state(spec):
+    """State machine: states + transitions. spec: {states:[{id,label,initial,final}], transitions:[{from,to,label}]}."""
+    states = (spec.get("states") or [])[:8]
+    trans = (spec.get("transitions") or [])[:12]
+    if not states: return 0, ""
+    els = []
+    BW, BH, GX = 160, 44, 40
+    n = len(states)
+    total_w = n * BW + (n - 1) * GX
+    x0 = MG + (CW - total_w) // 2
+    y = 0
+    for i, s in enumerate(states):
+        x = x0 + i * (BW + GX)
+        initial = s.get("initial")
+        final = s.get("final")
+        fill = P["law"] if initial else P["card"]
+        text_col = "#FFFFFF" if initial else P["ink"]
+        els.append(_rect(x, y, BW, BH, rx=20 if (initial or final) else 6, fill=fill, stroke=P["edge"]))
+        els.append(_t(x + BW // 2, y + 24, _label_clean(s.get("label", ""), 30), 11, text_col, anchor="middle", bold=initial))
+    for t in trans:
+        a = next((i for i, s in enumerate(states) if s.get("id") == t.get("from")), None)
+        b = next((i for i, s in enumerate(states) if s.get("id") == t.get("to")), None)
+        if a is None or b is None: continue
+        x1 = x0 + a * (BW + GX) + BW
+        x2 = x0 + b * (BW + GX)
+        ym = y + BH + 20
+        els.append(_line(x1, y + BH, x1, ym, stroke=P["arrow"]))
+        els.append(_line(x1, ym, x2, ym, stroke=P["arrow"]))
+        els.append(_line(x2, ym, x2, y + BH, stroke=P["arrow"]))
+        if t.get("label"):
+            els.append(_t((x1 + x2) // 2, ym - 6, _label_clean(t["label"], 20), 9, P["mute"], anchor="middle"))
+    return y + BH + 40, "".join(els)
+
+
+def _dg_process(spec):
+    """Process: multi-actor sequential workflow. spec: {steps:[{label,actor,accent}]}."""
+    steps = (spec.get("steps") or [])[:8]
+    if not steps: return 0, ""
+    els = []
+    BW, BH, GX = 150, 44, 30
+    n = len(steps)
+    total_w = n * BW + (n - 1) * GX
+    x0 = MG + (CW - total_w) // 2
+    y = 0
+    for i, s in enumerate(steps):
+        x = x0 + i * (BW + GX)
+        accent = s.get("accent")
+        fill = P["law"] if accent else P["card"]
+        text_col = "#FFFFFF" if accent else P["ink"]
+        els.append(_rect(x, y, BW, BH, rx=6, fill=fill, stroke=P["edge"]))
+        els.append(_t(x + BW // 2, y + 20, _label_clean(s.get("label", ""), 30), 11, text_col, anchor="middle", bold=accent))
+        if s.get("actor"):
+            els.append(_t(x + BW // 2, y + 36, _label_clean(s["actor"], 20), 9, P["mute"] if not accent else "#D9D5CC", anchor="middle"))
+        if i < n - 1:
+            els.append(_line(x + BW, y + BH // 2, x + BW + GX, y + BH // 2, stroke=P["arrow"]))
+    return y + BH + 20, "".join(els)
+
+
+def _dg_swimlane(spec):
+    """Swimlane: cross-functional flow. spec: {lanes:[{name,steps:[{label,accent}]}]}."""
+    lanes = (spec.get("lanes") or [])[:4]
+    if not lanes: return 0, ""
+    els = []
+    lane_h = 60
+    y = 0
+    for li, lane in enumerate(lanes):
+        els.append(_rect(MG, y, 120, lane_h, rx=6, fill=P["alt"], stroke=P["edge"]))
+        els.append(_t(MG + 60, y + lane_h // 2, _label_clean(lane.get("name", ""), 20), 11, P["ink"], anchor="middle", bold=True))
+        steps = (lane.get("steps") or [])[:4]
+        sx = MG + 140
+        for si, s in enumerate(steps):
+            w = 120
+            accent = s.get("accent")
+            fill = P["law"] if accent else P["card"]
+            text_col = "#FFFFFF" if accent else P["ink"]
+            els.append(_rect(sx, y + 8, w, lane_h - 16, rx=6, fill=fill, stroke=P["edge"]))
+            els.append(_t(sx + w // 2, y + lane_h // 2, _label_clean(s.get("label", ""), 20), 10, text_col, anchor="middle", bold=accent))
+            if si < len(steps) - 1:
+                els.append(_line(sx + w, y + lane_h // 2, sx + w + 16, y + lane_h // 2, stroke=P["arrow"]))
+            sx += w + 16
+        y += lane_h + 8
+    return y, "".join(els)
+
+
+def _dg_gantt(spec):
+    """Gantt: tasks and phases on a timeline. spec: {tasks:[{label,start,duration,accent}]}."""
+    tasks = (spec.get("tasks") or [])[:8]
+    if not tasks: return 0, ""
+    els = []
+    row_h = 36
+    label_w = 200
+    chart_w = CW - label_w - 20
+    y = 0
+    for i, t in enumerate(tasks):
+        els.append(_t(MG, y + 24, _label_clean(t.get("label", ""), 30), 11, P["ink"]))
+        start = t.get("start", 0)
+        dur = t.get("duration", 1)
+        x = MG + label_w + (start / 12) * chart_w
+        w = max(8, (dur / 12) * chart_w)
+        accent = t.get("accent")
+        fill = P["law"] if accent else P["warn"]
+        els.append(_rect(x, y + 8, w, row_h - 16, rx=4, fill=fill))
+        y += row_h
+    return y, "".join(els)
+
+
+def _dg_nested(spec):
+    """Nested: hierarchy by containment. spec: {groups:[{label,items:[{label,accent}]}]}."""
+    groups = (spec.get("groups") or [])[:4]
+    if not groups: return 0, ""
+    els = []
+    y = 0
+    for g in groups:
+        items = (g.get("items") or [])[:4]
+        gh = 20 + len(items) * 40 + 20
+        els.append(_rect(MG, y, CW, gh, rx=8, fill=P["alt"], stroke=P["edge"]))
+        els.append(_t(MG + 16, y + 20, _label_clean(g.get("label", ""), 40), 12, P["ink"], bold=True))
+        iy = y + 36
+        for it in items:
+            accent = it.get("accent")
+            fill = P["law"] if accent else P["card"]
+            text_col = "#FFFFFF" if accent else P["ink"]
+            els.append(_rect(MG + 20, iy, CW - 40, 32, rx=6, fill=fill, stroke=P["edge"]))
+            els.append(_t(MG + 36, iy + 20, _label_clean(it.get("label", ""), 50), 11, text_col, bold=accent))
+            iy += 40
+        y += gh + 12
+    return y, "".join(els)
+
+
 DIAGRAM_REGISTRY = {
     "flowchart": _dg_flowchart, "timeline": _dg_timeline,
     "risk_matrix": _dg_risk, "table": _dg_table, "org_chart": _dg_org,
     "decision_tree": _dg_decision_tree, "checklist": _dg_checklist,
     "waterfall": _dg_waterfall, "obligation_matrix": _dg_obligation_matrix,
+    "tree": _dg_tree, "layers": _dg_layers, "pyramid": _dg_pyramid,
+    "quadrant": _dg_quadrant, "state": _dg_state, "process": _dg_process,
+    "swimlane": _dg_swimlane, "gantt": _dg_gantt, "nested": _dg_nested,
 }
 
 def _probe(visual):
@@ -890,7 +1121,10 @@ def _probe(visual):
     spec = visual.get("spec", {}) or {}
     items = (spec.get("nodes") or spec.get("milestones") or spec.get("risks")
              or spec.get("rows") or spec.get("entities") or spec.get("items")
-             or spec.get("bars") or spec.get("obligations"))
+             or spec.get("bars") or spec.get("obligations")
+             or spec.get("layers") or spec.get("levels") or spec.get("quadrants")
+             or spec.get("states") or spec.get("steps") or spec.get("lanes")
+             or spec.get("tasks") or spec.get("groups"))
     if not items or not isinstance(items, list) or len(items) > CAPS["visual_items"]:
         return None, None
     try:

@@ -429,7 +429,7 @@ def synthesize_master_review(ollama, aggregated_result):
 
 # ── 4.2 Legal Design — two modes, propose-and-pack ──────────────────────────────────
 DIAGRAM_TAXONOMY = """
-TAXONOMIE DES VISUELS (9 types disponibles — choisis selon la structure du contenu)
+TAXONOMIE DES VISUELS (18 types disponibles — choisis selon la structure du contenu)
 
   flowchart    -> processus, conditions, etapes de la transaction
                   spec: {nodes[{id,label,role:party|action|outcome}]}, edges[{from,to,label}]
@@ -451,20 +451,57 @@ TAXONOMIE DES VISUELS (9 types disponibles — choisis selon la structure du con
   obligation_matrix -> tableau de suivi des obligations (dette/creance/duree/statut) —
                   pilier CLM: chaque obligation devient une ligne actionnable.
                   spec: {obligations[{obligor, obligee, duty, deadline, status:done|pending|overdue}]}
+  tree         -> hierarchie parent -> enfants (structure de groupe, holdings, filiales)
+                  spec: {nodes[{id,label,parent}]}
+  layers       -> pile de couches / abstractions (niveaux de garantie, priorite des clauses)
+                  spec: {layers[{label,sub,accent:bool}]}
+  pyramid      -> hierarchie classee / entonnoir (priorites, montants decroissants)
+                  spec: {levels[{label,accent:bool}]}
+  quadrant     -> matrice 2x2 (impact vs effort, risque vs valeur)
+                  spec: {quadrants[{label,desc,accent:bool}], items[{label,x,y}]}
+  state        -> machine a etats (cycle de vie d'un document: brouillon -> signe -> archive)
+                  spec: {states[{id,label,initial:bool,final:bool}], transitions[{from,to,label}]}
+  process      -> workflow sequentiel multi-acteurs (etapes d'une transaction)
+                  spec: {steps[{label,actor,accent:bool}]}
+  swimlane     -> flux cross-fonctionnel par acteur (responsabilites par partie)
+                  spec: {lanes[{name,steps:[{label,accent:bool}]}]}
+  gantt        -> taches et phases sur un calendrier (planning de cloture, delais)
+                  spec: {tasks[{label,start,duration,accent:bool}]}
+  nested       -> hierarchie par contenance (groupes de clauses, paquets de garanties)
+                  spec: {groups[{label,items:[{label,accent:bool}]}]}
+
+REGLES DE DESIGN (obligatoires — applique-les a CHAQUE visuel que tu proposes):
+  - DENSITE CIBLE 4/10 : chaque nœud represente une idee distincte. Deux nœuds qui
+    voyagent toujours ensemble = un seul nœud. Au-dela de 9 nœuds, c'est deux
+    diagrammes. Vise TOUJOURS le plus petit nombre de nœuds qui reste complet.
+  - SUPPRESSION D'ABORD : si une relation est evidente depuis la mise en page, supprime
+    la fleche. Si un label est devinable depuis la couleur/la forme, supprime le label.
+  - ACCENT LIMITE : la couleur d'accent (navy #1F3A5F) est reservee a 1-2 elements
+    focaux MAXIMUM par diagramme. Utiliser l'accent sur tout detruit le signal. Le reste
+    en neutres (blanc, gris).
+  - LABELS COURTS : 2-4 mots, concrets. Pas de phrases. Un label d'arete <= 3 mots.
+  - FORME = TYPE : la forme du nœud porte le type (cercle = decision, rectangle = action),
+    pas la couleur. N'utilise pas la couleur pour distinguer des roles.
+  - Ne dessine pas un diagramme si une table ou une liste a puces communique la meme
+    information aussi bien. Chaque visuel DOIT apporter plus qu'un paragraphe.
 
 REGLES DE SELECTION:
   - Selon la complexite: simple (1-3 sections) -> 1-2 visuels; moyen (4-6) -> 2-3; complexe (7+) -> 3-5.
   - Chaque visuel est ancre a une section (anchor), classe par priorite (1=indispensable), justifie (why).
   - Types a privilegier selon le contenu:
     * prix/earn-out/escrow     -> table ou waterfall
-    * delais/jalons/survies     -> timeline
-    * parties multiples         -> org_chart
-    * processus complexe        -> flowchart
+    * delais/jalons/survies     -> timeline ou gantt
+    * parties multiples         -> org_chart ou swimlane
+    * processus complexe        -> flowchart ou process
     * risques/garanties/caps    -> risk_matrix
     * conditions suspensives    -> decision_tree ou checklist
-    * cascade de prix           -> waterfall
+    * cascade de prix           -> waterfall ou pyramid
     * obligations/dettes/devoirs des parties -> obligation_matrix (a privilegier pour
       toute clause "X doit...", "X s'engage a...", representations et engagements)
+    * hierarchie de groupe      -> tree ou nested
+    * cycle de vie d'un doc     -> state
+    * priorisation / arbitrage  -> quadrant
+    * niveaux de garantie      -> layers
 """
 
 
