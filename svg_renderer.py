@@ -232,6 +232,37 @@ def _strip_trailing_stopwords(cut):
     return cut
 
 
+def _sentence_excerpt(s, max_chars):
+    """Bibliographic excerpt for the legal-basis strip: never a mid-sentence
+    '…' (vision QA iteration_04 read ellipsized half-sentences as a printing
+    bug). Keep whole sentences while they fit; if even the first exceeds the
+    budget, fall back to a word cut, and mark the excerpt explicitly."""
+    s = re.sub(r"\s+", " ", str(s or "")).strip()
+    if len(s) <= max_chars:
+        return s
+    parts = re.split(r"(?<=[.;:!?])\s+", s)
+    kept = ""
+    for part in parts:
+        cand = (kept + " " + part).strip()
+        if len(cand) <= max_chars - 4:
+            kept = cand
+        else:
+            break
+    if not kept:
+        # The article's first sentence itself overflows (common for statute
+        # text) — fall back to whole CLAUSES; a comma-boundary cut with an
+        # explicit excerpt mark reads as editorial, not truncated output.
+        for clause in re.split(r"(?<=[,;])\s+", s):
+            cand = (kept + " " + clause).strip()
+            if len(cand) <= max_chars - 4:
+                kept = cand
+            else:
+                break
+    if kept:
+        return kept + " [\u2026]"
+    return _truncate(s, max_chars)
+
+
 def _truncate(s, max_chars):
     """Hard-cap a string without slicing a word in half: cut at the last word
     boundary (single overlong words still get the hard cut), strip trailing
@@ -336,6 +367,29 @@ def _fleuron(x, y):
             f'{r[:-2]} transform="rotate(45)"/>'
             f'{r[:-2]} transform="rotate(90)"/>'
             f'{r[:-2]} transform="rotate(135)"/></g>')
+
+def _wrap_footnote(text, fs, max_w):
+    """Segment-aware wrap for the honesty footnote: its items are joined by
+    ' · ' and must stay whole — a line that starts with an orphaned '· 3'
+    (iteration_04, lgf_cns_01 p5) reads as a cut-off reference. Items longer
+    than a line fall back to plain word wrap (inside the item only)."""
+    char_w = fs * 0.55
+    mc = max(8, int(max_w / char_w))
+    items = [i.strip() for i in str(text or "").split(" · ") if i.strip()]
+    lines, cur = [], ""
+    for item in items:
+        for piece in (_wrap(item, fs, max_w) or [""]):
+            cand = f"{cur} · {piece}" if cur else piece
+            if len(cand) <= mc:
+                cur = cand
+            else:
+                if cur:
+                    lines.append(cur)
+                cur = piece
+    if cur:
+        lines.append(cur)
+    return lines
+
 
 def _wrap(text, fs, max_w, fam=SANS):
     char_w = fs * 0.60 if "Georgia" in fam else fs * 0.55
@@ -449,7 +503,8 @@ def _page_chrome(title, subtitle="", plate_label="", page=None, total=None, foot
     if footnote_text:
         # Leading state icon (drawn — the ⚠/✓ codepoints were tofu in cairo
         # rasterization), then the wrapped text from a reserved offset.
-        lines = _wrap(footnote_text, 10, CW - (16 if footnote_state else 0))[:2]
+        # three lines max: y=996/1009/1022 still clears the footer (1044)
+        lines = _wrap_footnote(footnote_text, 10, CW - (16 if footnote_state else 0))[:3]
         tx = MG + (16 if footnote_state else 0)
         for i, ln in enumerate(lines):
             elems.append(_t(tx, 996 + i * 13, _truncate(ln, 150 if not footnote_state else 146), 10, P["mute"], italic=True))
@@ -549,12 +604,16 @@ def _draw_section(n, sec, y_start, lang="fr"):
     # Vision QA (iteration 03): legal references must never be cut by an
     # ellipsis — wrap the basis to two lines instead (height follows).
     basis_lines = _wrap(f"{' · '.join(cited_refs[:4])}", 10, CW)[:2] if cited_refs else []
-    basis_h = (20 if not basis_lines else 14 + 14 * len(basis_lines)) \
-        if (cited_refs or claims) else 0
+    basis_h = (14 + 14 * len(basis_lines)) if basis_lines else 0
     title_h = 28
     h = title_h + 16 * 1 + 18 * len(pl) + 6 + sum(len(l) for l in bl) * 20 + basis_h + 14
-    section_title = f"{n:02d} — {str(sec.get('title', ''))}"
-    section_title = _truncate(section_title, 64)
+    # The folio numbers sections itself ("04 — …") — strip the model's own
+    # leading numeral when it left one in the title ("4 – Durée" read as a
+    # double "04 — 4 – Durée"). A bare leading number WITHOUT a separator
+    # ("9 ans d'occupation") is content and stays.
+    raw_title = re.sub(r"^\s*(?:article\s+)?\d+\s*[—–\-.:]+\s*", "",
+                       str(sec.get("title", "")), flags=re.IGNORECASE)
+    section_title = _truncate(f"{n:02d} — {raw_title or str(sec.get('title', ''))}", 64)
 
     # Each section gets a named anchor (#sec-NN) so the overview flowchart
     # nodes can deep-link to it in the interactive web view.
@@ -595,9 +654,10 @@ def _draw_section(n, sec, y_start, lang="fr"):
             for j, extra in enumerate(basis_lines[1:], start=1):
                 els.append(_t(MG + 2, yy + 12 + 14 * j, extra,
                               10, P["law"], SERIF, italic=True))
-        elif claims:
-            els.append(_t(MG + 19, yy + 12, _l10n(lang, "claim_unverified"), 10, P["bad"], SERIF, italic=True))
-            els.append(_warn_icon(MG + 9, yy + 8, P["bad"], r=4.5))
+        # P4b: the unverified verdict renders ONCE — the right-aligned title
+        # tag (drawn above). The basis slot stays empty rather than repeat
+        # the same alert under the bullets (iteration_04 vision QA: doubled
+        # alert rows read as a rendering bug, not as honesty).
     return h, els
 
 
@@ -1132,17 +1192,28 @@ def _dg_timeline(spec):
                   "aout": 8, "septembre": 9, "octobre": 10, "novembre": 11,
                   "décembre": 12, "decembre": 12}
 
+    # Compound offsets: a deadline is rarely the round date — "J+9 ans − 6
+    # mois" (congé donné 6 mois AVANT l'échéance) must sort BEFORE "J+9 ans".
+    # An offset label is a sum of signed terms; unsigned terms count as "+".
+    _J_UNIT = r"(?:jours?|semaines?|mois|ans?|ann[ée]es?|heures?)"
+    _J_TERM = rf"[+\-\u2212]?\s*\d+\s*{_J_UNIT}?"
+    _J_FULL = re.compile(rf"^[Jj]\s*(?:{_J_TERM}\s*)+$")
+    _J_FIND = re.compile(
+        rf"([+\-\u2212])?\s*(\d+)\s*({_J_UNIT})")
+
     def _tkey(item):
         idx, m = item  # enumerate yields (index, milestone)
         d = str(m.get("date", "")).strip()
-        rm = re.match(r"^[Jj]\s*([+\-])?\s*(\d+)\s*(jours?|semaines?|mois|ans?|ann[ée]es?|heures?)?\s*$", d)
-        if rm:
-            sign = -1 if rm.group(1) == "-" else 1
-            n = sign * int(rm.group(2))
-            u = (rm.group(3) or "j").lower()
-            mult = (7 if u.startswith("s") else 30 if u.startswith("mo")
-                    else 365 if u.startswith("a") else 1)
-            return (0, n * mult, idx)
+        if _J_FULL.match(d):
+            days = 0
+            for sign, n, u in _J_FIND.findall(d):
+                n = int(n)
+                u = (u or "j").lower()
+                mult = (7 if u.startswith("s") else 30 if u.startswith("mo")
+                        else 365 if u.startswith("a")
+                        else 0 if u.startswith("h") else 1)
+                days += (-n if sign in ("-", "\u2212") else n) * mult
+            return (0, days, idx)
         dm = re.match(r"^(\d{1,2})\s*(?:er)?\s+([a-zéûè]+)\s+(\d{4})$", d.lower())
         if dm and dm.group(2) in _FR_MONTHS:
             return (1, (int(dm.group(3)), _FR_MONTHS[dm.group(2)], int(dm.group(1))), idx)
@@ -1172,7 +1243,11 @@ def _dg_timeline(spec):
         else:
             col, stroke_col = "#FFFFFF", P["law"]
         els.append(f'<circle cx="{x}" cy="40" r="6" fill="{col}" stroke="{stroke_col}" stroke-width="1.5"/>')
-        els.append(_t(x, 62, m.get("date", ""), 10, P["body"], anchor="middle", bold=True))
+        # Keep the extreme milestones' centered labels INSIDE the page —
+        # centered at x their half-width can spill past the right margin
+        # (iteration_04 vision QA, fc_02: last jalon label off-margin).
+        tx = min(max(x, MG + lab_w / 2 + 8), MG + CW - lab_w / 2 - 8)
+        els.append(_t(tx, 62, m.get("date", ""), 10, P["body"], anchor="middle", bold=True))
         yoff = stagger if i % 2 else 0
         # Truncated multi-line labels end with an ellipsis so no word appears
         # silently cut (e.g. "Fin confidenti").
@@ -1180,7 +1255,7 @@ def _dg_timeline(spec):
         if len(_wrap(m.get("label", ""), 8, lab_w)) > 2 and lines:
             lines[-1] += " …"
         for j, ln in enumerate(lines):
-            els.append(_t(x, 77 + yoff + j * 11, ln, 8, P["mute"], anchor="middle"))
+            els.append(_t(tx, 77 + yoff + j * 11, ln, 8, P["mute"], anchor="middle"))
     return 100 + stagger, "".join(els)
 
 def _dg_risk(spec):
@@ -1221,14 +1296,40 @@ def _dg_risk(spec):
             # does not already carry (the model tends to repeat it in both).
             dl_val = (r.get("deadline") or "").strip()
             if dl_val and dl_val not in desc:
-                els.append(_t(x + 12, yy + 10, dl_val, 9, P["mute"], italic=True))
-                yy += 12
-            yy += 10
+                # tight under its own item: the inter-item gap (below) does
+                # the separation — a floating deadline line midway between
+                # two items can be read as the WRONG clause's délai
+                # (iteration_04 vision QA).
+                els.append(_t(x + 12, yy + 4, dl_val, 9, P["mute"], italic=True))
+                yy += 10
+            yy += 12
         bottom = max(bottom, yy)
     return bottom + 8, "".join(els)
 
 def _dg_table(spec):
-    hd, rows = spec.get("headers", []), spec.get("rows", [])[:10]
+    hd = spec.get("headers", [])
+    raw_rows = spec.get("rows", [])
+    # Collapse runs of identical rows (iteration_04: a cash-flow table of 10
+    # rows "Mois N · 2 000 € · 350 €" — repetition carries no information and
+    # reads as filler). The first occurrence keeps its label; the run becomes
+    # a single "…" row stating the repeat count, honestly.
+    rows = []
+    i = 0
+    while i < len(raw_rows):
+        row = raw_rows[i]
+        body = [str(c) for c in row[1:]]
+        j = i + 1
+        while j < len(raw_rows) and [str(c) for c in raw_rows[j][1:]] == body:
+            j += 1
+        if j - i >= 3:
+            rows.append(row)
+            marker = [str(row[0]), *["" for _ in body]]
+            marker[0] = f"… ({j - i - 1} lignes identiques)"
+            rows.append(marker)
+        else:
+            rows.extend(raw_rows[i:j])
+        i = j
+    rows = rows[:10]
     nc, cw = max(1, len(hd)), CW / max(1, len(hd))
     els = [_rect(MG, 0, CW, 26, fill=P["dark"])]
     for i, h in enumerate(hd):
@@ -1738,6 +1839,35 @@ def _visual_block_height(v, h):
     return h + 24 + 40 + (20 if v.get("why") else 0)
 
 
+# A body cell that is a form placeholder rather than a value. On a blank
+# (unfilled) template, a table full of "X €" / "[montant]" cells is noise the
+# client cannot use (iteration_04 vision QA, lgf_cns_01 p4).
+_PLACEHOLDER_CELL = re.compile(
+    # X / Y / [montant] / ______ / … / ? / N/A — a bare NUMBER is a real
+    # value, never a placeholder (the cell "100 €" is information).
+    r"^\s*(?:[XYZ]|\[[^\]]{0,40}\]|_{3,}|[.?…]{1,4}|N/?A)\s*"
+    r"(?:€|%|EUR|ans?|mois|jours?)?\s*$", re.IGNORECASE)
+
+
+def _placeholder_only_table(v):
+    """True when a value column of a table visual is ≥ 60% placeholders —
+    the table then pretends a precision the (blank) source does not have,
+    even if its label columns are informative (iteration_04, lgf_cns_01:
+    « Montant » = X € / Y € / 1 mois, while « Modalités » was real text)."""
+    if _as_dict(v).get("type") != "table":
+        return False
+    rows = (_as_dict(v).get("spec") or {}).get("rows") or []
+    body_cols = max((len(r) for r in rows), default=0) - 1
+    if body_cols < 1 or len(rows) < 3:
+        return False
+    for ci in range(1, body_cols + 1):
+        cells = [str(r[ci]) for r in rows if len(r) > ci]
+        if cells and sum(1 for c in cells
+                         if _PLACEHOLDER_CELL.match(c)) / len(cells) >= 0.6:
+            return True
+    return False
+
+
 def pack_visuals(visuals, max_pages=None):
     """Pack visuals into pages by real rendered height. Overflow is impossible —
     visuals exceeding capacity are routed to `dropped`."""
@@ -1754,6 +1884,9 @@ def pack_visuals(visuals, max_pages=None):
     )[:CAPS["max_visuals"]]
 
     for v in vs:
+        if _placeholder_only_table(v):
+            dropped.append(v)   # placeholder-only table: omit, don't print
+            continue
         h, rendered = _probe(v)
         if h is None:
             dropped.append(v)
@@ -1795,9 +1928,12 @@ def _layout_blocks(blocks):
     if slack <= 110:
         per_gap = 0
     elif n == 1:
-        per_gap = min(slack / 2, 220)
+        per_gap = min(slack / 2, 300)
     else:
-        per_gap = min(slack / (n + 1), 64)
+        # Vision QA (iteration_04): a 64px cap left ~400px of dead space at
+        # the bottom of light pages ("page inachevée"). Let the composition
+        # breathe up to 130px per gap before accepting a bottom void.
+        per_gap = min(slack / (n + 1), 130)
     y = USABLE_Y_TOP + per_gap
     els = []
     for h, sub in blocks:
@@ -1806,7 +1942,7 @@ def _layout_blocks(blocks):
     return els
 
 
-def _draw_reference_articles(articles, lang="fr"):
+def _draw_reference_articles(articles, lang="fr", header=True, expanded=False):
     """Strip of the corpus articles actually retrieved during the analysis.
     Rendered at y=0; the caller positions it via <g transform>. Existence and
     retrieval hold by construction here (these articles come from the corpus
@@ -1819,21 +1955,33 @@ def _draw_reference_articles(articles, lang="fr"):
             continue
         seen.add(key)
         arts.append(a)
-    arts = arts[:6]
+    arts = arts[:8 if expanded else 6]
     if not arts:
         return 0, ""
-    els = [_t(MG, 4, _l10n(lang, "ref_basis"), 10, P["mute"], SANS, bold=True)]
-    yy = 26
+    els = []
+    yy = 0
+    if header:
+        els.append(_t(MG, 4, _l10n(lang, "ref_basis"), 10, P["mute"], SANS, bold=True))
+        yy = 26
     from grounding import display_article
     for a in arts:
         # display form: re-insert the dashes the corpus keys dropped
         # (vision QA read "art. L14547" as malformed — clients read law
         # numbers WITH their dashes)
         ref = f"{a.get('code')} · art. {display_article(a.get('code', ''), str(a.get('article', '')))}"
-        snippet = _truncate(re.sub(r"\s+", " ", str(a.get("text", ""))).strip(), 110)
-        els.append(f'<circle cx="{MG + 4}" cy="{yy - 3}" r="2.6" fill="{P["law"]}"/>')
-        els.append(_t(MG + 14, yy, f"{ref} · {snippet}" if snippet else ref, 11, P["body"]))
-        yy += 22
+        snippet = _sentence_excerpt(re.sub(r"\s+", " ", str(a.get("text", ""))).strip(),
+                                    150 if expanded else 110)
+        els.append(f'<circle cx="{MG + 4}" cy="{yy + 12 - 3}" r="2.6" fill="{P["law"]}"/>')
+        if expanded:
+            # bibliography rows on a dedicated page: reference on its own
+            # line, excerpt below — the page reads as a composed apparatus.
+            els.append(_t(MG + 14, yy + 12, ref, 11, P["law"], bold=True))
+            if snippet:
+                els.append(_t(MG + 14, yy + 28, snippet, 10, P["body"]))
+            yy += 44
+        else:
+            els.append(_t(MG + 14, yy + 12, f"{ref} · {snippet}" if snippet else ref, 11, P["body"]))
+            yy += 22
     return yy + 6, "".join(els)
 
 
@@ -2168,6 +2316,9 @@ def render_folio(result):
         rh, ref_els = _draw_reference_articles(result.get("retrieved_articles"), lang=lang)
         if rh:
             ref_block = (rh, ref_els)
+    # If no host page has room, the strip will be re-rendered EXPANDED on its
+    # own dedicated page below (bibliography rows, chrome carries the label —
+    # iteration_04 vision QA: the label printed twice, "sous-titre dupliqué").
 
     # 2. Rebuild the LAST page with footnote if needed
     pages = list(review_pages)
@@ -2251,6 +2402,11 @@ def render_folio(result):
             plate_label=_l10n(lang, "plate_review", n=total_pages),
             page=total_pages, total=total_pages,
             footnote_text=footnote_text, lang=lang)
+        _rh2, ref_els2 = _draw_reference_articles(
+            result.get("retrieved_articles"), lang=lang,
+            header=False, expanded=True)
+        if _rh2:
+            ref_block = (_rh2, ref_els2)
         pages.append(_assemble(basis_chrome + _layout_blocks([ref_block])))
         ref_placed = True
 

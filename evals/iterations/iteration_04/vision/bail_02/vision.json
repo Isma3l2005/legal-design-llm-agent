@@ -1,0 +1,549 @@
+{
+  "case": "bail_02",
+  "pages": [
+    {
+      "page": 1,
+      "zones": [
+        {
+          "zone": "En-tête « REVUE · PAGE 1 »",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Titre « CONTRAT DE BAIL COMMERCIAL »",
+          "lisibilite": 10
+        },
+        {
+          "zone": "Sous-titre « Analyse simplifiée — vue pour le client »",
+          "lisibilite": 10
+        },
+        {
+          "zone": "Encadré RÉSUMÉ",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Liste POINTS DE VIGILANCE (5 lignes avec pastilles de risque)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Section 01 — Désignation des locaux (avec tag « Affirmations non vérifiées »)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Section 02 — Destination (avec tag « Affirmations non vérifiées »)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Section 03 — Durée",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Footnote « Fondement — Code de commerce · art. L. 145-9 »",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Pied de page (Confidentiel / pagination 1 / 5)",
+          "lisibilite": 9
+        }
+      ],
+      "texte_tronque": [],
+      "diagrammes": [],
+      "chiffres_visibles": [
+        "9 ans (durée du bail)",
+        "24 000 € HT (loyer annuel)",
+        "6 000 € (dépôt de garantie)",
+        "1 mois après commandement (clause résolutoire)",
+        "3 mois après restitution (dépôt de garantie)",
+        "tous les 3 ans (révision du loyer)",
+        "8 rue Victor Hugo, 69002 Lyon",
+        "135 m² (superficie)",
+        "1er mars 2026 (prise d'effet)",
+        "6 mois (préavis de congé)",
+        "art. L. 145-9 (fondement juridique)",
+        "1 / 5 (pagination)"
+      ],
+      "charges_cognitives": "En 10 secondes, le client non-juriste retient : bail commercial de 9 ans à compter du 1er mars 2026, loyer annuel de 24 000 € HT, dépôt de garantie de 6 000 €, et deux points de vigilance majeurs signalés en rouge (clause résolutoire, sous-location interdite) ; l'adresse du local et sa surface de 135 m² sont également mémorisables.",
+      "defauts": [
+        "Fort espace vide dans le tiers inférieur de la page : le contenu s'arrête après la section 03, créant un déséquilibre vertical avant le pied de page",
+        "Redondance du bandeau « Affirmations non vérifiées » : affiché à la fois en en-tête de section (à droite) et sous les puces, en double dans les sections 01 et 02",
+        "Les niveaux de risque (Élevé / Modéré) sont en texte simple aligné à droite et non en badges visuels : repérage moins immédiat pour un non-juriste",
+        "Pastilles rouges et bleues des POINTS DE VIGILANCE sans légende de couleur explicite (le code couleur doit être déduit du libellé)",
+        "Page entièrement textuelle, aucun visuel de synthèse (frise chronologique, schéma du bail) pour aérer la lecture"
+      ],
+      "verdict_page": "ok — Page propre et hiérarchisée, sans troncature, chevauchement ni débordement, chiffres clés tous lisibles ; les défauts relevés (espace vide, redondance des bandeaux, absence de badges visuels) sont mineurs et n'entravent pas la compréhension."
+    },
+    {
+      "page": 2,
+      "zones": [
+        {
+          "zone": "Titre « CONTRAT DE BAIL COMMERCIAL »",
+          "lisibilite": 10
+        },
+        {
+          "zone": "Sous-titre « Analyse simplifiée — vue pour le client »",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Section 04 — Loyer et charges (corps + puces)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Chips de risque « Affirmations non vérifiées » (en-têtes 04, 06, 07)",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Section 05 — Révision (corps + puce)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Footnote « Fondement — Code de commerce · art. L. 145-38 »",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Section 06 — Dépôt de garantie (corps + puces)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Section 07 — Travaux (corps + puces)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Encarts d'alerte rouges « Affirmations non vérifiées » (bas de sections)",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Pied de page « Confidentiel — Analyse générée… » + pagination 2/5",
+          "lisibilite": 8
+        }
+      ],
+      "texte_tronque": [],
+      "diagrammes": [],
+      "chiffres_visibles": [
+        "24 000 € HT (loyer annuel)",
+        "2 000 € (douzième payable le 1er jour ouvré de chaque mois)",
+        "350 € (provision sur charges mensuelle)",
+        "6 000 € (dépôt de garantie, trois mois de loyer HT)",
+        "3 mois / trois mois (délai de restitution du dépôt)",
+        "période triennale (révision du loyer)",
+        "art. L. 145-38 (Code de commerce)",
+        "2 / 5 (pagination)"
+      ],
+      "charges_cognitives": [
+        "Loyer : 24 000 €/an, soit 2 000 €/mois payés d'avance",
+        "Charges : 350 €/mois en plus du loyer",
+        "Dépôt de garantie : 6 000 €, rendu sous 3 mois après départ",
+        "Loyer révisable une fois tous les 3 ans",
+        "Travaux payés par le preneur, sans indemnité à la fin du bail",
+        "Message répété 4 fois en rouge : « Affirmations non vérifiées » — un non-juriste voit l'alerte mais pas sa signification ni quoi faire"
+      ],
+      "defauts": [
+        "Grand vide vertical entre le sous-titre et la section 04 : la moitié haute de la page est sous-exploitée, déséquilibre de la grille",
+        "Redondance visuelle : le couple chip d'en-tête + encart rouge « Affirmations non vérifiées » duplique la même alerte dans chaque section (6 occurrences au total), sans explication du statut pour un client non-juriste",
+        "Page entièrement textuelle : aucun schéma, timeline ou encart chiffré de synthèse pour soulager la lecture des montants",
+        "Contraste correct mais hiérarchie faible entre corps de texte et puces (même taille de police apparente)",
+        "Footnote « Fondement » présente uniquement sous la section 05 : traitement incohérent entre sections"
+      ],
+      "verdict_page": "ok"
+    },
+    {
+      "page": 3,
+      "zones": [
+        {
+          "zone": "En-tête « REVUE · PAGE 3 »",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Titre « CONTRAT DE BAIL COMMERCIAL »",
+          "lisibilite": 10
+        },
+        {
+          "zone": "Sous-titre « Analyse simplifiée — vue pour le client »",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Titre de section « 08 — Cession et sous-location »",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Corps de section (paragraphe cession/sous-location)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Puces « Cession possible / Sous-location interdite »",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Footnote « Fondement — Code de commerce · art. L. 145-16 · art. L. 145-31 »",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Label « Fondements juridiques : articles du corpus mobilisés pour cette analyse »",
+          "lisibilite": 7
+        },
+        {
+          "zone": "Liste des 6 articles du corpus (L. 145-47, 145-9, 145-38, 145-16, 145-35, 145-31)",
+          "lisibilite": 7
+        },
+        {
+          "zone": "Pied de page « Confidentiel — Analyse générée… » / « 3 / 5 »",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Chips de risque",
+          "lisibilite": 0
+        },
+        {
+          "zone": "Résumé",
+          "lisibilite": 0
+        }
+      ],
+      "texte_tronque": [
+        "« …activités connexes ou complémentaires. A cette… » (art. L. 145-47, coupé par « … »)",
+        "« …les baux de locaux soumis au présent chapitre ne… » (art. L. 145-9, coupé par « … »)",
+        "« …trois ans au moins après la date d'entrée en jouissance… » (art. L. 145-38, coupé par « … »)",
+        "« …les conventions tendant à interdire… » (art. L. 145-16, coupé par « … »)",
+        "« …ainsi que ceux relatifs aux charges… » (art. L. 145-35, coupé par « … »)",
+        "« …toute sous-location totale ou partielle est… » (art. L. 145-31, coupé par « … »)"
+      ],
+      "diagrammes": [],
+      "chiffres_visibles": [
+        "Section 08",
+        "art. L. 145-16",
+        "art. L. 145-31",
+        "art. L. 145-47",
+        "art. L. 145-9",
+        "art. L. 145-38",
+        "art. L. 145-35",
+        "art. L. 145-34 (cité dans le texte tronqué)",
+        "articles 1736 et 1737 du code civil (cités dans le texte tronqué)",
+        "« trois ans » (délai de révision, dans le texte tronqué)",
+        "Pagination 3 / 5"
+      ],
+      "charges_cognitives": "En 10 secondes, le client non-juriste retient uniquement : section 08 — le preneur peut céder le bail avec son fonds de commerce (cession possible) mais la sous-location est interdite sauf accord écrit préalable du bailleur. Aucun montant, aucune date clé, aucun repère visuel (chip de risque, diagramme) ne renforce cette message ; la liste d'articles tronqués en bas de page est perçue comme une annexe illisible.",
+      "defauts": [
+        "Six extraits d'articles coupés en plein milieu de phrase par « … » : information incomplète dans un livrable client",
+        "Très large vide vertical : contenu terminé vers le tiers supérieur, puis bande « Fondements juridiques » isolée, et moitié inférieure de la page entièrement vide — mise en page déséquilibrée, aspect inachevé",
+        "Aucun élément visuel sur la page : ni chips de risque, ni diagramme, ni encadré résumé — densité purement textuelle, faible scannabilité pour un non-juriste",
+        "Incohérence de libellé : « Fondement — » (singulier) dans la note de section vs « Fondements juridiques » dans le bloc central",
+        "Label gris « Fondements juridiques… » en petit corps et contraste faible",
+        "Rythme vertical irrégulier : grand espace (~150 px) entre la section 08 et le bloc « Fondements », puis bloc collé à une liste dense en petits caractères"
+      ],
+      "verdict_page": "a_corriger — La page est lisible mais inachevée : extraits juridiques tronqués en milieu de phrase, moitié de page vide, et absence totale de repères visuels (chips, diagramme, résumé) inadaptée à un client non-juriste."
+    },
+    {
+      "page": 4,
+      "zones": [
+        {
+          "zone": "En-tête « OVERVIEW » (haut droit)",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Titre « VUE D'ENSEMBLE » avec filet bleu",
+          "lisibilite": 10
+        },
+        {
+          "zone": "Sous-titre « Architecture du contrat — schéma global »",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Diagramme de flux (cycle de vie du contrat)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Pied de page « Confidentiel — Analyse générée, ne constitue pas un avis juridique » + pagination 4 / 5",
+          "lisibilite": 8
+        }
+      ],
+      "texte_tronque": [],
+      "diagrammes": [
+        {
+          "type": "Organigramme de flux vertical (cycle de vie du contrat) : Signature → branchement vers Paiement mensuel et Révision triennale → convergence vers Clôture → Renouvellement / Résiliation → Post-clôture",
+          "lisibilite": 9,
+          "coherence": "Structure logique claire : flèches orthogonales cohérentes, branchement 1→2 puis fusion 2→1 corrects, libellés centrés et non tronqués (« Renouvellement / Résiliation » passe proprement sur deux lignes). Limite : aucune donnée chiffrée (montant du paiement mensuel, durée ou date de la révision triennale), pas de légende ni de code couleur distinguant les étapes ; le contenu reste purement qualitatif."
+        }
+      ],
+      "chiffres_visibles": [
+        "4 / 5 (pagination en pied de page)"
+      ],
+      "charges_cognitives": "En 10 secondes, le client retient que le contrat suit un parcours simple en 5 temps : Signature, puis Paiement mensuel et Révision triennale en parallèle, puis Clôture, Renouvellement/Résiliation et enfin Post-clôture. Lecture linéaire, zéro jargon, mais aucun montant ni échéance concrète pour ancrer ces étapes.",
+      "defauts": [
+        "Fort déséquilibre vertical : le diagramme se termine vers 60-65 % de la hauteur, laissant un tiers inférieur quasi vide avant le pied de page.",
+        "« OVERVIEW » en anglais alors que tout le reste de la page est en français (incohérence linguistique).",
+        "Absence des chips de risque et de la footnote « Fondements » attendues sur ce type de livrable.",
+        "Boîtes toutes identiques (même fond, même bordure) : aucune hiérarchie visuelle entre étapes critiques (Clôture, Résiliation) et étapes courantes.",
+        "Aucun chiffre (montant, durée, date) dans le schéma : la promesse « mensuel » / « triennale » n'est pas quantifiée.",
+        "Pied de page en très petit corps, contraste de taille très élevé avec le titre (lisibilité correcte mais fragile en impression)."
+      ],
+      "verdict_page": "ok"
+    },
+    {
+      "page": 5,
+      "zones": [
+        {
+          "zone": "En-tête 'VISUELS · PAGE 5'",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Titre 'ANNEXES VISUELLES' + sous-titre",
+          "lisibilite": 10
+        },
+        {
+          "zone": "Section 'DIAGRAMME · TIMELINE' (titre + légende)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Timeline (frise J0 / J+9 ans)",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Section 'DIAGRAMME · RISK MATRIX' (titre + légende)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Chips de risque 'Modéré (3)' / 'Élevé (2)'",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Listes de risques sous chips",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Section 'DIAGRAMME · TABLE' (titre + légende)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Tableau coût mensuel (10 lignes)",
+          "lisibilite": 10
+        },
+        {
+          "zone": "Pied de page 'Confidentiel — Analyse générée…' + folio 5/5",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Footnote « Fondements »",
+          "lisibilite": 0
+        }
+      ],
+      "texte_tronque": [
+        "Aucun texte coupé, débordant ou superposé détecté ; en revanche deux lignes flottantes mal rattachées : '3 mois après restitution' (colonne Modéré, entre 'Restitution dans 3 mois' et 'Révision triennale') et '1 mois après commandement' (colonne Élevé, entre 'Résiliation après défaut de paiement' et 'Sous-location interdite') — indentation incohérente, elles semblent détachées de leur puce."
+      ],
+      "diagrammes": [
+        {
+          "type": "Timeline (frise horizontale, 3 jalons)",
+          "lisibilite": 8,
+          "coherence": "Libellés et sous-légendes lisibles (J0 Signature, J+9 ans Fin du bail, J+9 ans -6 mois Notice de congé), MAIS ordre chronologique inversé : la 'Notice de congé' (J+9 ans -6 mois) est placée APRÈS la 'Fin du bail' (J+9 ans) alors qu'elle la précède de 6 mois ; échelle non proportionnelle (9 ans et 6 mois occupent des largeurs équivalentes) ; pas de légende pour distinguer le point plein (J0) des points vides."
+        },
+        {
+          "type": "Risk matrix (2 colonnes de chips + puces)",
+          "lisibilite": 9,
+          "coherence": "Compteurs cohérents avec le contenu : Modéré (3) = 3 puces, Élevé (2) = 2 puces ; code couleur gris/rouge parlant ; défaut : lignes de délai ('3 mois après restitution', '1 mois après commandement') mal alignées, flottantes entre deux puces, sans puce ni rattachement clair ; pas de légende commune des niveaux."
+        },
+        {
+          "type": "Tableau de données (Mois / Loyer / Provision charges)",
+          "lisibilite": 10,
+          "coherence": "En-tête sombre lisible, zébrage des lignes, chiffres alignés et visibles (2 000 € / 350 € constants sur 10 mois) ; limites : aucune ligne de total, aucune variation (la révision triennale évoquée dans la risk matrix n'apparaît pas), troncature arbitraire à 10 mois sans mention d'une durée de 9 ans (108 mois)."
+        }
+      ],
+      "chiffres_visibles": [
+        "J0 (Signature)",
+        "J+9 ans (Fin du bail)",
+        "J+9 ans -6 mois (Notice de congé)",
+        "Modéré (3)",
+        "Élevé (2)",
+        "Restitution dans 3 mois",
+        "3 mois après restitution",
+        "Révision du loyer tous les 3 ans",
+        "1 mois après commandement",
+        "Loyer : 2 000 € (mois 1 à 10)",
+        "Provision charges : 350 € (mois 1 à 10)",
+        "5 / 5 (folio)"
+      ],
+      "charges_cognitives": "En 10 secondes, le client retient : un bail de 9 ans avec préavis à donner 6 mois avant l'échéance, un coût mensuel de 2 000 € de loyer + 350 € de charges, et deux niveaux de risque — points modérés (dépôt de garantie, révision triennale, travaux) et points élevés (clause résolutoire en cas d'impayé, sous-location interdite).",
+      "defauts": [
+        "Timeline : ordre chronologique inversé — 'J+9 ans -6 mois' (notice de congé) placé à droite de 'J+9 ans' (fin du bail), ce qui peut induire le client en erreur sur la date limite de préavis",
+        "Risk matrix : lignes '3 mois après restitution' et '1 mois après commandement' en indentation intermédiaire, ni alignées sur les puces ni sur les descriptions, donnant l'impression de texte orphelin",
+        "Timeline : échelle non proportionnelle (6 mois représentés avec la même largeur que 9 ans)",
+        "Timeline : pas de légende expliquant la différence entre point plein (J0) et points vides",
+        "Mise en page : important espace vide sous le tableau (bas de page ~25% vide), déséquilibre vertical de la page",
+        "Tableau : 10 lignes strictement identiques, redondance sans valeur ajoutée, absence de total ou de synthèse annuelle",
+        "Footnote « Fondements » attendue absente ; seul un bandeau 'Confidentiel' figure en pied de page",
+        "Contrastes et tailles de police globalement corrects, aucun chevauchement ni débordement détecté"
+      ],
+      "verdict_page": "a_corriger — La page est propre et lisible, mais la frise chronologique place la notice de congé après la fin du bail (inversion chronologique critique pour un non-juriste) et la risk matrix contient deux lignes de délai flottantes mal alignées, à corriger avant diffusion."
+    }
+  ],
+  "synthesis": {
+    "verdict_folio": "a_corriger",
+    "defauts_majeurs": [
+      {
+        "gravite": "critique",
+        "page": 5,
+        "defaut": "Timeline : inversion chronologique — la « Notice de congé (J+9 ans − 6 mois) » est placée APRÈS « Fin du bail (J+9 ans) », induisant le client en erreur sur la date limite de préavis"
+      },
+      {
+        "gravite": "critique",
+        "page": 3,
+        "defaut": "Six extraits d'articles juridiques tronqués en plein milieu de phrase par « … » : information incomplète dans un livrable client"
+      },
+      {
+        "gravite": "majeur",
+        "page": 5,
+        "defaut": "Risk matrix : deux lignes de délai (« 3 mois après restitution », « 1 mois après commandement ») flottantes, ni alignées sur les puces ni rattachées clairement"
+      },
+      {
+        "gravite": "majeur",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "defaut": "Grands vides verticaux récurrents (moitié de la page 3 vide, tiers inférieur vide pages 1 et 4, ~25 % page 5) : mise en page déséquilibrée, aspect inachevé"
+      },
+      {
+        "gravite": "majeur",
+        "pages": [
+          1,
+          2
+        ],
+        "defaut": "Redondance du bandeau « Affirmations non vérifiées » (6 occurrences en chip + encart rouge) sans jamais expliquer au non-juriste ce que cela implique ni quoi faire"
+      },
+      {
+        "gravite": "majeur",
+        "page": 4,
+        "defaut": "Diagramme de cycle de vie purement qualitatif : aucun montant, durée ou date pour ancrer les étapes ; boîtes identiques sans hiérarchie visuelle entre étapes critiques et courantes"
+      },
+      {
+        "gravite": "mineur",
+        "pages": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "defaut": "Incohérences éditoriales : « OVERVIEW » en anglais (p. 4), « Fondement » vs « Fondements juridiques » (p. 3), footnote présente sous une seule section (p. 2) et absente (p. 5)"
+      },
+      {
+        "gravite": "mineur",
+        "page": 5,
+        "defaut": "Tableau de 10 lignes strictement identiques sans total ni mention de la durée réelle (108 mois) : redondance sans valeur ajoutée"
+      }
+    ],
+    "chiffres_verifies": {
+      "coherence_globale": "Tous les chiffres clés sont cohérents d'un bout à l'autre du folio, aucune contradiction détectée entre pages",
+      "chiffres": [
+        {
+          "chiffre": "24 000 € HT/an = 2 000 €/mois",
+          "pages": [
+            1,
+            2,
+            5
+          ],
+          "coherence": "OK — 24 000 / 12 = 2 000, confirmé par le tableau mensuel p. 5"
+        },
+        {
+          "chiffre": "Provision charges 350 €/mois",
+          "pages": [
+            2,
+            5
+          ],
+          "coherence": "OK — identique sur les deux pages"
+        },
+        {
+          "chiffre": "Dépôt de garantie 6 000 € = 3 mois de loyer HT",
+          "pages": [
+            1,
+            2,
+            5
+          ],
+          "coherence": "OK — 3 × 2 000 € = 6 000 €, restitution sous 3 mois confirmée p. 1, 2 et 5"
+        },
+        {
+          "chiffre": "Durée 9 ans (108 mois)",
+          "pages": [
+            1,
+            5
+          ],
+          "coherence": "OK — mais le tableau p. 5 s'arrête à 10 mois sans le préciser"
+        },
+        {
+          "chiffre": "Prise d'effet 1er mars 2026",
+          "pages": [
+            1
+          ],
+          "coherence": "OK — aucune contradiction ailleurs"
+        },
+        {
+          "chiffre": "Préavis de congé 6 mois",
+          "pages": [
+            1,
+            5
+          ],
+          "coherence": "OK sur le fond, MAIS la timeline p. 5 place le jalon après la fin du bail (inversion à corriger)"
+        },
+        {
+          "chiffre": "Clause résolutoire : 1 mois après commandement",
+          "pages": [
+            1,
+            5
+          ],
+          "coherence": "OK — identique sur les deux pages"
+        },
+        {
+          "chiffre": "Révision du loyer tous les 3 ans",
+          "pages": [
+            1,
+            2,
+            5
+          ],
+          "coherence": "OK — « période triennale » p. 2, « tous les 3 ans » p. 1 et 5"
+        },
+        {
+          "chiffre": "Risques : Élevé (2) / Modéré (3)",
+          "pages": [
+            1,
+            5
+          ],
+          "coherence": "OK — les 2 risques élevés (clause résolutoire, sous-location interdite) correspondent aux 2 vigilances majeures signalées en rouge p. 1 ; compteurs p. 5 cohérents avec les puces"
+        },
+        {
+          "chiffre": "Local : 8 rue Victor Hugo, 69002 Lyon — 135 m²",
+          "pages": [
+            1
+          ],
+          "coherence": "OK — cité une seule fois, sans contradiction"
+        },
+        {
+          "chiffre": "Articles L. 145-9, L. 145-38, L. 145-16, L. 145-31, L. 145-35, L. 145-47",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "coherence": "OK — fondements cohérents entre footnotes de sections et bloc de synthèse p. 3"
+        },
+        {
+          "chiffre": "Pagination 1/5 à 5/5",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "coherence": "OK — séquence complète et continue"
+        }
+      ]
+    },
+    "ce_que_le_client_retient": [
+      "Bail commercial de 9 ans à compter du 1er mars 2026, pour un local de 135 m² à Lyon, avec un loyer de 24 000 € HT/an (2 000 €/mois) + 350 € de charges",
+      "Dépôt de garantie de 6 000 € (3 mois de loyer), restitué sous 3 mois après la restitution des lieux",
+      "Deux alertes rouges majeures : clause résolutoire (résiliation 1 mois après commandement en cas d'impayé) et sous-location interdite"
+    ],
+    "action_unique": "Page 5 — corriger la timeline en replaçant « Notice de congé (J+9 ans − 6 mois) » AVANT « Fin du bail (J+9 ans) » avec une échelle proportionnelle : c'est la seule erreur susceptible d'induire le client en erreur sur une date limite juridique (le préavis), avec un risque réel de perte de droit."
+  },
+  "render": {
+    "pages": 5,
+    "dropped_sections": []
+  }
+}

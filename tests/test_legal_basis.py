@@ -29,7 +29,9 @@ def _table_visual(nrows, ncols, cell, priority):
         "type": "table", "anchor": 1, "priority": priority,
         "spec": {
             "headers": [f"C{i}" for i in range(ncols)],
-            "rows": [[cell] * ncols for _ in range(nrows)],
+            # distinct rows: identical ones now collapse (P4b) and the block
+            # would no longer be tall enough to exercise the trim cascade
+            "rows": [[f"{r} {cell}"] * ncols for r in range(nrows)],
         },
     }
 
@@ -154,7 +156,10 @@ def test_strip_trims_last_visual_page_and_reports_drop():
         "title": "Contrat de prestation de services",
         "subtitle": "S",
         "summary": "Synthese.",
-        "sections": _full_review_sections(),  # fills review => strip cannot sit there
+        # fills review => strip cannot sit there (P4b note: the compacted
+        # basis slot — B2 — made sections shorter; 8 sections now needed to
+        # truly fill the review pages)
+        "sections": _full_review_sections() + _full_review_sections()[:3],
         "overview_flowchart": None,
         "visuals": [visual_a, visual_b],
         "retrieved_articles": _articles(),

@@ -1,0 +1,509 @@
+{
+  "case": "fc_02",
+  "pages": [
+    {
+      "page": 1,
+      "zones": [
+        {
+          "zone": "En-tête « REVUE · PAGE 1 »",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Titre « CONTRAT DE CESSION DE FONDS DE COMMERCE »",
+          "lisibilite": 10
+        },
+        {
+          "zone": "Sous-titre « Analyse simplifiée — vue pour le client »",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Encadré RÉSUMÉ",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Section POINTS DE VIGILANCE (chips de risque)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Section 01 — OBJET",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Footnote « Fondement — Contrat · Clause 1 — OBJET »",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Section 02 — PRIX",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Footnote « Fondement — Contrat · Clause 2 — PRIX »",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Pied de page (Confidentiel / 1 / 5)",
+          "lisibilite": 8
+        }
+      ],
+      "texte_tronque": [],
+      "diagrammes": [
+        {
+          "type": "Liste de vigilance à pastilles colorées (chips de risque Élevé/Modéré)",
+          "lisibilite": 9,
+          "coherence": "Pastilles rouges alignées sur les libellés « Élevé » et bleu foncé sur « Modéré », cohérentes ; durées visibles en regard (2 ans, chaque jour de retard, chaque année, 24 mois, 2 mois) ; absence de légende explicite du code couleur, mais redondance textuelle suffisante. Aucun diagramme/schéma (timeline, séquestre) sur cette page."
+        }
+      ],
+      "chiffres_visibles": [
+        "450 000 € (prix de cession, résumé et clause 02)",
+        "10 % du chiffre d'affaires (complément variable)",
+        "24 mois (complément de prix)",
+        "2 ans (non-concurrence)",
+        "2 mois (conditions suspensives)",
+        "trois tranches (en toutes lettres)",
+        "article 4 (renvoi modalités de paiement)",
+        "Clause 1 — OBJET / Clause 2 — PRIX (fondements)",
+        "1 / 5 (pagination)"
+      ],
+      "charges_cognitives": "En 10 secondes, le client non-juriste retient : la vente du fonds « Le Paradis » pour 450 000 € plus 10 % du CA sur 24 mois, et que deux points sont à risque élevé (non-concurrence, clause pénale), le reste étant modéré. La structure titre → résumé → vigilances → clauses guide bien la lecture.",
+      "defauts": [
+        "Aucun visuel de synthèse (timeline des 3 tranches, schéma du séquestre) : la page reste très textuelle malgré le format « vue client »",
+        "Code couleur des pastilles (rouge = Élevé, bleu = Modéré) non légendé",
+        "Espacements verticaux irréguliers : grands blancs entre le bloc POINTS DE VIGILANCE et « 01 — OBJET », et entre les deux sections, donnant une impression de remplissage",
+        "Mentions de risque à droite (« Élevé · Chaque jour de retard », « Modéré · En cas d'inexécution grave ») en corps réduit, lisibles mais denses",
+        "Contraste et alignements par ailleurs corrects, aucun chevauchement ni débordement constaté"
+      ],
+      "verdict_page": "ok — Page propre et hiérarchisée, aucun texte tronqué ni chevauchement, chiffres clés lisibles ; seuls des blancs verticaux irréguliers et l'absence de schéma de synthèse pourraient être améliorés."
+    },
+    {
+      "page": 2,
+      "zones": [
+        {
+          "zone": "Titre principal « CONTRAT DE CESSION DE FONDS DE COMMERCE » + filet bleu",
+          "lisibilite": 10
+        },
+        {
+          "zone": "Sous-titre « Analyse simplifiée — vue pour le client »",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Section 03 — COMPLÉMENT DE PRIX (chapô + 3 puces)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Section 04 — MODALITÉS DE PAIEMENT ET SÉQUESTRE (chapô + 4 puces)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Section 05 — CONDITIONS SUSPENSIVES (chapô + 3 puces)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Section 06 — GARANTIE D'ACTIF ET DE PASSIF (chapô + 3 puces)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Footnotes « Fondement — Contrat · Clause 3/4/5/6 » (x4)",
+          "lisibilite": 8
+        },
+        {
+          "zone": "En-tête courant « REVUE · PAGE 2 »",
+          "lisibilite": 7
+        },
+        {
+          "zone": "Pied de page « Confidentiel — Analyse générée… » + pagination « 2 / 5 »",
+          "lisibilite": 8
+        }
+      ],
+      "texte_tronque": [],
+      "diagrammes": [],
+      "chiffres_visibles": [
+        "10 % du chiffre d'affaires hors taxes (complément de prix)",
+        "24 mois (période de référence du complément)",
+        "30 avril (date limite d'avenant)",
+        "3 tranches (libération du séquestre)",
+        "50 % à conditions suspensives",
+        "30 % le 15 juin 2026",
+        "20 % le 15 décembre 2026",
+        "deux mois (délai des conditions suspensives)",
+        "60 000 € par année (plafond de garantie)",
+        "Plafond 60 k (puce, forme abrégée)",
+        "Clauses 3, 4, 5 et 6 (références Fondement)",
+        "2 / 5 (pagination)"
+      ],
+      "charges_cognitives": [
+        "Le client retient qu'il paiera un complément de 10 % du CA sur 24 mois, à fixer par avenant avant le 30 avril.",
+        "Le prix est séquestré et libéré en 3 tranches : 50 %, puis 30 % le 15 juin 2026, puis 20 % le 15 décembre 2026.",
+        "La vente dépend de 3 conditions suspensives (bailleur, préemption, certificat d'urbanisme) à réaliser sous 2 mois.",
+        "Le cédant garantit le bilan avec un plafond d'indemnisation de 60 000 € par an.",
+        "Page 100 % textuelle : la hiérarchie est claire mais aucun repère visuel (chips de risque, schéma) n'aide à hiérarchiser l'urgence ou la gravité."
+      ],
+      "defauts": [
+        "Aucun chevauchement, débordement ni texte tronqué détecté ; alignements et interlignes réguliers.",
+        "Fort espace blanc sur le dernier quart de la page : déséquilibre vertical entre le bloc de sections et le pied de page.",
+        "Incohérence de formulation entre le texte (« plafond de 60 000 € ») et la puce (« Plafond 60 k »).",
+        "En-tête « REVUE · PAGE 2 » en gris très clair, contraste faible (tolérable pour un folio courant).",
+        "Absence totale de chips de risque et de visuels : densité de texte seule, potentiellement aride pour un client non-juriste."
+      ],
+      "verdict_page": "ok — Page propre et parfaitement lisible, tous les chiffres clés (10 %, 50/30/20 %, dates 2026, 60 000 €) sont lisibles et sourcés par clause ; seuls des points de polissage non bloquants subsistent (espace blanc en pied de page, « 60 k » vs « 60 000 € », absence de repères visuels de risque)."
+    },
+    {
+      "page": 3,
+      "zones": [
+        {
+          "zone": "Cartouche « REVUE · PAGE 3 »",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Titre principal « CONTRAT DE CESSION DE FONDS DE COMMERCE »",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Sous-titre « Analyse simplifiée — vue pour le client »",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Section 07 — Garantie d'éviction (titre + corps + puces)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Footnote « Fondement — Contrat · Clause 7 »",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Section 08 — Non-concurrence (titre + corps + puces)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Footnote « Fondement — Contrat · Clause 8 »",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Bloc « Fondements juridiques » (liste d'articles)",
+          "lisibilite": 7
+        },
+        {
+          "zone": "Pied de page (Confidentiel / 3 / 5)",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Chips de risque",
+          "lisibilite": 0
+        }
+      ],
+      "texte_tronque": [
+        "« L'action résultant de l'article L. […] » — référence coupée avant le numéro d'article",
+        "« …défauts cachés de la chose vendue qui la rendent impropre à… » — phrase interrompue au bord droit",
+        "« Dans le cas des articles 1641 et 1643, […] »",
+        "« Quoique lors de la vente il n'ait été fait aucune stipulation sur la garantie, […] »",
+        "« Quoiqu'il soit dit que le vendeur ne sera soumis à aucune garantie, […] »",
+        "« Si l'acheteur est troublé ou a juste sujet de craindre d'être troublé par une action, soit hypothécaire, […] »"
+      ],
+      "diagrammes": [],
+      "chiffres_visibles": [
+        "50 km (rayon de non-concurrence)",
+        "2 ans (durée de non-concurrence)",
+        "Clause 7",
+        "Clause 8",
+        "art. L. 141-4 (Code de commerce)",
+        "art. 1641, 1644, 1626, 1628, 1653 (Code civil)",
+        "3 / 5 (pagination)"
+      ],
+      "charges_cognitives": "En 10 secondes, le client retient deux messages simples : (1) le vendeur garantit l'acheteur contre tout trouble et le paiement peut être suspendu en cas de problème (clause 7) ; (2) le vendeur ne peut pas ouvrir une activité de restauration similaire dans un rayon de 50 km pendant 2 ans (clause 8). Aucun montant en euros ni date clé n'apparaît sur cette page.",
+      "defauts": [
+        "Citations juridiques systématiquement tronquées par « […] » ou « … » : l'article L. 141-4 perd son numéro dans l'extrait, ce qui nuit à la valeur probante du livrable",
+        "Enormes vides verticaux (environ un tiers de page) entre le sous-titre et la section 07, puis entre les sections 07 et 08 : mise en page déséquilibrée, contenu étiré sur la hauteur",
+        "Absence totale de chips de risque et de tout visuel/diagramme alors que le livrable client en prévoit normalement",
+        "Extrait art. 1641 coupé net à la marge droite avec une ellipse « impropre à… » sans report à la ligne",
+        "Contraste et tailles de police par ailleurs corrects ; aucun chevauchement ni débordement de bloc"
+      ],
+      "verdict_page": "a_corriger"
+    },
+    {
+      "page": 4,
+      "zones": [
+        {
+          "zone": "En-tête 'OVERVIEW' (haut droit)",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Titre 'VUE D'ENSEMBLE' + filet bleu",
+          "lisibilite": 10
+        },
+        {
+          "zone": "Sous-titre 'Architecture du contrat — schéma global'",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Diagramme de flux (7 blocs)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Pied de page 'Confidentiel — Analyse générée, ne constitue pas un avis juridique' + folio '4 / 5'",
+          "lisibilite": 8
+        }
+      ],
+      "texte_tronque": [],
+      "diagrammes": [
+        {
+          "type": "Organigramme de flux vertical (chronologie contractuelle), 7 blocs reliés par flèches",
+          "lisibilite": 9,
+          "coherence": "Étapes libellées et lisibles : Signature → Conditions suspensives → Clôture → Release 50% → Release 30% → Release 20% → Complément variable ; les tranches 50/30/20 sont cohérentes (total 100%). Défauts : la branche latérale Clôture → Complément variable n'a ni flèche propre ni légende (sens ambigu), deux lignes convergent vers le dernier bloc avec une seule pointe de flèche, aucune légende globale, aucun montant en € ni date pour situer les étapes."
+        }
+      ],
+      "chiffres_visibles": [
+        "50%",
+        "30%",
+        "20%",
+        "4 / 5"
+      ],
+      "charges_cognitives": "En 10 secondes, le client retient que le contrat suit un chemin simple : signature, conditions suspensives, clôture, puis paiement en trois tranches (50%, 30%, 20%) plus un complément variable ; message clair mais très peu dense (aucun montant, délai, date ou niveau de risque).",
+      "defauts": [
+        "Branche latérale Clôture → Complément variable non légendée et sans flèche distincte : interprétation incertaine pour un non-juriste",
+        "Diagramme étroit centré laissant de très larges marges blanches latérales (environ deux tiers de la largeur utile vides)",
+        "Espacements verticaux très importants entre les blocs, flux étiré sur toute la hauteur de page",
+        "Absence de chips de risque et d'encadré de synthèse attendus sur une page d'analyse client",
+        "Absence de footnote « Fondements » (seule la mention Confidentiel apparaît en pied de page)",
+        "Mention 'OVERVIEW' en anglais alors que le reste de la page est en français",
+        "Aucune échelle temporelle ni montant associé aux releases, limitant la valeur informative du schéma"
+      ],
+      "verdict_page": "ok — Page propre, sans troncature, chevauchement ni texte illisible, au message immédiatement compréhensible ; seule la branche latérale non légendée du schéma mériterait une annotation de confort."
+    },
+    {
+      "page": 5,
+      "zones": [
+        {
+          "zone": "En-tête 'VISUELS · PAGE 5'",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Titre 'ANNEXES VISUELLES' + sous-titre 'Diagrammes et tableaux explicatifs'",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Section 'DIAGRAMME · TIMELINE' (Durées des obligations post-clôture)",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Section 'DIAGRAMME · RISK MATRIX' (Exposition aux garanties et pénalités) avec chips 'Modéré (4)' et 'Élevé (2)'",
+          "lisibilite": 7
+        },
+        {
+          "zone": "Section 'DIAGRAMME · TABLE' (Répartition du prix)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Pied de page 'Confidentiel — Analyse générée, ne constitue pas un avis juridique' + pagination 5/5",
+          "lisibilite": 9
+        }
+      ],
+      "texte_tronque": [
+        "Timeline, dernier jalon : 'À la réalisation des conditions suspensives' — libellé complet mais qui court jusqu'au bord droit de la page, débordant la marge (risque de rognage à l'impression)",
+        "Lignes orphelines décollées de leur item dans la risk matrix : 'Chaque année concernée', 'En cas d'inexécution grave', 'Chaque jour de retard' — textes flottants mal alignés (artefacts de mise en page), non tronqués mais illisibles logiquement"
+      ],
+      "diagrammes": [
+        {
+          "type": "Timeline horizontale (4 jalons)",
+          "lisibilite": 8,
+          "coherence": "4 jalons datés avec pourcentages visibles (30%, 20%, complément variable, 50% à la clôture) ; pas d'échelle graphique mais libellés autoportants ; dernier libellé 'À la réalisation des conditions suspensives' déborde de la marge droite et casse l'alignement"
+        },
+        {
+          "type": "Risk matrix (2 chips de risque + listes d'items)",
+          "lisibilite": 7,
+          "coherence": "Deux niveaux 'Modéré (4)' et 'Élevé (2)' avec compteurs cohérents (4 items à gauche, 2 à droite) ; chaque item a un détail chiffré ; défauts : 3 lignes orphelines flottantes, retrait incohérent, aucune légende expliquant la signification des compteurs (4)/(2)"
+        },
+        {
+          "type": "Tableau 2 colonnes (Description / Montant)",
+          "lisibilite": 9,
+          "coherence": "En-tête sombre lisible, 3 lignes avec montants visibles ; ligne 'Total variable — Variable' sans valeur réelle (redondante) ; incohérence '450 000 euros' vs '€' ailleurs sur la page ; 'Complement' sans accent"
+        }
+      ],
+      "chiffres_visibles": [
+        "15 juin 2026 — 30% libéré",
+        "15 décembre 2026 — 20% libéré",
+        "30 avril 2027 — Complément variable",
+        "Clôture — 50% libéré",
+        "Plafond de 60 000 € par année",
+        "10 % du CA sur 24 mois",
+        "Réalisées dans 2 mois",
+        "Rayon de 50 km pendant 2 ans",
+        "Indemnité de 500 € par jour de retard",
+        "Prix de base : 450 000 euros",
+        "Complément variable : 10 % CA",
+        "Modéré (4) / Élevé (2)"
+      ],
+      "charges_cognitives": "En 10 secondes, le client retient : le prix se compose d'une base de 450 000 € plus un variable de 10 % du CA ; l'échelonnement des libérations de prix (juin 2026, décembre 2026, avril 2027, puis 50% à la clôture) ; et deux risques élevés à ne pas oublier : la non-concurrence (50 km / 2 ans) et la clause pénale de 500 € par jour de retard.",
+      "defauts": [
+        "Débordement : libellé 'À la réalisation des conditions suspensives' collé au bord droit, au-delà de la grille de marge utilisée par le reste de la page",
+        "Chevauchement logique / artefacts : trois lignes orphelines ('Chaque année concernée', 'En cas d'inexécution grave', 'Chaque jour de retard') détachées de leur puce, avec des retraits horizontaux incohérents",
+        "Typos : 'Resolution' sans accent dans la risk matrix, 'Complement variable' sans accent dans le tableau",
+        "Incohérence typographique des montants : '450 000 euros' vs '60 000 €' / '500 €'",
+        "Ligne de tableau 'Total variable — Variable' sans information exploitable",
+        "Absence de légende pour les chips 'Modéré (4)' / 'Élevé (2)' (signification des compteurs non expliquée)",
+        "Fortes plages de blanc vertical entre sections, déséquilibrant la composition (bas de page très vide)"
+      ],
+      "verdict_page": "a_corriger — Le contenu est lisible et les chiffres clés bien visibles, mais le débordement du dernier jalon de la timeline hors marge, les trois lignes orphelines de la risk matrix et les typos ('Resolution', 'Complement') imposent une correction avant publication."
+    }
+  ],
+  "synthesis": {
+    "verdict_folio": "a_corriger",
+    "defauts_majeurs": [
+      {
+        "rang": 1,
+        "page": 5,
+        "defaut": "Débordement hors marge du dernier jalon de la timeline (« À la réalisation des conditions suspensives ») : risque de rognage et de perte d'information à l'impression"
+      },
+      {
+        "rang": 2,
+        "page": 5,
+        "defaut": "Trois lignes orphelines détachées de leurs items dans la risk matrix (« Chaque année concernée », « En cas d'inexécution grave », « Chaque jour de retard ») : le client ne sait plus quel détail correspond à quel risque"
+      },
+      {
+        "rang": 3,
+        "page": 3,
+        "defaut": "Citations juridiques systématiquement tronquées par des ellipses, l'article L. 141-4 amputé de son numéro : nuit à la valeur probante du livrable"
+      },
+      {
+        "rang": 4,
+        "page": 3,
+        "defaut": "Absence totale de chips de risque (incohérente avec les pages 1 et 5) et vides verticaux d'environ un tiers de page"
+      },
+      {
+        "rang": 5,
+        "pages": [
+          2,
+          5
+        ],
+        "defaut": "Typos et incohérences typographiques : « Resolution » et « Complement » sans accent, « 450 000 euros » vs « € », « Plafond 60 k » vs « 60 000 € » — atteinte à la crédibilité"
+      },
+      {
+        "rang": 6,
+        "page": 4,
+        "defaut": "Branche latérale « Clôture → Complément variable » sans flèche propre ni légende : sens ambigu pour un non-juriste"
+      },
+      {
+        "rang": 7,
+        "pages": [
+          1,
+          5
+        ],
+        "defaut": "Code couleur des pastilles (rouge = Élevé, bleu = Modéré) et compteurs « Modéré (4) / Élevé (2) » jamais légendés"
+      },
+      {
+        "rang": 8,
+        "pages": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "defaut": "Fortes plages de blanc vertical récurrentes donnant une impression de remplissage et déséquilibrant la composition"
+      }
+    ],
+    "chiffres_verifies": [
+      {
+        "chiffre": "450 000 € (prix de cession)",
+        "pages": [
+          1,
+          5
+        ],
+        "coherence": "cohérent entre résumé, clause 02 et tableau ; typographie divergente (« euros » p.5 vs « € » ailleurs)"
+      },
+      {
+        "chiffre": "10 % du CA sur 24 mois (complément de prix)",
+        "pages": [
+          1,
+          2,
+          5
+        ],
+        "coherence": "cohérent sur les trois pages"
+      },
+      {
+        "chiffre": "Tranches 50 % / 30 % / 20 % (séquestre)",
+        "pages": [
+          2,
+          4,
+          5
+        ],
+        "coherence": "cohérent, total 100 %, confirmé par le diagramme de flux p.4 et la timeline p.5"
+      },
+      {
+        "chiffre": "15 juin 2026 (30 %) et 15 décembre 2026 (20 %)",
+        "pages": [
+          2,
+          5
+        ],
+        "coherence": "dates identiques sur les deux pages"
+      },
+      {
+        "chiffre": "30 avril (avenant complément)",
+        "pages": [
+          2,
+          5
+        ],
+        "coherence": "cohérent mais année absente p.2 (« 30 avril ») vs « 30 avril 2027 » p.5 — à harmoniser"
+      },
+      {
+        "chiffre": "2 mois (conditions suspensives)",
+        "pages": [
+          1,
+          2,
+          5
+        ],
+        "coherence": "cohérent sur les trois pages"
+      },
+      {
+        "chiffre": "60 000 € par an (plafond de garantie)",
+        "pages": [
+          2,
+          5
+        ],
+        "coherence": "cohérent ; forme abrégée « 60 k » p.2 à uniformiser"
+      },
+      {
+        "chiffre": "50 km / 2 ans (non-concurrence)",
+        "pages": [
+          1,
+          3,
+          5
+        ],
+        "coherence": "cohérent sur les trois pages"
+      },
+      {
+        "chiffre": "500 € par jour de retard (clause pénale)",
+        "pages": [
+          5
+        ],
+        "coherence": "montant absent p.1 mais cohérent avec le chip « Élevé · chaque jour de retard »"
+      },
+      {
+        "chiffre": "2 risques Élevés / 4 Modérés",
+        "pages": [
+          1,
+          5
+        ],
+        "coherence": "les 2 Élevés (non-concurrence, clause pénale) coïncident entre p.1 et p.5 ; compteurs p.5 plausibles mais non légendés"
+      },
+      {
+        "chiffre": "Clauses 1 à 8 et pagination 1/5 à 5/5",
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "coherence": "séquence de clauses continue (1-2, 3-6, 7-8) et pagination sans rupture"
+      }
+    ],
+    "ce_que_le_client_retient": [
+      "Le fonds « Le Paradis » est cédé pour 450 000 €, plus un complément de 10 % du chiffre d'affaires sur 24 mois.",
+      "Le prix est séquestré et libéré en 3 tranches : 50 % à la clôture, 30 % le 15 juin 2026, 20 % le 15 décembre 2026.",
+      "Deux points à risque élevé à ne pas oublier : la non-concurrence (50 km pendant 2 ans) et la pénalité de 500 € par jour de retard."
+    ],
+    "action_unique": "Refaire le bloc visuel de la page 5 : ramener le dernier jalon de la timeline dans la marge et rattacher les trois lignes orphelines (« Chaque année concernée », « En cas d'inexécution grave », « Chaque jour de retard ») à leurs items de la risk matrix, en profitant de l'intervention pour corriger les accents (« Résolution », « Complément »)."
+  },
+  "render": {
+    "pages": 5,
+    "dropped_sections": []
+  }
+}

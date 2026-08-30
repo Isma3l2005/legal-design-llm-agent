@@ -230,3 +230,110 @@ def test_timeline_milestones_chronological():
     order = {lab: i for i, lab in enumerate(labels)}
     assert order["J0"] < order["J+60"] < order["J+3 ans"] < order["J+6 ans"], \
         f"chronology broken: {labels}"
+
+
+def test_section_unverified_mark_renders_once():
+    """Iteration_04 vision QA: unverified sections carried the alert TWICE —
+    right-aligned on the title AND under the bullets — reading as a rendering
+    bug. The verdict is drawn once per section."""
+    from svg_renderer import render_folio
+    res = {"mode": "contract", "title": "T", "summary": "",
+           "sections": [{"title": "Garanties",
+                         "text": "Le vendeur garantit la chose.",
+                         "key_points": ["Point un"],
+                         "claims": [{"text": "Garantie X.", "sources": [],
+                                     "quote": "", "kind": None,
+                                     "supported": False, "cited": []}]}],
+           "risk_chips": [], "overview_flowchart": None, "visuals": [],
+           "citations": [], "retrieved_articles": []}
+    pages, _, _ = render_folio(res)
+    n_marks = pages[0].count("Affirmations non vérifiées")
+    assert n_marks == 1, f"expected 1 unverified mark, found {n_marks}"
+
+
+def test_section_title_double_numbering_stripped():
+    """The folio numbers sections itself; a model title that still carries
+    its own numeral ("4 – Durée") rendered as "04 — 4 – Durée"."""
+    from svg_renderer import _draw_section
+    h, els = _draw_section(4, {"title": "4 – Durée", "text": "x" * 30,
+                               "key_points": [], "claims": []}, 0)
+    svg = "".join(els)
+    assert "04 — 4" not in svg and "04 — Durée" in svg
+
+
+def test_reference_excerpt_ends_on_sentence_boundary():
+    """Citations cut mid-sentence with '…' read as a printing bug. Excerpts
+    keep whole sentences and mark the cut."""
+    from svg_renderer import _sentence_excerpt
+    text = ("Première phrase entière. Deuxième phrase complète. "
+            "Troisième phrase beaucoup trop longue pour tenir entièrement "
+            "dans le budget imparti à l'extrait.")
+    out = _sentence_excerpt(text, 75)
+    assert out.endswith("[\u2026]")
+    assert "Troisième" not in out
+
+
+def test_table_collapses_identical_row_runs():
+    """Iteration_04 (bail_02 p5): 10 identical rows « 2 000 € / 350 € » —
+    repetition without information. Runs of 3+ collapse into one honest
+    repeat marker."""
+    from svg_renderer import _dg_table
+    spec = {"headers": ["Mois", "Loyer", "Charges"],
+            "rows": [[str(i), "2 000 €", "350 €"] for i in range(1, 11)]}
+    _h, svg = _dg_table(spec)
+    assert "lignes identiques" in svg
+    assert svg.count("2 000 €") < 6
+
+
+def test_footnote_never_orphans_a_separator_fragment():
+    """Iteration_04 vision QA (lgf_cns_01 p5): the honesty footnote's second
+    line started with '· 3' — a severed separator reads as a cut reference.
+    Footnote items (' · '-joined) must stay whole."""
+    from svg_renderer import _wrap_footnote
+    text = ("MODÈLE NON REMPLI — 36 champs à compléter : document non "
+            "signable en l'état · Régime applicable non couvert par le "
+            "corpus (Bail d'habitation) · 3 chiffre(s) à vérifier")
+    lines = _wrap_footnote(text, 10, 560)
+    assert len(lines) >= 2
+    for ln in lines:
+        assert not re.match(r"^\s*·", ln), f"orphan separator: {ln!r}"
+        assert not re.match(r"^\s*\d+\s", ln) or ln.strip().startswith(
+            "36"), f"severed item start: {ln!r}"
+    assert any("3 chiffre" in ln for ln in lines)
+
+
+def test_timeline_edge_labels_stay_inside_margins():
+    """Iteration_04 vision QA (fc_02 p5): the last jalon's centered label
+    spilled past the right margin."""
+    from svg_renderer import _dg_timeline, MG, CW
+    spec = {"type": "timeline", "milestones": [
+        {"date": "J0", "label": "Signature du contrat"},
+        {"date": "J+3 ans", "label": "Basculement des taux intermédiaires"},
+        {"date": "J+10 ans", "label": "Expiration complète du dispositif"},
+    ]}
+    _h, svg = _dg_timeline(spec)
+    for m in re.finditer(r'<text x="([\d.]+)"[^>]*anchor="middle"[^>]*>([^<]+)</text>', svg):
+        x, ln = float(m.group(1)), m.group(2)
+        half = len(ln) * 8 * 0.55 / 2  # 8px label char width model
+        assert x - half >= MG - 1, f"label {ln!r} spills left of {MG}"
+        assert x + half <= MG + CW + 1, f"label {ln!r} spills right of {MG + CW}"
+
+
+def test_placeholder_only_tables_are_dropped():
+    """A blank template's money table (« X € », « [montant] ») is unusable
+    noise — omitted and reported, never printed (lgf_cns_01 p4)."""
+    from svg_renderer import pack_visuals
+    good = {"type": "table", "priority": 1,
+            "spec": {"headers": ["A", "B", "C"],
+                     "rows": [["1", "100 €", "200 €"],
+                              ["2", "150 €", "250 €"]]}}
+    ph = {"type": "table", "priority": 2,
+          # the Montant column is a placeholder carrier even though the
+          # Modalités column is real text → the table is unusable
+          "spec": {"headers": ["Poste", "Montant", "Modalités"],
+                   "rows": [["Loyer", "X €", "Révision annuelle"],
+                            ["Charges", "Y €", "Récupération annuelle"],
+                            ["Dépôt", "[montant]", "Limité à un mois"]]}}
+    pages, dropped = pack_visuals([good, ph])
+    assert len(pages) == 1 and len(pages[0]) == 1
+    assert dropped == [ph]
