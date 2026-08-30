@@ -1,0 +1,556 @@
+{
+ "mode": "contract",
+ "title": "CONVENTION DE PRÊT ET CAUTIONNEMENT SOLIDAIRE",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Le contrat prévoit un prêt de 30 000 € remboursable sur 5 ans avec intérêts de 3,5 % annuels. La caution solidaire garantit le remboursement jusqu’à 50 000 € et renonce aux bénéfices de division et de discussion. L’emprunteuse doit rembourser annuellement et la caution doit être informée chaque année. En cas de paiement, la caution subrogera les droits de la prêteuse, sauf faute de celle‑ci.",
+ "sections": [
+  {
+   "title": "Article 1 — PRÊT",
+   "text": "La Prêteuse accorde un prêt de 30 000 € à l’Emprunteuse, remboursable in fine sur 5 ans, avec un taux d’intérêt fixe de 3,5 % payable annuellement à terme échu.",
+   "key_points": [
+    "Montant du prêt : 30 000 €",
+    "Durée : 5 ans",
+    "Taux d’intérêt : 3,5 % annuel",
+    "Paiement : annuel à terme échu"
+   ],
+   "claims": [
+    {
+     "text": "Montant du prêt : 30 000 €",
+     "sources": [],
+     "quote": "",
+     "kind": "montant",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    },
+    {
+     "text": "Durée du prêt : 5 ans",
+     "sources": [],
+     "quote": "",
+     "kind": "duree",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    },
+    {
+     "text": "Taux d’intérêt : 3,5 % annuel",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    },
+    {
+     "text": "Paiement annuel à terme échu",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Article 2 — CAUTIONNEMENT",
+   "text": "La Caution se porte caution solidaire de l’Emprunteuse, dans la limite d’un plafond de 50 000 € (capital et intérêts), pour une durée de 5 ans à compter de la signature.",
+   "key_points": [
+    "Plafond de caution : 50 000 €",
+    "Durée de la caution : 5 ans"
+   ],
+   "claims": [
+    {
+     "text": "Plafond de caution : 50 000 €",
+     "sources": [],
+     "quote": "",
+     "kind": "montant",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    },
+    {
+     "text": "Durée de la caution : 5 ans",
+     "sources": [],
+     "quote": "",
+     "kind": "duree",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Article 3 — RENONCIATION",
+   "text": "La Caution renonce au bénéfice de division (article 2306 du code civil) et au bénéfice de discussion, permettant à la Prêteuse de poursuivre la caution en premier recours.",
+   "key_points": [
+    "Renonciation au bénéfice de division",
+    "Renonciation au bénéfice de discussion"
+   ],
+   "claims": [
+    {
+     "text": "Renonciation au bénéfice de division",
+     "sources": [
+      "C3"
+     ],
+     "quote": "renonce au bénéfice de division défini à l'article 2306 du code civil",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — RENONCIATION"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [
+       "L1"
+      ],
+      "to": [
+       "C3"
+      ],
+      "to_kind": "clause"
+     }
+    },
+    {
+     "text": "Renonciation au bénéfice de discussion",
+     "sources": [
+      "C3"
+     ],
+     "quote": "renonce au bénéfice de division défini à l'article 2306 du code civil et au bénéfice de discussion",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — RENONCIATION"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [
+       "L1"
+      ],
+      "to": [
+       "C3"
+      ],
+      "to_kind": "clause"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Article 4 — OBLIGATIONS D'INFORMATI",
+   "text": "La Prêteuse s’engage à informer annuellement la Caution de l’état de la dette, sous peine de décharge partielle. La Caution peut opposer les exceptions inhérentes à la dette conformément à l’article 2298 du code civil.",
+   "key_points": [
+    "Obligation d’information annuelle",
+    "Droit de la Caution d’opposer les exceptions"
+   ],
+   "claims": [
+    {
+     "text": "Obligation d’informer annuellement la Caution",
+     "sources": [
+      "C4"
+     ],
+     "quote": "La Prêteuse s'engage à informer annuellement la Caution de l'état de la dette",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — OBLIGATIONS D'INFORMATI"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [
+       "L8"
+      ],
+      "to": [
+       "C4"
+      ],
+      "to_kind": "clause"
+     }
+    },
+    {
+     "text": "Droit de la Caution d'opposer les exceptions",
+     "sources": [
+      "C4"
+     ],
+     "quote": "La caution pourra opposer les exceptions inhérentes à la dette conformément à l'article 2298 du code civil",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — OBLIGATIONS D'INFORMATI"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [
+       "L2"
+      ],
+      "to": [
+       "C4"
+      ],
+      "to_kind": "clause"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Article 5 — SUBROGATION",
+   "text": "La Caution subrogera les droits de la Prêteuse après paiement. Si la subrogation ne peut s’opérer par faute de la Prêteuse, la Caution sera déchargée à concurrence du préjudice subi.",
+   "key_points": [
+    "Subrogation après paiement",
+    "Décharge en cas de faute de la Prêteuse"
+   ],
+   "claims": [
+    {
+     "text": "Subrogation après paiement",
+     "sources": [
+      "C5"
+     ],
+     "quote": "La Caution qui aura payé sera subrogée dans les droits de la Prêteuse",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — SUBROGATION"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [
+       "L3"
+      ],
+      "to": [
+       "C5"
+      ],
+      "to_kind": "clause"
+     }
+    },
+    {
+     "text": "Décharge en cas de faute de la Prêteuse",
+     "sources": [
+      "C5"
+     ],
+     "quote": "si la subrogation ne peut s'opérer par la faute de la Prêteuse, la caution sera déchargée à concurrence du préjudice subi conformément à l'article 2314 du code civil",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — SUBROGATION"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [
+       "L3"
+      ],
+      "to": [
+       "C5"
+      ],
+      "to_kind": "clause"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Article 6 — DROIT APPLICABLE",
+   "text": "Le contrat est régi par le droit français et tout litige relève des tribunaux d'Annecy.",
+   "key_points": [
+    "Droit applicable : français",
+    "Juridiction : tribunaux d'Annecy"
+   ],
+   "claims": [
+    {
+     "text": "Droit applicable : français",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    },
+    {
+     "text": "Juridiction : tribunaux d'Annecy",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Caution solidaire plafond",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L2"
+   ],
+   "basis": "Article 2 + L2",
+   "basis_refs": [
+    "Code civil · art. 2298"
+   ]
+  },
+  {
+   "label": "Renonciation bénéfice division",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L1"
+   ],
+   "basis": "Article 3 + L1",
+   "basis_refs": [
+    "Code civil · art. 2306"
+   ]
+  },
+  {
+   "label": "Obligation d'information",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L8"
+   ],
+   "basis": "Article 4 + L8",
+   "basis_refs": [
+    "Code civil · art. 2302"
+   ]
+  },
+  {
+   "label": "Subrogation",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L3"
+   ],
+   "basis": "Article 5 + L3",
+   "basis_refs": [
+    "Code civil · art. 2314"
+   ]
+  },
+  {
+   "label": "Durée 5 ans",
+   "level": "medium",
+   "deadline": null,
+   "sources": [],
+   "basis": "Articles 1 et 2",
+   "basis_refs": []
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Disbursement",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Repayment",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Information",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Subrogation",
+    "role": "action"
+   },
+   {
+    "id": "F",
+    "label": "Conclusion",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "E",
+    "to": "F",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "F",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 202,
+  "_used_w": 390
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 1,
+   "priority": 1,
+   "why": "Durées du prêt et de la caution",
+   "spec": {
+    "milestones": [
+     {
+      "date": "J0",
+      "label": "Signature",
+      "status": "past"
+     },
+     {
+      "date": "J+5 ans",
+      "label": "Maturité prêt",
+      "status": "future"
+     },
+     {
+      "date": "J+5 ans",
+      "label": "Maturité caution",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 4,
+   "priority": 2,
+   "why": "Enjeux de conformité et de responsabilité",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Caution solidaire plafond",
+      "level": "high",
+      "description": "Limite de garantie de 50 000 €"
+     },
+     {
+      "concept": "Renonciation bénéfice division",
+      "level": "high",
+      "description": "Renonciation aux droits de division"
+     },
+     {
+      "concept": "Obligation d'information",
+      "level": "high",
+      "description": "Obligation d’informer annuellement"
+     },
+     {
+      "concept": "Subrogation",
+      "level": "high",
+      "description": "Subrogation conditionnée à l’absence de faute"
+     },
+     {
+      "concept": "Durée 5 ans",
+      "level": "medium",
+      "description": "Durée de remboursement et de caution"
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 14,
+  "claims_supported": 6,
+  "claims_unsupported": 0,
+  "claims_unsourced": 8,
+  "claims_rebound_clause": 6,
+  "claims_rebound_law": 0,
+  "claims_downgraded": 0,
+  "score": 0.43
+ },
+ "_lang": "fr",
+ "number_warnings": [],
+ "retrieved_articles": [
+  {
+   "code": "Code civil",
+   "article": "2306",
+   "text": "Lorsque plusieurs personnes se sont portées cautions de la même dette, elles sont chacune tenues pour le\ntout. \nNéanmoins, celle qui est poursuivie peut opposer au créancier le bénéfice de division. Le créancier est alors\ntenu de diviser ses poursuites et ne peut lui réclamer que sa part de la dette. \nNe peuvent se prévaloir du bénéfice de division les cautions solidaires entre elles, ni les cautions qui ont\nrenoncé à ce bénéfice.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "2298",
+   "text": "La caution peut opposer au créancier toutes les exceptions, personnelles ou inhérentes à la dette, qui\nappartiennent au débiteur, sous réserve des dispositions du deuxième alinéa de l'article 2293. \nToutefois la caution ne peut se prévaloir des mesures légales ou judiciaires dont bénéficie le débiteur en\nconséquence de sa défaillance, sauf disposition spéciale contraire.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "2314",
+   "text": "Lorsque la subrogation aux droits du créancier ne peut plus, par la faute de celui-ci, s'opérer en sa faveur, la\ncaution est déchargée à concurrence du préjudice qu'elle subit. \nToute clause contraire est réputée non écrite. \nLa caution ne peut reprocher au créancier son choix du mode de réalisation d'une sûreté.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "2305",
+   "text": "Le bénéfice de discussion permet à la caution d'obliger le créancier à poursuivre d'abord le débiteur\nprincipal. \nNe peut se prévaloir de ce bénéfice ni la caution tenue solidairement avec le débiteur, ni celle qui a renoncé à\nce bénéfice, non plus que la caution judiciaire.",
+   "chunk_text": "Le bénéfice de discussion permet à la caution d'obliger le créancier à poursuivre d'abord le débiteur\nprincipal. \nNe peut se prévaloir de ce bénéfice ni la caution tenue solidairement avec le débiteur, ni celle qui a renoncé à\nce bénéfice, non plus que la caution judiciaire.",
+   "chunk_idx": 0,
+   "score": 0.6465088554905827
+  },
+  {
+   "code": "Code civil",
+   "article": "2309",
+   "text": "La caution qui a payé tout ou partie de la dette est subrogée dans les droits qu'avait le créancier contre le\ndébiteur.",
+   "chunk_text": "La caution qui a payé tout ou partie de la dette est subrogée dans les droits qu'avait le créancier contre le\ndébiteur.",
+   "chunk_idx": 0,
+   "score": 0.643370530408112
+  },
+  {
+   "code": "Code civil",
+   "article": "23061",
+   "text": "Le bénéfice de division doit être invoqué par la caution dès les premières poursuites dirigées contre elle. \nIl ne peut être mis en œuvre qu'entre cautions solvables. L'insolvabilité d'une caution au jour où la division\nest invoquée est supportée par celles qui sont solvables. La caution qui a demandé la division ne peut plus\nêtre recherchée à raison de l'insolvabilité d'une autre, survenue postérieurement.",
+   "chunk_text": "Le bénéfice de division doit être invoqué par la caution dès les premières poursuites dirigées contre elle. \nIl ne peut être mis en œuvre qu'entre cautions solvables. L'insolvabilité d'une caution au jour où la division\nest invoquée est supportée par celles qui sont solvables. La caution qui a demandé la division ne peut plus\nêtre recherchée à raison de l'insolvabilité d'une autre, survenue postérieurement.",
+   "chunk_idx": 0,
+   "score": 0.6390831513571757
+  },
+  {
+   "code": "Code civil",
+   "article": "2297",
+   "text": "A peine de nullité de son engagement, la caution personne physique appose elle-même la mention qu'elle\ns'engage en qualité de caution à payer au créancier ce que lui doit le débiteur en cas de défaillance de celui-\nci, dans la limite d'un montant en principal et accessoires exprimé en toutes lettres et en chiffres. En cas de\ndifférence, le cautionnement vaut pour la somme écrite en toutes lettres. \n\nSi la caution est privée des bénéfices de discussion ou de division, elle reconnaît dans cette mention ne\npouvoir exiger du créancier qu'il poursuive d'abord le débiteur ou qu'il divise ses poursuites entre les\ncautions. A défaut, elle conserve le droit de se prévaloir de ces bénéfices. \nLa personne physique qui donne mandat à autrui de se porter caution doit respecter les dispositions du\nprésent article.",
+   "chunk_text": "A peine de nullité de son engagement, la caution personne physique appose elle-même la mention qu'elle\ns'engage en qualité de caution à payer au créancier ce que lui doit le débiteur en cas de défaillance de celui-\nci, dans la limite d'un montant en principal et accessoires exprimé en toutes lettres et en chiffres. En cas de\ndifférence, le cautionnement vaut pour la somme écrite en toutes lettres. \n\nSi la caution est privée des bénéfices de discussion ou de division, elle reconnaît dans cette mention ne\npouvoir exiger du créancier qu'il poursuive d'abord le débiteur ou qu'il divise ses poursuites entre les\ncautions. A défaut, elle conserve le droit de se prévaloir de ces bénéfices. \nLa personne physique qui donne mandat à autrui de se porter caution doit respecter les dispositions du\nprésent article.",
+   "chunk_idx": 0,
+   "score": 0.633525001928335
+  },
+  {
+   "code": "Code civil",
+   "article": "2302",
+   "text": "Le créancier professionnel est tenu, avant le 31 mars de chaque année et à ses frais, de faire connaître à\ntoute caution personne physique le montant du principal de la dette, des intérêts et autres accessoires restant\ndus au 31 décembre de l'année précédente au titre de l'obligation garantie, sous peine de déchéance de la\ngarantie des intérêts et pénalités échus depuis la date de la précédente information et jusqu'à celle de la\ncommunication de la nouvelle information. Dans les rapports entre le créancier et la caution, les paiements\neffectués par le débiteur pendant cette période sont imputés prioritairement sur le principal de la dette. \nLe créancier professionnel est tenu, à ses frais et sous la même sanction, de rappeler à la caution personne\nphysique le terme de son engagement ou, si le cautionnement est à durée indéterminée, sa faculté de\nrésiliation à tout moment et les conditions dans lesquelles celle-ci peut être exercée. \nLe présent article est également applicable au cautionnement souscrit par une personne morale envers un\nétablissement de crédit ou une société de financement en garantie d'un concours financier accordée à une\nentreprise.",
+   "chunk_text": "Le créancier professionnel est tenu, avant le 31 mars de chaque année et à ses frais, de faire connaître à\ntoute caution personne physique le montant du principal de la dette, des intérêts et autres accessoires restant\ndus au 31 décembre de l'année précédente au titre de l'obligation garantie, sous peine de déchéance de la\ngarantie des intérêts et pénalités échus depuis la date de la précédente information et jusqu'à celle de la\ncommunication de la nouvelle information. Dans les rapports entre le créancier et la caution, les paiements\neffectués par le débiteur pendant cette période sont imputés prioritairement sur le principal de la dette. \nLe créancier professionnel est tenu, à ses frais et sous la même sanction, de rappeler à la caution personne\nphysique le terme de son engagement ou, si le cautionnement est à durée indéterminée, sa faculté de",
+   "chunk_idx": 0,
+   "score": 0.6330871517704384
+  },
+  {
+   "code": "Code civil",
+   "article": "2320",
+   "text": "La simple prorogation de terme, accordée par le créancier au débiteur principal, ne décharge pas la caution. \nLorsque le terme initial est échu, la caution peut soit payer le créancier et se retourner contre le débiteur, soit,\nen vertu des dispositions du livre V du code des procédures civiles d'exécution, solliciter la constitution d'une\nsûreté judiciaire sur tout bien du débiteur à hauteur des sommes garanties. Elle est alors présumée justifier de\ncirconstances susceptibles de menacer le recouvrement de sa créance, sauf preuve contraire apportée par le\ndébiteur.",
+   "chunk_text": "La simple prorogation de terme, accordée par le créancier au débiteur principal, ne décharge pas la caution. \nLorsque le terme initial est échu, la caution peut soit payer le créancier et se retourner contre le débiteur, soit,\nen vertu des dispositions du livre V du code des procédures civiles d'exécution, solliciter la constitution d'une\nsûreté judiciaire sur tout bien du débiteur à hauteur des sommes garanties. Elle est alors présumée justifier de\ncirconstances susceptibles de menacer le recouvrement de sa créance, sauf preuve contraire apportée par le\ndébiteur.",
+   "chunk_idx": 0,
+   "score": 0.6090267671981899
+  },
+  {
+   "code": "Code civil",
+   "article": "2303",
+   "text": "Le créancier professionnel est tenu d'informer toute caution personne physique de la défaillance du débiteur\nprincipal dès le premier incident de paiement non régularisé dans le mois de l'exigibilité de ce paiement,\nà peine de déchéance de la garantie des intérêts et pénalités échus entre la date de cet incident et celle à\nlaquelle elle en a été informée. \nDans les rapports entre le créancier et la caution, les paiements effectués par le débiteur pendant cette\npériode sont imputés prioritairement sur le principal de la dette.",
+   "chunk_text": "Le créancier professionnel est tenu d'informer toute caution personne physique de la défaillance du débiteur\nprincipal dès le premier incident de paiement non régularisé dans le mois de l'exigibilité de ce paiement,\nà peine de déchéance de la garantie des intérêts et pénalités échus entre la date de cet incident et celle à\nlaquelle elle en a été informée. \nDans les rapports entre le créancier et la caution, les paiements effectués par le débiteur pendant cette\npériode sont imputés prioritairement sur le principal de la dette.",
+   "chunk_idx": 0,
+   "score": 0.6082693535024222
+  }
+ ],
+ "_pages": 5
+}

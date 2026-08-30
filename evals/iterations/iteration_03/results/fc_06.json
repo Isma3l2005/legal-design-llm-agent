@@ -1,0 +1,627 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE CESSION DE FONDS DE COMMERCE",
+ "subtitle": "Analyse simplifiee — vue pour le client",
+ "summary": "Le contrat porte sur la cession d'un fonds de commerce de restauration sous l'enseigne « Le Paradis ». Il fixe un prix de 450 000 €, un complément variable de 10 % du chiffre d’affaires sur 24 mois, et prévoit un paiement échelonné via séquestre. Les parties s'engagent à respecter des conditions suspensives, des garanties d’actif, de passif et d’éviction, ainsi qu’une clause de non-concurrence de deux ans. Une clause pénale prévoit 500 € par jour de retard. Le contrat prévoit également la résolution en cas d’inexécution grave et est soumis au droit français et aux tribunaux de commerce de Lyon.",
+ "sections": [
+  {
+   "title": "Objet et Parties",
+   "text": "Le Cédant cède l'universalité du fonds de commerce de restauration exploité sous l'enseigne « Le Paradis », incluant clientèle, nom commercial, droit au bail, matériel, installations et stocks d’une valeur de 10 000 €. Le prix de la cession est fixé à 450 000 €.",
+   "key_points": [
+    "Cession de l'universalité du fonds",
+    "Prix fixe de 450 000 €"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant cède l'universalité du fonds de commerce de restauration exploité sous l'enseigne « Le Paradis ».",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le Cédant cède l’universalité du fonds de commerce de restauration exploité sous l’enseigne « Le Paradis »",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET"
+     ]
+    },
+    {
+     "text": "Le prix de la cession est fixé à 450 000 €.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Prix fixé à 450 000 €, payé sans privilège ni hypothèque, sous réserve des prélèvements fiscaux.",
+     "kind": "montant",
+     "supported": false,
+     "cited": [
+      "Contrat · Clause 2 — PRIX"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prix et Modalités de Paiement",
+   "text": "Le paiement est effectué via séquestre à la SCP BERTHIER & ASSOCIÉS : 50 % à la dernière condition suspensive, 30 % le 15 juin 2026, 20 % le 15 décembre 2026. Un complément variable de 10 % du chiffre d’affaires hors taxes des 24 mois suivant la prise de possession est dû.",
+   "key_points": [
+    "Paiement échelonné via séquestre",
+    "Complement variable de 10 % du CA"
+   ],
+   "claims": [
+    {
+     "text": "Le paiement est effectué via séquestre à la SCP BERTHIER & ASSOCIÉS.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Paiement via séquestre à la SCP BERTHIER & ASSOCIÉS : 50 % à la dernière condition suspensive, 30 % le 15 juin 2026, 20 % le 15 décembre 2026.",
+     "kind": "condition",
+     "supported": false,
+     "cited": [
+      "Contrat · Clause 4 — MODALITÉS DE PAIEMENT ET SÉQUESTRE"
+     ]
+    },
+    {
+     "text": "Un complément variable de 10 % du chiffre d’affaires hors taxes des 24 mois suivant la prise de possession est dû.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "Complément variable de 10 % du chiffre d’affaires hors taxes des 24 mois suivant la prise de possession, constaté par avenant avant le 30 avril de l’année suivante.",
+     "kind": "condition",
+     "supported": false,
+     "cited": [
+      "Contrat · Clause 3 — COMPLÉMENT DE PRIX"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Garanties et Conditions Suspensives",
+   "text": "Les conditions suspensives doivent être réalisées dans un délai de 2 mois. Le Cédant garantit l’exactitude du bilan et des énonciations relatives au fonds, contre toute éviction, y compris celle résultant d'un fait personnel du Cédant, et s'interdit d'exploiter ou favoriser un concurrent dans un rayon de 50 km pendant 2 ans. En cas d'inexécution, une indemnité forfaitaire de 500 € par jour de retard est due.",
+   "key_points": [
+    "Conditions suspensives de 2 mois",
+    "Garanties d’actif, de passif et d’éviction",
+    "Clause de non-concurrence",
+    "Clause pénale"
+   ],
+   "claims": [
+    {
+     "text": "Les conditions suspensives doivent être réalisées dans un délai de 2 mois.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "Conditions à réaliser dans 2 mois : accord bailleur, purge du droit de préemption urbain, certificat d’urbanisme opérationnel.",
+     "kind": "condition",
+     "supported": false,
+     "cited": [
+      "Contrat · Clause 5 — CONDITIONS SUSPENSIVES"
+     ]
+    },
+    {
+     "text": "Le Cédant garantit l’exactitude du bilan et des énonciations relatives au fonds.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "Le Cédant garantit au Cessionnaire, à compter de la prise de possession, l'exactitude du bilan et des énonciations relatives au fonds.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — GARANTIE D'ACTIF ET DE PASSIF"
+     ]
+    },
+    {
+     "text": "Le Cédant garantit contre toute éviction, y compris celle résultant d'un fait personnel du Cédant.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "Le Cédant garantit le Cessionnaire contre toute éviction, y compris celle résultant d'un fait personnel du Cédant, conformément aux articles 1626 et 1628 du code civil.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — GARANTIE D'ÉVICTION"
+     ]
+    },
+    {
+     "text": "Le Cédant s'interdit d'exploiter ou favoriser un concurrent dans un rayon de 50 km pendant 2 ans.",
+     "sources": [
+      "C8"
+     ],
+     "quote": "Le Cédant s'interdit, pendant deux (2) ans à compter de la prise de possession, et dans un rayon de cinquante (50) kilomètres autour des locaux d'exploitation, d'exploiter, directement ou indirectement, un concurrent.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — NON-CONCURRENCE"
+     ]
+    },
+    {
+     "text": "En cas d'inexécution, une indemnité forfaitaire de 500 € par jour de retard est due.",
+     "sources": [
+      "C9"
+     ],
+     "quote": "Indemnité forfaitaire de 500 € par jour de retard en cas d’inexécution, indépendamment des dommages et intérêts.",
+     "kind": "condition",
+     "supported": false,
+     "cited": [
+      "Contrat · Clause 9 — CLAUSE PÉNALE"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Obligations du Cédant et Transfert du Personnel",
+   "text": "Le Cédant doit conserver le fonds avec tous les soins d'une personne raisonnable jusqu'à la délivrance effective, poursuivre l'exploitation dans les conditions normales et ne pas modifier sans accord écrit. Les salariés seront transférés conformément à l'article L. 1224‑10 du code du travail.",
+   "key_points": [
+    "Conservation et exploitation du fonds",
+    "Transfert des salariés"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant doit conserver le fonds avec tous les soins d'une personne raisonnable jusqu'à la délivrance effective.",
+     "sources": [
+      "C10"
+     ],
+     "quote": "Le Cédant s'oblige à conserver le fonds avec tous les soins d'une personne raisonnable jusqu'à la délivrance effective, à poursuivre l'exploitation dans les conditions normales et à ne pas modifier sans accord écrit.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 10 — OBLIGATIONS DU CÉDANT"
+     ]
+    },
+    {
+     "text": "Les salariés seront transférés conformément à l'article L. 1224‑10 du code du travail.",
+     "sources": [
+      "C11"
+     ],
+     "quote": "Les salariés attachés au fonds seront transférés au Cessionnaire conformément à l'article L. 1224‑10 du code du travail, le Cessionnaire reprenant les contrats en cours au jour de la prise de possession.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 11 — TRANSFERT DU PERSONNEL"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Résolution et Droit Applicable",
+   "text": "En cas d'inexécution grave, la cession peut être résolue de plein droit. Le contrat est soumis au droit français et aux tribunaux de commerce de Lyon.",
+   "key_points": [
+    "Clause résolutoire",
+    "Droit applicable et compétence"
+   ],
+   "claims": [
+    {
+     "text": "En cas d'inexécution grave, la cession peut être résolue de plein droit.",
+     "sources": [
+      "C13"
+     ],
+     "quote": "En cas d'inexécution grave de ses obligations par l'une des parties, la présente cession pourra être résolue de plein droit ou judiciairement, la clause résolutoire ne produisant ses effets que dès la notification.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 13 — RÉSOLUTION"
+     ]
+    },
+    {
+     "text": "Le contrat est soumis au droit français et aux tribunaux de commerce de Lyon.",
+     "sources": [
+      "C14"
+     ],
+     "quote": "Contrat soumis au droit français, litiges soumis au tribunal de commerce de Lyon.",
+     "kind": "condition",
+     "supported": false,
+     "cited": [
+      "Contrat · Clause 14 — DROIT APPLICABLE ET COMPÉTENCE"
+     ]
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Clause pénale",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "C9"
+   ],
+   "basis": "Clause 9",
+   "basis_refs": [
+    "Contrat · art. Clause 9 — CLAUSE PÉNALE"
+   ]
+  },
+  {
+   "label": "Non-concurrence",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "C8"
+   ],
+   "basis": "Clause 8",
+   "basis_refs": [
+    "Contrat · art. Clause 8 — NON-CONCURRENCE"
+   ]
+  },
+  {
+   "label": "Garantie d'actif",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C6"
+   ],
+   "basis": "Clause 6",
+   "basis_refs": [
+    "Contrat · art. Clause 6 — GARANTIE D'ACTIF ET DE PASSIF"
+   ]
+  },
+  {
+   "label": "Garantie d'éviction",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C7"
+   ],
+   "basis": "Clause 7",
+   "basis_refs": [
+    "Contrat · art. Clause 7 — GARANTIE D'ÉVICTION"
+   ]
+  },
+  {
+   "label": "Conditions suspensives",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "C5"
+   ],
+   "basis": "Clause 5",
+   "basis_refs": [
+    "Contrat · art. Clause 5 — CONDITIONS SUSPENSIVES"
+   ]
+  },
+  {
+   "label": "Résolution",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "C13"
+   ],
+   "basis": "Clause 13",
+   "basis_refs": [
+    "Contrat · art. Clause 13 — RÉSOLUTION"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Conditions Suspensives",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Paiement 50%",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Paiement 30%",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Paiement 20%",
+    "role": "action"
+   },
+   {
+    "id": "F",
+    "label": "Transfert Personnel",
+    "role": "action"
+   },
+   {
+    "id": "G",
+    "label": "Garantie Actif",
+    "role": "action"
+   },
+   {
+    "id": "H",
+    "label": "Garantie Eviction",
+    "role": "action"
+   },
+   {
+    "id": "I",
+    "label": "Résolution",
+    "role": "action"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": "Oui"
+   },
+   {
+    "from": "B",
+    "to": "I",
+    "label": "Non"
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "E",
+    "to": "F",
+    "label": ""
+   },
+   {
+    "from": "E",
+    "to": "G",
+    "label": ""
+   },
+   {
+    "from": "E",
+    "to": "H",
+    "label": ""
+   },
+   {
+    "from": "E",
+    "to": "I",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 56,
+  "_used_w": 682
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 2,
+   "priority": 1,
+   "why": "Represente les dates clés de paiement et de transfert",
+   "spec": {
+    "milestones": [
+     {
+      "date": "J0",
+      "label": "Signature",
+      "status": "past"
+     },
+     {
+      "date": "J+60",
+      "label": "Conditions Suspensives",
+      "status": "future"
+     },
+     {
+      "date": "15 juin 2026",
+      "label": "Paiement 30%",
+      "status": "future"
+     },
+     {
+      "date": "15 décembre 2026",
+      "label": "Paiement 20%",
+      "status": "future"
+     },
+     {
+      "date": "Date de prise de possession",
+      "label": "Transfert Personnel",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 3,
+   "priority": 1,
+   "why": "Met en évidence les risques majeurs liés aux obligations et garanties",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Clause pénale",
+      "level": "high",
+      "description": "Indemnité forfaitaire de 500 € par jour de retard",
+      "deadline": null
+     },
+     {
+      "concept": "Non-concurrence",
+      "level": "high",
+      "description": "Interdiction d'exploiter un concurrent dans 50 km pendant 2 ans",
+      "deadline": null
+     },
+     {
+      "concept": "Garantie d'actif",
+      "level": "medium",
+      "description": "Exactitude du bilan garantie",
+      "deadline": null
+     },
+     {
+      "concept": "Garantie d'éviction",
+      "level": "medium",
+      "description": "Garantie contre toute éviction",
+      "deadline": null
+     },
+     {
+      "concept": "Conditions suspensives",
+      "level": "high",
+      "description": "Conditions à réaliser dans 2 mois",
+      "deadline": null
+     },
+     {
+      "concept": "Résolution",
+      "level": "high",
+      "description": "Résolution en cas d'inexécution grave",
+      "deadline": null
+     }
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "anchor": 2,
+   "priority": 2,
+   "why": "Détaille la répartition du prix et le complément variable",
+   "spec": {
+    "headers": [
+     "Description",
+     "Montant"
+    ],
+    "rows": [
+     [
+      "Prix de base",
+      "450 000 €"
+     ],
+     [
+      "Earn-out variable (10% CA)",
+      "Variable"
+     ],
+     [
+      "Total",
+      "Variable"
+     ]
+    ]
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 13,
+  "claims_supported": 7,
+  "claims_unsupported": 6,
+  "claims_unsourced": 0,
+  "score": 0.54
+ },
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L1414",
+   "text": "L'action résultant de l'article L. 141-3 doit être intentée par l'acquéreur dans le délai d'une année, à compter\nde la date de sa prise de possession.\n \n \n\nLIVRE Ier : Du commerce en général.\n\nChapitre Ier : De la vente du fonds de commerce.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1641",
+   "text": "Le vendeur est tenu de la garantie à raison des défauts cachés de la chose vendue qui la rendent impropre à\nl'usage auquel on la destine, ou qui diminuent tellement cet usage que l'acheteur ne l'aurait pas acquise, ou\nn'en aurait donné qu'un moindre prix, s'il les avait connus.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1644",
+   "text": "Dans le cas des articles 1641 et 1643, l'acheteur a le choix de rendre la chose et de se faire restituer le prix,\nou de garder la chose et de se faire rendre une partie du prix.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1626",
+   "text": "Quoique lors de la vente il n'ait été fait aucune stipulation sur la garantie, le vendeur est obligé de droit\nà garantir l'acquéreur de l'éviction qu'il souffre dans la totalité ou partie de l'objet vendu, ou des charges\nprétendues sur cet objet, et non déclarées lors de la vente.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1628",
+   "text": "Quoiqu'il soit dit que le vendeur ne sera soumis à aucune garantie, il demeure cependant tenu de celle qui\nrésulte d'un fait qui lui est personnel : toute convention contraire est nulle.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1653",
+   "text": "Si l'acheteur est troublé ou a juste sujet de craindre d'être troublé par une action, soit hypothécaire, soit en\nrevendication, il peut suspendre le paiement du prix jusqu'à ce que le vendeur ait fait cesser le trouble, si\nmieux n'aime celui-ci donner caution, ou à moins qu'il n'ait été stipulé que, nonobstant le trouble, l'acheteur\npaiera.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "12312",
+   "text": "Les dommages et intérêts dus au créancier sont, en général, de la perte qu'il a faite et du gain dont il a été\nprivé, sauf les exceptions et modifications ci-après.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1417",
+   "text": "En cas de résolution judiciaire ou amiable de la vente, le vendeur est tenu de reprendre tous les éléments du\nfonds qui ont fait partie de la vente, même ceux pour lesquels son privilège et l'action résolutoire sont éteints.\nIl est comptable du prix des marchandises et du matériel existant au moment de sa reprise de possession\nd'après l'estimation qui en est faite par expertise contradictoire, amiable ou judiciaire, sous la déduction de ce\nqui peut lui rester dû par privilège sur les prix respectifs des marchandises et du matériel, le surplus, s'il y en\na, devant rester le gage des créanciers inscrits et, à défaut, des créanciers chirographaires.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1418",
+   "text": "Le vendeur qui exerce l'action résolutoire doit la notifier aux créanciers inscrits sur le fonds au domicile\npar eux déclaré dans leurs inscriptions. Le jugement ne peut intervenir qu'après un mois écoulé depuis la\nnotification.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1224",
+   "text": "La résolution résulte soit de l'application d'une clause résolutoire soit, en cas d'inexécution suffisamment\ngrave, d'une notification du créancier au débiteur ou d'une décision de justice.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1412",
+   "text": "Au jour de la cession, le vendeur et l'acquéreur visent un document présentant les chiffres d'affaires mensuels\nréalisés entre la clôture du dernier exercice comptable et le mois précédant celui de la vente. \nPendant une durée de trois ans à compter de l'entrée de l'acquéreur en jouissance du fonds, le vendeur\nmet à sa disposition, à sa demande, tous les livres de comptabilité qu'il a tenus durant les trois exercices\ncomptables précédant celui de la vente.\n \n \nToute clause contraire est réputée non écrite.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L14112",
+   "text": "Sous réserve des dispositions relatives à l'apport en société des fonds de commerce prévues aux articles L.\n141-21 et L. 141-22, toute vente ou cession de fonds de commerce, consentie même sous condition ou sous\nla forme d'un autre contrat, ainsi que toute attribution de fonds de commerce par partage ou licitation, est,\nsauf si elle intervient en application de l'article L. 642-5, dans la quinzaine de sa date, publiée à la diligence\nde l'acquéreur sur un support habilité à recevoir des annonces légales dans le département dans lequel le\nfonds est exploité et sous forme d'extrait ou d'avis au Bulletin officiel des annonces civiles et commerciales.\n\nEn ce qui concerne les fonds forains, le lieu d'exploitation est celui où le vendeur est inscrit au registre du\ncommerce et des sociétés.",
+   "chunk_text": "Sous réserve des dispositions relatives à l'apport en société des fonds de commerce prévues aux articles L.\n141-21 et L. 141-22, toute vente ou cession de fonds de commerce, consentie même sous condition ou sous\nla forme d'un autre contrat, ainsi que toute attribution de fonds de commerce par partage ou licitation, est,\nsauf si elle intervient en application de l'article L. 642-5, dans la quinzaine de sa date, publiée à la diligence\nde l'acquéreur sur un support habilité à recevoir des annonces légales dans le département dans lequel le\nfonds est exploité et sous forme d'extrait ou d'avis au Bulletin officiel des annonces civiles et commerciales.\n\nEn ce qui concerne les fonds forains, le lieu d'exploitation est celui où le vendeur est inscrit au registre du\ncommerce et des sociétés.",
+   "chunk_idx": 0,
+   "score": 0.6424149414630568
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1433",
+   "text": "I.-Le créancier qui engage une procédure de saisie-vente ou le débiteur contre lequel elle est engagée peut\ndemander, devant le tribunal de commerce dans le ressort duquel s'exploite le fonds, la vente du fonds de\ncommerce du saisi avec le matériel et les marchandises qui en dépendent. \nII.-Lorsque l'instance est introduite par le créancier, celui-ci renonce définitivement au bénéfice de la\nprocédure de saisie-vente. Le tribunal de commerce ordonne alors qu'à défaut de paiement dans le délai\nimparti au débiteur, la vente du fonds a lieu à la requête de ce créancier, après l'accomplissement des\nformalités prévues à l'article L. 143-6. \nIII.-Lorsque l'instance est introduite par le débiteur, le jugement qui ordonne la vente du fonds de commerce\nsuspend la procédure de saisie-vente. Si le créancier demande à poursuivre la vente du fonds, le tribunal de\ncommerce ordonne qu'à défaut de paiement dans le délai imparti au débiteur, la vente du fonds a lieu à la\nrequête de ce créancier, après l'accomplissement des formalités prévues à l'article L. 143-6. En revanche,\nsi le créancier ne le demande pas, le tribunal de commerce fixe le délai dans lequel la vente du fonds doit\navoir lieu à la requête du débiteur, suivant les formalités prévues à l'article L. 143-6. Si le débiteur ne fait pas\nprocéder à la vente dans ce délai, la procédure de saisie-vente reprend de plein droit ses effets.",
+   "chunk_text": "I.-Le créancier qui engage une procédure de saisie-vente ou le débiteur contre lequel elle est engagée peut\ndemander, devant le tribunal de commerce dans le ressort duquel s'exploite le fonds, la vente du fonds de\ncommerce du saisi avec le matériel et les marchandises qui en dépendent. \nII.-Lorsque l'instance est introduite par le créancier, celui-ci renonce définitivement au bénéfice de la\nprocédure de saisie-vente. Le tribunal de commerce ordonne alors qu'à défaut de paiement dans le délai\nimparti au débiteur, la vente du fonds a lieu à la requête de ce créancier, après l'accomplissement des\nformalités prévues à l'article L. 143-6. \nIII.-Lorsque l'instance est introduite par le débiteur, le jugement qui ordonne la vente du fonds de commerce\nsuspend la procédure de saisie-vente. Si le créancier demande à poursuivre la vente du fonds, le tribunal de",
+   "chunk_idx": 0,
+   "score": 0.6249595645851838
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R74344",
+   "text": "Toute convention par laquelle l'un des associés cède la totalité ou une fraction de ses titres de capital ou parts\nsociales à un tiers, en vue de l'exercice par celui-ci de la profession de greffier de tribunal de commerce,\nest passée sous la condition suspensive de l'acceptation du cessionnaire par les associés, et, s'il y a lieu, de\nl'approbation du retrait du cédant.\n \nLorsqu'il sélectionne un lauréat du concours prévu à l'article R. 742-6-1, le cédant désigne, parmi les\ncandidats issus d'une même promotion, le candidat le mieux classé, sous réserve que celui-ci s'engage à\ns'acquitter du prix demandé, et qu'il recueille le consentement de la société. En cas de refus de la société\nde consentir à la cession au profit du candidat désigné, le cédant peut désigner, sous les mêmes réserves,\nle candidat de la même promotion classé immédiatement après, ou le candidat le mieux classé d'une autre\npromotion, ou un candidat précédemment nommé greffier.\n \nLorsque le consentement de la société est acquis dans les conditions prévues par les articles R. 743-99 et\nR. 743-125, le cessionnaire adresse au garde des sceaux, ministre de la justice, une requête tendant à sa\nnomination en qualité de greffier de tribunal de commerce associé exerçant au sein de la société.\n \nCette requête est transmise par téléprocédure sur le site internet du ministère de la justice.\n \nElle est accompagnée de l'expédition de l'acte de cession des titres de capital ou des parts sociales, si celui-\nci a été établi dans la forme authentique, ou de l'un des originaux de cet acte dans le cas contraire, ainsi que\nde toutes pièces justificatives, notamment de celles établissant le consentement exprès ou tacite donné par la\nsociété à la cession, et de celles exigées de tout candidat aux fonctions de greffier de tribunal de commerce.\nLorsque le futur associé doit contracter un emprunt, la requête est accompagnée des éléments permettant\nd'apprécier ses possibilités financières au regard des engagements contractés.\n \nLe prix de cession et ses modalités de paiement sont fixés par les parties.\n \nLe conseil national des greffiers des tribunaux de commerce communique au garde des sceaux, ministre de\nla justice, dans les vingt jours suivant sa demande toute information dont il dispose permettant à celui-ci\nd'apprécier les capacités professionnelles et l'honorabilité du cessionnaire",
+   "chunk_text": " celui-\nci a été établi dans la forme authentique, ou de l'un des originaux de cet acte dans le cas contraire, ainsi que\nde toutes pièces justificatives, notamment de celles établissant le consentement exprès ou tacite donné par la\nsociété à la cession, et de celles exigées de tout candidat aux fonctions de greffier de tribunal de commerce.\nLorsque le futur associé doit contracter un emprunt, la requête est accompagnée des éléments permettant\nd'apprécier ses possibilités financières au regard des engagements contractés.\nLe prix de cession et ses modalités de paiement sont fixés par les parties.\nLe conseil national des greffiers des tribunaux de commerce communique au garde des sceaux, ministre de\nla justice, dans les vingt jours suivant sa demande toute information dont il dispose permettant à celui-ci\nd'apprécier les capacités professionnelles et l'honorabilité du cessionnaire",
+   "chunk_idx": 2,
+   "score": 0.6113495047088905
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L6428",
+   "text": "En exécution du plan arrêté par le tribunal, le liquidateur ou l'administrateur lorsqu'il en a été désigné passe\ntous les actes nécessaires à la réalisation de la cession. Dans l'attente de l'accomplissement de ces actes et sur\njustification de la consignation du prix de cession ou d'une garantie équivalente, le tribunal peut confier au\ncessionnaire, à sa demande et sous sa responsabilité, la gestion de l'entreprise cédée.\n \n \nLorsque la cession comprend un fonds de commerce, aucune surenchère n'est admise.",
+   "chunk_text": "En exécution du plan arrêté par le tribunal, le liquidateur ou l'administrateur lorsqu'il en a été désigné passe\ntous les actes nécessaires à la réalisation de la cession. Dans l'attente de l'accomplissement de ces actes et sur\njustification de la consignation du prix de cession ou d'une garantie équivalente, le tribunal peut confier au\ncessionnaire, à sa demande et sous sa responsabilité, la gestion de l'entreprise cédée.\n \n \nLorsque la cession comprend un fonds de commerce, aucune surenchère n'est admise.",
+   "chunk_idx": 0,
+   "score": 0.6072567291104018
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R64210",
+   "text": "Le prix de cession de l'entreprise est réparti par le liquidateur conformément aux dispositions de la première\nsection du chapitre III du présent titre.\n \n \nLorsque la cession porte sur un fonds de commerce, le cessionnaire peut, après avoir payé le prix, saisir le\njuge-commissaire pour faire prononcer la radiation des inscriptions grevant le fonds ; les dispositions de\nl'article R. 642-38 sont applicables. Toutefois aucune justification de la purge n'est nécessaire.",
+   "chunk_text": "Le prix de cession de l'entreprise est réparti par le liquidateur conformément aux dispositions de la première\nsection du chapitre III du présent titre.\n \n \nLorsque la cession porte sur un fonds de commerce, le cessionnaire peut, après avoir payé le prix, saisir le\njuge-commissaire pour faire prononcer la radiation des inscriptions grevant le fonds ; les dispositions de\nl'article R. 642-38 sont applicables. Toutefois aucune justification de la purge n'est nécessaire.",
+   "chunk_idx": 0,
+   "score": 0.6044647277033135
+  }
+ ],
+ "number_warnings": [],
+ "_pages": 4
+}

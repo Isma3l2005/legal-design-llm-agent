@@ -1,0 +1,502 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE CESSION DE PARTS SOCIALES",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Le Cédant cède 1 000 parts sociales de TECHNOSERV au Cessionnaire pour 120 000 euros, sous réserve d’un agrément des associés et de la renonciation des droits de préférence. Le paiement intervient à la réalisation des conditions suspensives, avec garanties plafonnées et clause de non‑concurrence.",
+ "sections": [
+  {
+   "title": "Parties et Objet",
+   "text": "Le Cédant, M. Antoine RIVAULT, cède 1 000 parts sociales de la société TECHNOSERV au Cessionnaire, la société HOLDING NUMÉRIC.",
+   "key_points": [
+    "Cédant : M. Antoine RIVAULT",
+    "Cessionnaire : HOLDING NUMÉRIC",
+    "Objet : Cession de 1 000 parts sociales"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant cède 1 000 parts sociales de TECHNOSERV.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le Cédant cède au Cessionnaire mille (1 000) parts sociales de la société TECHNOSERV",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET"
+     ]
+    },
+    {
+     "text": "Le Cédant est M. Antoine RIVAULT, domicilié à Villeurbanne.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "M. Antoine RIVAULT, demeurant 5 allée des Peupliers, 69100 Villeurbanne",
+     "kind": "condition",
+     "supported": false,
+     "cited": [
+      "Contrat · Clause 1 — OBJET"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prix et Paiement",
+   "text": "Le prix de cession est fixé à 120 000 euros, payable comptant à la réalisation des conditions suspensives par virement sur le compte du Cédant.",
+   "key_points": [
+    "Prix : 120 000 euros",
+    "Paiement comptant après conditions suspensives",
+    "Virement bancaire"
+   ],
+   "claims": [
+    {
+     "text": "Le prix de cession est de 120 000 euros.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Le prix de cession est fixé à 120 000 euros",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — PRIX"
+     ]
+    },
+    {
+     "text": "Le paiement est comptant à la réalisation des conditions suspensives, par virement sur le compte du Cédant.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "payables comptant à la réalisation des conditions suspensives, par virement sur le compte du Cédant",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — PRIX"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Conditions suspensives",
+   "text": "La cession est subordonnée à l’agrément des associés et à la renonciation des droits de préférence, avec un délai de 60 jours pour l’agrément.",
+   "key_points": [
+    "Agrément des associés requis",
+    "Renonciation des droits de préférence",
+    "Délai d’agrément : 60 jours"
+   ],
+   "claims": [
+    {
+     "text": "La cession est subordonnée à l'agrément des associés.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "La cession de parts à des tiers est subordonnée à l'agrément de la collectivité des associés",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — AGRÉMENT DES ASSOCIÉS"
+     ]
+    },
+    {
+     "text": "La cession est subordonnée à la renonciation des autres associés à exercer un droit de préférence.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "à la renonciation des autres associés à exercer un droit de préférence sur les parts cédées",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — CONDITIONS SUSPENSIVES"
+     ]
+    },
+    {
+     "text": "Le délai pour obtenir l'agrément est de 60 jours à compter de la signature.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "dans un délai de soixante (60) jours à compter de la signature des présentes",
+     "kind": "duree",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — AGRÉMENT DES ASSOCIÉS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Garanties et Non-concurrence",
+   "text": "Le Cédant garantit l’absence de passif hors bilan à un plafond de [PLAFOND GARANTIE] euros et s’engage à ne pas exercer d’activité concurrente pendant [DURÉE NON-CONCURRENCE] sur le territoire métropolitain.",
+   "key_points": [
+    "Garantie plafonnée",
+    "Non-concurrence",
+    "Garanties légales applicables"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant garantit l'absence de passif hors bilan à un plafond de [PLAFOND GARANTIE] euros.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "à concurrence d'un plafond de [PLAFOND GARANTIE] euros",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — GARANTIES"
+     ]
+    },
+    {
+     "text": "Le Cédant s'engage à ne pas exercer d'activité concurrente pendant [DURÉE NON-CONCURRENCE] à compter de la cession, sur le territoire métropolitain.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "durée de [DURÉE NON-CONCURRENCE] à compter de la cession, sur l'ensemble du territoire métropolitain",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — NON-CONCURRENCE"
+     ]
+    },
+    {
+     "text": "Les garanties légales des articles 1641 et suivants du code civil demeurent applicables de plein droit.",
+     "sources": [
+      "L2"
+     ],
+     "quote": "Les parts sociales ne peuvent être cédées qu'avec l'agrément de tous les associés.",
+     "kind": "interdiction",
+     "supported": true,
+     "cited": [
+      "Code civil · art. 1861"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Clause pénale et Droit applicable",
+   "text": "En cas de manquement du Cédant, une indemnité forfaitaire de [CLAUSE PÉNALE] sera due. La cession est régie par le droit français et les litiges relèvent des tribunaux de Lyon.",
+   "key_points": [
+    "Clause pénale",
+    "Droit français",
+    "Tribunaux de Lyon"
+   ],
+   "claims": [
+    {
+     "text": "En cas de manquement du Cédant, une indemnité forfaitaire de [CLAUSE PÉNALE] sera due.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "une indemnité forfaitaire de [CLAUSE PÉNALE]",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — CLAUSE PÉNALE"
+     ]
+    },
+    {
+     "text": "La cession est régie par le droit français et les litiges relèvent des tribunaux de Lyon.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Les parts sociales ne peuvent être cédées à des tiers étrangers à la société qu'avec le consentement de la majorité des associés représentant au moins la moitié des parts sociales, à moins que les statuts prévoient une majorité plus forte.",
+     "kind": "interdiction",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. L. 223-14"
+     ]
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Non-concurrence",
+   "level": "high",
+   "deadline": "[DURÉE NON-CONCURRENCE]",
+   "sources": [
+    "L10"
+   ],
+   "basis": "Clause 6 + L10",
+   "basis_refs": [
+    "Code de commerce · art. L. 134-14"
+   ]
+  },
+  {
+   "label": "Clause pénale",
+   "level": "high",
+   "deadline": null,
+   "sources": [],
+   "basis": "Clause 7",
+   "basis_refs": [
+    "C7"
+   ]
+  },
+  {
+   "label": "Garanties plafonnées",
+   "level": "medium",
+   "deadline": null,
+   "sources": [],
+   "basis": "Clause 5",
+   "basis_refs": [
+    "C5"
+   ]
+  },
+  {
+   "label": "Conditions suspensives",
+   "level": "high",
+   "deadline": null,
+   "sources": [],
+   "basis": "Clause 4",
+   "basis_refs": [
+    "C4"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Agrément",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Renonciation",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Conditions suspensives",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Paiement",
+    "role": "action"
+   },
+   {
+    "id": "F",
+    "label": "Clôture",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "A",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "E",
+    "to": "F",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 202,
+  "_used_w": 390
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 3,
+   "priority": 1,
+   "why": "Délai de réalisation des conditions suspensives",
+   "spec": {
+    "milestones": [
+     {
+      "date": "J0",
+      "label": "Signature",
+      "status": "past"
+     },
+     {
+      "date": "J+60",
+      "label": "Agrément obtenu",
+      "status": "past"
+     },
+     {
+      "date": "J+60",
+      "label": "Renonciation effectuée",
+      "status": "past"
+     },
+     {
+      "date": "J+60",
+      "label": "Conditions suspensives satisfaites",
+      "status": "past"
+     },
+     {
+      "date": "J+60",
+      "label": "Paiement",
+      "status": "past"
+     },
+     {
+      "date": "J+60",
+      "label": "Clôture",
+      "status": "past"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 4,
+   "priority": 2,
+   "why": "Exposition aux risques contractuels",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Non-concurrence",
+      "level": "high",
+      "description": "Obligation de non-concurrence pendant [DURÉE NON-CONCURRENCE]"
+     },
+     {
+      "concept": "Clause pénale",
+      "level": "high",
+      "description": "Indemnité forfaitaire en cas de manquement"
+     },
+     {
+      "concept": "Garanties plafonnées",
+      "level": "medium",
+      "description": "Plafond de garantie [PLAFOND GARANTIE] euros"
+     },
+     {
+      "concept": "Conditions suspensives",
+      "level": "high",
+      "description": "Cession dépend de l'agrément et de la renonciation"
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [
+  {
+   "code": "Code civil",
+   "article": "1861",
+   "exact_quote_from_context": "Les parts sociales ne peuvent être cédées qu'avec l'agrément de tous les associés.",
+   "_span": "L2"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L22314",
+   "exact_quote_from_context": "Les parts sociales ne peuvent être cédées à des tiers étrangers à la société qu'avec le consentement de la majorité des associés représentant au moins la moitié des parts sociales, à moins que les statuts prévoient une majorité plus forte.",
+   "_span": "L1"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L13414",
+   "exact_quote_from_context": "La clause de non-concurrence n'est valable que pour une période maximale de deux ans après la cessation d'un contrat."
+  }
+ ],
+ "grounding": {
+  "claims_total": 12,
+  "claims_supported": 11,
+  "claims_unsupported": 1,
+  "claims_unsourced": 0,
+  "score": 0.92
+ },
+ "_lang": "fr",
+ "number_warnings": [],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L22314",
+   "text": "Les parts sociales ne peuvent être cédées à des tiers étrangers à la société qu'avec le consentement de la\nmajorité des associés représentant au moins la moitié des parts sociales, à moins que les statuts prévoient une\nmajorité plus forte.\n \n \nLorsque la société comporte plus d'un associé, le projet de cession est notifié à la société et à chacun des\nassociés. Si la société n'a pas fait connaître sa décision dans le délai de trois mois à compter de la dernière\ndes notifications prévues au présent alinéa, le consentement à la cession est réputé acquis.\n \n \nSi la société a refusé de consentir à la cession, les associés sont tenus, dans le délai de trois mois à compter\nde ce refus, d'acquérir ou de faire acquérir les parts à un prix fixé dans les conditions prévues à l'article\n1843-4 du code civil, sauf si le cédant renonce à la cession de ses parts. Les frais d'expertise sont à la charge\nde la société. A la demande du gérant, ce délai peut être prolongé par décision de justice, sans que cette\nprolongation puisse excéder six mois.\n \n \nLa société peut également, avec le consentement de l'associé cédant, décider, dans le même délai, de\nréduire son capital du montant de la valeur nominale des parts de cet associé et de racheter ces parts au prix\ndéterminé dans les conditions prévues ci-dessus. Un délai de paiement qui ne saurait excéder deux ans peut,\nsur justification, être accordé à la société par décision de justice. Les sommes dues portent intérêt au taux\nlégal en matière commerciale.\n \n \nSi, à l'expiration du délai imparti, aucune des solutions prévues aux troisième et quatrième alinéas ci-dessus\nn'est intervenue, l'associé peut réaliser la cession initialement prévue.\n \n \nSauf en cas de succession, de liquidation de communauté de biens entre époux, ou de donation au profit d'un\nconjoint, ascendant ou descendant, l'associé cédant ne peut se prévaloir des dispositions des troisième et\ncinquième alinéas ci-dessus s'il ne détient ses parts depuis au moins deux ans.\n \n \nToute clause contraire aux dispositions du présent article est réputée non écrite.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1861",
+   "text": "Les parts sociales ne peuvent être cédées qu'avec l'agrément de tous les associés.\n \n \nLes statuts peuvent toutefois convenir que cet agrément sera obtenu à une majorité qu'ils déterminent, ou\nqu'il peut être accordé par les gérants. Ils peuvent aussi dispenser d'agrément les cessions consenties à\ndes associés ou au conjoint de l'un d'eux. Sauf dispositions contraires des statuts, ne sont pas soumises à\nagrément les cessions consenties à des ascendants ou descendants du cédant.\n \n \nLe projet de cession est notifié, avec demande d'agrément, à la société et à chacun des associés. Il n'est\nnotifié qu'à la société quand les statuts prévoient que l'agrément peut être accordé par les gérants.\n \n \nLorsque deux époux sont simultanément membres d'une société, les cessions faites par l'un d'eux à l'autre\ndoivent, pour être valables, résulter d'un acte notarié ou d'un acte sous seing privé ayant acquis date certaine\nautrement que par le décès du cédant.",
+   "chunk_text": "Les parts sociales ne peuvent être cédées qu'avec l'agrément de tous les associés.\nLes statuts peuvent toutefois convenir que cet agrément sera obtenu à une majorité qu'ils déterminent, ou\nqu'il peut être accordé par les gérants. Ils peuvent aussi dispenser d'agrément les cessions consenties à\ndes associés ou au conjoint de l'un d'eux. Sauf dispositions contraires des statuts, ne sont pas soumises à\nagrément les cessions consenties à des ascendants ou descendants du cédant.\nLe projet de cession est notifié, avec demande d'agrément, à la société et à chacun des associés. Il n'est\nnotifié qu'à la société quand les statuts prévoient que l'agrément peut être accordé par les gérants.\nLorsque deux époux sont simultanément membres d'une société, les cessions faites par l'un d'eux à l'autre",
+   "chunk_idx": 0,
+   "score": 0.7398680663601946
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L22313",
+   "text": "Les parts sociales sont librement transmissibles par voie de succession ou en cas de liquidation de\ncommunauté de biens entre époux et librement cessibles entre conjoints et entre ascendants et descendants.\n \n \nToutefois, les statuts peuvent stipuler que le conjoint, un héritier, un ascendant ou un descendant ne peut\ndevenir associé qu'après avoir été agréé dans les conditions prévues à l'article L. 223-14. A peine de nullité\nde la clause, les délais accordés à la société pour statuer sur l'agrément ne peuvent être plus longs que ceux\nprévus à l'article L. 223-14, et la majorité exigée ne peut être plus forte que celle prévue audit article. En\ncas de refus d'agrément, il est fait application des dispositions des troisième et quatrième alinéas de l'article\nL. 223-14. Si aucune des solutions prévues à ces alinéas n'intervient dans les délais impartis, l'agrément est\nréputé acquis.\n \n \nLes statuts peuvent stipuler qu'en cas de décès de l'un des associés la société continuera avec son héritier ou\nseulement avec les associés survivants. Lorsque la société continue avec les seuls associés survivants, ou\nlorsque l'agrément a été refusé à l'héritier, celui-ci a droit à la valeur des droits sociaux de son auteur.\n \n \nIl peut aussi être stipulé que la société continuera, soit avec le conjoint survivant, soit avec un ou plusieurs\ndes héritiers, soit avec toute autre personne désignée par les statuts ou, si ceux-ci l'autorisent, par dispositions\ntestamentaires.\n \n \nDans les cas prévus au présent article, la valeur des droits sociaux est déterminée au jour du décès\nconformément à l'article 1843-4 du code civil.",
+   "chunk_text": "Les parts sociales sont librement transmissibles par voie de succession ou en cas de liquidation de\ncommunauté de biens entre époux et librement cessibles entre conjoints et entre ascendants et descendants.\nToutefois, les statuts peuvent stipuler que le conjoint, un héritier, un ascendant ou un descendant ne peut\ndevenir associé qu'après avoir été agréé dans les conditions prévues à l'article L. 223-14. A peine de nullité\nde la clause, les délais accordés à la société pour statuer sur l'agrément ne peuvent être plus longs que ceux\nprévus à l'article L. 223-14, et la majorité exigée ne peut être plus forte que celle prévue audit article. En\ncas de refus d'agrément, il est fait application des dispositions des troisième et quatrième alinéas de l'article\nL. 223-14. Si aucune des solutions prévues à ces alinéas n'intervient dans les délais impartis, l'agrément est\nréputé acquis.",
+   "chunk_idx": 0,
+   "score": 0.7115552916041243
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R743100",
+   "text": "Dans le cas où la société refuse de consentir à la cession, elle dispose d'un délai de six mois à compter de\nla notification de son refus par lettre recommandée avec demande d'avis de réception pour notifier, dans\nla même forme, à l'associé qui persiste dans son intention de céder ses parts sociales un projet de cession\nou d'achat de celles-ci, conformément aux dispositions du troisième alinéa de l'article 23 de l'ordonnance\nn° 2023-77 du 8 février 2023 relative à l'exercice en société des professions libérales réglementées. Par\ndérogation aux dispositions du dernier alinéa de l'article 14 de la même ordonnance, la valeur des parts\nsociales prend en considération une valeur représentative du droit de présentation. Ce délai de six mois peut\nêtre renouvelé par le garde des sceaux, ministre de la justice, à la demande de tous les associés, y compris le\ncédant. La demande est faite par téléprocédure sur le site internet du ministère de la justice.\n \nSi l'acquéreur est un tiers, les dispositions des articles R. 743-44 et R. 743-99 sont applicables, à l'exception\nde celles concernant la notification à la société elle-même et de celles du deuxième alinéa de l'article\n\nR. 743-99. La requête du cessionnaire doit être remise au garde des sceaux, ministre de la justice, avant\nl'expiration du délai mentionné au premier alinéa, par téléprocédure sur le site internet du ministère de la\njustice.\n \nA défaut d'accord entre les parties, le prix de cession est fixé par un expert désigné dans les conditions\nprévues à l'article 1843-4 du code civil. Toute clause contraire est réputée non écrite.\n \nLe cessionnaire prend, par écrit, l'engagement de payer le prix ainsi fixé ; son engagement est joint à sa\nrequête et une copie du projet d'acte de cession tient lieu de l'expédition ou de l'un des originaux visés au\ntroisième alinéa de l'article R. 743-44.\n \nSi les parts sociales sont acquises par la société, par les associés ou par l'un ou plusieurs d'entre eux, il est\nprocédé conformément à l'article R. 743-45 ; en ce cas, l'expédition ou l'un des originaux de l'acte de cession\nest adressé au garde des sceaux, ministre de la justice, avant l'expiration du délai mentionné au premier\nalinéa.\n \nLorsque l'associé cédant refuse de signer l'acte portant cession de ses parts à la société, à ses coassociés,\nà l'un ou plusieurs d'entre eux ou à un tiers, il est passé outre à son refus deux mois après la sommation\npar lettre recommandée avec demande d'avis de réception qui lui est faite par la société et demeurée\ninfructueuse ; son retrait de la société est prononcé par arrêté du garde des sceaux, ministre de la justice, et le\nprix de cession des parts est consigné à la diligence du cessionnaire.",
+   "chunk_text": "er\nalinéa.\nLorsque l'associé cédant refuse de signer l'acte portant cession de ses parts à la société, à ses coassociés,\nà l'un ou plusieurs d'entre eux ou à un tiers, il est passé outre à son refus deux mois après la sommation\npar lettre recommandée avec demande d'avis de réception qui lui est faite par la société et demeurée\ninfructueuse ; son retrait de la société est prononcé par arrêté du garde des sceaux, ministre de la justice, et le\nprix de cession des parts est consigné à la diligence du cessionnaire.",
+   "chunk_idx": 3,
+   "score": 0.656331909772103
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R82199",
+   "text": "Toute cession par l'un des associés de la totalité ou d'une fraction de ses titres de capital ou parts sociales à\nun tiers en vue de l'exercice de la profession au sein de la société est faite sous la condition suspensive de\nl'inscription sur la liste du nouvel associé.",
+   "chunk_text": "Toute cession par l'un des associés de la totalité ou d'une fraction de ses titres de capital ou parts sociales à\nun tiers en vue de l'exercice de la profession au sein de la société est faite sous la condition suspensive de\nl'inscription sur la liste du nouvel associé.",
+   "chunk_idx": 0,
+   "score": 0.6554221039708081
+  },
+  {
+   "code": "Code civil",
+   "article": "23744",
+   "text": "Lorsque le cessionnaire n'a pas la libre disposition de la somme cédée, les fruits et intérêts produits par celle-\nci accroissent l'assiette de la garantie, sauf clause contraire. \nLorsque le cessionnaire a la libre disposition de la somme cédée, il peut être convenu d'un intérêt au profit du\ncédant.",
+   "chunk_text": "Lorsque le cessionnaire n'a pas la libre disposition de la somme cédée, les fruits et intérêts produits par celle-\nci accroissent l'assiette de la garantie, sauf clause contraire. \nLorsque le cessionnaire a la libre disposition de la somme cédée, il peut être convenu d'un intérêt au profit du\ncédant.",
+   "chunk_idx": 0,
+   "score": 0.6255346913960933
+  },
+  {
+   "code": "Code civil",
+   "article": "1326",
+   "text": "Celui qui cède une créance à titre onéreux garantit l'existence de la créance et de ses accessoires, à moins que\nle cessionnaire l'ait acquise à ses risques et périls ou qu'il ait connu le caractère incertain de la créance.\n \nIl ne répond de la solvabilité du débiteur que lorsqu'il s'y est engagé, et jusqu'à concurrence du prix qu'il a pu\nretirer de la cession de sa créance.\n \nLorsque le cédant a garanti la solvabilité du débiteur, cette garantie ne s'entend que de la solvabilité actuelle ;\nelle peut toutefois s'étendre à la solvabilité à l'échéance, mais à la condition que le cédant l'ait expressément\nspécifié.",
+   "chunk_text": "Celui qui cède une créance à titre onéreux garantit l'existence de la créance et de ses accessoires, à moins que\nle cessionnaire l'ait acquise à ses risques et périls ou qu'il ait connu le caractère incertain de la créance.\n \nIl ne répond de la solvabilité du débiteur que lorsqu'il s'y est engagé, et jusqu'à concurrence du prix qu'il a pu\nretirer de la cession de sa créance.\n \nLorsque le cédant a garanti la solvabilité du débiteur, cette garantie ne s'entend que de la solvabilité actuelle ;\nelle peut toutefois s'étendre à la solvabilité à l'échéance, mais à la condition que le cédant l'ait expressément\nspécifié.",
+   "chunk_idx": 0,
+   "score": 0.6182068828638029
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L2228",
+   "text": "I. - Les parts sociales ne peuvent être cédées qu'avec le consentement de tous les associés.\n \n \nII. - Toutefois, les statuts peuvent stipuler :\n \n \n1° Que les parts des associés commanditaires sont librement cessibles entre associés ;\n \n \n2° Que les parts des associés commanditaires peuvent être cédées à des tiers étrangers à la société avec le\nconsentement de tous les commandités et de la majorité en nombre et en capital des commanditaires ;\n \n \n\n3° Qu'un associé commandité peut céder une partie de ses parts à un commanditaire ou à un tiers étranger à\nla société dans les conditions prévues au 2° ci-dessus.",
+   "chunk_text": "I. - Les parts sociales ne peuvent être cédées qu'avec le consentement de tous les associés.\n \n \nII. - Toutefois, les statuts peuvent stipuler :\n \n \n1° Que les parts des associés commanditaires sont librement cessibles entre associés ;\n \n \n2° Que les parts des associés commanditaires peuvent être cédées à des tiers étrangers à la société avec le\nconsentement de tous les commandités et de la majorité en nombre et en capital des commanditaires ;\n \n \n\n3° Qu'un associé commandité peut céder une partie de ses parts à un commanditaire ou à un tiers étranger à\nla société dans les conditions prévues au 2° ci-dessus.",
+   "chunk_idx": 0,
+   "score": 0.5844963199349211
+  },
+  {
+   "code": "Code civil",
+   "article": "23723",
+   "text": "A défaut de paiement de la dette garantie et sauf stipulation contraire du contrat de fiducie, le fiduciaire,\nlorsqu'il est le créancier, acquiert la libre disposition du bien ou du droit cédé à titre de garantie.\n \nLorsque le fiduciaire n'est pas le créancier, ce dernier peut exiger de lui la remise du bien, dont il peut alors\nlibrement disposer, ou, si le contrat de fiducie le prévoit, la vente du bien ou du droit cédé et la remise de tout\nou partie du prix.\n \nLa valeur du bien ou du droit cédé est déterminée par un expert désigné à l'amiable ou judiciairement, sauf\nsi elle résulte d'une cotation officielle sur une plate-forme de négociation au sens du code monétaire et\nfinancier ou si le bien est une somme d'argent. Toute clause contraire est réputée non écrite.\n \nSi le fiduciaire ne trouve pas d'acquéreur au prix fixé par expert, il peut vendre le bien ou le droit au prix\nqu'il estime, sous sa responsabilité, correspondre à sa valeur.",
+   "chunk_text": "A défaut de paiement de la dette garantie et sauf stipulation contraire du contrat de fiducie, le fiduciaire,\nlorsqu'il est le créancier, acquiert la libre disposition du bien ou du droit cédé à titre de garantie.\nLorsque le fiduciaire n'est pas le créancier, ce dernier peut exiger de lui la remise du bien, dont il peut alors\nlibrement disposer, ou, si le contrat de fiducie le prévoit, la vente du bien ou du droit cédé et la remise de tout\nou partie du prix.\nLa valeur du bien ou du droit cédé est déterminée par un expert désigné à l'amiable ou judiciairement, sauf\nsi elle résulte d'une cotation officielle sur une plate-forme de négociation au sens du code monétaire et\nfinancier ou si le bien est une somme d'argent. Toute clause contraire est réputée non écrite.\nSi le fiduciaire ne trouve pas d'acquéreur au prix fixé par expert, il peut vendre le bien ou le droit au prix",
+   "chunk_idx": 0,
+   "score": 0.584149368736149
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L13414",
+   "text": "Le contrat peut contenir une clause de non-concurrence après la cessation du contrat.\n \n \nCette clause doit être établie par écrit et concerner le secteur géographique et, le cas échéant, le groupe de\npersonnes confiés à l'agent commercial ainsi que le type de biens ou de services pour lesquels il exerce la\nreprésentation aux termes du contrat.\n \n \nLa clause de non-concurrence n'est valable que pour une période maximale de deux ans après la cessation\nd'un contrat.",
+   "chunk_text": "Le contrat peut contenir une clause de non-concurrence après la cessation du contrat.\n \n \nCette clause doit être établie par écrit et concerner le secteur géographique et, le cas échéant, le groupe de\npersonnes confiés à l'agent commercial ainsi que le type de biens ou de services pour lesquels il exerce la\nreprésentation aux termes du contrat.\n \n \nLa clause de non-concurrence n'est valable que pour une période maximale de deux ans après la cessation\nd'un contrat.",
+   "chunk_idx": 0,
+   "score": 0.5821870173373696
+  }
+ ],
+ "_pages": 4
+}

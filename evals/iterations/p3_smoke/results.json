@@ -1,0 +1,336 @@
+{
+  "label": "p3_smoke",
+  "dataset": "/Users/ismaelsahmoune/Documents/Legal Design/evals/golden_dataset/dataset_v2.jsonl",
+  "aggregate": {
+    "cases_run": 3,
+    "cases_error": 0,
+    "gates": {
+      "gate_no_fabrication": {
+        "pass": 3,
+        "fail": 0,
+        "failing_cases": []
+      },
+      "gate_legal_rules_sourced": {
+        "pass": 3,
+        "fail": 0,
+        "failing_cases": []
+      },
+      "gate_firewall": {
+        "pass": 1,
+        "fail": 0,
+        "failing_cases": []
+      },
+      "gate_page_cap": {
+        "pass": 3,
+        "fail": 0,
+        "failing_cases": []
+      },
+      "gate_template_flag": {
+        "pass": 3,
+        "fail": 0,
+        "failing_cases": []
+      },
+      "gate_number_consistency": {
+        "pass": 2,
+        "fail": 0,
+        "failing_cases": []
+      },
+      "gate_forbidden_absent": {
+        "pass": 3,
+        "fail": 0,
+        "failing_cases": []
+      }
+    },
+    "recall_governing": {
+      "mean": 0.8,
+      "n": 2
+    },
+    "required_claims_coverage": {
+      "mean": 0.811,
+      "n": 3
+    },
+    "chips_coverage": {
+      "mean": 0.575,
+      "n": 3
+    },
+    "grounding_score": {
+      "mean": 1.0,
+      "n": 3
+    },
+    "claims_sourced_rate": {
+      "mean": 1.0,
+      "n": 3
+    },
+    "claims_rebound_clause": 1,
+    "claims_rebound_law": 0,
+    "claims_downgraded": 0,
+    "cases_with_downgraded_rules": [],
+    "by_family": {
+      "cession_fonds_commerce": {
+        "n": 1,
+        "recall": 0.6,
+        "claims": 0.692,
+        "chips": 0.5,
+        "grounding": 1.0,
+        "title": 1.0,
+        "gate_fails": []
+      },
+      "bail_commercial": {
+        "n": 1,
+        "recall": 1.0,
+        "claims": 0.909,
+        "chips": 0.625,
+        "grounding": 1.0,
+        "title": 1.0,
+        "gate_fails": []
+      },
+      "bail_habitation": {
+        "n": 1,
+        "recall": null,
+        "claims": 0.833,
+        "chips": 0.6,
+        "grounding": 1.0,
+        "title": 1.0,
+        "gate_fails": []
+      }
+    },
+    "by_state": {
+      "filled": {
+        "n": 2,
+        "recall": 0.8,
+        "claims": 0.8,
+        "chips": 0.562,
+        "grounding": 1.0,
+        "title": 1.0,
+        "gate_fails": []
+      },
+      "blank": {
+        "n": 1,
+        "recall": null,
+        "claims": 0.833,
+        "chips": 0.6,
+        "grounding": 1.0,
+        "title": 1.0,
+        "gate_fails": []
+      }
+    },
+    "by_pathology": {
+      "clean": {
+        "n": 3,
+        "recall": 0.8,
+        "claims": 0.811,
+        "chips": 0.575,
+        "grounding": 1.0,
+        "title": 1.0,
+        "gate_fails": []
+      }
+    },
+    "regime_gap_unwarned": [],
+    "mean_duration_s": 170.3
+  },
+  "cases": [
+    {
+      "id": "fc_02",
+      "family": "cession_fonds_commerce",
+      "state": "filled",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "medium",
+      "origin": "synthetic",
+      "duration_s": 113.7,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": true,
+      "gate_firewall_rejects": [],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": true,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 5,
+      "governing_hit": 3,
+      "recall_governing": 0.6,
+      "governing_missed": [
+        "Code de commerce L141-3",
+        "Code civil 1231-5"
+      ],
+      "required_claims_total": 13,
+      "required_claims_hit": 9,
+      "required_claims_coverage": 0.692,
+      "required_claims_missed": [
+        "clause pénale par jour de retard",
+        "tranche 1 du séquestre — 50 % du prix",
+        "tranche 2 du séquestre — 30 % du prix",
+        "tranche 3 du séquestre — 20 % du prix"
+      ],
+      "chips_total": 8,
+      "chips_hit": 4,
+      "chips_coverage": 0.5,
+      "chips_missing": [
+        "cession",
+        "prix",
+        "séquestre",
+        "earn-out"
+      ],
+      "title_exact": true,
+      "grounding_score": 1.0,
+      "claims_total": 10,
+      "claims_supported": 10,
+      "claims_rebound_clause": 1,
+      "claims_rebound_law": 0,
+      "claims_downgraded": 0,
+      "rules_downgraded": [],
+      "claims_sourced_rate": 1.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix",
+        "obligation_matrix"
+      ],
+      "visuals_expected_present": [
+        "waterfall"
+      ]
+    },
+    {
+      "id": "bail_02",
+      "family": "bail_commercial",
+      "state": "filled",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "medium",
+      "origin": "synthetic",
+      "duration_s": 313.2,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": null,
+      "gate_firewall_rejects": [],
+      "pages": 4,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": true,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 5,
+      "governing_hit": 5,
+      "recall_governing": 1.0,
+      "governing_missed": [],
+      "required_claims_total": 11,
+      "required_claims_hit": 10,
+      "required_claims_coverage": 0.909,
+      "required_claims_missed": [
+        "indice de révision triennale"
+      ],
+      "chips_total": 8,
+      "chips_hit": 5,
+      "chips_coverage": 0.625,
+      "chips_missing": [
+        "dépôt de garantie",
+        "résiliation",
+        "destination"
+      ],
+      "title_exact": true,
+      "grounding_score": 1.0,
+      "claims_total": 12,
+      "claims_supported": 12,
+      "claims_rebound_clause": 0,
+      "claims_rebound_law": 0,
+      "claims_downgraded": 0,
+      "rules_downgraded": [],
+      "claims_sourced_rate": 1.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": [
+        "table"
+      ]
+    },
+    {
+      "id": "lgf_cns_01",
+      "family": "bail_habitation",
+      "state": "blank",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "medium",
+      "origin": "legifrance",
+      "duration_s": 83.9,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": null,
+      "gate_firewall_rejects": [],
+      "pages": 4,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [
+        {
+          "value": "36",
+          "context": "chiffre du visuel (milestones/date): « J+36 »"
+        },
+        {
+          "value": "1000",
+          "context": "chiffre du visuel (bars/value): 1000"
+        },
+        {
+          "value": "200",
+          "context": "chiffre du visuel (bars/value): 200"
+        },
+        {
+          "value": "1250",
+          "context": "chiffre du visuel (bars/value): 1250"
+        }
+      ],
+      "gate_number_consistency": null,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "recall_governing": null,
+      "required_claims_total": 6,
+      "required_claims_hit": 5,
+      "required_claims_coverage": 0.833,
+      "required_claims_missed": [
+        "logement constituant la résidence principale du preneur"
+      ],
+      "chips_total": 5,
+      "chips_hit": 3,
+      "chips_coverage": 0.6,
+      "chips_missing": [
+        "charges",
+        "résiliation"
+      ],
+      "title_exact": true,
+      "grounding_score": 1.0,
+      "claims_total": 13,
+      "claims_supported": 13,
+      "claims_rebound_clause": 0,
+      "claims_rebound_law": 0,
+      "claims_downgraded": 0,
+      "rules_downgraded": [],
+      "claims_sourced_rate": 1.0,
+      "visual_types": [
+        "timeline",
+        "waterfall",
+        "decision_tree"
+      ],
+      "visuals_expected_present": [
+        "table"
+      ],
+      "regime_gap_warned": true
+    }
+  ]
+}

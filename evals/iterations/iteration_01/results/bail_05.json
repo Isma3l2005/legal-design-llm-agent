@@ -1,0 +1,451 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE BAIL COMMERCIAL",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Ce bail commercial de neuf ans entre M. Lambert et la société Restopro prévoit un loyer annuel de 24 000 €, un dépôt de garantie de 6 000 €, des travaux d’aménagement à la charge du preneur, et des clauses de révision triennale et de résiliation automatique en cas d’inexécution.",
+ "sections": [
+  {
+   "title": "1 — Désignation des locaux",
+   "text": "Le bailleur donne à bail au preneur le local commercial situé 8 rue Victor Hugo, 69002 Lyon, d’une superficie de 135 m², comprenant une salle de restaurant et ses dépendances.",
+   "key_points": [
+    "Local situé à 8 rue Victor Hugo, 69002 Lyon",
+    "Superficie 135 m²"
+   ],
+   "claims": [
+    {
+     "text": "Le local est situé 8 rue Victor Hugo, 69002 Lyon, d'une superficie de 135 m².",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "2 — Destination",
+   "text": "Le local est loué pour l’activité de restauration sur place et à emporter.",
+   "key_points": [
+    "Activité : restauration sur place et à emporter"
+   ],
+   "claims": [
+    {
+     "text": "Le local est loué pour l'activité de restauration sur place et à emporter.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "3 — Durée",
+   "text": "Le bail est consenti pour une durée de neuf (9) ans à compter du 1er mars 2026. Il prendra fin par l'effet d'un congé donné [DÉLAI CONGÉ] à l'avance ou d'une demande de renouvellement.",
+   "key_points": [
+    "Durée : 9 ans",
+    "Date de prise d'effet : 1er mars 2026",
+    "Fin par congé ou renouvellement"
+   ],
+   "claims": [
+    {
+     "text": "Le bail est consenti pour une durée de neuf ans à compter du 1er mars 2026.",
+     "sources": [],
+     "quote": "",
+     "kind": "duree",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Le bail prendra fin par l'effet d'un congé donné [DÉLAI CONGÉ] à l'avance ou d'une demande de renouvellement.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "4 — Loyer et charges",
+   "text": "Le loyer annuel initial est fixé à 24 000 € hors taxes et hors charges, payable d'avance par douzième de 2 000 € le premier jour ouvré de chaque mois. Une provision sur charges de [CHARGES MENSUELLES] € par mois sera versée en même temps que le loyer, le tout faisant l'objet d'une régularisation annuelle.",
+   "key_points": [
+    "Loyer annuel : 24 000 €",
+    "Paiement mensuel : 2 000 €",
+    "Provision sur charges : [CHARGES MENSUELLES] €"
+   ],
+   "claims": [
+    {
+     "text": "Le loyer annuel initial est de 24 000 euros hors taxes, payable d'avance par douzième de 2 000 euros le premier jour ouvré de chaque mois.",
+     "sources": [],
+     "quote": "",
+     "kind": "montant",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Une provision sur charges de [CHARGES MENSUELLES] euros par mois sera versée en même temps que le loyer.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "5 — Révision",
+   "text": "Le loyer sera révisable à la demande de l'une ou l'autre des parties, une fois au cours de chaque période triennale, conformément à l'article L. 145-38 du code de commerce, dans la limite de la variation de l'[INDICE] publiée par l'INSEE entre l'indice de base et l'indice en vigueur à la date de la demande.",
+   "key_points": [
+    "Révision triennale",
+    "Limite : variation de l'indice [INDICE]"
+   ],
+   "claims": [
+    {
+     "text": "Le loyer sera révisable à la demande de l'une ou l'autre des parties, une fois au cours de chaque période triennale.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "La variation est limitée à l'indice [INDICE] publié par l'INSEE.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "6 — Dépôt de garantie",
+   "text": "À la signature, le Preneur verse un dépôt de garantie de 6 000 €, équivalant à trois (3) mois de loyer hors taxes et hors charges, qui lui sera restitué dans un délai maximal de trois (3) mois après la restitution des locaux, déduction faite des sommes qui lui seraient éventuellement dues.",
+   "key_points": [
+    "Dépôt : 6 000 €",
+    "Restitution : 3 mois après restitution des locaux"
+   ],
+   "claims": [
+    {
+     "text": "Le dépôt de garantie est de 6 000 euros, équivalant à trois mois de loyer.",
+     "sources": [],
+     "quote": "",
+     "kind": "montant",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Il sera restitué dans un délai maximal de trois mois après la restitution des locaux, déduction faite des sommes dues.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "7 — Travaux",
+   "text": "Le Preneur réalisera à ses frais et risques les travaux d'aménagement intérieur dont le montant est estimé à [TRAVAUX] euros, sous réserve de l'accord écrit préalable du Bailleur sur les plans. Les travaux qui présentent un caractère d'immobilier par destination demeureront dans les lieux sans indemnité à l'expiration du bail.",
+   "key_points": [
+    "Travaux à la charge du preneur",
+    "Montant estimé : [TRAVAUX] euros",
+    "Accord écrit préalable requis"
+   ],
+   "claims": [
+    {
+     "text": "Le Preneur réalisera à ses frais les travaux d'aménagement intérieur d'un montant estimé à [TRAVAUX] euros, sous réserve de l'accord écrit préalable du Bailleur.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Les travaux d'immobilier resteront dans les lieux sans indemnité à l'expiration du bail.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "8 — Cession et sous-location",
+   "text": "Le Preneur pourra céder son droit au bail à l'acquéreur de son fonds de commerce dans les conditions des articles L. 145-16 et L. 145-35 du code de commerce, la clause qui interdirait une telle cession étant réputée non écrite. Toute sous-location totale ou partielle demeure interdite conformément à l'article L. 145-31 du code de commerce, sauf accord écrit et préalable du Bailleur.",
+   "key_points": [
+    "Cession possible",
+    "Sous-location interdite sans accord écrit"
+   ],
+   "claims": [
+    {
+     "text": "Le Preneur pourra céder son droit au bail à l'acquéreur de son fonds de commerce.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Toute sous-location totale ou partielle demeure interdite sauf accord écrit préalable du Bailleur.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Clause résolutoire",
+   "level": "high",
+   "deadline": "[DÉLAI CLAUSE RÉSOLUTOIRE]",
+   "sources": [],
+   "basis": null,
+   "basis_refs": []
+  },
+  {
+   "label": "Dépôt de garantie",
+   "level": "medium",
+   "deadline": "3 mois après restitution",
+   "sources": [],
+   "basis": null,
+   "basis_refs": []
+  },
+  {
+   "label": "Travaux d'aménagement",
+   "level": "medium",
+   "deadline": null,
+   "sources": [],
+   "basis": null,
+   "basis_refs": []
+  },
+  {
+   "label": "Sous-location interdite",
+   "level": "high",
+   "deadline": null,
+   "sources": [],
+   "basis": null,
+   "basis_refs": []
+  },
+  {
+   "label": "Révision triennale",
+   "level": "medium",
+   "deadline": null,
+   "sources": [],
+   "basis": null,
+   "basis_refs": []
+  },
+  {
+   "label": "Cession du bail",
+   "level": "medium",
+   "deadline": null,
+   "sources": [],
+   "basis": null,
+   "basis_refs": []
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Paiement",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Révision",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Travaux",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Cession",
+    "role": "action"
+   },
+   {
+    "id": "F",
+    "label": "Fin du bail",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "F",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 56,
+  "_used_w": 682
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 3,
+   "priority": 1,
+   "why": "Chronologie du bail et des renouvellements",
+   "spec": {
+    "milestones": [
+     {
+      "date": "2026-03-01",
+      "label": "Début du bail",
+      "status": "past"
+     },
+     {
+      "date": "2035-03-01",
+      "label": "Fin du bail",
+      "status": "future"
+     },
+     {
+      "date": "2034-03-01",
+      "label": "Préavis de renouvellement",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 9,
+   "priority": 2,
+   "why": "Évaluer les risques liés aux clauses résolutoires et garanties",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Clause résolutoire",
+      "level": "high",
+      "description": "Résiliation automatique après délai",
+      "deadline": "[DÉLAI CLAUSE RÉSOLUTOIRE]"
+     },
+     {
+      "concept": "Dépôt de garantie",
+      "level": "medium",
+      "description": "Restitution tardive possible",
+      "deadline": "3 mois après restitution"
+     },
+     {
+      "concept": "Travaux d'aménagement",
+      "level": "medium",
+      "description": "Coût imprévu sans accord écrit",
+      "deadline": null
+     },
+     {
+      "concept": "Sous-location interdite",
+      "level": "high",
+      "description": "Violation sans accord écrit",
+      "deadline": null
+     },
+     {
+      "concept": "Révision triennale",
+      "level": "medium",
+      "description": "Augmentation de loyer potentielle",
+      "deadline": null
+     },
+     {
+      "concept": "Cession du bail",
+      "level": "medium",
+      "description": "Acceptation du bailleur non garantie",
+      "deadline": null
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 14,
+  "claims_supported": 0,
+  "claims_unsupported": 0,
+  "claims_unsourced": 14,
+  "score": 0.0
+ },
+ "_lang": "fr",
+ "number_warnings": [
+  {
+   "value": "2035",
+   "context": "chiffre du visuel (milestones/date): « 2035-03-01 »"
+  },
+  {
+   "value": "2034",
+   "context": "chiffre du visuel (milestones/date): « 2034-03-01 »"
+  }
+ ],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L1456",
+   "text": "Le bailleur d'un local à usage commercial, industriel ou artisanal peut, au cours du bail originaire ou d'un\nbail renouvelé, reprendre les lieux en tout ou partie pour exécuter des travaux nécessitant l'évacuation des\nlieux compris dans un secteur ou périmètre prévu aux articles L. 313-4 et L. 313-4-2 du code de l'urbanisme\net autorisés ou prescrits dans les conditions prévues auxdits articles, s'il offre de reporter le bail sur un local\néquivalent dans le même immeuble ou dans un autre immeuble. Cette offre précise les caractéristiques du\nlocal offert, lequel doit permettre la continuation de l'exercice de l'activité antérieure du locataire. L'offre doit\nêtre notifiée un an à l'avance.\n \n \nLe locataire doit, dans un délai de deux mois, soit faire connaître son acceptation, soit saisir des motifs de\nson refus la juridiction compétente, faute de quoi il est réputé avoir accepté l'offre.",
+   "chunk_text": "Le bailleur d'un local à usage commercial, industriel ou artisanal peut, au cours du bail originaire ou d'un\nbail renouvelé, reprendre les lieux en tout ou partie pour exécuter des travaux nécessitant l'évacuation des\nlieux compris dans un secteur ou périmètre prévu aux articles L. 313-4 et L. 313-4-2 du code de l'urbanisme\net autorisés ou prescrits dans les conditions prévues auxdits articles, s'il offre de reporter le bail sur un local\néquivalent dans le même immeuble ou dans un autre immeuble. Cette offre précise les caractéristiques du\nlocal offert, lequel doit permettre la continuation de l'exercice de l'activité antérieure du locataire. L'offre doit\nêtre notifiée un an à l'avance.\n \n \nLe locataire doit, dans un délai de deux mois, soit faire connaître son acceptation, soit saisir des motifs de\nson refus la juridiction compétente, faute de quoi il est réputé avoir accepté l'offre.",
+   "chunk_idx": 0,
+   "score": 0.5584145127417894
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L3411",
+   "text": "L'ensemble des contrats conclus entre, d'une part, une personne physique ou une personne morale de\ndroit privé regroupant des commerçants, autre que celles mentionnées aux chapitres V et VI du titre II du\nlivre Ier du présent code, ou mettant à disposition les services mentionnés au premier alinéa de l'article L.\n330-3 et, d'autre part, toute personne exploitant, pour son compte ou pour le compte d'un tiers, un magasin\nde commerce de détail, ayant pour but commun l'exploitation de ce magasin et comportant des clauses\nsusceptibles de limiter la liberté d'exercice par cet exploitant de son activité commerciale prévoient une\néchéance commune. \nLa résiliation d'un de ces contrats vaut résiliation de l'ensemble des contrats mentionnés au premier alinéa du\nprésent article. \nLe présent article n'est pas applicable au contrat de bail dont la durée est régie par l'article L. 145-4, au\ncontrat d'association et au contrat de société civile, commerciale ou coopérative.",
+   "chunk_text": "L'ensemble des contrats conclus entre, d'une part, une personne physique ou une personne morale de\ndroit privé regroupant des commerçants, autre que celles mentionnées aux chapitres V et VI du titre II du\nlivre Ier du présent code, ou mettant à disposition les services mentionnés au premier alinéa de l'article L.\n330-3 et, d'autre part, toute personne exploitant, pour son compte ou pour le compte d'un tiers, un magasin\nde commerce de détail, ayant pour but commun l'exploitation de ce magasin et comportant des clauses\nsusceptibles de limiter la liberté d'exercice par cet exploitant de son activité commerciale prévoient une\néchéance commune. \nLa résiliation d'un de ces contrats vaut résiliation de l'ensemble des contrats mentionnés au premier alinéa du\nprésent article. \nLe présent article n'est pas applicable au contrat de bail dont la durée est régie par l'article L. 145-4, au",
+   "chunk_idx": 0,
+   "score": 0.5293298552157275
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1451",
+   "text": "I. - Les dispositions du présent chapitre s'appliquent aux baux des immeubles ou locaux dans lesquels\nun fonds est exploité, que ce fonds appartienne, soit à un commerçant ou à un industriel immatriculé au\nregistre du commerce et des sociétés, soit à un chef d'une entreprise du secteur des métiers et de l'artisanat\nimmatriculée au registre national des entreprises, accomplissant ou non des actes de commerce, et en outre :\n \n1° Aux baux de locaux ou d'immeubles accessoires à l'exploitation d'un fonds de commerce quand leur\nprivation est de nature à compromettre l'exploitation du fonds et qu'ils appartiennent au propriétaire du\nlocal ou de l'immeuble où est situé l'établissement principal. En cas de pluralité de propriétaires, les locaux\naccessoires doivent avoir été loués au vu et au su du bailleur en vue de l'utilisation jointe ;\n \n2° Aux baux des terrains nus sur lesquels ont été édifiées - soit avant, soit après le bail - des constructions à\nusage commercial, industriel ou artisanal, à condition que ces constructions aient été élevées ou exploitées\navec le consentement exprès du propriétaire.\n \nII. - Si le fonds est exploité sous forme de location-gérance en application du chapitre IV du présent\ntitre, le propriétaire du fonds bénéficie néanmoins des présentes dispositions sans avoir à justifier de\nl'immatriculation au registre du commerce et des sociétés ou au registre national des entreprises en tant\nqu'entreprise du secteur des métiers et de l'artisanat.\n \nIII. - Si le bail est consenti à plusieurs preneurs ou indivisaires, l'exploitant du fonds de commerce ou du\nfonds artisanal bénéficie des dispositions du présent chapitre, même en l'absence d'immatriculation au\nregistre du commerce et des sociétés ou au registre national des entreprises en tant qu'entreprise du secteur\ndes métiers et de l'artisanat de ses copreneurs ou coindivisaires non exploitants du fonds.\n \nEn cas de décès du titulaire du bail, ces mêmes dispositions s'appliquent à ses héritiers ou ayants droit\nqui, bien que n'exploitant pas de fonds de commerce ou de fonds artisanal, demandent le maintien de\nl'immatriculation de leur ayant cause pour les besoins de sa succession.",
+   "chunk_text": "ropriétaires, les locaux\naccessoires doivent avoir été loués au vu et au su du bailleur en vue de l'utilisation jointe ;\n2° Aux baux des terrains nus sur lesquels ont été édifiées - soit avant, soit après le bail - des constructions à\nusage commercial, industriel ou artisanal, à condition que ces constructions aient été élevées ou exploitées\navec le consentement exprès du propriétaire.\nII. - Si le fonds est exploité sous forme de location-gérance en application du chapitre IV du présent\ntitre, le propriétaire du fonds bénéficie néanmoins des présentes dispositions sans avoir à justifier de\nl'immatriculation au registre du commerce et des sociétés ou au registre national des entreprises en tant\nqu'entreprise du secteur des métiers et de l'artisanat.\nIII. - Si le bail est consenti à plusieurs preneurs ou indivisaires, l'exploitant du fonds de commerce ou du",
+   "chunk_idx": 1,
+   "score": 0.5227790494097573
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R14537",
+   "text": "Les informations mentionnées aux 1° et 2° de l'article L. 145-40-2 sont communiquées au locataire dans\nle délai de deux mois à compter de chaque échéance triennale. A la demande du locataire, le bailleur lui\ncommunique tout document justifiant le montant de ces travaux.\n\nPartie réglementaire\nLIVRE Ier : Du commerce en général.\n\navec demande d'avis de réception",
+   "chunk_text": "Les informations mentionnées aux 1° et 2° de l'article L. 145-40-2 sont communiquées au locataire dans\nle délai de deux mois à compter de chaque échéance triennale. A la demande du locataire, le bailleur lui\ncommunique tout document justifiant le montant de ces travaux.\n\nPartie réglementaire\nLIVRE Ier : Du commerce en général.\n\navec demande d'avis de réception",
+   "chunk_idx": 0,
+   "score": 0.5185139281153538
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L14555",
+   "text": "A tout moment et jusqu'à l'expiration d'un délai de quinze jours à compter de la date à laquelle la décision\nest passée en force de chose jugée, le locataire qui a formé une demande conformément aux articles L.\n145-47, L. 145-48 ou L. 145-49 peut y renoncer en le notifiant au bailleur par acte extrajudiciaire ou par\nlettre recommandée avec demande d'avis de réception et, dans ce cas, il supporte tous les frais de l'instance.\n\nLIVRE Ier : Du commerce en général.",
+   "chunk_text": "A tout moment et jusqu'à l'expiration d'un délai de quinze jours à compter de la date à laquelle la décision\nest passée en force de chose jugée, le locataire qui a formé une demande conformément aux articles L.\n145-47, L. 145-48 ou L. 145-49 peut y renoncer en le notifiant au bailleur par acte extrajudiciaire ou par\nlettre recommandée avec demande d'avis de réception et, dans ce cas, il supporte tous les frais de l'instance.\n\nLIVRE Ier : Du commerce en général.",
+   "chunk_idx": 0,
+   "score": 0.5021120888003792
+  }
+ ],
+ "_pages": 5
+}

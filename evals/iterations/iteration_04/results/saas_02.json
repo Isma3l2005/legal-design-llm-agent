@@ -1,0 +1,663 @@
+{
+ "mode": "contract",
+ "title": "CONDITIONS GÉNÉRALES D'UTILISATION",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Vous accédez au service CLOUDLEGAL moyennant un abonnement mensuel de 490 € HT, renouvelable tacitement tous les 12 mois. Le service garantit 99,5 % de disponibilité, avec un avoir de 5 % par tranche de 0,5 % de non‑respect. Vous restez propriétaire de vos données, qui peuvent être restituées dans un format structuré pendant 30 jours après résiliation.",
+ "sections": [
+  {
+   "title": "1. Objet",
+   "text": "Les présentes conditions définissent les modalités d'accès au service CLOUDLEGAL, édité en mode logiciel en tant que service par la société CLOUDLEGAL SAS.",
+   "key_points": [
+    "Service SaaS fourni par CLOUDLEGAL SAS",
+    "Accès aux fonctionnalités du logiciel"
+   ],
+   "claims": [
+    {
+     "text": "Le service CLOUDLEGAL est fourni par CLOUDLEGAL SAS.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Les présentes conditions définissent les modalités d'accès au service CLOUDLEGAL, édité en mode logiciel en tant que service par la société CLOUDLEGAL SAS.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le client accède au service en tant que SaaS.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Les présentes conditions définissent les modalités d'accès au service CLOUDLEGAL, édité en mode logiciel en tant que service par la société CLOUDLEGAL SAS.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "2. Abonnement et prix",
+   "text": "L'abonnement est facturé 490 euros hors taxes par mois et par compte client, pour une durée d'engagement initiale de douze (12) mois renouvelable par tacite reconduction par périodes de douze (12) mois. Le paiement s'effectue par prélèvement le 5 de chaque mois. Toute somme non réglée sera de plein droit majorée d'intérêts au taux légal.",
+   "key_points": [
+    "Prix mensuel HT : 490 €",
+    "Engagement initial de 12 mois",
+    "Paiement le 5 de chaque mois",
+    "Intérêts en cas de retard"
+   ],
+   "claims": [
+    {
+     "text": "Le prix est de 490 € HT par mois et par compte client.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "L'abonnement est facturé 490 euros hors taxes par mois et par compte client, pour une durée d'engagement initiale de douze (12) mois renouvelable par tacite reconduction par périodes de douze (12) mois.",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — ABONNEMENT ET PRIX"
+     ],
+     "repair": null
+    },
+    {
+     "text": "La durée d'engagement initiale est de 12 mois.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "pour une durée d'engagement initiale de douze (12) mois renouvelable par tacite reconduction par périodes de douze (12) mois.",
+     "kind": "duree",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — ABONNEMENT ET PRIX"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le paiement se fait par prélèvement le 5 de chaque mois.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Le paiement s'effectue par prélèvement le 5 de chaque mois.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — ABONNEMENT ET PRIX"
+     ],
+     "repair": null
+    },
+    {
+     "text": "En cas de non-paiement, des intérêts au taux légal sont appliqués.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Toute somme non réglée sera de plein droit majorée d'intérêts au taux légal.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — ABONNEMENT ET PRIX"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "3. Niveau de service",
+   "text": "L'éditeur s'engage à un taux de disponibilité mensuel du service de 99,5 %, mesuré hors opérations de maintenance planifiées notifiées au moins 48 heures à l'avance. En cas de non-respect, le client bénéficiera d'un avoir égal à 5 % de l'abonnement mensuel par tranche de 0,5 point de disponibilité manquante.",
+   "key_points": [
+    "Disponibilité garantie 99,5 %",
+    "Avoir de 5 % par tranche de 0,5 % de non‑respect"
+   ],
+   "claims": [
+    {
+     "text": "Le taux de disponibilité mensuel garanti est de 99,5 %.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "L'éditeur s'engage à un taux de disponibilité mensuel du service de 99,5 %, mesuré hors opérations de maintenance planifiées notifiées au moins 48 heures à l'avance.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — NIVEAU DE SERVICE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "En cas de non‑respect, un avoir de 5 % de l'abonnement mensuel est accordé par tranche de 0,5 % de disponibilité manquante.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "En cas de non-respect, le client bénéficiera d'un avoir égal à 5 % de l'abonnement mensuel par tranche de 0,5 point de disponibilité manquante.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — NIVEAU DE SERVICE"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "4. Données personnelles et sous‑traitance",
+   "text": "Chaque partie agit en qualité de responsable de traitement au regard du règlement (UE) 2016/679 pour les données qu'elle collecte ; l'éditeur agit comme sous‑traitant pour les données traitées pour le compte du client, conformément à l'article 28 dudit règlement. Les données sont hébergées dans l'Union européenne ; le client pourra demander leur restitution en cas de résiliation, dans un format structuré et exploitable, pendant une durée de trente (30) jours suivant la résiliation.",
+   "key_points": [
+    "Responsable de traitement pour chaque partie",
+    "Sous‑traitant pour les données du client",
+    "Restitution des données en 30 jours après résiliation"
+   ],
+   "claims": [
+    {
+     "text": "Chaque partie est responsable de traitement des données qu'elle collecte.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Chaque partie agit en qualité de responsable de traitement au regard du règlement (UE) 2016/679 pour les données qu'elle collecte ;",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — DONNÉES PERSONNELLES ET SOUS-TRAITANCE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "L'éditeur est sous‑traitant pour les données traitées pour le compte du client.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "l'éditeur agit comme sous‑traitant pour les données traitées pour le compte du client, conformément à l'article 28 dudit règlement.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — DONNÉES PERSONNELLES ET SOUS-TRAITANCE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Les données sont hébergées dans l'Union européenne.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Les données sont hébergées dans l'Union européenne ;",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — DONNÉES PERSONNELLES ET SOUS-TRAITANCE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le client peut demander la restitution des données dans un format structuré pendant 30 jours après résiliation.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "le client pourra demander leur restitution en cas de résiliation, dans un format structuré et exploitable, pendant une durée de trente (30) jours suivant la résiliation.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — DONNÉES PERSONNELLES ET SOUS-TRAITANCE"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "5. Propriété intellectuelle",
+   "text": "L'éditeur demeure titulaire du logiciel, de ses développements et de la documentation. Le client demeure propriétaire de ses données, du paramétrage réalisé et de ses contenus. Aucun transfert de propriété du logiciel n'est consenti.",
+   "key_points": [
+    "Propriété du logiciel : CLOUDLEGAL SAS",
+    "Propriété des données et contenus : client"
+   ],
+   "claims": [
+    {
+     "text": "L'éditeur reste titulaire du logiciel, de ses développements et de la documentation.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "L'éditeur demeure titulaire du logiciel, de ses développements et de la documentation.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — PROPRIÉTÉ INTELLECTUELLE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le client reste propriétaire de ses données, du paramétrage réalisé et de ses contenus.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "Le client demeure propriétaire de ses données, du paramétrage réalisé et de ses contenus.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — PROPRIÉTÉ INTELLECTUELLE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Aucun transfert de propriété du logiciel n'est consenti.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "Aucun transfert de propriété du logiciel n'est consenti.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — PROPRIÉTÉ INTELLECTUELLE"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "6. Responsabilité",
+   "text": "La responsabilité totale de l'éditeur au titre de l'exécution du service ne pourra excéder le montant des redevances versées au cours des douze (12) derniers mois de redevances. La responsabilité relative à la perte de données, aux dommages immatériels ou indirects est exclue dans les limites autorisées par la loi.",
+   "key_points": [
+    "Limitation de responsabilité à 12 mois de redevances",
+    "Exclusion de responsabilité pour perte de données"
+   ],
+   "claims": [
+    {
+     "text": "La responsabilité totale de l'éditeur est limitée au montant des redevances versées au cours des douze derniers mois.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "La responsabilité totale de l'éditeur au titre de l'exécution du service ne pourra excéder le montant des redevances versées au cours des douze (12) derniers mois de redevances.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — RESPONSABILITÉ"
+     ],
+     "repair": null
+    },
+    {
+     "text": "La responsabilité relative à la perte de données, aux dommages immatériels ou indirects est exclue dans les limites autorisées par la loi.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "La responsabilité relative à la perte de données, aux dommages immatériels ou indirects est exclue dans les limites autorisées par la loi.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — RESPONSABILITÉ"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "7. Résiliation",
+   "text": "Le client pourra résilier l'abonnement à tout moment moyennant un préavis de trente (30) jours notifié par écrit ou depuis son espace client. L'éditeur pourra suspendre le service après mise en demeure restée infructueuse trente (30) jours en cas de manquement du client à ses obligations financières.",
+   "key_points": [
+    "Préavis de 30 jours pour résiliation client",
+    "Suspension du service après 30 jours de mise en demeure"
+   ],
+   "claims": [
+    {
+     "text": "Le client peut résilier l'abonnement à tout moment avec un préavis de 30 jours.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "Le client pourra résilier l'abonnement à tout moment moyennant un préavis de trente (30) jours notifié par écrit ou depuis son espace client.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — RÉSILIATION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "L'éditeur peut suspendre le service après mise en demeure infructueuse de 30 jours en cas de manquement financier.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "L'éditeur pourra suspendre le service après mise en demeure restée infructueuse trente (30) jours en cas de manquement du client à ses obligations financières.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — RÉSILIATION"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "8. Droit applicable",
+   "text": "Les présentes conditions sont soumises au droit français ; tout litige relève des tribunaux de Paris, sans préjudice des règles impératives de protection des consommateurs applicables aux clients non professionnels.",
+   "key_points": [
+    "Droit français",
+    "Tribunaux de Paris"
+   ],
+   "claims": [
+    {
+     "text": "Les conditions sont soumises au droit français.",
+     "sources": [
+      "C8"
+     ],
+     "quote": "Les présentes conditions sont soumises au droit français ;",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — DROIT APPLICABLE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Tout litige relève des tribunaux de Paris.",
+     "sources": [
+      "C8"
+     ],
+     "quote": "tout litige relève des tribunaux de Paris, sans préjudice des règles impératives de protection des consommateurs applicables aux clients non professionnels.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — DROIT APPLICABLE"
+     ],
+     "repair": null
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Limitation de responsabilité",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L1"
+   ],
+   "basis": "Clause 6 + L1",
+   "basis_refs": [
+    "Code de commerce · art. L. 442-1"
+   ]
+  },
+  {
+   "label": "Disponibilité du service",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C3"
+   ],
+   "basis": "Clause 3",
+   "basis_refs": [
+    "Contrat · art. Clause 3 — NIVEAU DE SERVICE"
+   ]
+  },
+  {
+   "label": "Résiliation et suspension",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C7"
+   ],
+   "basis": "Clause 7",
+   "basis_refs": [
+    "Contrat · art. Clause 7 — RÉSILIATION"
+   ]
+  },
+  {
+   "label": "Restitution des données",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C4"
+   ],
+   "basis": "Clause 4",
+   "basis_refs": [
+    "Contrat · art. Clause 4 — DONNÉES PERSONNELLES ET SOUS-TRAITANCE"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Abonnement",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Paiement",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Service",
+    "role": "outcome"
+   },
+   {
+    "id": "E",
+    "label": "Résiliation",
+    "role": "action"
+   },
+   {
+    "id": "F",
+    "label": "Litige",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "A",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "E",
+    "to": "F",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 202,
+  "_used_w": 390
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 2,
+   "priority": 1,
+   "why": "Durees des engagements et renouvellements",
+   "spec": {
+    "milestones": [
+     {
+      "date": "J0",
+      "label": "Signature",
+      "status": "past"
+     },
+     {
+      "date": "J+12 mois",
+      "label": "Renouvellement 1",
+      "status": "future"
+     },
+     {
+      "date": "J+24 mois",
+      "label": "Renouvellement 2",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 7,
+   "priority": 2,
+   "why": "Évaluation des principaux risques contractuels",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Limitation de responsabilité",
+      "level": "high",
+      "description": "Responsabilité limitée aux 12 derniers mois de redevances",
+      "deadline": null
+     },
+     {
+      "concept": "Disponibilité du service",
+      "level": "medium",
+      "description": "Garanties de disponibilité 99,5 %",
+      "deadline": null
+     },
+     {
+      "concept": "Résiliation et suspension",
+      "level": "medium",
+      "description": "Préavis de 30 jours et suspension après 30 jours de mise en demeure",
+      "deadline": null
+     },
+     {
+      "concept": "Restitution des données",
+      "level": "medium",
+      "description": "Restitution dans 30 jours après résiliation",
+      "deadline": null
+     }
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "anchor": 2,
+   "priority": 3,
+   "why": "Vue claire des coûts mensuels",
+   "spec": {
+    "headers": [
+     "Description",
+     "Montant"
+    ],
+    "rows": [
+     [
+      "Abonnement mensuel HT",
+      "490 €"
+     ]
+    ]
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 21,
+  "claims_supported": 21,
+  "claims_unsupported": 0,
+  "claims_unsourced": 0,
+  "claims_rebound_clause": 0,
+  "claims_rebound_law": 0,
+  "claims_downgraded": 0,
+  "score": 1.0
+ },
+ "_lang": "fr",
+ "number_warnings": [
+  {
+   "value": "24",
+   "context": "chiffre du visuel (milestones/date): « J+24 mois »"
+  }
+ ],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L4421",
+   "text": "I.-Engage la responsabilité de son auteur et l'oblige à réparer le préjudice causé le fait, dans le cadre de la\nnégociation commerciale, de la conclusion ou de l'exécution d'un contrat, par toute personne exerçant des\nactivités de production, de distribution ou de services :\n \n1° D'obtenir ou de tenter d'obtenir de l'autre partie un avantage ne correspondant à aucune contrepartie ou\nmanifestement disproportionné au regard de la valeur de la contrepartie consentie ;\n \n2° De soumettre ou de tenter de soumettre l'autre partie à des obligations créant un déséquilibre significatif\ndans les droits et obligations des parties ;\n \n3° D'imposer des pénalités logistiques ne respectant pas l'article L. 441-17 ;\n \n4° De pratiquer, à l'égard de l'autre partie, ou d'obtenir d'elle des prix, des délais de paiement, des conditions\nde vente ou des modalités de vente ou d'achat discriminatoires et non justifiés par des contreparties réelles\nprévues par la convention mentionnée à l'article L. 441-4 en créant, de ce fait, pour ce partenaire, un\ndésavantage ou un avantage dans la concurrence ;\n \n5° De ne pas avoir mené de bonne foi les négociations commerciales conformément à l'article L. 441-4,\nayant eu pour conséquence de ne pas aboutir à la conclusion d'un contrat dans le respect de la date butoir\nprévue à l'article L. 441-3.\n \nII.-Engage la responsabilité de son auteur et l'oblige à réparer le préjudice causé le fait, par toute\npersonne exerçant des activités de production, de distribution ou de services de rompre brutalement,\nmême partiellement, une relation commerciale établie, en l'absence d'un préavis écrit qui tienne compte\nnotamment de la durée de la relation commerciale, en référence aux usages du commerce ou aux accords\ninterprofessionnels, et, pour la détermination du prix applicable durant sa durée, des conditions économiques\ndu marché sur lequel opèrent les parties.\n \nEn cas de litige entre les parties sur la durée du préavis, la responsabilité de l'auteur de la rupture ne peut être\nengagée du chef d'une durée insuffisante dès lors qu'il a respecté un préavis de dix-huit mois.\n \nLes dispositions du présent II ne font pas obstacle à la faculté de résiliation sans préavis, en cas d'inexécution\npar l'autre partie de ses obligations ou en cas de force majeure.\n \n\nIII.-Engage la responsabilité de son auteur et l'oblige à réparer le préjudice causé le fait, par toute personne\nproposant un service d'intermédiation en ligne au sens du règlement (UE) 2019/1150 du Parlement européen\net du Conseil du 20 juin 2019 promouvant l'équité et la transparence pour les entreprises utilisatrices de\nservices d'intermédiation en ligne, de ne pas respecter les obligations expressément prévues par le même\nrèglement. \nToute clause ou pratique non expressément visée par ledit règlement est régie par les autres dispositions du\nprésent titre.",
+   "chunk_text": " le fait, par toute\npersonne exerçant des activités de production, de distribution ou de services de rompre brutalement,\nmême partiellement, une relation commerciale établie, en l'absence d'un préavis écrit qui tienne compte\nnotamment de la durée de la relation commerciale, en référence aux usages du commerce ou aux accords\ninterprofessionnels, et, pour la détermination du prix applicable durant sa durée, des conditions économiques\ndu marché sur lequel opèrent les parties.\nEn cas de litige entre les parties sur la durée du préavis, la responsabilité de l'auteur de la rupture ne peut être\nengagée du chef d'une durée insuffisante dès lors qu'il a respecté un préavis de dix-huit mois.\nLes dispositions du présent II ne font pas obstacle à la faculté de résiliation sans préavis, en cas d'inexécution\npar l'autre partie de ses obligations ou en cas de force majeure.",
+   "chunk_idx": 2,
+   "score": 0.6338370666196682
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L22836",
+   "text": "I.-Les données à caractère personnel collectées par les personnes mentionnées aux articles L. 228-2 à L.\n228-3-1 selon les modalités définies aux mêmes articles L. 228-2 à L. 228-3-1 font l'objet d'un traitement\nautomatisé mis en œuvre par la société émettrice aux fins d'identification des propriétaires de ses titres et de\ncommunication avec ces propriétaires pour faciliter leur participation aux assemblées générales, leur accès à\ntoute information intéressant l'activité de la société et, de façon générale, l'exercice de leurs droits. \nII.-Les données à caractère personnel collectées par les personnes mentionnées aux articles L. 228-2 à L.\n228-3-1 selon les modalités prévues aux mêmes articles L. 228-2 à L. 228-3-1 et par la société émettrice en\napplication du I du présent article ne peuvent être conservées que douze mois après que les responsables\nde traitement ont eu connaissance du fait que la personne dont les données à caractère personnel ont été\nenregistrées n'était plus propriétaire des titres. \nDurant la même période, lorsque le propriétaire des titres est une personne morale, celle-ci a le droit\nd'obtenir, dans les meilleurs délais, de toute personne traitant les informations recueillies selon les\nmodalités prévues aux articles L. 228-2 à L. 228-3-1 que les informations inexactes la concernant soient\nrectifiées et que les informations incomplètes soient complétées, y compris en fournissant une déclaration\ncomplémentaire.",
+   "chunk_text": "I.-Les données à caractère personnel collectées par les personnes mentionnées aux articles L. 228-2 à L.\n228-3-1 selon les modalités définies aux mêmes articles L. 228-2 à L. 228-3-1 font l'objet d'un traitement\nautomatisé mis en œuvre par la société émettrice aux fins d'identification des propriétaires de ses titres et de\ncommunication avec ces propriétaires pour faciliter leur participation aux assemblées générales, leur accès à\ntoute information intéressant l'activité de la société et, de façon générale, l'exercice de leurs droits. \nII.-Les données à caractère personnel collectées par les personnes mentionnées aux articles L. 228-2 à L.\n228-3-1 selon les modalités prévues aux mêmes articles L. 228-2 à L. 228-3-1 et par la société émettrice en\napplication du I du présent article ne peuvent être conservées que douze mois après que les responsables",
+   "chunk_idx": 0,
+   "score": 0.6045876957317737
+  },
+  {
+   "code": "Règlement (UE) 596/2014 (MAR)",
+   "article": "29",
+   "text": "Communication de données à caractère personnel à des pays tiers\n\n1.\n\nLes autorités compétentes d’un État membre peuvent transférer des données à caractère personnel vers un pays tiers sous réserve du respect des exigences du règlement (UE) 2016/679 du Parlement européen et du Conseil (\n14\n) et uniquement au cas par cas. Les autorités compétentes s’assurent qu’un tel transfert est nécessaire aux fins du présent règlement et que le pays tiers ne transfère pas les données vers un autre pays tiers sauf autorisation écrite expresse à cet effet et sous réserve du respect des conditions fixées par l’autorité compétente de l’État membre concerné.\n\n2.\n\nLes autorités compétentes d’un État membre ne divulguent les données à caractère personnel qu’elles ont reçues d’une autorité compétente d’un autre État membre à une autorité de surveillance d’un pays tiers que lorsque l’autorité compétente de l’État membre concerné a obtenu le consentement exprès de l’autorité compétente qui lui a communiqué ces données et, le cas échéant, sous réserve que les données soient divulguées uniquement aux fins pour lesquelles cette autorité compétente a donné son consentement.\n\nCHAPITRE 5\n\nMESURES ET SANCTIONS ADMINISTRATIVES",
+   "chunk_text": "Communication de données à caractère personnel à des pays tiers\n1.\nLes autorités compétentes d’un État membre peuvent transférer des données à caractère personnel vers un pays tiers sous réserve du respect des exigences du règlement (UE) 2016/679 du Parlement européen et du Conseil (\n14\n) et uniquement au cas par cas. Les autorités compétentes s’assurent qu’un tel transfert est nécessaire aux fins du présent règlement et que le pays tiers ne transfère pas les données vers un autre pays tiers sauf autorisation écrite expresse à cet effet et sous réserve du respect des conditions fixées par l’autorité compétente de l’État membre concerné.\n2.",
+   "chunk_idx": 0,
+   "score": 0.5976765632044484
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R123320",
+   "text": "Si le déclarant s'oppose à la mise à disposition de ses données à des fins de prospection en application du\nparagraphe 2 de l'article 21 du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril\n2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel\net à la libre circulation de ces données, son opposition est portée à la connaissance des administrations et du\npublic.\n \n\nPartie réglementaire\nLIVRE Ier : Du commerce en général.\n\nSous-",
+   "chunk_text": "Si le déclarant s'oppose à la mise à disposition de ses données à des fins de prospection en application du\nparagraphe 2 de l'article 21 du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril\n2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel\net à la libre circulation de ces données, son opposition est portée à la connaissance des administrations et du\npublic.\n \n\nPartie réglementaire\nLIVRE Ier : Du commerce en général.\n\nSous-",
+   "chunk_idx": 0,
+   "score": 0.5953888122752214
+  },
+  {
+   "code": "Code civil",
+   "article": "124517",
+   "text": "Les dispositions du présent chapitre ne portent pas atteinte aux droits dont la victime d'un dommage peut\nse prévaloir au titre du droit de la responsabilité contractuelle ou extracontractuelle ou au titre d'un régime\nspécial de responsabilité.\n \nLe producteur reste responsable des conséquences de sa faute et de celle des personnes dont il répond.",
+   "chunk_text": "Les dispositions du présent chapitre ne portent pas atteinte aux droits dont la victime d'un dommage peut\nse prévaloir au titre du droit de la responsabilité contractuelle ou extracontractuelle ou au titre d'un régime\nspécial de responsabilité.\n \nLe producteur reste responsable des conséquences de sa faute et de celle des personnes dont il répond.",
+   "chunk_idx": 0,
+   "score": 0.5921066435229927
+  },
+  {
+   "code": "Code civil",
+   "article": "11271",
+   "text": "Quiconque propose à titre professionnel, par voie électronique, la fourniture de biens ou la prestation\nde services, met à disposition les stipulations contractuelles applicables d'une manière qui permette leur\nconservation et leur reproduction.\n \nL'auteur d'une offre reste engagé par elle tant qu'elle est accessible par voie électronique de son fait.\n \nL'offre énonce en outre :\n \n1° Les différentes étapes à suivre pour conclure le contrat par voie électronique ;\n \n\n2° Les moyens techniques permettant au destinataire de l'offre, avant la conclusion du contrat, d'identifier\nd'éventuelles erreurs commises dans la saisie des données et de les corriger ;\n \n3° Les langues proposées pour la conclusion du contrat au nombre desquelles doit figurer la langue\nfrançaise ;\n \n4° Le cas échéant, les modalités d'archivage du contrat par l'auteur de l'offre et les conditions d'accès au\ncontrat archivé ;\n \n5° Les moyens de consulter par voie électronique les règles professionnelles et commerciales auxquelles\nl'auteur de l'offre entend, le cas échéant, se soumettre.",
+   "chunk_text": "Quiconque propose à titre professionnel, par voie électronique, la fourniture de biens ou la prestation\nde services, met à disposition les stipulations contractuelles applicables d'une manière qui permette leur\nconservation et leur reproduction.\nL'auteur d'une offre reste engagé par elle tant qu'elle est accessible par voie électronique de son fait.\nL'offre énonce en outre :\n1° Les différentes étapes à suivre pour conclure le contrat par voie électronique ;\n2° Les moyens techniques permettant au destinataire de l'offre, avant la conclusion du contrat, d'identifier\nd'éventuelles erreurs commises dans la saisie des données et de les corriger ;\n3° Les langues proposées pour la conclusion du contrat au nombre desquelles doit figurer la langue\nfrançaise ;\n4° Le cas échéant, les modalités d'archivage du contrat par l'auteur de l'offre et les conditions d'accès au\ncontrat archivé ;",
+   "chunk_idx": 0,
+   "score": 0.5648909631326509
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L52627",
+   "text": "L'entrepreneur individuel peut céder à titre onéreux, transmettre à titre gratuit entre vifs ou apporter en\nsociété l'intégralité de son patrimoine professionnel, sans procéder à la liquidation de celui-ci. Le transfert\nnon intégral d'éléments de ce patrimoine demeure soumis aux conditions légales applicables à la nature dudit\ntransfert et, le cas échéant, à celle du ou des éléments transférés.\n \n \nLe transfert universel du patrimoine professionnel emporte cession des droits, biens, obligations et sûretés\ndont celui-ci est constitué. Il peut être consenti à titre onéreux ou gratuit. Lorsque le bénéficiaire est une\nsociété, le transfert des droits, biens et obligations peut revêtir la forme d'un apport.\n \n \nSous réserve de la présente section, les dispositions légales relatives à la vente, à la donation ou à l'apport\nen société de biens de toute nature sont applicables, selon le cas. Il en est de même des dispositions légales\nrelatives à la cession de créances, de dettes et de contrats.\n \n \nDans le cas où le cédant s'est obligé contractuellement à ne pas céder un élément de son patrimoine\nprofessionnel ou à ne pas transférer celui-ci à titre universel, l'inexécution de cette obligation engage sa\nresponsabilité sur l'ensemble de ses biens, sans emporter la nullité du transfert.\n \n \nLe transfert de propriété ainsi opéré n'est opposable aux tiers qu'à compter de sa publicité, dans des\nconditions prévues par décret.",
+   "chunk_text": "L'entrepreneur individuel peut céder à titre onéreux, transmettre à titre gratuit entre vifs ou apporter en\nsociété l'intégralité de son patrimoine professionnel, sans procéder à la liquidation de celui-ci. Le transfert\nnon intégral d'éléments de ce patrimoine demeure soumis aux conditions légales applicables à la nature dudit\ntransfert et, le cas échéant, à celle du ou des éléments transférés.\nLe transfert universel du patrimoine professionnel emporte cession des droits, biens, obligations et sûretés\ndont celui-ci est constitué. Il peut être consenti à titre onéreux ou gratuit. Lorsque le bénéficiaire est une\nsociété, le transfert des droits, biens et obligations peut revêtir la forme d'un apport.\nSous réserve de la présente section, les dispositions légales relatives à la vente, à la donation ou à l'apport",
+   "chunk_idx": 0,
+   "score": 0.54893674832345
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L44212",
+   "text": "I. - Pour l'application du présent article, on entend par :\n \n1° “Service d'informatique en nuage” : un service numérique fourni à un client qui permet un accès par\nréseau en tout lieu et à la demande à un ensemble partagé de ressources informatiques configurables,\nmodulables et variables de nature centralisée, distribuée ou fortement distribuée, qui peuvent être rapidement\nmobilisées et libérées avec un minimum d'efforts de gestion ou d'interaction avec le fournisseur de services ;\n \n2° “Avoir d'informatique en nuage” : un avantage octroyé par un fournisseur de services d'informatique en\nnuage à un client, défini au 3° du présent I, utilisable sur ses différents services, sous la forme d'un montant\nde crédits offerts ou d'une quantité de services offerts ;\n \n3° “Client” : une personne physique ou morale qui a noué une relation contractuelle avec un fournisseur\nde services d'informatique en nuage dans le but d'utiliser un ou plusieurs de ses services d'informatique en\nnuage ;\n \n4° “Autopréférence” : le fait, pour un fournisseur de services d'informatique en nuage qui fournit également\ndes logiciels, de fournir un logiciel à un client par le biais des services d'un fournisseur de services\nd'informatique en nuage tiers dans des conditions tarifaires et fonctionnelles qui diffèrent sensiblement\nde celles dans lesquelles le fournisseur fournit ce même logiciel par le biais de son propre service\nd'informatique en nuage, lorsque ces différences de tarifs et de fonctionnalités ne sont pas justifiées.\n \nII. - Un fournisseur de services d'informatique en nuage ne peut octroyer un avoir d'informatique en nuage à\nune personne exerçant des activités de production, de distribution ou de services que pour une durée limitée.\n\n \nL'octroi d'un avoir d'informatique en nuage ne peut être assorti d'une condition d'exclusivité, de quelque\nnature que ce soit, du bénéficiaire vis-à-vis du fournisseur de cet avoir.\n \nUn décret en Conseil d'Etat précise les modalités d'application du présent II, notamment les différents types\nd'avoirs d'informatique en nuage. Il définit pour chacun d'eux une durée de validité maximale, qui ne peut\nexcéder un an, y compris si l'octroi de cet avoir est renouvelé.\n \nIII. - Toute conclusion d'un contrat en violation du II est punie d'une amende administrative, dont le montant\nne peut excéder 200 000 euros pour une personne physique et un million d'euros pour une personne morale.\nLe maximum de l'amende encourue est porté à 400 000 euros pour une personne physique et deux millions\nd'euros pour une personne morale en cas de réitération du manquement dans un délai de deux ans à compter\nde la date à laquelle la première décision de sanction est devenue définitive.\n \nIV. - Il est interdit à toute personne de subordonner la vente d'un produit ou d'un service à la conclusion\nconcomitante d'un contrat de fourniture de services d'informatique en nuage dès lors que celle-ci constitue\nune pratique commerciale déloyale au sens de l'article L. 121-1 du code de la consommation.\n \nV. - L'Autorité de la concurrence peut, soit d'office, soit à la demande du ministre chargé du numérique\nou de toute personne morale concernée, se saisir de tout signalement effectué vis-à-vis des pratiques\nd'autopréférence. Elle les sanctionne ou adopte toute mesure nécessaire, le cas échéant, sur le fondement\ndes titres II et VI du présent livre. L'Autorité de la concurrence dispose, pour la mise en œuvre de ces\ndispositions, des pouvoirs qui lui sont reconnus au titre V du présent livre.\n\nconcurrence et d'autres pratiques prohibées.\n\ndenrées alimentaires",
+   "chunk_text": "I. - Pour l'application du présent article, on entend par :\n1° “Service d'informatique en nuage” : un service numérique fourni à un client qui permet un accès par\nréseau en tout lieu et à la demande à un ensemble partagé de ressources informatiques configurables,\nmodulables et variables de nature centralisée, distribuée ou fortement distribuée, qui peuvent être rapidement\nmobilisées et libérées avec un minimum d'efforts de gestion ou d'interaction avec le fournisseur de services ;\n2° “Avoir d'informatique en nuage” : un avantage octroyé par un fournisseur de services d'informatique en\nnuage à un client, défini au 3° du présent I, utilisable sur ses différents services, sous la forme d'un montant\nde crédits offerts ou d'une quantité de services offerts ;\n3° “Client” : une personne physique ou morale qui a noué une relation contractuelle avec un fournisseur",
+   "chunk_idx": 0,
+   "score": 0.5476509236500313
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L62213",
+   "text": "I. - Nonobstant toute disposition légale ou toute clause contractuelle, aucune indivisibilité, résiliation ou\nrésolution d'un contrat en cours ne peut résulter du seul fait de l'ouverture d'une procédure de sauvegarde.\n \nLe cocontractant doit remplir ses obligations malgré le défaut d'exécution par le débiteur d'engagements\nantérieurs au jugement d'ouverture. Le défaut d'exécution de ces engagements n'ouvre droit au profit des\ncréanciers qu'à déclaration au passif.\n \nII. - L'administrateur a seul la faculté d'exiger l'exécution des contrats en cours en fournissant la prestation\npromise au cocontractant du débiteur.\n \nAu vu des documents prévisionnels dont il dispose, l'administrateur s'assure, au moment où il demande\nl'exécution du contrat, qu'il disposera des fonds nécessaires pour assurer le paiement en résultant. S'il s'agit\nd'un contrat à exécution ou paiement échelonnés dans le temps, l'administrateur y met fin s'il lui apparaît\nqu'il ne disposera pas des fonds nécessaires pour remplir les obligations du terme suivant.\n \nIII. - Le contrat en cours est résilié de plein droit :\n \n1° Après une mise en demeure de prendre parti sur la poursuite du contrat adressée par le cocontractant à\nl'administrateur et restée plus d'un mois sans réponse. Avant l'expiration de ce délai, le juge-commissaire\npeut impartir à l'administrateur un délai plus court ou lui accorder une prolongation, qui ne peut excéder\ndeux mois, pour se prononcer ;\n \n2° A défaut de paiement dans les conditions définies au II et d'accord du cocontractant pour poursuivre\nles relations contractuelles. En ce cas, le ministère public, l'administrateur, le mandataire judiciaire ou un\ncontrôleur peut saisir le tribunal aux fins de mettre fin à la période d'observation.\n \n\nIV. - A la demande de l'administrateur, la résiliation est prononcée par le juge-commissaire si elle est\nnécessaire à la sauvegarde du débiteur et ne porte pas une atteinte excessive aux intérêts du cocontractant.\n \nV. - Si l'administrateur n'use pas de la faculté de poursuivre le contrat ou y met fin dans les conditions du II\nou encore si la résiliation est prononcée en application du IV, l'inexécution peut donner lieu à des dommages\net intérêts au profit du cocontractant, dont le montant doit être déclaré au passif. Le cocontractant peut\nnéanmoins différer la restitution des sommes versées en excédent par le débiteur en exécution du contrat\njusqu'à ce qu'il ait été statué sur les dommages et intérêts.\n \nVI. - Les dispositions du présent article ne concernent pas les contrats de travail. Elles ne concernent pas non\nplus le contrat de fiducie, à l'exception de la convention en exécution de laquelle le débiteur conserve l'usage\nou la jouissance de biens ou droits transférés dans un patrimoine fiduciaire.",
+   "chunk_text": "demande\nl'exécution du contrat, qu'il disposera des fonds nécessaires pour assurer le paiement en résultant. S'il s'agit\nd'un contrat à exécution ou paiement échelonnés dans le temps, l'administrateur y met fin s'il lui apparaît\nqu'il ne disposera pas des fonds nécessaires pour remplir les obligations du terme suivant.\nIII. - Le contrat en cours est résilié de plein droit :\n1° Après une mise en demeure de prendre parti sur la poursuite du contrat adressée par le cocontractant à\nl'administrateur et restée plus d'un mois sans réponse. Avant l'expiration de ce délai, le juge-commissaire\npeut impartir à l'administrateur un délai plus court ou lui accorder une prolongation, qui ne peut excéder\ndeux mois, pour se prononcer ;\n2° A défaut de paiement dans les conditions définies au II et d'accord du cocontractant pour poursuivre",
+   "chunk_idx": 1,
+   "score": 0.5463372845407166
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L4415",
+   "text": "Une convention écrite est établie, dans le respect des articles L. 441-1 et L. 442-1 à L. 442-3, pour tout\nachat de produits manufacturés, fabriqués à la demande de l'acheteur en vue d'être intégrés dans sa propre\nproduction, dont le montant est supérieur à un seuil fixé par décret. Elle mentionne les conditions convenues\nentre les parties, notamment :\n \n1° L'objet de la convention et les obligations respectives des parties ;\n \n2° Le prix ou les modalités de sa détermination ;\n \n3° Les conditions de facturation et de règlement ;\n \n4° Les responsabilités respectives des parties et les garanties, telles que, le cas échéant, les modalités\nd'application d'une réserve de propriété ;\n \n5° Les règles régissant la propriété intellectuelle entre les parties lorsque la nature de la convention le\njustifie ;\n \n6° La durée de la convention ainsi que les modalités de sa résiliation ;\n \n7° Les modalités de règlement des différends quant à l'exécution de la convention et, si les parties décident\nd'y recourir, les modalités de mise en place d'une médiation.",
+   "chunk_text": "orsque la nature de la convention le\njustifie ;\n6° La durée de la convention ainsi que les modalités de sa résiliation ;\n7° Les modalités de règlement des différends quant à l'exécution de la convention et, si les parties décident\nd'y recourir, les modalités de mise en place d'une médiation.",
+   "chunk_idx": 1,
+   "score": 0.5361297327885631
+  }
+ ],
+ "_pages": 5
+}

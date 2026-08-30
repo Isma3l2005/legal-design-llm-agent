@@ -1,0 +1,650 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE LOCATION D'UN LOGEMENT NU À USAGE D'HABITATION",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Ce bail d'habitation de trois ans entre M. Gilbert Fabre et Mme Amina Rahmani prévoit un loyer mensuel de 950 euros, un dépôt de garantie de 900 euros et des obligations claires pour les deux parties. Le contrat prévoit la révision annuelle du loyer, la remise d'un état des lieux et l'assurance obligatoire de la locataire. Le bail est régi par la loi du 6 juillet 1989 et peut être résilié avec un préavis de trois mois, réduit à un mois dans les zones tendues.",
+ "sections": [
+  {
+   "title": "Objet",
+   "text": "Le bailleur loue à la locataire le logement type trois pièces de 62 mètres carrés, sis 14 rue Saint-Rome, 31000 Toulouse, avec ses équipements énumérés à l'état des lieux, à usage exclusif d'habitation.",
+   "key_points": [
+    "Location d'un logement de 62 m²",
+    "Usage exclusif d'habitation"
+   ],
+   "claims": [
+    {
+     "text": "Le bailleur loue un logement de 62 m² à la locataire.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Durée",
+   "text": "Le bail est conclu pour une durée de trois (3) ans à compter du 1er juillet 2026, la Locataire étant personne physique. Il se renouvelle par tacite reconduction à l'expiration de cette durée, sauf congé délivré dans les formes légales.",
+   "key_points": [
+    "Durée initiale de 3 ans",
+    "Renouvellement tacite"
+   ],
+   "claims": [
+    {
+     "text": "Le bail est conclu pour une durée de trois ans.",
+     "sources": [],
+     "quote": "",
+     "kind": "duree",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Le bail se renouvelle tacitement à l'expiration.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Loyer, charges et mode de paiement",
+   "text": "Le loyer mensuel est fixé à 950 euros, charges comprises, auquel s'ajoute une provision sur charges de 60 euros par mois. Le loyer est payable d'avance le 5 de chaque mois. La révision annuelle du loyer ne pourra excéder la variation de l'indice de référence des loyers publié par l'INSEE.",
+   "key_points": [
+    "Loyer mensuel de 950 €",
+    "Provision de charges de 60 €",
+    "Paiement le 5 de chaque mois",
+    "Révision limitée à l'indice INSEE"
+   ],
+   "claims": [
+    {
+     "text": "Le loyer mensuel est de 950 euros, charges comprises.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Le loyer mensuel est fixé à 950 euros, charges comprises, auquel s'ajoute une provision sur charges de 60 euros par mois.",
+     "kind": "montant",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. L14518"
+     ]
+    },
+    {
+     "text": "Le loyer est payable d'avance le 5 de chaque mois.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Le loyer est payable d'avance le 5 de chaque mois.",
+     "kind": "obligation",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. L14518"
+     ]
+    },
+    {
+     "text": "La révision annuelle ne peut excéder l'indice INSEE.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "La révision annuelle du loyer ne pourra excéder la variation de l'indice de référence des loyers publié par l'INSEE.",
+     "kind": "interdiction",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. L14518"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dépôt de garantie",
+   "text": "La Locataire verse à la signature un dépôt de garantie de 900 euros, correspondant à un mois de loyer hors charges, restituable dans un délai d'un mois à compter de la restitution des clés, déduction faite des sommes éventuellement dues.",
+   "key_points": [
+    "Dépôt de 900 €",
+    "Restitution dans un mois après restitution des clés"
+   ],
+   "claims": [
+    {
+     "text": "La locataire verse un dépôt de garantie de 900 euros.",
+     "sources": [
+      "L2"
+     ],
+     "quote": "La Locataire verse à la signature un dépôt de garantie de 900 euros, correspondant à un mois de loyer hors charges, restituable dans un délai d'un mois à compter de la restitution des clés, déduction faite des sommes éventuellement dues.",
+     "kind": "montant",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. L1454"
+     ]
+    },
+    {
+     "text": "Le dépôt est restituable dans un délai d'un mois après restitution des clés.",
+     "sources": [
+      "L2"
+     ],
+     "quote": "Le dépôt est restituable dans un délai d'un mois à compter de la restitution des clés.",
+     "kind": "obligation",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. L1454"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Obligations des parties",
+   "text": "Le Bailleur délivre un logement décent et en assure la jouissance paisible ; il est tenu des réparations autres que locatives. La Locataire use du logement en bon père de famille et répond des menues réparations ainsi que de l'entretien courant.",
+   "key_points": [
+    "Bailleur : logement décent, jouissance paisible, réparations non locatives",
+    "Locataire : bon père de famille, menues réparations, entretien courant"
+   ],
+   "claims": [
+    {
+     "text": "Le bailleur doit délivrer un logement décent et assurer la jouissance paisible.",
+     "sources": [
+      "L3"
+     ],
+     "quote": "Le bailleur doit délivrer un logement décent et assurer la jouissance paisible.",
+     "kind": "obligation",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. R14537"
+     ]
+    },
+    {
+     "text": "Le bailleur est tenu des réparations autres que locatives.",
+     "sources": [
+      "L4"
+     ],
+     "quote": "Le bailleur est tenu des réparations autres que locatives.",
+     "kind": "obligation",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. L145402"
+     ]
+    },
+    {
+     "text": "La locataire doit utiliser le logement en bon père de famille.",
+     "sources": [
+      "L5"
+     ],
+     "quote": "La locataire doit utiliser le logement en bon père de famille.",
+     "kind": "obligation",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. L14512"
+     ]
+    },
+    {
+     "text": "La locataire est responsable des menues réparations et de l'entretien courant.",
+     "sources": [
+      "L6"
+     ],
+     "quote": "La locataire est responsable des menues réparations et de l'entretien courant.",
+     "kind": "obligation",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Congé et préavis",
+   "text": "Chacune des parties pourra donner congé en respectant un préavis de trois (3) mois à l'initiative de la Locataire, réduit à un mois dans les zones tendues, le Bailleur devant respecter les formes et délais de la loi du 6 juillet 1989.",
+   "key_points": [
+    "Préavis de 3 mois (1 mois zones tendues)",
+    "Conformité aux formes légales"
+   ],
+   "claims": [
+    {
+     "text": "Chaque partie peut donner congé avec un préavis de trois mois.",
+     "sources": [
+      "L7"
+     ],
+     "quote": "Chaque partie peut donner congé avec un préavis de trois mois.",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Le préavis est réduit à un mois dans les zones tendues.",
+     "sources": [
+      "L8"
+     ],
+     "quote": "Le préavis est réduit à un mois dans les zones tendues.",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Assurance et état des lieux",
+   "text": "La Locataire s'engage à assurer le logement contre les risques locatifs et à en justifier annuellement. Un état des lieux contradictoire est dressé à l'entrée dans les lieux.",
+   "key_points": [
+    "Assurance obligatoire",
+    "Justification annuelle",
+    "État des lieux contradictoire à l'entrée"
+   ],
+   "claims": [
+    {
+     "text": "La locataire doit assurer le logement contre les risques locatifs.",
+     "sources": [
+      "L9"
+     ],
+     "quote": "La locataire doit assurer le logement contre les risques locatifs.",
+     "kind": "obligation",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "La locataire doit justifier annuellement de son assurance.",
+     "sources": [
+      "L10"
+     ],
+     "quote": "La locataire doit justifier annuellement de son assurance.",
+     "kind": "obligation",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Un état des lieux contradictoire est dressé à l'entrée.",
+     "sources": [
+      "L11"
+     ],
+     "quote": "Un état des lieux contradictoire est dressé à l'entrée.",
+     "kind": "obligation",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Droit applicable",
+   "text": "Le présent bail est régi par la loi n° 89-462 du 6 juillet 1989 et par les dispositions impératives du code de la construction et de l'habitation. Tout litige relève du tribunal judiciaire de Toulouse.",
+   "key_points": [
+    "Réglementation par la loi du 6 juillet 1989",
+    "Litiges au tribunal de Toulouse"
+   ],
+   "claims": [
+    {
+     "text": "Le bail est régi par la loi n° 89-462 du 6 juillet 1989.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Tout litige relève du tribunal judiciaire de Toulouse.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Durée inférieure à 9 ans",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L2"
+   ],
+   "basis": "L1454",
+   "basis_refs": [
+    "Code de commerce · art. L1454"
+   ]
+  },
+  {
+   "label": "Révision loyer limitée",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "L1"
+   ],
+   "basis": null,
+   "basis_refs": [
+    "Code de commerce · art. L14518"
+   ]
+  },
+  {
+   "label": "Dépôt restituable",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "L2"
+   ],
+   "basis": null,
+   "basis_refs": [
+    "Code de commerce · art. L1454"
+   ]
+  },
+  {
+   "label": "Assurance obligatoire",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "L9"
+   ],
+   "basis": null,
+   "basis_refs": []
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Dépôt",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Assurance",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Entrée",
+    "role": "outcome"
+   },
+   {
+    "id": "E",
+    "label": "Renouvellement",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "A",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "E",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 202,
+  "_used_w": 390
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 2,
+   "priority": 1,
+   "why": "Durée et renouvellement du bail",
+   "spec": {
+    "milestones": [
+     {
+      "date": "2026-07-01",
+      "label": "Début du bail",
+      "status": "past"
+     },
+     {
+      "date": "2029-06-30",
+      "label": "Fin du bail",
+      "status": "future"
+     },
+     {
+      "date": "2029-07-01",
+      "label": "Renouvellement tacite",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 4,
+   "priority": 2,
+   "why": "Exposition aux risques clés du bail",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Durée",
+      "level": "high",
+      "description": "Durée inférieure à 9 ans",
+      "deadline": null
+     },
+     {
+      "concept": "Loyer",
+      "level": "medium",
+      "description": "Révision limitée à l'indice INSEE",
+      "deadline": null
+     },
+     {
+      "concept": "Dépôt",
+      "level": "medium",
+      "description": "Restitution dans un mois",
+      "deadline": null
+     },
+     {
+      "concept": "Assurance",
+      "level": "medium",
+      "description": "Obligation d'assurance locative",
+      "deadline": null
+     }
+    ]
+   }
+  },
+  {
+   "type": "obligation_matrix",
+   "anchor": 5,
+   "priority": 3,
+   "why": "Suivi des obligations principales",
+   "spec": {
+    "obligations": [
+     {
+      "obligor": "Bailleur",
+      "obligee": "Locataire",
+      "duty": "Délivrer logement décent et assurer jouissance paisible",
+      "deadline": null,
+      "status": "pending"
+     },
+     {
+      "obligor": "Bailleur",
+      "obligee": "Locataire",
+      "duty": "Effectuer réparations autres que locatives",
+      "deadline": null,
+      "status": "pending"
+     },
+     {
+      "obligor": "Locataire",
+      "obligee": "Bailleur",
+      "duty": "Utiliser logement en bon père de famille",
+      "deadline": null,
+      "status": "pending"
+     },
+     {
+      "obligor": "Locataire",
+      "obligee": "Bailleur",
+      "duty": "Effectuer menues réparations et entretien courant",
+      "deadline": null,
+      "status": "pending"
+     },
+     {
+      "obligor": "Locataire",
+      "obligee": "Bailleur",
+      "duty": "Payer loyer mensuel le 5",
+      "deadline": null,
+      "status": "pending"
+     },
+     {
+      "obligor": "Locataire",
+      "obligee": "Bailleur",
+      "duty": "Assurer logement et justifier annuellement",
+      "deadline": null,
+      "status": "pending"
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [
+  {
+   "code": "Contract",
+   "article": "L1",
+   "exact_quote_from_context": "Le loyer mensuel est fixé à 950 euros, charges comprises, auquel s'ajoute une provision sur charges de 60 euros par mois."
+  },
+  {
+   "code": "Contract",
+   "article": "L2",
+   "exact_quote_from_context": "La Locataire verse à la signature un dépôt de garantie de 900 euros, correspondant à un mois de loyer hors charges, restituable dans un délai d'un mois à compter de la restitution des clés, déduction faite des sommes éventuellement dues."
+  },
+  {
+   "code": "Contract",
+   "article": "L3",
+   "exact_quote_from_context": "Le bailleur doit délivrer un logement décent et assurer la jouissance paisible."
+  },
+  {
+   "code": "Contract",
+   "article": "L4",
+   "exact_quote_from_context": "Le bailleur est tenu des réparations autres que locatives."
+  },
+  {
+   "code": "Contract",
+   "article": "L5",
+   "exact_quote_from_context": "La locataire doit utiliser le logement en bon père de famille."
+  },
+  {
+   "code": "Contract",
+   "article": "L6",
+   "exact_quote_from_context": "La locataire est responsable des menues réparations et de l'entretien courant."
+  },
+  {
+   "code": "Contract",
+   "article": "L7",
+   "exact_quote_from_context": "Chaque partie peut donner congé avec un préavis de trois mois."
+  },
+  {
+   "code": "Contract",
+   "article": "L8",
+   "exact_quote_from_context": "Le préavis est réduit à un mois dans les zones tendues."
+  },
+  {
+   "code": "Contract",
+   "article": "L9",
+   "exact_quote_from_context": "La locataire doit assurer le logement contre les risques locatifs."
+  },
+  {
+   "code": "Contract",
+   "article": "L10",
+   "exact_quote_from_context": "La locataire doit justifier annuellement de son assurance."
+  },
+  {
+   "code": "Contract",
+   "article": "L11",
+   "exact_quote_from_context": "Un état des lieux contradictoire est dressé à l'entrée."
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L14518",
+   "exact_quote_from_context": "Le bailleur a le droit de refuser le renouvellement du bail pour construire ou reconstruire l'immeuble existant, à charge de payer au locataire évincé l'indemnité d'éviction prévue à l'article L. 145-14."
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1454",
+   "exact_quote_from_context": "La durée du contrat de location ne peut être inférieure à neuf ans."
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R14537",
+   "exact_quote_from_context": "Les informations mentionnées aux 1° et 2° de l'article L. 145-40-2 sont communiquées au locataire dans le délai de deux mois à compter de chaque échéance triennale."
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L145402",
+   "exact_quote_from_context": "Tout contrat de location comporte un inventaire précis et limitatif des catégories de charges, impôts, taxes et redevances liés à ce bail, comportant l'indication de leur répartition entre le bailleur et le locataire."
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L14512",
+   "exact_quote_from_context": "La durée du bail renouvelé est de neuf ans sauf accord des parties pour une durée plus longue."
+  }
+ ],
+ "grounding": {
+  "claims_total": 19,
+  "claims_supported": 0,
+  "claims_unsupported": 14,
+  "claims_unsourced": 5,
+  "score": 0.0
+ },
+ "_lang": "fr",
+ "number_warnings": [
+  {
+   "value": "9",
+   "context": "Durée inférieure à 9 ans"
+  },
+  {
+   "value": "2029",
+   "context": "chiffre du visuel (milestones/date): « 2029-06-30 »"
+  }
+ ],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L14518",
+   "text": "Le bailleur a le droit de refuser le renouvellement du bail pour construire ou reconstruire l'immeuble existant,\nà charge de payer au locataire évincé l'indemnité d'éviction prévue à l'article L. 145-14.\n \nIl en est de même pour effectuer des travaux nécessitant l'évacuation des lieux compris dans un secteur ou\npérimètre prévu aux articles L. 313-4 et L. 313-4-2 du code de l'urbanisme et autorisés ou prescrits dans les\nconditions prévues audits articles.\n \nToutefois, le bailleur peut se soustraire au paiement de cette indemnité en offrant au locataire évincé un local\ncorrespondant à ses besoins et possibilités, situé à un emplacement équivalent.\n \n\nLe cas échéant, le locataire perçoit une indemnité compensatrice de sa privation temporaire de jouissance\net de la moins-value de son fonds. Il est en outre remboursé de ses frais normaux de déménagement et\nd'emménagement.\n \nLorsque le bailleur invoque le bénéfice du présent article, il doit, dans l'acte de refus de renouvellement ou\ndans le congé, viser les dispositions de l'alinéa 3 et préciser les nouvelles conditions de location. Le locataire\ndoit, dans un délai de trois mois, soit faire connaître par acte extrajudiciaire ou par lettre recommandée avec\ndemande d'avis de réception son acceptation, soit saisir la juridiction compétente dans les conditions prévues\nà l'article L. 145-58.\n \nSi les parties sont seulement en désaccord sur les conditions du nouveau bail, celles-ci sont fixées selon la\nprocédure prévue à l'article L. 145-56.",
+   "chunk_text": "nce\net de la moins-value de son fonds. Il est en outre remboursé de ses frais normaux de déménagement et\nd'emménagement.\nLorsque le bailleur invoque le bénéfice du présent article, il doit, dans l'acte de refus de renouvellement ou\ndans le congé, viser les dispositions de l'alinéa 3 et préciser les nouvelles conditions de location. Le locataire\ndoit, dans un délai de trois mois, soit faire connaître par acte extrajudiciaire ou par lettre recommandée avec\ndemande d'avis de réception son acceptation, soit saisir la juridiction compétente dans les conditions prévues\nà l'article L. 145-58.\nSi les parties sont seulement en désaccord sur les conditions du nouveau bail, celles-ci sont fixées selon la\nprocédure prévue à l'article L. 145-56.",
+   "chunk_idx": 1,
+   "score": 0.5717176730485898
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1454",
+   "text": "La durée du contrat de location ne peut être inférieure à neuf ans.\n \nToutefois, le preneur a la faculté de donner congé à l'expiration d'une période triennale, au moins six mois\nà l'avance, par lettre recommandée avec demande d'avis de réception ou par acte extrajudiciaire. Les baux\nconclus pour une durée supérieure à neuf ans, les baux des locaux construits en vue d'une seule utilisation,\nles baux des locaux à usage exclusif de bureaux et ceux des locaux de stockage mentionnés au 3° du III de\nl'article 231 ter du code général des impôts peuvent comporter des stipulations contraires.\n \nLe bailleur a la même faculté, dans les formes et délai de l'article L. 145-9, s'il entend invoquer les\ndispositions des articles L. 145-18, L. 145-21, L. 145-23-1 et L. 145-24 afin de construire, de reconstruire\nou de surélever l'immeuble existant, de réaffecter le local d'habitation accessoire à cet usage, de transformer\nà usage principal d'habitation un immeuble existant par reconstruction, rénovation ou réhabilitation ou\nd'exécuter des travaux prescrits ou autorisés dans le cadre d'une opération de restauration immobilière et en\ncas de démolition de l'immeuble dans le cadre d'un projet de renouvellement urbain.\n \nLe preneur ayant demandé à bénéficier de ses droits à la retraite du régime social auquel il est affilié ou ayant\nété admis au bénéfice d'une pension d'invalidité attribuée dans le cadre de ce régime social a la faculté de\ndonner congé dans les formes et délais prévus au deuxième alinéa du présent article. Il en est de même pour\nses ayants droit en cas de décès du preneur.\n \nLes dispositions de l'alinéa précédent sont applicables à l'associé unique d'une entreprise unipersonnelle\nà responsabilité limitée, ou au gérant majoritaire depuis au moins deux ans d'une société à responsabilité\nlimitée, lorsque celle-ci est titulaire du bail.",
+   "chunk_text": "La durée du contrat de location ne peut être inférieure à neuf ans.\nToutefois, le preneur a la faculté de donner congé à l'expiration d'une période triennale, au moins six mois\nà l'avance, par lettre recommandée avec demande d'avis de réception ou par acte extrajudiciaire. Les baux\nconclus pour une durée supérieure à neuf ans, les baux des locaux construits en vue d'une seule utilisation,\nles baux des locaux à usage exclusif de bureaux et ceux des locaux de stockage mentionnés au 3° du III de\nl'article 231 ter du code général des impôts peuvent comporter des stipulations contraires.\nLe bailleur a la même faculté, dans les formes et délai de l'article L. 145-9, s'il entend invoquer les\ndispositions des articles L. 145-18, L. 145-21, L. 145-23-1 et L. 145-24 afin de construire, de reconstruire",
+   "chunk_idx": 0,
+   "score": 0.5503202314582996
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R14537",
+   "text": "Les informations mentionnées aux 1° et 2° de l'article L. 145-40-2 sont communiquées au locataire dans\nle délai de deux mois à compter de chaque échéance triennale. A la demande du locataire, le bailleur lui\ncommunique tout document justifiant le montant de ces travaux.\n\nPartie réglementaire\nLIVRE Ier : Du commerce en général.\n\navec demande d'avis de réception",
+   "chunk_text": "Les informations mentionnées aux 1° et 2° de l'article L. 145-40-2 sont communiquées au locataire dans\nle délai de deux mois à compter de chaque échéance triennale. A la demande du locataire, le bailleur lui\ncommunique tout document justifiant le montant de ces travaux.\n\nPartie réglementaire\nLIVRE Ier : Du commerce en général.\n\navec demande d'avis de réception",
+   "chunk_idx": 0,
+   "score": 0.5294482676430325
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L145402",
+   "text": "Tout contrat de location comporte un inventaire précis et limitatif des catégories de charges, impôts, taxes\net redevances liés à ce bail, comportant l'indication de leur répartition entre le bailleur et le locataire. Cet\ninventaire donne lieu à un état récapitulatif annuel adressé par le bailleur au locataire dans un délai fixé par\nvoie réglementaire. En cours de bail, le bailleur informe le locataire des charges, impôts, taxes et redevances\nnouveaux.\n \nLors de la conclusion du contrat de location, puis tous les trois ans, le bailleur communique à chaque\nlocataire :\n \n1° Un état prévisionnel des travaux qu'il envisage de réaliser dans les trois années suivantes, assorti d'un\nbudget prévisionnel ;\n \n2° Un état récapitulatif des travaux qu'il a réalisés dans les trois années précédentes, précisant leur coût.\n \nDans un ensemble immobilier comportant plusieurs locataires, le contrat de location précise la répartition\ndes charges ou du coût des travaux entre les différents locataires occupant cet ensemble. Cette répartition\nest fonction de la surface exploitée. Le montant des impôts, taxes et redevances pouvant être imputés au\nlocataire correspond strictement au local occupé par chaque locataire et à la quote-part des parties communes\n\nnécessaires à l'exploitation de la chose louée. En cours de bail, le bailleur est tenu d'informer les locataires de\ntout élément susceptible de modifier la répartition des charges entre locataires.\n \nUn décret en Conseil d'Etat fixe les modalités d'application du présent article. Il précise les charges, les\nimpôts, taxes et redevances qui, en raison de leur nature, ne peuvent être imputés au locataire et les modalités\nd'information des preneurs.\n \n\nLIVRE Ier : Du commerce en général.",
+   "chunk_text": "Tout contrat de location comporte un inventaire précis et limitatif des catégories de charges, impôts, taxes\net redevances liés à ce bail, comportant l'indication de leur répartition entre le bailleur et le locataire. Cet\ninventaire donne lieu à un état récapitulatif annuel adressé par le bailleur au locataire dans un délai fixé par\nvoie réglementaire. En cours de bail, le bailleur informe le locataire des charges, impôts, taxes et redevances\nnouveaux.\nLors de la conclusion du contrat de location, puis tous les trois ans, le bailleur communique à chaque\nlocataire :\n1° Un état prévisionnel des travaux qu'il envisage de réaliser dans les trois années suivantes, assorti d'un\nbudget prévisionnel ;\n2° Un état récapitulatif des travaux qu'il a réalisés dans les trois années précédentes, précisant leur coût.",
+   "chunk_idx": 0,
+   "score": 0.5273247211281734
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L14512",
+   "text": "La durée du bail renouvelé est de neuf ans sauf accord des parties pour une durée plus longue.\n \nLes dispositions des deuxième et troisième alinéas de l'article L. 145-4 sont applicables au cours du bail\nrenouvelé.\n \nLe nouveau bail prend effet à compter de l'expiration du bail précédent, ou, le cas échéant, de sa\nprolongation, cette dernière date étant soit celle pour laquelle le congé a été donné, soit, si une demande de\nrenouvellement a été faite, le premier jour du trimestre civil qui suit cette demande.\n \nToutefois, lorsque le bailleur a notifié, soit par un congé, soit par un refus de renouvellement, son intention\nde ne pas renouveler le bail, et si, par la suite, il décide de le renouveler, le nouveau bail prend effet à partir\ndu jour où cette acceptation a été notifiée au locataire par acte extrajudiciaire ou par lettre recommandée avec\ndemande d'avis de réception.\n\nLIVRE Ier : Du commerce en général.",
+   "chunk_text": "La durée du bail renouvelé est de neuf ans sauf accord des parties pour une durée plus longue.\nLes dispositions des deuxième et troisième alinéas de l'article L. 145-4 sont applicables au cours du bail\nrenouvelé.\nLe nouveau bail prend effet à compter de l'expiration du bail précédent, ou, le cas échéant, de sa\nprolongation, cette dernière date étant soit celle pour laquelle le congé a été donné, soit, si une demande de\nrenouvellement a été faite, le premier jour du trimestre civil qui suit cette demande.\nToutefois, lorsque le bailleur a notifié, soit par un congé, soit par un refus de renouvellement, son intention\nde ne pas renouveler le bail, et si, par la suite, il décide de le renouveler, le nouveau bail prend effet à partir\ndu jour où cette acceptation a été notifiée au locataire par acte extrajudiciaire ou par lettre recommandée avec\ndemande d'avis de réception.",
+   "chunk_idx": 0,
+   "score": 0.5187671169059205
+  }
+ ],
+ "_pages": 5
+}

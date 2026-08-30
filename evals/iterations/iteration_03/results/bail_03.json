@@ -1,0 +1,500 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE BAIL COMMERCIAL",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Ce bail commercial porte sur un local de 135 m² à Lyon, avec un loyer annuel à payer mensuellement, un dépôt de garantie équivalent à trois mois de loyer, et des travaux d’aménagement à la charge du preneur. Le bail est révisable tous les trois ans et peut être résilié en cas de défaut de paiement. La cession du bail est possible, mais la sous‑location est interdite sans accord écrit.",
+ "sections": [
+  {
+   "title": "Parties",
+   "text": "Le bailleur est M. Henri LAMBERT, domicilié 44 cours Lafayette, 69006 Lyon. Le preneur est la société RESTOPRO, SARL, immatriculée au RCS de Lyon sous le numéro 512 987 654, dont le siège social est 8 rue Victor Hugo, 69002 Lyon, représentée par Mme Sophie LEROY.",
+   "key_points": [
+    "Bailleur : M. Henri LAMBERT",
+    "Preneur : Société RESTOPRO",
+    "Adresse du bailleur : 44 cours Lafayette, 69006 Lyon",
+    "Adresse du preneur : 8 rue Victor Hugo, 69002 Lyon"
+   ],
+   "claims": []
+  },
+  {
+   "title": "Local",
+   "text": "Le bailleur loue au preneur le local commercial situé 8 rue Victor Hugo, 69002 Lyon, d'une superficie de 135 m², comprenant une salle de restaurant et ses dépendances.",
+   "key_points": [
+    "Adresse du local : 8 rue Victor Hugo, 69002 Lyon",
+    "Surface : 135 m²",
+    "Usage : salle de restaurant"
+   ],
+   "claims": [
+    {
+     "text": "Le local est situé 8 rue Victor Hugo, 69002 Lyon, d'une superficie de 135 m².",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Durée",
+   "text": "Le bail est consenti pour une durée de [DURÉE] à compter du [PRISE D'EFFET].",
+   "key_points": [
+    "Durée : [DURÉE]",
+    "Date de prise d'effet : [PRISE D'EFFET]"
+   ],
+   "claims": [
+    {
+     "text": "Le bail est consenti pour une durée de [DURÉE] à compter du [PRISE D'EFFET].",
+     "sources": [],
+     "quote": "",
+     "kind": "duree",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Loyer et charges",
+   "text": "Le loyer annuel initial est de [LOYER ANNUEL] euros hors taxes, payable d'avance par douzième de [LOYER MENSUEL] euros le premier jour ouvré de chaque mois. Une provision sur charges de [CHARGES MENSUELLES] euros par mois sera versée en même temps que le loyer, le tout faisant l'objet d'une régularisation annuelle.",
+   "key_points": [
+    "Loyer annuel : [LOYER ANNUEL] €",
+    "Loyer mensuel : [LOYER MENSUEL] €",
+    "Charges mensuelles : [CHARGES MENSUELLES] €"
+   ],
+   "claims": [
+    {
+     "text": "Le loyer annuel initial est de [LOYER ANNUEL] euros hors taxes.",
+     "sources": [],
+     "quote": "",
+     "kind": "montant",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Le loyer mensuel est de [LOYER MENSUEL] euros.",
+     "sources": [],
+     "quote": "",
+     "kind": "montant",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Une provision sur charges de [CHARGES MENSUELLES] euros par mois est versée.",
+     "sources": [],
+     "quote": "",
+     "kind": "montant",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Révision",
+   "text": "Le loyer sera révisable à la demande de l'une ou l'autre des parties, une fois au cours de chaque période triennale, conformément à l'article L. 145-38 du code de commerce, dans la limite de la variation de l'[INDICE] publiée par l'INSEE.",
+   "key_points": [
+    "Révision triennale",
+    "Limite : variation de l'[INDICE] publié par l'INSEE"
+   ],
+   "claims": [
+    {
+     "text": "Le loyer est révisable une fois tous les trois ans.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "La variation est limitée à l'[INDICE] publié par l'INSEE.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Dépôt de garantie",
+   "text": "À la signature, le Preneur verse un dépôt de garantie de [DÉPÔT DE GARANTIE] euros, équivalant à trois (3) mois de loyer hors taxes et hors charges, qui lui sera restitué dans un délai maximal de trois (3) mois après la restitution des locaux, déduction faite des sommes qui lui seraient éventuellement dues.",
+   "key_points": [
+    "Dépôt : [DÉPÔT DE GARANTIE] €",
+    "Restitution : 3 mois après restitution des locaux"
+   ],
+   "claims": [
+    {
+     "text": "Le dépôt de garantie est de [DÉPÔT DE GARANTIE] euros.",
+     "sources": [],
+     "quote": "",
+     "kind": "montant",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Restitution dans un délai maximal de trois mois.",
+     "sources": [],
+     "quote": "",
+     "kind": "duree",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Travaux",
+   "text": "Le Preneur réalisera à ses frais et risques les travaux d'aménagement intérieur dont le montant est estimé à [TRAVAUX] euros, sous réserve de l'accord écrit préalable du Bailleur sur les plans. Les travaux qui présentent un caractère d'immobilier par destination demeureront dans les lieux sans indemnité à l'expiration du bail.",
+   "key_points": [
+    "Montant des travaux : [TRAVAUX] €",
+    "Accord écrit requis"
+   ],
+   "claims": [
+    {
+     "text": "Le montant des travaux est estimé à [TRAVAUX] euros.",
+     "sources": [],
+     "quote": "",
+     "kind": "montant",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Cession et sous‑location",
+   "text": "Le Preneur pourra céder son droit au bail à l'acquéreur de son fonds de commerce dans les conditions des articles L. 145-16 et L. 145-35 du code de commerce, la clause qui interdirait une telle cession étant réputée non écrite. Toute sous‑location totale ou partielle demeure interdite conformément à l'article L. 145-31 du code de commerce, sauf accord écrit et préalable du Bailleur.",
+   "key_points": [
+    "Cession possible sous conditions",
+    "Sous‑location interdite sauf accord écrit"
+   ],
+   "claims": [
+    {
+     "text": "La cession du bail est possible sous conditions.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "La sous‑location est interdite sauf accord écrit.",
+     "sources": [
+      "L6"
+     ],
+     "quote": "Toute sous‑location totale ou partielle demeure interdite conformément à l'article L. 145-31 du code de commerce, sauf accord écrit et préalable du Bailleur.",
+     "kind": "interdiction",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. L. 145-31"
+     ]
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Clause résolutoire",
+   "level": "high",
+   "deadline": "[DÉLAI CLAUSE RÉSOLUTOIRE]",
+   "sources": [
+    "L7"
+   ],
+   "basis": "article L. 145-41",
+   "basis_refs": [
+    "Code de commerce · art. L. 145-41"
+   ]
+  },
+  {
+   "label": "Révision triennale",
+   "level": "medium",
+   "deadline": "tous les 3 ans",
+   "sources": [
+    "L3"
+   ],
+   "basis": "article L. 145-38",
+   "basis_refs": [
+    "Code de commerce · art. L. 145-38"
+   ]
+  },
+  {
+   "label": "Dépôt de garantie",
+   "level": "medium",
+   "deadline": "3 mois après restitution",
+   "sources": [
+    "L2"
+   ],
+   "basis": "article L. 145-9",
+   "basis_refs": [
+    "Code de commerce · art. L. 145-9"
+   ]
+  },
+  {
+   "label": "Sous‑location interdite",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L6"
+   ],
+   "basis": "article L. 145-31",
+   "basis_refs": [
+    "Code de commerce · art. L. 145-31"
+   ]
+  },
+  {
+   "label": "Cession du bail",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "L4"
+   ],
+   "basis": "articles L. 145-16 et L. 145-35",
+   "basis_refs": [
+    "Code de commerce · art. L. 145-16"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Conditions suspensives",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Clôture",
+    "role": "outcome"
+   },
+   {
+    "id": "D",
+    "label": "Post‑clôture",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "D",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 202,
+  "_used_w": 390
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 3,
+   "priority": 1,
+   "why": "Durée du bail et jalons clés",
+   "spec": {
+    "milestones": [
+     {
+      "date": "[PRISE D'EFFET]",
+      "label": "Début du bail",
+      "status": "past"
+     },
+     {
+      "date": "[DURÉE]",
+      "label": "Fin du bail",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 9,
+   "priority": 2,
+   "why": "Identification des principaux risques juridiques",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Clause résolutoire",
+      "level": "high",
+      "description": "Résiliation automatique en cas de défaut de paiement",
+      "deadline": "[DÉLAI CLAUSE RÉSOLUTOIRE]"
+     },
+     {
+      "concept": "Révision triennale",
+      "level": "medium",
+      "description": "Révision du loyer tous les 3 ans",
+      "deadline": "tous les 3 ans"
+     },
+     {
+      "concept": "Sous‑location interdite",
+      "level": "high",
+      "description": "Sous‑location sans accord écrit",
+      "deadline": null
+     },
+     {
+      "concept": "Cession du bail",
+      "level": "medium",
+      "description": "Cession possible sous conditions",
+      "deadline": null
+     }
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "anchor": 4,
+   "priority": 1,
+   "why": "Montants du loyer, des charges et du dépôt de garantie",
+   "spec": {
+    "headers": [
+     "Description",
+     "Montant"
+    ],
+    "rows": [
+     [
+      "Loyer annuel",
+      "[LOYER ANNUEL] €"
+     ],
+     [
+      "Loyer mensuel",
+      "[LOYER MENSUEL] €"
+     ],
+     [
+      "Charges mensuelles",
+      "[CHARGES MENSUELLES] €"
+     ],
+     [
+      "Dépôt de garantie",
+      "[DÉPÔT DE GARANTIE] €"
+     ]
+    ]
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 12,
+  "claims_supported": 0,
+  "claims_unsupported": 1,
+  "claims_unsourced": 11,
+  "score": 0.0
+ },
+ "_lang": "fr",
+ "number_warnings": [],
+ "template_placeholders": 12,
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L14547",
+   "text": "Le locataire peut adjoindre à l'activité prévue au bail des activités connexes ou complémentaires.\n \nA cette fin, il doit faire connaître son intention au propriétaire par acte extrajudiciaire ou par lettre\nrecommandée avec demande d'avis de réception, en indiquant les activités dont l'exercice est envisagé. Cette\nformalité vaut mise en demeure du propriétaire de faire connaître dans un délai de deux mois, à peine de\ndéchéance, s'il conteste le caractère connexe ou complémentaire de ces activités. En cas de contestation, le\ntribunal judiciaire, saisi par la partie la plus diligente, se prononce en fonction notamment de l'évolution des\nusages commerciaux.\n \nLors de la première révision triennale suivant la notification visée à l'alinéa précédent, il peut, par dérogation\naux dispositions de l'article L. 145-38, être tenu compte, pour la fixation du loyer, des activités commerciales\nadjointes, si celles-ci ont entraîné par elles-mêmes une modification de la valeur locative des lieux loués.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1459",
+   "text": "Par dérogation aux articles 1736 et 1737 du code civil, les baux de locaux soumis au présent chapitre ne\ncessent que par l'effet d'un congé donné six mois à l'avance ou d'une demande de renouvellement.\n \nA défaut de congé ou de demande de renouvellement, le bail fait par écrit se prolonge tacitement au-delà du\nterme fixé par le contrat. Au cours de la tacite prolongation, le congé doit être donné au moins six mois à\nl'avance et pour le dernier jour du trimestre civil.\n \nLe bail dont la durée est subordonnée à un événement dont la réalisation autorise le bailleur à demander la\nrésiliation ne cesse, au-delà de la durée de neuf ans, que par l'effet d'une notification faite six mois à l'avance\net pour le dernier jour du trimestre civil. Cette notification doit mentionner la réalisation de l'événement\nprévu au contrat.\n \nS'agissant d'un bail comportant plusieurs périodes, si le bailleur dénonce le bail à la fin des neuf premières\nannées ou à l'expiration de l'une des périodes suivantes, le congé doit être donné dans les délais prévus à\nl'alinéa premier ci-dessus.\n \nLe congé doit être donné par acte extrajudiciaire. Il doit, à peine de nullité, préciser les motifs pour lesquels\nil est donné et indiquer que le locataire qui entend, soit contester le congé, soit demander le paiement d'une\nindemnité d'éviction, doit saisir le tribunal avant l'expiration d'un délai de deux ans à compter de la date pour\nlaquelle le congé a été donné.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L14538",
+   "text": "La demande en révision ne peut être formée que trois ans au moins après la date d'entrée en jouissance du\nlocataire ou après le point de départ du bail renouvelé. La révision du loyer prend effet à compter de la date\nde la demande en révision.\n \nDe nouvelles demandes peuvent être formées tous les trois ans à compter du jour où le nouveau prix sera\napplicable.\n \nPar dérogation aux dispositions de l'article L. 145-33, et à moins que ne soit rapportée la preuve d'une\nmodification matérielle des facteurs locaux de commercialité ayant entraîné par elle-même une variation\nde plus de 10 % de la valeur locative, la majoration ou la diminution de loyer consécutive à une révision\ntriennale ne peut excéder la variation de l'indice trimestriel des loyers commerciaux ou de l'indice trimestriel\ndes loyers des activités tertiaires mentionnés aux premier et deuxième alinéas de l'article L. 112-2 du code\nmonétaire et financier, intervenue depuis la dernière fixation amiable ou judiciaire du loyer. Dans le cas\noù cette preuve est rapportée, la variation de loyer qui en découle ne peut conduire à des augmentations\nsupérieures, pour une année, à 10 % du loyer acquitté au cours de l'année précédente.\n \nEn aucun cas il n'est tenu compte, pour le calcul de la valeur locative, des investissements du preneur ni des\nplus ou moins-values résultant de sa gestion pendant la durée du bail en cours.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L14516",
+   "text": "Sont également réputées non écrites, quelle qu'en soit la forme, les conventions tendant à interdire au\nlocataire de céder son bail ou les droits qu'il tient du présent chapitre à l'acquéreur de son fonds de commerce\nou de son entreprise ou au bénéficiaire du transfert universel de son patrimoine professionnel.\n \nEn cas de fusion ou de scission de sociétés, en cas de transmission universelle de patrimoine d'une société\nréalisée dans les conditions prévues à l'article 1844-5 du code civil ou en cas d'apport d'une partie de l'actif\nd'une société réalisé dans les conditions prévues à l'article L. 236-27 du présent code, la société issue de\nla fusion, la société désignée par le contrat de scission ou, à défaut, les sociétés issues de la scission, la\nsociété bénéficiaire de la transmission universelle de patrimoine ou la société bénéficiaire de l'apport sont,\nnonobstant toute stipulation contraire, substituées à celle au profit de laquelle le bail était consenti dans tous\nles droits et obligations découlant de ce bail.\n \n\nEn cas de cession ou dans les cas prévus au deuxième alinéa, si l'obligation de garantie ne peut plus être\nassurée dans les termes de la convention, le tribunal peut y substituer toutes garanties qu'il juge suffisantes.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L14535",
+   "text": "Les litiges nés de l'application des articles L. 145-34 et L. 145-38 ainsi que ceux relatifs aux charges et aux\ntravaux peuvent être soumis à une commission départementale de conciliation composée de bailleurs et de\nlocataires en nombre égal et de personnes qualifiées. La commission s'efforce de concilier les parties et rend\nun avis.\n \nSi la juridiction est saisie parallèlement à la commission compétente par l'une ou l'autre des parties, elle ne\npeut statuer tant que l'avis de la commission n'est pas rendu.\n \nLa commission est dessaisie si elle n'a pas statué dans un délai de trois mois.\n \nLa composition de la commission, le mode de désignation de ses membres et ses règles de fonctionnement\nsont fixés par décret.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L14531",
+   "text": "Sauf stipulation contraire au bail ou accord du bailleur, toute sous-location totale ou partielle est interdite.\n \n \nEn cas de sous-location autorisée, le propriétaire est appelé à concourir à l'acte.\n \n \nLorsque le loyer de la sous-location est supérieur au prix de la location principale, le propriétaire a la\nfaculté d'exiger une augmentation correspondante du loyer de la location principale, augmentation qui, à\ndéfaut d'accord entre les parties, est déterminée selon une procédure fixée par décret en Conseil d'Etat, en\napplication des dispositions de l'article L. 145-56.\n \n \nLe locataire doit faire connaître au propriétaire son intention de sous-louer par acte extrajudiciaire ou par\nlettre recommandée avec demande d'avis de réception. Dans les quinze jours de la réception de cet avis,\nle propriétaire doit faire connaître s'il entend concourir à l'acte. Si, malgré l'autorisation prévue au premier\nalinéa, le bailleur refuse ou s'il omet de répondre, il est passé outre.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L14541",
+   "text": "Toute clause insérée dans le bail prévoyant la résiliation de plein droit ne produit effet qu'un mois après un\ncommandement demeuré infructueux. Le commandement doit, à peine de nullité, mentionner ce délai.\n \nLes juges saisis d'une demande présentée dans les formes et conditions prévues à l'article 1343-5 du code\ncivil peuvent, en accordant des délais, suspendre la réalisation et les effets des clauses résolutoires, lorsque\nla résiliation n'est pas constatée ou prononcée par une décision de justice ayant acquis l'autorité de la chose\njugée. La clause résolutoire ne joue pas, si le locataire se libère dans les conditions fixées par le juge.\n \nL'octroi de délai de paiement et la suspension des effets de la clause résolutoire pour non-paiement des\nloyers sont, par ailleurs, conditionnés à la capacité du preneur à régler la dette locative et à la reprise du\nversement intégral du loyer courant avant la date de la première audience. \nLe présent article s'applique aux demandes tendant à la suspension des effets de la clause résolutoire\nintroduites à compter de l'entrée en vigueur de la loi n° 2026-403 du 26 mai 2026 de simplification de la vie\néconomique. \nLe présent article est applicable dans les îles Wallis et Futuna.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "605",
+   "text": "L'usufruitier n'est tenu qu'aux réparations d'entretien.\n \n \nLes grosses réparations demeurent à la charge du propriétaire, à moins qu'elles n'aient été occasionnées par le\ndéfaut de réparations d'entretien, depuis l'ouverture de l'usufruit ; auquel cas l'usufruitier en est aussi tenu.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "606",
+   "text": "Les grosses réparations sont celles des gros murs et des voûtes, le rétablissement des poutres et des\ncouvertures entières.\n \n \nCelui des digues et des murs de soutènement et de clôture aussi en entier.\n \n \nToutes les autres réparations sont d'entretien.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L14537",
+   "text": "Les loyers des baux d'immeubles ou de locaux régis par les dispositions du présent chapitre, renouvelés ou\nnon, peuvent être révisés à la demande de l'une ou de l'autre des parties sous les réserves prévues aux articles\nL. 145-38 et L. 145-39 et dans des conditions fixées par décret en Conseil d'Etat.",
+   "chunk_text": "Les loyers des baux d'immeubles ou de locaux régis par les dispositions du présent chapitre, renouvelés ou\nnon, peuvent être révisés à la demande de l'une ou de l'autre des parties sous les réserves prévues aux articles\nL. 145-38 et L. 145-39 et dans des conditions fixées par décret en Conseil d'Etat.",
+   "chunk_idx": 0,
+   "score": 0.7076768843426426
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L14512",
+   "text": "La durée du bail renouvelé est de neuf ans sauf accord des parties pour une durée plus longue.\n \nLes dispositions des deuxième et troisième alinéas de l'article L. 145-4 sont applicables au cours du bail\nrenouvelé.\n \nLe nouveau bail prend effet à compter de l'expiration du bail précédent, ou, le cas échéant, de sa\nprolongation, cette dernière date étant soit celle pour laquelle le congé a été donné, soit, si une demande de\nrenouvellement a été faite, le premier jour du trimestre civil qui suit cette demande.\n \nToutefois, lorsque le bailleur a notifié, soit par un congé, soit par un refus de renouvellement, son intention\nde ne pas renouveler le bail, et si, par la suite, il décide de le renouveler, le nouveau bail prend effet à partir\ndu jour où cette acceptation a été notifiée au locataire par acte extrajudiciaire ou par lettre recommandée avec\ndemande d'avis de réception.\n\nLIVRE Ier : Du commerce en général.",
+   "chunk_text": "La durée du bail renouvelé est de neuf ans sauf accord des parties pour une durée plus longue.\nLes dispositions des deuxième et troisième alinéas de l'article L. 145-4 sont applicables au cours du bail\nrenouvelé.\nLe nouveau bail prend effet à compter de l'expiration du bail précédent, ou, le cas échéant, de sa\nprolongation, cette dernière date étant soit celle pour laquelle le congé a été donné, soit, si une demande de\nrenouvellement a été faite, le premier jour du trimestre civil qui suit cette demande.\nToutefois, lorsque le bailleur a notifié, soit par un congé, soit par un refus de renouvellement, son intention\nde ne pas renouveler le bail, et si, par la suite, il décide de le renouveler, le nouveau bail prend effet à partir\ndu jour où cette acceptation a été notifiée au locataire par acte extrajudiciaire ou par lettre recommandée avec\ndemande d'avis de réception.",
+   "chunk_idx": 0,
+   "score": 0.6958683179341244
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L14534",
+   "text": "A moins d'une modification notable des éléments mentionnés aux 1° à 4° de l'article L. 145-33, le taux de\nvariation du loyer applicable lors de la prise d'effet du bail à renouveler, si sa durée n'est pas supérieure à\nneuf ans, ne peut excéder la variation, intervenue depuis la fixation initiale du loyer du bail expiré, de l'indice\ntrimestriel des loyers commerciaux ou de l'indice trimestriel des loyers des activités tertiaires mentionnés aux\npremier et deuxième alinéas de l'article L. 112-2 du code monétaire et financier, publiés par l'Institut national\nde la statistique et des études économiques. A défaut de clause contractuelle fixant le trimestre de référence\nde cet indice, il y a lieu de prendre en compte la variation de l'indice trimestriel des loyers commerciaux\nou de l'indice trimestriel des loyers des activités tertiaires, calculée sur la période de neuf ans antérieure au\ndernier indice publié.\n \nEn cas de renouvellement postérieur à la date initialement prévue d'expiration du bail, cette variation est\ncalculée à partir du dernier indice publié, pour une période d'une durée égale à celle qui s'est écoulée entre la\ndate initiale du bail et la date de son renouvellement effectif.\n \nLes dispositions de l'alinéa ci-dessus ne sont plus applicables lorsque, par l'effet d'une tacite prolongation, la\ndurée du bail excède douze ans.\n \nEn cas de modification notable des éléments mentionnés aux 1° à 4° de l'article L. 145-33 ou s'il est fait\nexception aux règles de plafonnement par suite d'une clause du contrat relative à la durée du bail, la variation\nde loyer qui en découle ne peut conduire à des augmentations supérieures, pour une année, à 10 % du loyer\nacquitté au cours de l'année précédente.",
+   "chunk_text": "A moins d'une modification notable des éléments mentionnés aux 1° à 4° de l'article L. 145-33, le taux de\nvariation du loyer applicable lors de la prise d'effet du bail à renouveler, si sa durée n'est pas supérieure à\nneuf ans, ne peut excéder la variation, intervenue depuis la fixation initiale du loyer du bail expiré, de l'indice\ntrimestriel des loyers commerciaux ou de l'indice trimestriel des loyers des activités tertiaires mentionnés aux\npremier et deuxième alinéas de l'article L. 112-2 du code monétaire et financier, publiés par l'Institut national\nde la statistique et des études économiques. A défaut de clause contractuelle fixant le trimestre de référence\nde cet indice, il y a lieu de prendre en compte la variation de l'indice trimestriel des loyers commerciaux\nou de l'indice trimestriel des loyers des activités tertiaires, calculée sur la période de neuf ans antérieure au",
+   "chunk_idx": 0,
+   "score": 0.6784414243652529
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1455",
+   "text": "Les parties peuvent, lors de l'entrée dans les lieux du preneur, déroger aux dispositions du présent chapitre\nà la condition que la durée totale du bail ou des baux successifs ne soit pas supérieure à trois ans. A\nl'expiration de cette durée, les parties ne peuvent plus conclure un nouveau bail dérogeant aux dispositions\ndu présent chapitre pour exploiter le même fonds dans les mêmes locaux.\n \n\nSi, à l'expiration de cette durée, et au plus tard à l'issue d'un délai d'un mois à compter de l'échéance le\npreneur reste et est laissé en possession, il s'opère un nouveau bail dont l'effet est réglé par les dispositions du\nprésent chapitre.\n \nIl en est de même, à l'expiration de cette durée, en cas de renouvellement exprès du bail ou de conclusion,\nentre les mêmes parties, d'un nouveau bail pour le même local.\n \nLes dispositions des deux alinéas précédents ne sont pas applicables s'il s'agit d'une location à caractère\nsaisonnier.\n \nLorsque le bail est conclu conformément au premier alinéa, un état des lieux est établi lors de la prise de\npossession des locaux par un locataire et lors de leur restitution, contradictoirement et amiablement par les\nparties ou par un tiers mandaté par elles, et joint au contrat de location.\n \nSi l'état des lieux ne peut être établi dans les conditions prévues à l'avant-dernier alinéa, il est établi par un\nhuissier de justice, sur l'initiative de la partie la plus diligente, à frais partagés par moitié entre le bailleur et\nle locataire.",
+   "chunk_text": "Les parties peuvent, lors de l'entrée dans les lieux du preneur, déroger aux dispositions du présent chapitre\nà la condition que la durée totale du bail ou des baux successifs ne soit pas supérieure à trois ans. A\nl'expiration de cette durée, les parties ne peuvent plus conclure un nouveau bail dérogeant aux dispositions\ndu présent chapitre pour exploiter le même fonds dans les mêmes locaux.\nSi, à l'expiration de cette durée, et au plus tard à l'issue d'un délai d'un mois à compter de l'échéance le\npreneur reste et est laissé en possession, il s'opère un nouveau bail dont l'effet est réglé par les dispositions du\nprésent chapitre.\nIl en est de même, à l'expiration de cette durée, en cas de renouvellement exprès du bail ou de conclusion,\nentre les mêmes parties, d'un nouveau bail pour le même local.",
+   "chunk_idx": 0,
+   "score": 0.6782183452394894
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1441",
+   "text": "Nonobstant toute clause contraire, tout contrat ou convention par lequel le propriétaire ou l'exploitant d'un\nfonds de commerce ou d'un établissement artisanal en concède totalement ou partiellement la location à un\ngérant qui l'exploite à ses risques et périls est régi par les dispositions du présent chapitre.",
+   "chunk_text": "Nonobstant toute clause contraire, tout contrat ou convention par lequel le propriétaire ou l'exploitant d'un\nfonds de commerce ou d'un établissement artisanal en concède totalement ou partiellement la location à un\ngérant qui l'exploite à ses risques et périls est régi par les dispositions du présent chapitre.",
+   "chunk_idx": 0,
+   "score": 0.676058620690829
+  }
+ ],
+ "_pages": 5
+}

@@ -1,0 +1,774 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE LOCATION D'UN LOGEMENT NU À USAGE D'HABITATION",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Le bail de trois ans à Toulouse prévoit un loyer mensuel de 950 € charges comprises, un dépôt de garantie de 900 €, des obligations claires pour le bailleur et la locataire, un préavis de trois mois (un mois dans les zones tendues) et une révision annuelle limitée à l’indice INSEE.",
+ "sections": [
+  {
+   "title": "Article 1 — OBJET",
+   "text": "Le Bailleur loue à la Locataire un logement de 62 m² situé au 14 rue Saint‑Rome, Toulouse, à usage exclusif d’habitation.",
+   "key_points": [
+    "Logement de 62 m²",
+    "Usage exclusif d’habitation",
+    "Adresse précise"
+   ],
+   "claims": [
+    {
+     "text": "Le Bailleur loue un logement de 62 m² à la Locataire.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le Bailleur loue à la Locataire le logement type trois pièces de 62 mètres carrés, sis 14 rue Saint‑Rome, 31000 Toulouse, avec ses équipements énumérés à l'état des lieux, à usage exclusif d'habitation.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [],
+      "to": [
+       "C1"
+      ],
+      "to_kind": "clause"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Article 2 — DURÉE",
+   "text": "Le bail dure trois ans à compter du 1er juillet 2026, renouvelable tacitement sauf congé.",
+   "key_points": [
+    "Durée de 3 ans",
+    "Date de début 1 juillet 2026",
+    "Renouvellement tacite"
+   ],
+   "claims": [
+    {
+     "text": "Le bail dure trois ans à compter du 1er juillet 2026.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Le bail est conclu pour une durée de trois (3) ans à compter du 1er juillet 2026, la Locataire étant personne physique.",
+     "kind": "duree",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — DURÉE"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [],
+      "to": [
+       "C2"
+      ],
+      "to_kind": "clause"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Article 3 — LOYER, CHARGES ET MODE DE PAIEMENT",
+   "text": "Le loyer mensuel est de 950 € charges comprises, plus 60 € de provision sur charges, payable d’avance le 5 de chaque mois. La révision annuelle ne peut excéder l’indice INSEE.",
+   "key_points": [
+    "Loyer 950 €",
+    "Provision 60 €",
+    "Paiement le 5",
+    "Révision limitée à l’indice INSEE"
+   ],
+   "claims": [
+    {
+     "text": "Le loyer mensuel est de 950 € charges comprises, plus 60 € de provision sur charges.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "Le loyer mensuel est fixé à 950 euros, charges comprises, auquel s'ajoute une provision sur charges de 60 euros par mois.",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — LOYER, CHARGES ET MODE DE PAIEMENT"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [],
+      "to": [
+       "C3"
+      ],
+      "to_kind": "clause"
+     }
+    },
+    {
+     "text": "Le loyer est payable d’avance le 5 de chaque mois.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "Le loyer est payable d'avance le 5 de chaque mois.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — LOYER, CHARGES ET MODE DE PAIEMENT"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [
+       "L3"
+      ],
+      "to": [
+       "C3"
+      ],
+      "to_kind": "clause"
+     }
+    },
+    {
+     "text": "La révision annuelle ne peut excéder l’indice INSEE.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "La révision annuelle du loyer ne pourra excéder la variation de l'indice de référence des loyers publié par l'INSEE.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — LOYER, CHARGES ET MODE DE PAIEMENT"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [],
+      "to": [
+       "C3"
+      ],
+      "to_kind": "clause"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Article 4 — DÉPÔT DE GARANTIE",
+   "text": "La Locataire verse un dépôt de garantie de 900 € à la signature, restituable dans un délai d’un mois après restitution des clés, déduction faite des sommes dues.",
+   "key_points": [
+    "Dépôt 900 €",
+    "Restitution dans 1 mois",
+    "Déduction des sommes dues"
+   ],
+   "claims": [
+    {
+     "text": "Le dépôt de garantie est de 900 €.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "La Locataire verse à la signature un dépôt de garantie de 900 euros, correspondant à un mois de loyer hors charges.",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — DÉPÔT DE GARANTIE"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [],
+      "to": [
+       "C4"
+      ],
+      "to_kind": "clause"
+     }
+    },
+    {
+     "text": "Le dépôt est restituable dans un délai d’un mois après restitution des clés.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "restituable dans un délai d'un mois à compter de la restitution des clés, déduction faite des sommes éventuellement dues.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — DÉPÔT DE GARANTIE"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [],
+      "to": [
+       "C4"
+      ],
+      "to_kind": "clause"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Article 5 — OBLIGATIONS DES PARTIES",
+   "text": "Le Bailleur doit délivrer un logement décent et assurer la jouissance paisible, et est responsable des réparations autres que locatives. La Locataire doit utiliser le logement en bon père de famille, répondre des menues réparations et de l’entretien courant.",
+   "key_points": [
+    "Logement décent",
+    "Réparations non locatives à la charge du bailleur",
+    "Entretien courant à la charge de la locataire"
+   ],
+   "claims": [
+    {
+     "text": "Le Bailleur doit délivrer un logement décent et assurer la jouissance paisible.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Le bailleur est tenu de délivrer la chose en bon état de réparations de toute espèce.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code civil · art. 1720"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Bailleur est tenu des réparations autres que locatives.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "Il est tenu des réparations autres que locatives.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — OBLIGATIONS DES PARTIES"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [
+       "L1"
+      ],
+      "to": [
+       "C5"
+      ],
+      "to_kind": "clause"
+     }
+    },
+    {
+     "text": "La Locataire doit utiliser le logement en bon père de famille et répondre des menues réparations et de l’entretien courant.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "La Locataire use du logement en bon père de famille et répond des menues réparations ainsi que de l'entretien courant.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — OBLIGATIONS DES PARTIES"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [
+       "L3"
+      ],
+      "to": [
+       "C5"
+      ],
+      "to_kind": "clause"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Article 6 — CONGÉ ET PRÉAVIS",
+   "text": "Chaque partie peut donner congé avec un préavis de trois mois, réduit à un mois dans les zones tendues. Le Bailleur doit respecter les formes et délais de la loi du 6 juillet 1989.",
+   "key_points": [
+    "Préavis 3 mois (1 mois zones tendues)",
+    "Respect des formes légales"
+   ],
+   "claims": [
+    {
+     "text": "Chaque partie peut donner congé en respectant un préavis de trois mois, réduit à un mois dans les zones tendues.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "Chacune des parties pourra donner congé en respectant un préavis de trois (3) mois à l'initiative de la Locataire, réduit à un mois dans les zones tendues.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — CONGÉ ET PRÉAVIS"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [
+       "L2"
+      ],
+      "to": [
+       "C6"
+      ],
+      "to_kind": "clause"
+     }
+    },
+    {
+     "text": "Le Bailleur doit respecter les formes et délais de la loi du 6 juillet 1989.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "le Bailleur devant respecter les formes et délais de la loi du 6 juillet 1989.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — CONGÉ ET PRÉAVIS"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [
+       "L2"
+      ],
+      "to": [
+       "C6"
+      ],
+      "to_kind": "clause"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Article 7 — ASSURANCE ET ÉTAT DES LIEUX",
+   "text": "La Locataire doit assurer le logement contre les risques locatifs et justifier annuellement. Un état des lieux contradictoire est dressé à l'entrée.",
+   "key_points": [
+    "Assurance obligatoire",
+    "Justification annuelle",
+    "État des lieux à l'entrée"
+   ],
+   "claims": [
+    {
+     "text": "La Locataire doit assurer le logement contre les risques locatifs et justifier annuellement.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "La Locataire s'engage à assurer le logement contre les risques locatifs et à en justifier annuellement.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — ASSURANCE ET ÉTAT DES LIEUX"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [
+       "L3"
+      ],
+      "to": [
+       "C7"
+      ],
+      "to_kind": "clause"
+     }
+    },
+    {
+     "text": "Un état des lieux contradictoire est dressé à l'entrée.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "Un état des lieux contradictoire est dressé à l'entrée dans les lieux.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — ASSURANCE ET ÉTAT DES LIEUX"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [
+       "L3"
+      ],
+      "to": [
+       "C7"
+      ],
+      "to_kind": "clause"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Article 8 — DROIT APPLICABLE",
+   "text": "Le bail est régi par la loi n° 89‑462 du 6 juillet 1989 et par les dispositions impératives du code de la construction et de l'habitation. Tout litige relève du tribunal judiciaire de Toulouse.",
+   "key_points": [
+    "Réglementation : loi 89‑462",
+    "Litige : tribunal de Toulouse"
+   ],
+   "claims": [
+    {
+     "text": "Le bail est régi par la loi n° 89‑462 du 6 juillet 1989.",
+     "sources": [
+      "C8"
+     ],
+     "quote": "Le présent bail est régi par la loi n° 89-462 du 6 juillet 1989 et par les dispositions impératives du code de la construction et de l'habitation.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — DROIT APPLICABLE"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [],
+      "to": [
+       "C8"
+      ],
+      "to_kind": "clause"
+     }
+    },
+    {
+     "text": "Tout litige relève du tribunal judiciaire de Toulouse.",
+     "sources": [
+      "C8"
+     ],
+     "quote": "Tout litige relève du tribunal judiciaire de Toulouse.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — DROIT APPLICABLE"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [],
+      "to": [
+       "C8"
+      ],
+      "to_kind": "clause"
+     }
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Révision du loyer",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L3"
+   ],
+   "basis": "Article 3",
+   "basis_refs": [
+    "Code civil · art. 1728"
+   ]
+  },
+  {
+   "label": "Préavis",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L2"
+   ],
+   "basis": "Article 6",
+   "basis_refs": [
+    "Code civil · art. 1736"
+   ]
+  },
+  {
+   "label": "Dépôt de garantie",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "L1"
+   ],
+   "basis": "Article 4",
+   "basis_refs": [
+    "Code civil · art. 1720"
+   ]
+  },
+  {
+   "label": "Assurance",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "L3"
+   ],
+   "basis": "Article 7",
+   "basis_refs": [
+    "Code civil · art. 1728"
+   ]
+  },
+  {
+   "label": "Litige",
+   "level": "medium",
+   "deadline": null,
+   "sources": [],
+   "basis": "Article 8",
+   "basis_refs": []
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Paiement du loyer",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Dépôt de garantie",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Assurance",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Révision annuelle",
+    "role": "action"
+   },
+   {
+    "id": "F",
+    "label": "Préavis",
+    "role": "action"
+   },
+   {
+    "id": "G",
+    "label": "Fin du bail",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "A",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "A",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "E",
+    "to": "F",
+    "label": ""
+   },
+   {
+    "from": "F",
+    "to": "G",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 97,
+  "_used_w": 600
+ },
+ "visuals": [
+  {
+   "type": "table",
+   "anchor": 3,
+   "priority": 1,
+   "why": "Montants clés du bail",
+   "spec": {
+    "headers": [
+     "Description",
+     "Montant"
+    ],
+    "rows": [
+     [
+      "Loyer mensuel",
+      "950 €"
+     ],
+     [
+      "Provision charges",
+      "60 €"
+     ],
+     [
+      "Dépôt de garantie",
+      "900 €"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "anchor": 2,
+   "priority": 2,
+   "why": "Durée et renouvellement du bail",
+   "spec": {
+    "milestones": [
+     {
+      "date": "J0",
+      "label": "Signature",
+      "status": "past"
+     },
+     {
+      "date": "J+3y",
+      "label": "Fin du bail",
+      "status": "future"
+     },
+     {
+      "date": "J+3y-3m",
+      "label": "Préavis",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 6,
+   "priority": 3,
+   "why": "Exposition aux risques clés",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Révision du loyer",
+      "level": "high",
+      "description": "Augmentation possible à chaque année",
+      "deadline": null
+     },
+     {
+      "concept": "Préavis",
+      "level": "high",
+      "description": "Non-respect entraîne pénalités",
+      "deadline": null
+     },
+     {
+      "concept": "Dépôt de garantie",
+      "level": "medium",
+      "description": "Perte possible si non restitué",
+      "deadline": null
+     },
+     {
+      "concept": "Assurance",
+      "level": "medium",
+      "description": "Non-conformité entraîne résiliation",
+      "deadline": null
+     },
+     {
+      "concept": "Litige",
+      "level": "medium",
+      "description": "Coût et délai de procédure",
+      "deadline": null
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [
+  {
+   "code": "Code civil",
+   "article": "1720",
+   "exact_quote_from_context": "Le bailleur est tenu de délivrer la chose en bon état de réparations de toute espèce.",
+   "_span": "L1"
+  }
+ ],
+ "grounding": {
+  "claims_total": 16,
+  "claims_supported": 16,
+  "claims_unsupported": 0,
+  "claims_unsourced": 0,
+  "claims_rebound_clause": 15,
+  "claims_rebound_law": 0,
+  "claims_downgraded": 0,
+  "score": 1.0
+ },
+ "_lang": "fr",
+ "regime_gap": {
+  "family": "bail_habitation",
+  "regime": "Bail d'habitation (loi n° 89-462 du 6 juillet 1989 + CCH)",
+  "corpus_complete": false,
+  "restricted_to": [
+   "Code civil"
+  ],
+  "score": 6
+ },
+ "number_warnings": [
+  {
+   "value": "0",
+   "context": "chiffre du visuel (milestones/date): « J0 »"
+  }
+ ],
+ "retrieved_articles": [
+  {
+   "code": "Code civil",
+   "article": "1720",
+   "text": "Le bailleur est tenu de délivrer la chose en bon état de réparations de toute espèce.\n \n \n\nIl doit y faire, pendant la durée du bail, toutes les réparations qui peuvent devenir nécessaires, autres que les\nlocatives.",
+   "chunk_text": "Le bailleur est tenu de délivrer la chose en bon état de réparations de toute espèce.\n \n \n\nIl doit y faire, pendant la durée du bail, toutes les réparations qui peuvent devenir nécessaires, autres que les\nlocatives.",
+   "chunk_idx": 0,
+   "score": 0.7147754197737217
+  },
+  {
+   "code": "Code civil",
+   "article": "1736",
+   "text": "Si le bail a été fait sans écrit, l'une des parties ne pourra donner congé à l'autre qu'en observant les délais\nfixés par l'usage des lieux.",
+   "chunk_text": "Si le bail a été fait sans écrit, l'une des parties ne pourra donner congé à l'autre qu'en observant les délais\nfixés par l'usage des lieux.",
+   "chunk_idx": 0,
+   "score": 0.617961869550175
+  },
+  {
+   "code": "Code civil",
+   "article": "1728",
+   "text": "Le preneur est tenu de deux obligations principales :\n \n \n1° D'user de la chose louée raisonnablement, et suivant la destination qui lui a été donnée par le bail, ou\nsuivant celle présumée d'après les circonstances, à défaut de convention ;\n \n \n2° De payer le prix du bail aux termes convenus.",
+   "chunk_text": "Le preneur est tenu de deux obligations principales :\n \n \n1° D'user de la chose louée raisonnablement, et suivant la destination qui lui a été donnée par le bail, ou\nsuivant celle présumée d'après les circonstances, à défaut de convention ;\n \n \n2° De payer le prix du bail aux termes convenus.",
+   "chunk_idx": 0,
+   "score": 0.6166080270163401
+  },
+  {
+   "code": "Code civil",
+   "article": "1775",
+   "text": "Le bail des héritages ruraux quoique fait sans écrit, ne cesse à l'expiration du terme fixé par l'article\nprécédent, que par l'effet d'un congé donné par écrit par l'une des parties à l'autre, six mois au moins avant ce\nterme.\n \n \nA défaut d'un congé donné dans le délai ci-dessus spécifié, il s'opère un nouveau bail dont l'effet est réglé par\nl'article 1774.\n \n \nIl en est de même si, à l'expiration des baux écrits, le preneur reste et est laissé en possession.",
+   "chunk_text": "Le bail des héritages ruraux quoique fait sans écrit, ne cesse à l'expiration du terme fixé par l'article\nprécédent, que par l'effet d'un congé donné par écrit par l'une des parties à l'autre, six mois au moins avant ce\nterme.\n \n \nA défaut d'un congé donné dans le délai ci-dessus spécifié, il s'opère un nouveau bail dont l'effet est réglé par\nl'article 1774.\n \n \nIl en est de même si, à l'expiration des baux écrits, le preneur reste et est laissé en possession.",
+   "chunk_idx": 0,
+   "score": 0.6122037797262507
+  },
+  {
+   "code": "Code civil",
+   "article": "1762",
+   "text": "S'il a été convenu, dans le contrat de louage, que le bailleur pourrait venir occuper la maison, il est tenu de\nsignifier d'avance un congé aux époques déterminées par l'usage des lieux.",
+   "chunk_text": "S'il a été convenu, dans le contrat de louage, que le bailleur pourrait venir occuper la maison, il est tenu de\nsignifier d'avance un congé aux époques déterminées par l'usage des lieux.",
+   "chunk_idx": 0,
+   "score": 0.5951440515383853
+  },
+  {
+   "code": "Code civil",
+   "article": "1725",
+   "text": "Le bailleur n'est pas tenu de garantir le preneur du trouble que des tiers apportent par voies de fait à sa\njouissance, sans prétendre d'ailleurs aucun droit sur la chose louée ; sauf au preneur à les poursuivre en son\nnom personnel.",
+   "chunk_text": "Le bailleur n'est pas tenu de garantir le preneur du trouble que des tiers apportent par voies de fait à sa\njouissance, sans prétendre d'ailleurs aucun droit sur la chose louée ; sauf au preneur à les poursuivre en son\nnom personnel.",
+   "chunk_idx": 0,
+   "score": 0.5883813575530743
+  },
+  {
+   "code": "Code civil",
+   "article": "1737",
+   "text": "Le bail cesse de plein droit à l'expiration du terme fixé, lorsqu'il a été fait par écrit, sans qu'il soit nécessaire\nde donner congé.",
+   "chunk_text": "Le bail cesse de plein droit à l'expiration du terme fixé, lorsqu'il a été fait par écrit, sans qu'il soit nécessaire\nde donner congé.",
+   "chunk_idx": 0,
+   "score": 0.5538824387492888
+  },
+  {
+   "code": "Code civil",
+   "article": "426",
+   "text": "Le logement de la personne protégée et les meubles dont il est garni, qu'il s'agisse d'une résidence principale\nou secondaire, sont conservés à la disposition de celle-ci aussi longtemps qu'il est possible.\n \n \nLe pouvoir d'administrer les biens mentionnés au premier alinéa ne permet que des conventions de\njouissance précaire qui cessent, malgré toutes dispositions ou stipulations contraires, dès le retour de la\npersonne protégée dans son logement.\n \n \nS'il devient nécessaire ou s'il est de l'intérêt de la personne protégée qu'il soit disposé des droits relatifs à son\nlogement ou à son mobilier par l'aliénation, la résiliation ou la conclusion d'un bail, l'acte est autorisé par le\njuge ou par le conseil de famille s'il a été constitué, sans préjudice des formalités que peut requérir la nature\ndes biens. Si l'acte a pour finalité l'accueil de l'intéressé dans un établissement, l'avis préalable d'un médecin,\nn'exerçant pas une fonction ou n'occupant pas un emploi dans cet établissement, est requis. Dans tous les cas,\nles souvenirs, les objets à caractère personnel, ceux indispensables aux personnes handicapées ou destinés\naux soins des personnes malades sont gardés à la disposition de l'intéressé, le cas échéant par les soins de\nl'établissement dans lequel celui-ci est hébergé.",
+   "chunk_text": "Le logement de la personne protégée et les meubles dont il est garni, qu'il s'agisse d'une résidence principale\nou secondaire, sont conservés à la disposition de celle-ci aussi longtemps qu'il est possible.\nLe pouvoir d'administrer les biens mentionnés au premier alinéa ne permet que des conventions de\njouissance précaire qui cessent, malgré toutes dispositions ou stipulations contraires, dès le retour de la\npersonne protégée dans son logement.\nS'il devient nécessaire ou s'il est de l'intérêt de la personne protégée qu'il soit disposé des droits relatifs à son\nlogement ou à son mobilier par l'aliénation, la résiliation ou la conclusion d'un bail, l'acte est autorisé par le\njuge ou par le conseil de famille s'il a été constitué, sans préjudice des formalités que peut requérir la nature",
+   "chunk_idx": 0,
+   "score": 0.550645107429259
+  },
+  {
+   "code": "Code civil",
+   "article": "639",
+   "text": "Elle dérive ou de la situation naturelle des lieux, ou des obligations imposées par la loi, ou des conventions\nentre les propriétaires.\n \n \nChapitre Ier : Des servitudes qui dérivent de la situation des lieux",
+   "chunk_text": "Elle dérive ou de la situation naturelle des lieux, ou des obligations imposées par la loi, ou des conventions\nentre les propriétaires.\n \n \nChapitre Ier : Des servitudes qui dérivent de la situation des lieux",
+   "chunk_idx": 0,
+   "score": 0.5285349499148266
+  },
+  {
+   "code": "Code civil",
+   "article": "8322",
+   "text": "Si une exploitation agricole constituant une unité économique et non exploitée sous forme sociale n'est pas\nmaintenue dans l'indivision et n'a pas fait l'objet d'une attribution préférentielle dans les conditions prévues\naux articles 831, 832 ou 832-1, le conjoint survivant ou tout héritier copropriétaire qui désire poursuivre\nl'exploitation à laquelle il participe ou a participé effectivement peut exiger, nonobstant toute demande\nde licitation, que le partage soit conclu sous la condition que ses copartageants lui consentent un bail à\nlong terme dans les conditions fixées au chapitre VI du titre Ier du livre IV du code rural, sur les terres de\nl'exploitation qui leur échoient. Dans le cas de l'héritier, la condition de participation peut avoir été remplie\npar son conjoint ou ses descendants. Sauf accord amiable entre les parties, celui qui demande à bénéficier de\nces dispositions reçoit par priorité dans sa part les bâtiments d'exploitation et d'habitation.\n \n\nLes dispositions qui précèdent sont applicables à une partie de l'exploitation agricole pouvant constituer\nune unité économique. Cette unité économique peut être formée, pour une part, de biens dont le conjoint\nsurvivant ou l'héritier était déjà propriétaire ou copropriétaire avant le décès.\n \nIl est tenu compte, s'il y a lieu, de la dépréciation due à l'existence du bail dans l'évaluation des terres\nincluses dans les différents lots.\n \nLes articles L. 412-14 et L. 412-15 du code rural et de la pêche maritime déterminent les règles spécifiques\nau bail mentionné au premier alinéa du présent article.\n \nSi, en raison de l'inaptitude manifeste du ou des demandeurs à gérer tout ou partie de l'exploitation, les\nintérêts des cohéritiers risquent d'être compromis, le tribunal peut décider qu'il n'y a pas lieu d'appliquer les\ntrois premiers alinéas du présent article.",
+   "chunk_text": "rural et de la pêche maritime déterminent les règles spécifiques\nau bail mentionné au premier alinéa du présent article.\nSi, en raison de l'inaptitude manifeste du ou des demandeurs à gérer tout ou partie de l'exploitation, les\nintérêts des cohéritiers risquent d'être compromis, le tribunal peut décider qu'il n'y a pas lieu d'appliquer les\ntrois premiers alinéas du présent article.",
+   "chunk_idx": 2,
+   "score": 0.5134368919638261
+  }
+ ],
+ "_pages": 5
+}

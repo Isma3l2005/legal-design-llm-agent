@@ -1,0 +1,646 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT TYPE DE LOCATION OU DE COLOCATION DE LOGEMENT NU",
+ "subtitle": "Analyse simplifiee — vue pour le client",
+ "summary": "Ce bail de location nu, conforme à la loi du 6 juillet 1989, définit les parties, l’objet, la durée, les conditions financières, les travaux, les garanties, les clauses de solidarité et résolutoire, ainsi que les honoraires de location. Il prévoit la révision tacite du loyer, la possibilité de résiliation de plein droit en cas de défaut, et l’obligation de fournir les diagnostics techniques et annexes.",
+ "sections": [
+  {
+   "title": "I. Désignation des parties",
+   "text": "Identification du bailleur, de ses éventuels mandataires et garant, ainsi que du locataire ou des colocataires, avec leurs coordonnées.",
+   "key_points": [
+    "Bailleur identifié par nom, domicile ou siège social.",
+    "Locataire ou colocataires identifiés par coordonnées."
+   ],
+   "claims": [
+    {
+     "text": "Le bailleur est identifié par son nom, domicile ou siège social, et sa qualité (personne physique ou morale).",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le présent contrat est conclu entre les soussignés : - [nom et prénom, ou dénomination du bailleur / domicile ou siège social / qualité du bailleur (personne physique, personne morale",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause I — Désignation des parties"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le locataire ou colocataires sont identifiés par leurs coordonnées.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le présent contrat est conclu entre les soussignés : - [nom et prénom, ou dénomination du bailleur / domicile ou siège social / qualité du bailleur (personne physique, personne morale",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause I — Désignation des parties"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "II. Objet et durée du contrat",
+   "text": "Description détaillée du logement loué et définition de la durée minimale, de la reconduction tacite et des modalités de résiliation.",
+   "key_points": [
+    "Location d’un logement nu avec localisation, surface, équipements.",
+    "Durée minimale de 3 ou 6 ans, ou 1 an si événement.",
+    "Reconduction tacite sauf résiliation."
+   ],
+   "claims": [
+    {
+     "text": "Le contrat porte sur la location d'un logement nu, avec localisation, surface, équipements, chauffage, eau chaude, performance énergétique, destination, équipements communs et accès aux technologies.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Le présent contrat a pour objet la location d'un logement ainsi déterminé : A. Consistance du logement - localisation du logement : [exemples : adresse / bâtiment / étage / porte etc.] ; - i",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause II — Objet du contrat"
+     ],
+     "repair": null
+    },
+    {
+     "text": "La durée minimale est de 3 ou 6 ans, ou 1 an si événement.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "La durée du contrat et sa date de prise d'effet sont ainsi définies : A. Date de prise d'effet du contrat : […] B. Durée du contrat : [durée minimale de trois ou si",
+     "kind": "duree",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause III — Date de prise d'effet et durée du contrat"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le contrat est reconduit tacitement sauf résiliation.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "La durée du contrat et sa date de prise d'effet sont ainsi définies : A. Date de prise d'effet du contrat : […] B. Durée du contrat : [durée minimale de trois ou si",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause III — Date de prise d'effet et durée du contrat"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "III. Conditions financières",
+   "text": "Fixation du loyer, modalités de révision, charges récupérables, contributions, assurance, paiement, réévaluation en cas de sous-évaluation, dépenses énergétiques.",
+   "key_points": [
+    "Loyer mensuel fixé à un montant précis.",
+    "Charges récupérables et contributions détaillées.",
+    "Révision du loyer selon index."
+   ],
+   "claims": [
+    {
+     "text": "Le loyer mensuel est fixé à un montant précis.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Les parties conviennent des conditions financières suivantes : A. Loyer 1° Fixation du loyer initial : a) Montant du loyer mensuel : […] (7) ; b) Le cas échéant, Modalités particulière",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause IV — Conditions financières"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Les charges récupérables et contributions sont détaillées.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Les parties conviennent des conditions financières suivantes : A. Loyer 1° Fixation du loyer initial : a) Montant du loyer mensuel : […] (7) ; b) Le cas échéant, Modalités particulière",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause IV — Conditions financières"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le loyer est révisable selon index.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Les parties conviennent des conditions financières suivantes : A. Loyer 1° Fixation du loyer initial : a) Montant du loyer mensuel : […] (7) ; b) Le cas échéant, Modalités particulière",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause IV — Conditions financières"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "IV. Travaux, garanties et clauses particulières",
+   "text": "Travaux d’amélioration ou de mise en conformité, dépôt de garantie, clause de solidarité, clause résolutoire, honoraires de location, annexes obligatoires.",
+   "key_points": [
+    "Travaux peuvent entraîner majorations ou diminutions de loyer.",
+    "Dépôt de garantie limité à un mois de loyer hors charges.",
+    "Locataires solidairement responsables.",
+    "Résiliation de plein droit en cas de défaut.",
+    "Honoraires partagés et plafonnés par mètre carré."
+   ],
+   "claims": [
+    {
+     "text": "Le bailleur peut réaliser des travaux d'amélioration ou de mise en conformité, avec majorations ou diminutions de loyer.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "Le cas échéant, Montant et nature des travaux d'amélioration ou de mise en conformité avec les caractéristiques de décence effectués depuis la fin du dernier contrat de location ou depuis le dernie",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause V — Travaux"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le dépôt de garantie est limité à un mois de loyer hors charges.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "Le cas échéant, Montant du dépôt de garantie de l'exécution des obligations du locataire / Garantie autonome : [inférieur ou égal à un mois de loyers hors charges].",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause VI — Garanties"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Les locataires sont solidairement responsables des obligations.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "Le cas échéant, Clause de solidarité Modalités particulières des obligations en cas de pluralité de locataires : [clause prévoyant la solidarité des locataires et l'indivisibilité de leurs obligations en ca",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause VII — Le cas échéant, Clause de solidarité"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le contrat peut être résilié de plein droit en cas de défaut de paiement, non versement du dépôt, non souscription d’assurance ou troubles de voisinage.",
+     "sources": [
+      "C8"
+     ],
+     "quote": "Le cas échéant, Clause résolutoire Modalités de résiliation de plein droit du contrat : [clause prévoyant la résiliation de plein droit du contrat de location pour un défaut de paiement du loyer ou des cha",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause VIII — Le cas échéant, Clause résolutoire"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Les honoraires de location sont partagés entre bailleur et locataire, plafonnés par mètre carré.",
+     "sources": [
+      "C9"
+     ],
+     "quote": "Le cas échéant, Honoraires de location (17) A. Dispositions applicables Il est rappelé les dispositions du I de l'article 5 (I) de la loi du 6 juillet 1989, alinéas 1 à 3 : La rémunération des personnes mand",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause IX — Le cas échéant, Honoraires de location"
+     ],
+     "repair": null
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Clause résolutoire",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "C8"
+   ],
+   "basis": "Clause VIII + Code civil Art. 1105",
+   "basis_refs": [
+    "Contrat · art. Clause VIII — Le cas échéant, Clause résolutoire"
+   ]
+  },
+  {
+   "label": "Dépôt de garantie",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C6"
+   ],
+   "basis": "Clause VI + Code civil Art. 1105",
+   "basis_refs": [
+    "Contrat · art. Clause VI — Garanties"
+   ]
+  },
+  {
+   "label": "Clause de solidarité",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C7"
+   ],
+   "basis": "Clause VII + Code civil Art. 1105",
+   "basis_refs": [
+    "Contrat · art. Clause VII — Le cas échéant, Clause de solidarité"
+   ]
+  },
+  {
+   "label": "Honoraires de location",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C9"
+   ],
+   "basis": "Clause IX + Code civil Art. 1105",
+   "basis_refs": [
+    "Contrat · art. Clause IX — Le cas échéant, Honoraires de location"
+   ]
+  },
+  {
+   "label": "Travaux et ajustement de loyer",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C5"
+   ],
+   "basis": "Clause V + Code civil Art. 1105",
+   "basis_refs": [
+    "Contrat · art. Clause V — Travaux"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Prise d'effet",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Durée",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Révision du loyer",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Clause résolutoire",
+    "role": "action"
+   },
+   {
+    "id": "F",
+    "label": "Travaux",
+    "role": "action"
+   },
+   {
+    "id": "G",
+    "label": "Garanties",
+    "role": "action"
+   },
+   {
+    "id": "H",
+    "label": "Solidarité",
+    "role": "action"
+   },
+   {
+    "id": "I",
+    "label": "Honoraires",
+    "role": "action"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "F",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "G",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "H",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "I",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 58,
+  "_used_w": 678
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 2,
+   "priority": 1,
+   "why": "Milestones de signature, prise d'effet, révision du loyer et fin de durée.",
+   "spec": {
+    "milestones": [
+     {
+      "date": "J0",
+      "label": "Signature",
+      "status": "past"
+     },
+     {
+      "date": "J0",
+      "label": "Prise d'effet",
+      "status": "past"
+     },
+     {
+      "date": "J+12",
+      "label": "Révision du loyer",
+      "status": "future"
+     },
+     {
+      "date": "J+36",
+      "label": "Fin de durée",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "waterfall",
+   "anchor": 3,
+   "priority": 2,
+   "why": "Illustration de la composition du loyer et des charges.",
+   "spec": {
+    "bars": [
+     {
+      "label": "Base Loyer",
+      "value": 1000,
+      "type": "base"
+     },
+     {
+      "label": "Charges récupérables",
+      "value": 200,
+      "type": "positive"
+     },
+     {
+      "label": "Ajustement",
+      "value": 50,
+      "type": "positive"
+     },
+     {
+      "label": "Total",
+      "value": 1250,
+      "type": "total"
+     }
+    ]
+   }
+  },
+  {
+   "type": "decision_tree",
+   "anchor": 5,
+   "priority": 3,
+   "why": "Conditions de résiliation de plein droit.",
+   "spec": {
+    "nodes": [
+     {
+      "id": "N1",
+      "label": "Défaut de paiement?",
+      "role": "question"
+     },
+     {
+      "id": "N2",
+      "label": "Résiliation",
+      "role": "outcome"
+     },
+     {
+      "id": "N3",
+      "label": "Non versement dépôt?",
+      "role": "question"
+     },
+     {
+      "id": "N4",
+      "label": "Non souscription assurance?",
+      "role": "question"
+     },
+     {
+      "id": "N5",
+      "label": "Troubles voisinage?",
+      "role": "question"
+     },
+     {
+      "id": "N6",
+      "label": "Pas résiliation",
+      "role": "outcome"
+     }
+    ],
+    "edges": [
+     {
+      "from": "N1",
+      "to": "N2",
+      "label": "Oui"
+     },
+     {
+      "from": "N1",
+      "to": "N3",
+      "label": "Non"
+     },
+     {
+      "from": "N3",
+      "to": "N2",
+      "label": "Oui"
+     },
+     {
+      "from": "N3",
+      "to": "N4",
+      "label": "Non"
+     },
+     {
+      "from": "N4",
+      "to": "N2",
+      "label": "Oui"
+     },
+     {
+      "from": "N4",
+      "to": "N5",
+      "label": "Non"
+     },
+     {
+      "from": "N5",
+      "to": "N2",
+      "label": "Oui"
+     },
+     {
+      "from": "N5",
+      "to": "N6",
+      "label": "Non"
+     }
+    ],
+    "_used_x0": 202,
+    "_used_w": 390
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 13,
+  "claims_supported": 13,
+  "claims_unsupported": 0,
+  "claims_unsourced": 0,
+  "claims_rebound_clause": 0,
+  "claims_rebound_law": 0,
+  "claims_downgraded": 0,
+  "score": 1.0
+ },
+ "retrieved_articles": [
+  {
+   "code": "Code civil",
+   "article": "18311",
+   "text": "Le contrat de promotion immobilière est un mandat d'intérêt commun par lequel une personne dite \"\npromoteur immobilier \" s'oblige envers le maître d'un ouvrage à faire procéder, pour un prix convenu, au\nmoyen de contrats de louage d'ouvrage, à la réalisation d'un programme de construction d'un ou de plusieurs\nédifices ainsi qu'à procéder elle-même ou à faire procéder, moyennant une rémunération convenue, à tout\nou partie des opérations juridiques, administratives et financières concourant au même objet. Ce promoteur\nest garant de l'exécution des obligations mises à la charge des personnes avec lesquelles il a traité au nom\ndu maître de l'ouvrage. Il est notamment tenu des obligations résultant des articles 1792, 1792-1, 1792-2 et\n1792-3 du présent code.\n \n \nSi le promoteur s'engage à exécuter lui-même partie des opérations du programme, il est tenu, quant à ces\nopérations, des obligations d'un locateur d'ouvrage.",
+   "chunk_text": "Le contrat de promotion immobilière est un mandat d'intérêt commun par lequel une personne dite \"\npromoteur immobilier \" s'oblige envers le maître d'un ouvrage à faire procéder, pour un prix convenu, au\nmoyen de contrats de louage d'ouvrage, à la réalisation d'un programme de construction d'un ou de plusieurs\nédifices ainsi qu'à procéder elle-même ou à faire procéder, moyennant une rémunération convenue, à tout\nou partie des opérations juridiques, administratives et financières concourant au même objet. Ce promoteur\nest garant de l'exécution des obligations mises à la charge des personnes avec lesquelles il a traité au nom\ndu maître de l'ouvrage. Il est notamment tenu des obligations résultant des articles 1792, 1792-1, 1792-2 et\n1792-3 du présent code.\nSi le promoteur s'engage à exécuter lui-même partie des opérations du programme, il est tenu, quant à ces",
+   "chunk_idx": 0,
+   "score": 0.042651101754710846
+  },
+  {
+   "code": "Code civil",
+   "article": "8322",
+   "text": "Si une exploitation agricole constituant une unité économique et non exploitée sous forme sociale n'est pas\nmaintenue dans l'indivision et n'a pas fait l'objet d'une attribution préférentielle dans les conditions prévues\naux articles 831, 832 ou 832-1, le conjoint survivant ou tout héritier copropriétaire qui désire poursuivre\nl'exploitation à laquelle il participe ou a participé effectivement peut exiger, nonobstant toute demande\nde licitation, que le partage soit conclu sous la condition que ses copartageants lui consentent un bail à\nlong terme dans les conditions fixées au chapitre VI du titre Ier du livre IV du code rural, sur les terres de\nl'exploitation qui leur échoient. Dans le cas de l'héritier, la condition de participation peut avoir été remplie\npar son conjoint ou ses descendants. Sauf accord amiable entre les parties, celui qui demande à bénéficier de\nces dispositions reçoit par priorité dans sa part les bâtiments d'exploitation et d'habitation.\n \n\nLes dispositions qui précèdent sont applicables à une partie de l'exploitation agricole pouvant constituer\nune unité économique. Cette unité économique peut être formée, pour une part, de biens dont le conjoint\nsurvivant ou l'héritier était déjà propriétaire ou copropriétaire avant le décès.\n \nIl est tenu compte, s'il y a lieu, de la dépréciation due à l'existence du bail dans l'évaluation des terres\nincluses dans les différents lots.\n \nLes articles L. 412-14 et L. 412-15 du code rural et de la pêche maritime déterminent les règles spécifiques\nau bail mentionné au premier alinéa du présent article.\n \nSi, en raison de l'inaptitude manifeste du ou des demandeurs à gérer tout ou partie de l'exploitation, les\nintérêts des cohéritiers risquent d'être compromis, le tribunal peut décider qu'il n'y a pas lieu d'appliquer les\ntrois premiers alinéas du présent article.",
+   "chunk_text": "té remplie\npar son conjoint ou ses descendants. Sauf accord amiable entre les parties, celui qui demande à bénéficier de\nces dispositions reçoit par priorité dans sa part les bâtiments d'exploitation et d'habitation.\nLes dispositions qui précèdent sont applicables à une partie de l'exploitation agricole pouvant constituer\nune unité économique. Cette unité économique peut être formée, pour une part, de biens dont le conjoint\nsurvivant ou l'héritier était déjà propriétaire ou copropriétaire avant le décès.\nIl est tenu compte, s'il y a lieu, de la dépréciation due à l'existence du bail dans l'évaluation des terres\nincluses dans les différents lots.\nLes articles L. 412-14 et L. 412-15 du code rural et de la pêche maritime déterminent les règles spécifiques\nau bail mentionné au premier alinéa du présent article.",
+   "chunk_idx": 1,
+   "score": 0.04183594023217162
+  },
+  {
+   "code": "Code civil",
+   "article": "17991",
+   "text": "Le maître de l'ouvrage qui conclut un marché de travaux privé visé au 3° de l'article 1779 doit garantir à\nl'entrepreneur le paiement des sommes dues lorsque celles-ci dépassent un seuil fixé par décret en Conseil\nd'Etat.\n \nLorsque le maître de l'ouvrage recourt à un crédit spécifique pour financer les travaux, l'établissement de\ncrédit ne peut verser le montant du prêt à une personne autre que celles mentionnées au 3° de l'article 1779\ntant que celles-ci n'ont pas reçu le paiement de l'intégralité de la créance née du marché correspondant au\nprêt. Les versements se font sur l'ordre écrit et sous la responsabilité exclusive du maître de l'ouvrage entre\nles mains de la personne ou d'un mandataire désigné à cet effet.\n \n\nLorsque le maître de l'ouvrage ne recourt pas à un crédit spécifique ou lorsqu'il y recourt partiellement, et\nà défaut de garantie résultant d'une stipulation particulière, le paiement est garanti par un cautionnement\nsolidaire consenti par un établissement de crédit, une société de financement, une entreprise d'assurance ou\nun organisme de garantie collective, selon des modalités fixées par décret en Conseil d'Etat. Tant qu'aucune\ngarantie n'a été fournie et que l'entrepreneur demeure impayé des travaux exécutés, celui-ci peut surseoir à\nl'exécution du contrat après mise en demeure restée sans effet à l'issue d'un délai de quinze jours.\n \nLes dispositions de l'alinéa précédent ne s'appliquent pas lorsque le maître de l'ouvrage conclut un marché\nde travaux pour son propre compte et pour la satisfaction de besoins ne ressortissant pas à une activité\nprofessionnelle en rapport avec ce marché.\n \nLes dispositions du présent article ne s'appliquent pas aux marchés conclus par un organisme visé à l'article\nL. 411-2 du code de la construction et de l'habitation, ou par une société d'économie mixte, pour des\nlogements à usage locatif aidés par l'Etat et réalisés par cet organisme ou cette société.",
+   "chunk_text": "nclut un marché\nde travaux pour son propre compte et pour la satisfaction de besoins ne ressortissant pas à une activité\nprofessionnelle en rapport avec ce marché.\nLes dispositions du présent article ne s'appliquent pas aux marchés conclus par un organisme visé à l'article\nL. 411-2 du code de la construction et de l'habitation, ou par une société d'économie mixte, pour des\nlogements à usage locatif aidés par l'Etat et réalisés par cet organisme ou cette société.",
+   "chunk_idx": 2,
+   "score": 0.04177458015700569
+  },
+  {
+   "code": "Code civil",
+   "article": "17511",
+   "text": "En cas de dissolution du pacte civil de solidarité, l'un des partenaires peut saisir le juge compétent en matière\nde bail aux fins de se voir attribuer le droit au bail du local, sans caractère professionnel ou commercial, qui\nsert effectivement à l'habitation des deux partenaires, sous réserve des créances ou droits à indemnité au\nprofit de l'autre partenaire. Le bailleur est appelé à l'instance. Le juge apprécie la demande en considération\ndes intérêts sociaux et familiaux des parties.",
+   "chunk_text": "En cas de dissolution du pacte civil de solidarité, l'un des partenaires peut saisir le juge compétent en matière\nde bail aux fins de se voir attribuer le droit au bail du local, sans caractère professionnel ou commercial, qui\nsert effectivement à l'habitation des deux partenaires, sous réserve des créances ou droits à indemnité au\nprofit de l'autre partenaire. Le bailleur est appelé à l'instance. Le juge apprécie la demande en considération\ndes intérêts sociaux et familiaux des parties.",
+   "chunk_idx": 0,
+   "score": 0.041385681844426335
+  },
+  {
+   "code": "Code civil",
+   "article": "11271",
+   "text": "Quiconque propose à titre professionnel, par voie électronique, la fourniture de biens ou la prestation\nde services, met à disposition les stipulations contractuelles applicables d'une manière qui permette leur\nconservation et leur reproduction.\n \nL'auteur d'une offre reste engagé par elle tant qu'elle est accessible par voie électronique de son fait.\n \nL'offre énonce en outre :\n \n1° Les différentes étapes à suivre pour conclure le contrat par voie électronique ;\n \n\n2° Les moyens techniques permettant au destinataire de l'offre, avant la conclusion du contrat, d'identifier\nd'éventuelles erreurs commises dans la saisie des données et de les corriger ;\n \n3° Les langues proposées pour la conclusion du contrat au nombre desquelles doit figurer la langue\nfrançaise ;\n \n4° Le cas échéant, les modalités d'archivage du contrat par l'auteur de l'offre et les conditions d'accès au\ncontrat archivé ;\n \n5° Les moyens de consulter par voie électronique les règles professionnelles et commerciales auxquelles\nl'auteur de l'offre entend, le cas échéant, se soumettre.",
+   "chunk_text": "cas échéant, les modalités d'archivage du contrat par l'auteur de l'offre et les conditions d'accès au\ncontrat archivé ;\n5° Les moyens de consulter par voie électronique les règles professionnelles et commerciales auxquelles\nl'auteur de l'offre entend, le cas échéant, se soumettre.",
+   "chunk_idx": 1,
+   "score": 0.04103854408542533
+  },
+  {
+   "code": "Code civil",
+   "article": "764",
+   "text": "Sauf volonté contraire du défunt exprimée dans les conditions de l'article 971, le conjoint successible qui\noccupait effectivement, à l'époque du décès, à titre d'habitation principale, un logement appartenant aux\népoux ou dépendant totalement de la succession, a sur ce logement, jusqu'à son décès, un droit d'habitation et\nun droit d'usage sur le mobilier, compris dans la succession, le garnissant.\n \n \nLa privation de ces droits d'habitation et d'usage exprimée par le défunt dans les conditions mentionnées au\npremier alinéa est sans incidence sur les droits d'usufruit que le conjoint recueille en vertu de la loi ou d'une\nlibéralité, qui continuent à obéir à leurs règles propres.\n \n \nCes droits d'habitation et d'usage s'exercent dans les conditions prévues aux articles 627, 631, 634 et 635.\n \n \nLe conjoint, les autres héritiers ou l'un d'eux peuvent exiger qu'il soit dressé un inventaire des meubles et un\nétat de l'immeuble soumis aux droits d'usage et d'habitation.\n \n \nPar dérogation aux articles 631 et 634, lorsque la situation du conjoint fait que le logement grevé du droit\nd'habitation n'est plus adapté à ses besoins, le conjoint ou son représentant peut le louer à usage autre que\ncommercial ou agricole afin de dégager les ressources nécessaires à de nouvelles conditions d'hébergement.",
+   "chunk_text": "es propres.\nCes droits d'habitation et d'usage s'exercent dans les conditions prévues aux articles 627, 631, 634 et 635.\nLe conjoint, les autres héritiers ou l'un d'eux peuvent exiger qu'il soit dressé un inventaire des meubles et un\nétat de l'immeuble soumis aux droits d'usage et d'habitation.\nPar dérogation aux articles 631 et 634, lorsque la situation du conjoint fait que le logement grevé du droit\nd'habitation n'est plus adapté à ses besoins, le conjoint ou son représentant peut le louer à usage autre que\ncommercial ou agricole afin de dégager les ressources nécessaires à de nouvelles conditions d'hébergement.",
+   "chunk_idx": 1,
+   "score": 0.048230176330248786
+  },
+  {
+   "code": "Code civil",
+   "article": "8322",
+   "text": "Si une exploitation agricole constituant une unité économique et non exploitée sous forme sociale n'est pas\nmaintenue dans l'indivision et n'a pas fait l'objet d'une attribution préférentielle dans les conditions prévues\naux articles 831, 832 ou 832-1, le conjoint survivant ou tout héritier copropriétaire qui désire poursuivre\nl'exploitation à laquelle il participe ou a participé effectivement peut exiger, nonobstant toute demande\nde licitation, que le partage soit conclu sous la condition que ses copartageants lui consentent un bail à\nlong terme dans les conditions fixées au chapitre VI du titre Ier du livre IV du code rural, sur les terres de\nl'exploitation qui leur échoient. Dans le cas de l'héritier, la condition de participation peut avoir été remplie\npar son conjoint ou ses descendants. Sauf accord amiable entre les parties, celui qui demande à bénéficier de\nces dispositions reçoit par priorité dans sa part les bâtiments d'exploitation et d'habitation.\n \n\nLes dispositions qui précèdent sont applicables à une partie de l'exploitation agricole pouvant constituer\nune unité économique. Cette unité économique peut être formée, pour une part, de biens dont le conjoint\nsurvivant ou l'héritier était déjà propriétaire ou copropriétaire avant le décès.\n \nIl est tenu compte, s'il y a lieu, de la dépréciation due à l'existence du bail dans l'évaluation des terres\nincluses dans les différents lots.\n \nLes articles L. 412-14 et L. 412-15 du code rural et de la pêche maritime déterminent les règles spécifiques\nau bail mentionné au premier alinéa du présent article.\n \nSi, en raison de l'inaptitude manifeste du ou des demandeurs à gérer tout ou partie de l'exploitation, les\nintérêts des cohéritiers risquent d'être compromis, le tribunal peut décider qu'il n'y a pas lieu d'appliquer les\ntrois premiers alinéas du présent article.",
+   "chunk_text": "té remplie\npar son conjoint ou ses descendants. Sauf accord amiable entre les parties, celui qui demande à bénéficier de\nces dispositions reçoit par priorité dans sa part les bâtiments d'exploitation et d'habitation.\nLes dispositions qui précèdent sont applicables à une partie de l'exploitation agricole pouvant constituer\nune unité économique. Cette unité économique peut être formée, pour une part, de biens dont le conjoint\nsurvivant ou l'héritier était déjà propriétaire ou copropriétaire avant le décès.\nIl est tenu compte, s'il y a lieu, de la dépréciation due à l'existence du bail dans l'évaluation des terres\nincluses dans les différents lots.\nLes articles L. 412-14 et L. 412-15 du code rural et de la pêche maritime déterminent les règles spécifiques\nau bail mentionné au premier alinéa du présent article.",
+   "chunk_idx": 1,
+   "score": 0.047091053548842535
+  },
+  {
+   "code": "Code civil",
+   "article": "51511",
+   "text": "L'ordonnance de protection est délivrée, par le juge aux affaires familiales, dans un délai maximal de six\njours à compter de la fixation de la date de l'audience, s'il estime, au vu des éléments produits devant lui\net contradictoirement débattus, qu'il existe des raisons sérieuses de considérer comme vraisemblables, y\ncompris lorsqu'il n'y a pas de cohabitation ou qu'il n'y a jamais eu de cohabitation, la commission des faits de\nviolence allégués et le danger auquel la victime ou un ou plusieurs enfants sont exposés. A l'occasion de sa\ndélivrance, après avoir recueilli les observations des parties sur chacune des mesures suivantes, le juge aux\naffaires familiales est compétent pour :\n \n1° Interdire à la partie défenderesse de recevoir ou de rencontrer certaines personnes spécialement désignées\npar le juge aux affaires familiales, ainsi que d'entrer en relation avec elles, de quelque façon que ce soit ;\n \n1° bis Interdire à la partie défenderesse de se rendre dans certains lieux spécialement désignés par le juge aux\naffaires familiales dans lesquels se trouve de façon habituelle la partie demanderesse ;\n \n2° Interdire à la partie défenderesse de détenir ou de porter une arme ; Lorsque l'ordonnance de protection\nédicte la mesure prévue au 1°, la décision de ne pas interdire la détention ou le port d'arme est spécialement\nmotivée ;\n \n2° bis Ordonner à la partie défenderesse de remettre au service de police ou de gendarmerie le plus proche du\nlieu de son domicile les armes dont elle est détentrice ;\n \n\n2° ter Proposer à la partie défenderesse une prise en charge sanitaire, sociale ou psychologique ou un stage\nde responsabilisation pour la prévention et la lutte contre les violences au sein du couple et sexistes. En cas\nde refus de la partie défenderesse, le juge aux affaires familiales en avise immédiatement le procureur de la\nRépublique ;\n \n3° Statuer sur la résidence séparée des époux. La jouissance du logement conjugal est attribuée, sauf\nordonnance spécialement motivée justifiée par des circonstances particulières, au conjoint qui n'est pas\nl'auteur des violences, et ce même s'il a bénéficié d'un hébergement d'urgence. Dans ce cas, la prise en charge\ndes frais afférents peut être à la charge du conjoint violent ;\n \n3° bis Attribuer à la partie demanderesse la jouissance de l'animal de compagnie détenu au sein du foyer ;\n \n4° Se prononcer sur le logement commun de partenaires liés par un pacte civil de solidarité ou de concubins.\nLa jouissance du logement commun est attribuée, sauf ordonnance spécialement motivée justifiée par des\ncirconstances particulières, au partenaire lié par un pacte civil de solidarité ou au concubin qui n'est pas\nl'auteur des violences, et ce même s'il a bénéficié d'un hébergement d'urgence. Dans ce cas, la prise en charge\ndes frais afférents peut être à la charge du partenaire ou concubin violent ;\n \n5° Se prononcer sur les modalités d'exercice de l'autorité parentale et, au sens de l'article 373-2-9, sur les\nmodalités du droit de visite et d'hébergement, ainsi que, le cas échéant, sur la contribution aux charges du\nmariage pour les couples mariés, sur l'aide matérielle au sens de l'article 515-4 pour les partenaires d'un\npacte civil de solidarité et sur la contribution à l'entretien et à l'éducation des enfants ; Lorsque l'ordonnance\nde protection édicte la mesure prévue au 1° du présent article, la décision de ne pas ordonner l'exercice du\ndroit de visite dans un espace de rencontre désigné ou en présence d'un tiers de confiance est spécialement\nmotivée ;\n \n6° Autoriser la partie demanderesse à dissimuler son domicile ou sa résidence et à élire domicile chez\nl'avocat qui l'assiste ou la représente ou auprès du procureur de la République près le tribunal judiciaire pour\ntoutes les instances civiles dans lesquelles elle est également partie. Si, pour les besoins de l'exécution d'une\ndécision de justice, le commissaire de justice chargé de cette exécution doit avoir connaissance de l'adresse\nde cette personne, celle-ci lui est communiquée, sans qu'il puisse la révéler à son mandant ;\n \n6° bis Autoriser la partie demanderesse à dissimuler son domicile ou sa résidence et à élire domicile pour les\nbesoins de la vie courante chez une personne morale qualifiée ;\n \n7° Prononcer l'admission provisoire à l'aide juridictionnelle des deux parties ou de l'une d'elles en application\ndu premier alinéa de l'article 20 de la loi n° 91-647 du 10 juillet 1991 relative à l'aide juridique.\n \nLe cas échéant, le juge présente à la partie demanderesse une liste des personnes morales qualifiées\nsusceptibles de l'accompagner pendant toute la durée de l'ordonnance de protection. Il peut, avec son accord,\ntransmettre à la personne morale qualifiée les coordonnées de la partie demanderesse, afin qu'elle la contacte.\n \nLorsque le juge délivre une ordonnance de protection, il en informe sans délai le procureur de la République,\nauquel il signale également les violences susceptibles de mettre en danger un ou plusieurs enfants.\n \nPour l'application du dernier alinéa de l'article L. 37 du code électoral, lorsque les mesures mentionnées\naux 6° et 6° bis du présent article sont prononcées, le maire et le représentant de l'Etat dans le département\nconcernés sont, sous réserve de l'accord de la personne bénéficiaire de l'ordonnance de protection,\ninformés par le procureur de la République de ces mesures afin que l'adresse de la personne ne puisse être\ncommuniquée à des tiers.",
+   "chunk_text": "n hébergement d'urgence. Dans ce cas, la prise en charge\ndes frais afférents peut être à la charge du conjoint violent ;\n3° bis Attribuer à la partie demanderesse la jouissance de l'animal de compagnie détenu au sein du foyer ;\n4° Se prononcer sur le logement commun de partenaires liés par un pacte civil de solidarité ou de concubins.\nLa jouissance du logement commun est attribuée, sauf ordonnance spécialement motivée justifiée par des\ncirconstances particulières, au partenaire lié par un pacte civil de solidarité ou au concubin qui n'est pas\nl'auteur des violences, et ce même s'il a bénéficié d'un hébergement d'urgence. Dans ce cas, la prise en charge\ndes frais afférents peut être à la charge du partenaire ou concubin violent ;\n5° Se prononcer sur les modalités d'exercice de l'autorité parentale et, au sens de l'article 373-2-9, sur les",
+   "chunk_idx": 3,
+   "score": 0.045517481611404786
+  },
+  {
+   "code": "Code civil",
+   "article": "1105",
+   "text": "Les contrats, qu'ils aient ou non une dénomination propre, sont soumis à des règles générales, qui sont l'objet\ndu présent sous-titre.\n \n \nLes règles particulières à certains contrats sont établies dans les dispositions propres à chacun d'eux.\n \n \nLes règles générales s'appliquent sous réserve de ces règles particulières.",
+   "chunk_text": "Les contrats, qu'ils aient ou non une dénomination propre, sont soumis à des règles générales, qui sont l'objet\ndu présent sous-titre.\n \n \nLes règles particulières à certains contrats sont établies dans les dispositions propres à chacun d'eux.\n \n \nLes règles générales s'appliquent sous réserve de ces règles particulières.",
+   "chunk_idx": 0,
+   "score": 0.045455729771152587
+  },
+  {
+   "code": "Code civil",
+   "article": "17991",
+   "text": "Le maître de l'ouvrage qui conclut un marché de travaux privé visé au 3° de l'article 1779 doit garantir à\nl'entrepreneur le paiement des sommes dues lorsque celles-ci dépassent un seuil fixé par décret en Conseil\nd'Etat.\n \nLorsque le maître de l'ouvrage recourt à un crédit spécifique pour financer les travaux, l'établissement de\ncrédit ne peut verser le montant du prêt à une personne autre que celles mentionnées au 3° de l'article 1779\ntant que celles-ci n'ont pas reçu le paiement de l'intégralité de la créance née du marché correspondant au\nprêt. Les versements se font sur l'ordre écrit et sous la responsabilité exclusive du maître de l'ouvrage entre\nles mains de la personne ou d'un mandataire désigné à cet effet.\n \n\nLorsque le maître de l'ouvrage ne recourt pas à un crédit spécifique ou lorsqu'il y recourt partiellement, et\nà défaut de garantie résultant d'une stipulation particulière, le paiement est garanti par un cautionnement\nsolidaire consenti par un établissement de crédit, une société de financement, une entreprise d'assurance ou\nun organisme de garantie collective, selon des modalités fixées par décret en Conseil d'Etat. Tant qu'aucune\ngarantie n'a été fournie et que l'entrepreneur demeure impayé des travaux exécutés, celui-ci peut surseoir à\nl'exécution du contrat après mise en demeure restée sans effet à l'issue d'un délai de quinze jours.\n \nLes dispositions de l'alinéa précédent ne s'appliquent pas lorsque le maître de l'ouvrage conclut un marché\nde travaux pour son propre compte et pour la satisfaction de besoins ne ressortissant pas à une activité\nprofessionnelle en rapport avec ce marché.\n \nLes dispositions du présent article ne s'appliquent pas aux marchés conclus par un organisme visé à l'article\nL. 411-2 du code de la construction et de l'habitation, ou par une société d'économie mixte, pour des\nlogements à usage locatif aidés par l'Etat et réalisés par cet organisme ou cette société.",
+   "chunk_text": "nclut un marché\nde travaux pour son propre compte et pour la satisfaction de besoins ne ressortissant pas à une activité\nprofessionnelle en rapport avec ce marché.\nLes dispositions du présent article ne s'appliquent pas aux marchés conclus par un organisme visé à l'article\nL. 411-2 du code de la construction et de l'habitation, ou par une société d'économie mixte, pour des\nlogements à usage locatif aidés par l'Etat et réalisés par cet organisme ou cette société.",
+   "chunk_idx": 2,
+   "score": 0.044984250380614876
+  }
+ ],
+ "regime_gap": {
+  "family": "bail_habitation",
+  "regime": "Bail d'habitation (loi n° 89-462 du 6 juillet 1989 + CCH)",
+  "corpus_complete": false,
+  "restricted_to": [
+   "Code civil"
+  ],
+  "score": 14
+ },
+ "number_warnings": [
+  {
+   "value": "36",
+   "context": "chiffre du visuel (milestones/date): « J+36 »"
+  },
+  {
+   "value": "1000",
+   "context": "chiffre du visuel (bars/value): 1000"
+  },
+  {
+   "value": "200",
+   "context": "chiffre du visuel (bars/value): 200"
+  },
+  {
+   "value": "1250",
+   "context": "chiffre du visuel (bars/value): 1250"
+  }
+ ],
+ "template_placeholders": 36,
+ "_pages": 4
+}

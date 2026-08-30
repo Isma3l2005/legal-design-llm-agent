@@ -1,0 +1,17 @@
+{
+  "key": "contrat_type_bail_nu",
+  "source": "Légifrance via OpenLegi MCP (mcp.openlegi.fr)",
+  "tool": "rechercher_dans_texte_legal",
+  "args": {
+    "search": "Annexe 1",
+    "text_id": "2015-587",
+    "champ": "NUM_ARTICLE",
+    "page_size": 1
+  },
+  "title": "Décret n° 2015-587 du 29 mai 2015 relatif aux contrats types de location de logement à usage de résidence principale",
+  "article_id": "LEGIARTI000047983882",
+  "etat": "ABROGE_DIFF",
+  "version": "6.0",
+  "legifrance_url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000047983882",
+  "body_chars": 20166
+}

@@ -1,0 +1,605 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE TRAVAIL À DURÉE INDÉTERMINÉE",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Ce contrat engage Théo VASSEUR comme ingénieur logiciel confirmé à Grenoble, avec une rémunération brute annuelle de 52 000 € et une prime variable de 8 %. Il comprend une période d’essai de 4 mois, une clause de mobilité nationale, une obligation de confidentialité et une non-concurrence d’un an, ainsi que des dispositions sur le temps de travail et le droit applicable.",
+ "sections": [
+  {
+   "title": "1. Engagement et fonctions",
+   "text": "Le Salarié est engagé en qualité d'ingénieur logiciel confirmé, cadre position 2.1, à temps plein, à durée indéterminée, à compter du 1er septembre 2026, rattaché à la direction technique.",
+   "key_points": [
+    "Engagement à durée indéterminée",
+    "Fonction d'ingénieur logiciel confirmé",
+    "Temps plein, cadre position 2.1"
+   ],
+   "claims": [
+    {
+     "text": "Le Salarié est engagé en qualité d'ingénieur logiciel confirmé, cadre position 2.1, à temps plein, à durée indéterminée, à compter du 1er septembre 2026.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Le contrat est à durée indéterminée.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Le Salarié est rattaché à la direction technique.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "2. Rémunération",
+   "text": "Le Salarié perçoit une rémunération brute annuelle de 52 000 €, versée mensuellement, plus une prime variable cible de 8 % de la rémunération brute annuelle, conditionnée à l’atteinte des objectifs annuels.",
+   "key_points": [
+    "Rémunération brute annuelle de 52 000 €",
+    "Prime variable cible de 8 %",
+    "Condition d’atteinte des objectifs"
+   ],
+   "claims": [
+    {
+     "text": "Le Salarié perçoit une rémunération brute annuelle de 52 000 €, versée mensuellement.",
+     "sources": [],
+     "quote": "",
+     "kind": "montant",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Une prime variable cible égale à 8 % de la rémunération brute annuelle, conditionnée à l’atteinte des objectifs annuels.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "3. Période d’essai",
+   "text": "Le contrat comporte une période d’essai de quatre mois, renouvelable une fois, pendant laquelle chaque partie peut mettre fin sans préavis ni indemnité.",
+   "key_points": [
+    "Période d’essai de 4 mois",
+    "Renouvelable une fois",
+    "Fin sans préavis ni indemnité"
+   ],
+   "claims": [
+    {
+     "text": "Le contrat comporte une période d’essai de quatre mois, renouvelable une fois.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Pendant la période d’essai, chaque partie peut mettre fin sans préavis ni indemnité.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "4. Lieu de travail et mobilité",
+   "text": "Le Salarié exercera ses fonctions sur le site de Grenoble et accepte une clause de mobilité couvrant le territoire français, avec un préavis de deux mois.",
+   "key_points": [
+    "Lieu de travail : Grenoble",
+    "Mobilité nationale",
+    "Préavis de 2 mois"
+   ],
+   "claims": [
+    {
+     "text": "Le Salarié exercera ses fonctions sur le site de Grenoble.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Le Salarié accepte une clause de mobilité couvrant le territoire français, avec un préavis de deux mois.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "5. Confidentialité et non-concurrence",
+   "text": "Le Salarié s’interdit de divulguer toute information confidentielle. Il est soumis à une clause de non-concurrence d’un an après cessation, couvrant le territoire français, avec une contrepartie mensuelle de 250 € (3 000 € total), versée uniquement en cas d’exécution.",
+   "key_points": [
+    "Obligation de confidentialité",
+    "Non-concurrence d’un an",
+    "Contrepartie financière mensuelle"
+   ],
+   "claims": [
+    {
+     "text": "Le Salarié s’interdit de divulguer toute information confidentielle relative à l’Employeur.",
+     "sources": [
+      "L2"
+     ],
+     "quote": "Celui qui utilise ou divulgue sans autorisation une information confidentielle obtenue à l'occasion des négociations engage sa responsabilité dans les conditions du droit commun.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code civil · art. 1112-2"
+     ]
+    },
+    {
+     "text": "Le Salarié est soumis à une clause de non-concurrence d’un an après cessation, couvrant le territoire français, avec une contrepartie mensuelle de 250 € (3 000 € total), versée uniquement en cas d’exécution.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "La résolution n'affecte ni les clauses relatives au règlement des différends, ni celles destinées à produire effet même en cas de résolution, telles les clauses de confidentialité et de non-concurrence.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Code civil · art. 1230"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "6. Temps de travail",
+   "text": "La durée du travail est de 35 heures hebdomadaires, du lundi au vendredi, avec autonomie dans l’organisation du temps sur un forfait-jours annuel de 217 jours.",
+   "key_points": [
+    "35 heures hebdomadaires",
+    "Forfait-jours annuel de 217 jours",
+    "Autonomie organisationnelle"
+   ],
+   "claims": [
+    {
+     "text": "La durée du travail est de 35 heures hebdomadaires, du lundi au vendredi.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Le Salarié est autonome dans l’organisation de son emploi du temps au forfait-jours annuel de 217 jours.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "7. Droit applicable",
+   "text": "Le contrat est régi par le droit français et la convention collective précitée. Tout litige relève du conseil de prud'hommes de Grenoble.",
+   "key_points": [
+    "Droit français et convention collective",
+    "Litiges au conseil de prud'hommes de Grenoble"
+   ],
+   "claims": [
+    {
+     "text": "Le contrat est régi par le droit français et la convention collective précitée.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Tout litige relève du conseil de prud'hommes de Grenoble.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Confidentialité",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L2"
+   ],
+   "basis": "Clause 5 + L2",
+   "basis_refs": [
+    "Code civil · art. 1112-2"
+   ]
+  },
+  {
+   "label": "Non-concurrence",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L1"
+   ],
+   "basis": "Clause 5 + L1",
+   "basis_refs": [
+    "Code civil · art. 1230"
+   ]
+  },
+  {
+   "label": "Période d’essai",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C3"
+   ],
+   "basis": "Clause 3",
+   "basis_refs": [
+    "Contrat · art. Clause 3 — PÉRIODE D'ESSAI"
+   ]
+  },
+  {
+   "label": "Mobilité",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "L8"
+   ],
+   "basis": "Clause 4 + L8",
+   "basis_refs": [
+    "Code civil · art. 1105"
+   ]
+  },
+  {
+   "label": "Prime variable",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C2"
+   ],
+   "basis": "Clause 2",
+   "basis_refs": [
+    "Contrat · art. Clause 2 — RÉMUNÉRATION"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Engagement",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Rémunération",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Période d’essai",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Lieu/Mobilité",
+    "role": "action"
+   },
+   {
+    "id": "F",
+    "label": "Confidentialité/Non-concurrence",
+    "role": "action"
+   },
+   {
+    "id": "G",
+    "label": "Temps de travail",
+    "role": "action"
+   },
+   {
+    "id": "H",
+    "label": "Droit applicable",
+    "role": "action"
+   },
+   {
+    "id": "I",
+    "label": "Clôture",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "F",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "G",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "H",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "I",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "I",
+    "label": ""
+   },
+   {
+    "from": "E",
+    "to": "I",
+    "label": ""
+   },
+   {
+    "from": "F",
+    "to": "I",
+    "label": ""
+   },
+   {
+    "from": "G",
+    "to": "I",
+    "label": ""
+   },
+   {
+    "from": "H",
+    "to": "I",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 58,
+  "_used_w": 678
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 3,
+   "priority": 1,
+   "why": "Période d’essai et dates clés du contrat",
+   "spec": {
+    "milestones": [
+     {
+      "date": "2026-09-01",
+      "label": "Début du contrat",
+      "status": "past"
+     },
+     {
+      "date": "2026-12-31",
+      "label": "Fin période d’essai",
+      "status": "past"
+     },
+     {
+      "date": "2027-01-01",
+      "label": "Renouvellement possible",
+      "status": "future"
+     },
+     {
+      "date": "2027-09-01",
+      "label": "Anniversaire de 1 an",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 5,
+   "priority": 2,
+   "why": "Évaluer les risques juridiques majeurs",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Confidentialité",
+      "level": "high",
+      "description": "Obligation de garder les informations confidentielles",
+      "deadline": null
+     },
+     {
+      "concept": "Non-concurrence",
+      "level": "high",
+      "description": "Interdiction d’activité concurrente pendant 1 an",
+      "deadline": null
+     },
+     {
+      "concept": "Période d’essai",
+      "level": "medium",
+      "description": "Fin sans préavis ni indemnité",
+      "deadline": null
+     },
+     {
+      "concept": "Mobilité",
+      "level": "medium",
+      "description": "Mobilité nationale avec préavis de 2 mois",
+      "deadline": null
+     },
+     {
+      "concept": "Prime variable",
+      "level": "medium",
+      "description": "Prime dépendante des objectifs",
+      "deadline": null
+     }
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "anchor": 2,
+   "priority": 3,
+   "why": "Clarifier la rémunération et la prime variable",
+   "spec": {
+    "headers": [
+     "Base annuelle",
+     "Prime variable cible",
+     "Conditions"
+    ],
+    "rows": [
+     [
+      "52 000 €",
+      "8 % de 52 000 € (4 160 €)",
+      "Objectifs annuels"
+     ]
+    ]
+   }
+  }
+ ],
+ "citations": [
+  {
+   "code": "Code civil",
+   "article": "11122",
+   "exact_quote_from_context": "Celui qui utilise ou divulgue sans autorisation une information confidentielle obtenue à l'occasion des négociations engage sa responsabilité dans les conditions du droit commun.",
+   "_span": "L2"
+  },
+  {
+   "code": "Code civil",
+   "article": "1230",
+   "exact_quote_from_context": "La résolution n'affecte ni les clauses relatives au règlement des différends, ni celles destinées à produire effet même en cas de résolution, telles les clauses de confidentialité et de non-concurrence.",
+   "_span": "L1"
+  }
+ ],
+ "grounding": {
+  "claims_total": 15,
+  "claims_supported": 2,
+  "claims_unsupported": 0,
+  "claims_unsourced": 13,
+  "score": 0.13
+ },
+ "_lang": "fr",
+ "regime_gap": {
+  "family": "contrat_travail",
+  "regime": "Contrat de travail (Code du travail)",
+  "corpus_complete": false,
+  "restricted_to": [
+   "Code civil"
+  ],
+  "score": 9
+ },
+ "number_warnings": [
+  {
+   "value": "4160",
+   "context": "chiffre du visuel (table/rows): « 8 % de 52 000 € (4 160 €) »"
+  }
+ ],
+ "retrieved_articles": [
+  {
+   "code": "Code civil",
+   "article": "1230",
+   "text": "La résolution n'affecte ni les clauses relatives au règlement des différends, ni celles destinées à produire effet\nmême en cas de résolution, telles les clauses de confidentialité et de non-concurrence.\nSous-\ndu contrat",
+   "chunk_text": "La résolution n'affecte ni les clauses relatives au règlement des différends, ni celles destinées à produire effet\nmême en cas de résolution, telles les clauses de confidentialité et de non-concurrence.\nSous-\ndu contrat",
+   "chunk_idx": 0,
+   "score": 0.5937425357416497
+  },
+  {
+   "code": "Code civil",
+   "article": "11122",
+   "text": "Celui qui utilise ou divulgue sans autorisation une information confidentielle obtenue à l'occasion des\nnégociations engage sa responsabilité dans les conditions du droit commun.\nSous-",
+   "chunk_text": "Celui qui utilise ou divulgue sans autorisation une information confidentielle obtenue à l'occasion des\nnégociations engage sa responsabilité dans les conditions du droit commun.\nSous-",
+   "chunk_idx": 0,
+   "score": 0.533590900637662
+  },
+  {
+   "code": "Code civil",
+   "article": "1212",
+   "text": "Lorsque le contrat est conclu pour une durée déterminée, chaque partie doit l'exécuter jusqu'à son terme.\n \n \nNul ne peut exiger le renouvellement du contrat.",
+   "chunk_text": "Lorsque le contrat est conclu pour une durée déterminée, chaque partie doit l'exécuter jusqu'à son terme.\n \n \nNul ne peut exiger le renouvellement du contrat.",
+   "chunk_idx": 0,
+   "score": 0.5128103900699942
+  },
+  {
+   "code": "Code civil",
+   "article": "1211",
+   "text": "Lorsque le contrat est conclu pour une durée indéterminée, chaque partie peut y mettre fin à tout moment,\nsous réserve de respecter le délai de préavis contractuellement prévu ou, à défaut, un délai raisonnable.",
+   "chunk_text": "Lorsque le contrat est conclu pour une durée indéterminée, chaque partie peut y mettre fin à tout moment,\nsous réserve de respecter le délai de préavis contractuellement prévu ou, à défaut, un délai raisonnable.",
+   "chunk_idx": 0,
+   "score": 0.5105200108032966
+  },
+  {
+   "code": "Code civil",
+   "article": "5157",
+   "text": "Le pacte civil de solidarité se dissout par la mort de l'un des partenaires ou par le mariage des partenaires ou\nde l'un d'eux. En ce cas, la dissolution prend effet à la date de l'événement.\n \nL'officier de l'état civil du lieu d'enregistrement du pacte civil de solidarité ou le notaire instrumentaire qui a\nprocédé à l'enregistrement du pacte, informé du mariage ou du décès par l'officier de l'état civil compétent,\nenregistre la dissolution et fait procéder aux formalités de publicité.\n \nLe pacte civil de solidarité se dissout également par déclaration conjointe des partenaires ou décision\nunilatérale de l'un d'eux.\n \nLes partenaires qui décident de mettre fin d'un commun accord au pacte civil de solidarité remettent ou\nadressent à l'officier de l'état civil du lieu de son enregistrement ou au notaire instrumentaire qui a procédé à\nl'enregistrement du pacte une déclaration conjointe à cette fin.\n \nLe partenaire qui décide de mettre fin au pacte civil de solidarité le fait signifier à l'autre. Une copie de cette\nsignification est remise ou adressée à l'officier de l'état civil du lieu de son enregistrement ou au notaire\ninstrumentaire qui a procédé à l'enregistrement du pacte.\n \nL'officier de l'état civil ou le notaire enregistre la dissolution et fait procéder aux formalités de publicité.\n \nLa dissolution du pacte civil de solidarité prend effet, dans les rapports entre les partenaires, à la date de son\nenregistrement.\n \nElle est opposable aux tiers à partir du jour où les formalités de publicité ont été accomplies.\n \nA l'étranger, les fonctions confiées par le présent article à l'officier de l'état civil sont assurées par les agents\ndiplomatiques et consulaires français, qui procèdent ou font procéder également aux formalités prévues au\nsixième alinéa.\n \n\nLes partenaires procèdent eux-mêmes à la liquidation des droits et obligations résultant pour eux du pacte\ncivil de solidarité. A défaut d'accord, le juge statue sur les conséquences patrimoniales de la rupture, sans\npréjudice de la réparation du dommage éventuellement subi.\n \nSauf convention contraire, les créances dont les partenaires sont titulaires l'un envers l'autre sont évaluées\nselon les règles prévues à l'article 1469. Ces créances peuvent être compensées avec les avantages que leur\ntitulaire a pu retirer de la vie commune, notamment en ne contribuant pas à hauteur de ses facultés aux dettes\ncontractées pour les besoins de la vie courante.",
+   "chunk_text": " de son\nenregistrement.\nElle est opposable aux tiers à partir du jour où les formalités de publicité ont été accomplies.\nA l'étranger, les fonctions confiées par le présent article à l'officier de l'état civil sont assurées par les agents\ndiplomatiques et consulaires français, qui procèdent ou font procéder également aux formalités prévues au\nsixième alinéa.\nLes partenaires procèdent eux-mêmes à la liquidation des droits et obligations résultant pour eux du pacte\ncivil de solidarité. A défaut d'accord, le juge statue sur les conséquences patrimoniales de la rupture, sans\npréjudice de la réparation du dommage éventuellement subi.\nSauf convention contraire, les créances dont les partenaires sont titulaires l'un envers l'autre sont évaluées\nselon les règles prévues à l'article 1469. Ces créances peuvent être compensées avec les avantages que leur",
+   "chunk_idx": 2,
+   "score": 0.5054143337445782
+  },
+  {
+   "code": "Code civil",
+   "article": "1199",
+   "text": "Le contrat ne crée d'obligations qu'entre les parties.\n \n \nLes tiers ne peuvent ni demander l'exécution du contrat ni se voir contraints de l'exécuter, sous réserve des\ndispositions de la présente section et de celles du chapitre III du titre IV.",
+   "chunk_text": "Le contrat ne crée d'obligations qu'entre les parties.\n \n \nLes tiers ne peuvent ni demander l'exécution du contrat ni se voir contraints de l'exécuter, sous réserve des\ndispositions de la présente section et de celles du chapitre III du titre IV.",
+   "chunk_idx": 0,
+   "score": 0.5026998037154736
+  },
+  {
+   "code": "Code civil",
+   "article": "8123",
+   "text": "La rémunération du mandataire est une charge de la succession qui ouvre droit à réduction lorsqu'elle a\npour effet de priver les héritiers de tout ou partie de leur réserve. Les héritiers visés par le mandat ou leurs\nreprésentants peuvent demander en justice la révision de la rémunération lorsqu'ils justifient de la nature\nexcessive de celle-ci au regard de la durée ou de la charge résultant du mandat.\n \n \nParagraphe 3 : De la fin du mandat à effet posthume.",
+   "chunk_text": "La rémunération du mandataire est une charge de la succession qui ouvre droit à réduction lorsqu'elle a\npour effet de priver les héritiers de tout ou partie de leur réserve. Les héritiers visés par le mandat ou leurs\nreprésentants peuvent demander en justice la révision de la rémunération lorsqu'ils justifient de la nature\nexcessive de celle-ci au regard de la durée ou de la charge résultant du mandat.\n \n \nParagraphe 3 : De la fin du mandat à effet posthume.",
+   "chunk_idx": 0,
+   "score": 0.4796929365966618
+  },
+  {
+   "code": "Code civil",
+   "article": "1105",
+   "text": "Les contrats, qu'ils aient ou non une dénomination propre, sont soumis à des règles générales, qui sont l'objet\ndu présent sous-titre.\n \n \nLes règles particulières à certains contrats sont établies dans les dispositions propres à chacun d'eux.\n \n \nLes règles générales s'appliquent sous réserve de ces règles particulières.",
+   "chunk_text": "Les contrats, qu'ils aient ou non une dénomination propre, sont soumis à des règles générales, qui sont l'objet\ndu présent sous-titre.\n \n \nLes règles particulières à certains contrats sont établies dans les dispositions propres à chacun d'eux.\n \n \nLes règles générales s'appliquent sous réserve de ces règles particulières.",
+   "chunk_idx": 0,
+   "score": 0.46376758844347926
+  },
+  {
+   "code": "Code civil",
+   "article": "8122",
+   "text": "Le mandat est gratuit s'il n'y a convention contraire.\n \nS'il est prévu une rémunération, celle-ci doit être expressément déterminée dans le mandat. Elle correspond\nà une part des fruits et revenus perçus par la succession et résultant de la gestion ou de l'administration du\nmandataire. En cas d'insuffisance ou d'absence de fruits et revenus, elle peut être complétée par un capital ou\nprendre la forme d'un capital.",
+   "chunk_text": "Le mandat est gratuit s'il n'y a convention contraire.\n \nS'il est prévu une rémunération, celle-ci doit être expressément déterminée dans le mandat. Elle correspond\nà une part des fruits et revenus perçus par la succession et résultant de la gestion ou de l'administration du\nmandataire. En cas d'insuffisance ou d'absence de fruits et revenus, elle peut être complétée par un capital ou\nprendre la forme d'un capital.",
+   "chunk_idx": 0,
+   "score": 0.4569495014682795
+  },
+  {
+   "code": "Code civil",
+   "article": "187310",
+   "text": "Le gérant a droit, sauf accord contraire, à la rémunération de son travail. Les conditions en sont fixées par\nles indivisaires, à l'exclusion de l'intéressé, ou, à défaut par le président du tribunal judiciaire statuant à titre\nprovisionnel.\n \nLe gérant répond, comme un mandataire, des fautes qu'il commet dans sa gestion.",
+   "chunk_text": "Le gérant a droit, sauf accord contraire, à la rémunération de son travail. Les conditions en sont fixées par\nles indivisaires, à l'exclusion de l'intéressé, ou, à défaut par le président du tribunal judiciaire statuant à titre\nprovisionnel.\n \nLe gérant répond, comme un mandataire, des fautes qu'il commet dans sa gestion.",
+   "chunk_idx": 0,
+   "score": 0.4556015020163226
+  }
+ ],
+ "_pages": 5
+}

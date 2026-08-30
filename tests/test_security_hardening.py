@@ -180,27 +180,57 @@ def test_safe_error_strips_repo_root():
 # ──────────────────────────────────────────────────────────────────────
 # Firewall rejects hallucinated citations (negative tests)
 # ──────────────────────────────────────────────────────────────────────
+def _tmp_firewall_db():
+    """Minimal Qdrant in a temp dir, so these tests never contend for the
+    running app's lock on qdrant_data (local mode allows one process only).
+    The firewall only scrolls by payload filter: no embeddings needed."""
+    import tempfile
+    from qdrant_client import QdrantClient
+    from qdrant_client.models import Distance, PointStruct, VectorParams
+    from phase1_pipeline import COLLECTION
+    tmpdir = tempfile.mkdtemp(prefix="qdrant_fw_")
+    qd = QdrantClient(path=tmpdir)
+    qd.create_collection(
+        collection_name=COLLECTION,
+        vectors_config=VectorParams(size=4, distance=Distance.COSINE),
+    )
+    qd.upsert(collection_name=COLLECTION, points=[
+        PointStruct(id=1, vector=[1.0, 0.0, 0.0, 0.0], payload={
+            "code": "Code civil", "article": "1709",
+            "text": "Le louage des choses est un contrat."}),
+    ])
+    return qd, tmpdir
+
+
 def test_firewall_rejects_nonexistent_article():
-    from phase1_pipeline import build_corpus, firewall
-    qd = build_corpus()
-    fake = [{"code": "Code civil", "article": "9999",
-             "exact_quote_from_context": "Ce article n existe pas."}]
-    all_valid, details = firewall(qd, fake, retrieved_articles=[])
-    assert not all_valid, "firewall must reject non-existent article"
-    assert not details[0]["exists"], "non-existent article must have exists=False"
+    import shutil
+    from phase1_pipeline import firewall
+    qd, tmpdir = _tmp_firewall_db()
+    try:
+        fake = [{"code": "Code civil", "article": "9999",
+                 "exact_quote_from_context": "Ce article n existe pas."}]
+        all_valid, details = firewall(qd, fake, retrieved_articles=[])
+        assert not all_valid, "firewall must reject non-existent article"
+        assert not details[0]["exists"], "non-existent article must have exists=False"
+    finally:
+        shutil.rmtree(tmpdir, ignore_errors=True)
 
 
 def test_firewall_rejects_memory_cited_article():
-    from phase1_pipeline import build_corpus, firewall
-    qd = build_corpus()
-    # Real article (1709 exists) but NOT retrieved by RAG = cited from memory
-    memory_cite = [{"code": "Code civil", "article": "1709",
-                    "exact_quote_from_context":
-                        "Le louage des choses est un contrat par lequel l une des parties s oblige a faire jouir l autre d une chose pendant un certain temps, et moyennant un certain prix que celle-ci s oblige de lui payer."}]
-    all_valid, details = firewall(qd, memory_cite, retrieved_articles=[])
-    assert not all_valid, "firewall must reject article cited from memory (not retrieved)"
-    assert details[0]["exists"], "article 1709 must exist in corpus"
-    assert not details[0]["retrieved"], "article must be marked as not retrieved"
+    import shutil
+    from phase1_pipeline import firewall
+    qd, tmpdir = _tmp_firewall_db()
+    try:
+        # Real article (1709 exists) but NOT retrieved by RAG = cited from memory
+        memory_cite = [{"code": "Code civil", "article": "1709",
+                        "exact_quote_from_context":
+                            "Le louage des choses est un contrat par lequel l une des parties s oblige a faire jouir l autre d une chose pendant un certain temps, et moyennant un certain prix que celle-ci s oblige de lui payer."}]
+        all_valid, details = firewall(qd, memory_cite, retrieved_articles=[])
+        assert not all_valid, "firewall must reject article cited from memory (not retrieved)"
+        assert details[0]["exists"], "article 1709 must exist in corpus"
+        assert not details[0]["retrieved"], "article must be marked as not retrieved"
+    finally:
+        shutil.rmtree(tmpdir, ignore_errors=True)
 
 
 # ──────────────────────────────────────────────────────────────────────

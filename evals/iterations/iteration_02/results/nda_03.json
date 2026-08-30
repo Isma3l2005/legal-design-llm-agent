@@ -1,0 +1,397 @@
+{
+ "mode": "contract",
+ "title": "ACCORD DE CONFIDENTIALITÉ",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Ce contrat engage la Divulgatrice à partager des informations techniques et commerciales avec le Bénéficiaire, qui s’engage à les garder confidentielles pendant trois ans. En cas de violation, une clause pénale prévoit une indemnisation. Le contrat est régi par le droit français et prévoit la restitution ou destruction des supports à la demande.",
+ "sections": [
+  {
+   "title": "Objet",
+   "text": "La Divulgatrice communiquera au Bénéficiaire des informations techniques, commerciales et financières.",
+   "key_points": [
+    "Divulgation d’informations techniques, commerciales et financières."
+   ],
+   "claims": [
+    {
+     "text": "La Divulgatrice communiquera des informations techniques, commerciales et financières au Bénéficiaire.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "La Divulgatrice communiquera au Bénéficiaire des informations techniques, commerciales et fi",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exceptions",
+   "text": "Les obligations de confidentialité ne couvrent pas les informations tombées dans le domaine public.",
+   "key_points": [
+    "Exclusion des informations déjà publiques."
+   ],
+   "claims": [
+    {
+     "text": "Les obligations de confidentialité ne couvrent pas les informations tombées dans le domaine public.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Les obligations de confidentialité ne couvrent pas les informations tombées dans le domaine",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — EXCEPTIONS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Durée",
+   "text": "Le présent accord est conclu pour une durée de trois (3) ans à compter de sa signature.",
+   "key_points": [
+    "Durée de trois ans."
+   ],
+   "claims": [
+    {
+     "text": "Le présent accord est conclu pour une durée de trois (3) ans à compter de sa signature.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "Le présent accord est conclu pour une durée de trois (3) ans à compter de sa signature, les",
+     "kind": "duree",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — DURÉE"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Clause pénale",
+   "text": "Toute violation expose le Bénéficiaire au paiement d'une indemnisation.",
+   "key_points": [
+    "Indemnisation en cas de violation."
+   ],
+   "claims": [
+    {
+     "text": "Toute violation expose le Bénéficiaire au paiement d'une indemnisation.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Toute violation des obligations ci-dessus exposera le Bénéficiaire au paiement d'une indemni",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — CLAUSE PÉNALE"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Restitution",
+   "text": "À première demande, le Bénéficiaire restituera ou détruira tout support contenant les informations.",
+   "key_points": [
+    "Restitution ou destruction à la demande."
+   ],
+   "claims": [
+    {
+     "text": "À première demande, le Bénéficiaire restituera ou détruira tout support contenant les informations.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "À première demande, le Bénéficiaire restituera ou détruira tout support contenant les inform",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — RESTITUTION"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Droit applicable",
+   "text": "Le présent accord est régi par le droit français. Tout litige relève de la compétence exclusive du tribunal de Paris.",
+   "key_points": [
+    "Droit français, compétence exclusive de Paris."
+   ],
+   "claims": [
+    {
+     "text": "Le présent accord est régi par le droit français et tout litige relève de la compétence exclusive du tribunal de Paris.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "Le présent accord est régi par le droit français. Tout litige relève de la compétence exclus",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — DROIT APPLICABLE"
+     ]
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Confidentialité",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L1"
+   ],
+   "basis": "Article L1532 du Code de commerce",
+   "basis_refs": [
+    "Code de commerce · art. L1532"
+   ]
+  },
+  {
+   "label": "Clause pénale",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "C4"
+   ],
+   "basis": "Clause 4",
+   "basis_refs": [
+    "Contrat · art. Clause 4 — CLAUSE PÉNALE"
+   ]
+  },
+  {
+   "label": "Restitution",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C5"
+   ],
+   "basis": "Clause 5",
+   "basis_refs": [
+    "Contrat · art. Clause 5 — RESTITUTION"
+   ]
+  },
+  {
+   "label": "Droit applicable",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C6"
+   ],
+   "basis": "Clause 6",
+   "basis_refs": [
+    "Contrat · art. Clause 6 — DROIT APPLICABLE"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Obligations",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Durée",
+    "role": "outcome"
+   },
+   {
+    "id": "D",
+    "label": "Clause pénale",
+    "role": "outcome"
+   },
+   {
+    "id": "E",
+    "label": "Restitution",
+    "role": "outcome"
+   },
+   {
+    "id": "F",
+    "label": "Droit applicable",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "E",
+    "to": "F",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 307,
+  "_used_w": 180
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 3,
+   "priority": 1,
+   "why": "Durée du contrat et échéances clés",
+   "spec": {
+    "milestones": [
+     {
+      "date": "J0",
+      "label": "Signature",
+      "status": "past"
+     },
+     {
+      "date": "J+3 ans",
+      "label": "Fin de la durée",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 4,
+   "priority": 2,
+   "why": "Évaluation des risques juridiques majeurs",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Confidentialité",
+      "level": "high",
+      "description": "Obligation de garder les informations secrètes",
+      "deadline": null
+     },
+     {
+      "concept": "Clause pénale",
+      "level": "high",
+      "description": "Indemnisation en cas de violation",
+      "deadline": null
+     },
+     {
+      "concept": "Restitution",
+      "level": "medium",
+      "description": "Restitution ou destruction des supports",
+      "deadline": null
+     },
+     {
+      "concept": "Droit applicable",
+      "level": "medium",
+      "description": "Droit français et compétence de Paris",
+      "deadline": null
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 6,
+  "claims_supported": 6,
+  "claims_unsupported": 0,
+  "claims_unsourced": 0,
+  "score": 1.0
+ },
+ "_lang": "fr",
+ "number_warnings": [],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L1532",
+   "text": "Toute personne ayant accès à une pièce ou au contenu d'une pièce considérée par le juge comme étant\ncouverte ou susceptible d'être couverte par le secret des affaires est tenue à une obligation de confidentialité\nlui interdisant toute utilisation ou divulgation des informations qu'elle contient. \nDans le cas d'une personne morale, l'obligation prévue au premier alinéa du présent article s'applique à ses\nreprésentants légaux ou statutaires et aux personnes qui la représentent devant la juridiction. \nLes personnes ayant accès à la pièce ou à son contenu ne sont liées par cette obligation ni dans leurs rapports\nentre elles ni à l'égard des représentants légaux ou statutaires de la personne morale partie à la procédure. \nLes personnes habilitées à assister ou représenter les parties ne sont pas liées par cette obligation de\nconfidentialité à l'égard de celles-ci, sauf dans le cas prévu au 1° de l'article L. 153-1. \nL'obligation de confidentialité perdure à l'issue de la procédure. Toutefois, elle prend fin si une juridiction\ndécide, par une décision non susceptible de recours, qu'il n'existe pas de secret des affaires ou si les\ninformations en cause ont entre-temps cessé de constituer un secret des affaires ou sont devenues aisément\naccessibles.\n\nLIVRE Ier : Du commerce en général.",
+   "chunk_text": "Toute personne ayant accès à une pièce ou au contenu d'une pièce considérée par le juge comme étant\ncouverte ou susceptible d'être couverte par le secret des affaires est tenue à une obligation de confidentialité\nlui interdisant toute utilisation ou divulgation des informations qu'elle contient. \nDans le cas d'une personne morale, l'obligation prévue au premier alinéa du présent article s'applique à ses\nreprésentants légaux ou statutaires et aux personnes qui la représentent devant la juridiction. \nLes personnes ayant accès à la pièce ou à son contenu ne sont liées par cette obligation ni dans leurs rapports\nentre elles ni à l'égard des représentants légaux ou statutaires de la personne morale partie à la procédure. \nLes personnes habilitées à assister ou représenter les parties ne sont pas liées par cette obligation de",
+   "chunk_idx": 0,
+   "score": 0.6030679050716351
+  },
+  {
+   "code": "Règlement (UE) 596/2014 (MAR)",
+   "article": "9",
+   "text": "Comportement légitime\n\n1.\n\nAux fins des articles 8 et 14, il ne doit pas être considéré que le simple fait qu’une personne morale est en possession ou a été en possession d’une information privilégiée signifie que cette personne a utilisé cette information et a ainsi effectué une opération d’initié sur la base d’une acquisition ou d’une cession, lorsque cette personne morale:\n\na)\n\na établi, mis en œuvre et maintenu à jour des mesures et procédures internes appropriées et efficaces pour garantir de manière effective que ni la personne physique qui a pris la décision pour son compte d’acquérir ou de céder des instruments financiers auxquels l’information privilégiée se rapporte ni aucune autre personne physique qui aurait pu exercer une quelconque influence sur cette décision n’étaient en possession de l’information privilégiée; et\n\nb)\n\nn’a pas encouragé, recommandé, incité ou influencé d’une quelconque manière la personne physique qui a, pour le compte de la personne morale, acquis ou cédé des instruments financiers auxquels se rapporte l’information.\n\n2.\n\nAux fins des articles 8 et 14, il ne doit pas être considéré que le simple fait qu’une personne est en possession d’une information privilégiée signifie que cette personne a utilisé cette information et a ainsi effectué une opération d’initié sur la base d’une acquisition ou d’une cession, lorsque cette personne:\n\na)\n\npour l’instrument financier auquel cette information se rapporte, est un teneur de marché ou une personne habilitée à agir comme contrepartie, et lorsque l’acquisition ou la cession des instruments financiers auxquels se rapporte cette information s’effectue légitimement dans le cadre normal de l’exercice de sa fonction en tant que teneur de marché ou de contrepartie pour cet instrument financier; ou\n\nb)\n\nest habilitée à exécuter des ordres pour le compte de tiers, et lorsque l’acquisition ou la cession des instruments financiers auxquels se rapportent ces ordres s’effectue dans le but légitime d’exécuter ceux-ci dans le cadre normal de l’exercice du travail, de la profession ou des fonctions de cette personne.\n\n3.\n\nAux fins des articles 8 et 14, il ne doit pas être considéré que le simple fait qu’une personne est en possession d’une information privilégiée signifie que cette personne a utilisé cette information et a ainsi effectué une opération d’initié sur la base d’une acquisition ou d’une cession, lorsque cette personne effectue une transaction afin d’acquérir ou de céder des instruments financiers et que cette transaction est effectuée pour assurer l’exécution d’une obligation devenue exigible, en toute bonne foi et non dans le but de contourner l’interdiction d’opération d’initié, et:\n\na)\n\nque cette obligation résulte d’un ordre passé ou d’une convention conclue avant que la personne concernée ne détienne une information privilégiée; ou\n\nb)\n\nque cette transaction est effectuée pour satisfaire à une obligation légale ou réglementaire née, avant que la personne concernée ne détienne une information privilégiée.\n\n4.\n\nAux fins des articles 8 et 14, il ne doit pas être considéré que le simple fait qu’une personne est en possession d’une information privilégiée signifie que cette personne a utilisé cette information et a ainsi effectué une opération d’initié, lorsque cette personne a obtenu cette information privilégiée dans le cadre de la réalisation d’une offre publique d’acquisition sur, ou d’une fusion avec, une société, et utilise cette information privilégiée dans le seul but de mener à bien cette offre publique d’acquisition ou cette fusion, sous réserve qu’au moment de l’approbation de l’offre ou de la fusion par les actionnaires de cette société, toutes les informations privilégiées aient été rendues publiques ou aient cessé d’une autre façon d’être des informations privilégiées.\n\nLe présent paragraphe ne s’applique pas au ramassage en bourse.\n\n5.\n\nAux fins des articles 8 et 14, le simple fait qu’une personne utilise le fait de savoir qu’elle a décidé d’acquérir ou de céder des instruments financiers dans le cadre de l’acquisition ou de la cession de ces instruments financiers ne constitue pas en soi une utilisation d’informations privilégiées.\n\n6.\n\nNonobstant les paragraphes 1 à 5 du présent article, une violation de l’interdiction des opérations d’initiés énoncée à l’article 14 peut toujours être réputée avoir eu lieu si l’autorité compétente établit qu’il existait une raison illégitime pour les ordres, transactions ou comportements concernés.",
+   "chunk_text": " une obligation légale ou réglementaire née, avant que la personne concernée ne détienne une information privilégiée.\n4.\nAux fins des articles 8 et 14, il ne doit pas être considéré que le simple fait qu’une personne est en possession d’une information privilégiée signifie que cette personne a utilisé cette information et a ainsi effectué une opération d’initié, lorsque cette personne a obtenu cette information privilégiée dans le cadre de la réalisation d’une offre publique d’acquisition sur, ou d’une fusion avec, une société, et utilise cette information privilégiée dans le seul but de mener à bien cette offre publique d’acquisition ou cette fusion, sous réserve qu’au moment de l’approbation de l’offre ou de la fusion par les actionnaires de cette société, toutes les informations privilégiées aient été rendues publiques ou aient cessé d’une autre façon d’être des informations privilégiées.",
+   "chunk_idx": 5,
+   "score": 0.5925479591596237
+  },
+  {
+   "code": "Règlement (UE) 596/2014 (MAR)",
+   "article": "27",
+   "text": "Secret professionnel\n\n1.\n\nToute information confidentielle reçue, échangée ou transmise en vertu du présent règlement est soumise aux exigences de secret professionnel prévues aux paragraphes 2 et 3.\n\n2.\n\nToutes les informations que s’échangent les autorités compétentes au titre du présent règlement au sujet des conditions commerciales ou opérationnelles et d’autres questions économiques ou personnelles sont considérées comme confidentielles et sont soumises aux exigences du secret professionnel, sauf lorsqu’une autorité compétente précise, au moment où elle les communique, que ces informations peuvent être divulguées ou lorsque cette divulgation est nécessaire aux fins de procédures judiciaires.\n\n3.\n\nL’obligation de secret professionnel s’applique à toutes les personnes qui travaillent ou ont travaillé pour l’autorité compétente ou pour toute autorité ou entreprise de marché à laquelle l’autorité compétente a délégué ses pouvoirs, y compris les auditeurs et les experts mandatés par ladite autorité. Les informations couvertes par le secret professionnel ne peuvent être divulguées à quelque autre personne ou autorité que ce soit, sauf en vertu de dispositions prévues par le droit de l’Union ou le droit national.\n\n —————",
+   "chunk_text": " informations peuvent être divulguées ou lorsque cette divulgation est nécessaire aux fins de procédures judiciaires.\n3.\nL’obligation de secret professionnel s’applique à toutes les personnes qui travaillent ou ont travaillé pour l’autorité compétente ou pour toute autorité ou entreprise de marché à laquelle l’autorité compétente a délégué ses pouvoirs, y compris les auditeurs et les experts mandatés par ladite autorité. Les informations couvertes par le secret professionnel ne peuvent être divulguées à quelque autre personne ou autorité que ce soit, sauf en vertu de dispositions prévues par le droit de l’Union ou le droit national.\n —————",
+   "chunk_idx": 1,
+   "score": 0.578849198759756
+  },
+  {
+   "code": "Code civil",
+   "article": "18733",
+   "text": "La convention peut être conclue pour une durée déterminée qui ne saurait être supérieure à cinq ans. Elle est\nrenouvelable par une décision expresse des parties. Le partage ne peut être provoqué avant le terme convenu\nqu'autant qu'il y en a de justes motifs.\n \nLa convention peut également être conclue pour une durée indéterminée. Le partage peut, en ce cas, être\nprovoqué à tout moment, pourvu que ce ne soit pas de mauvaise foi ou à contretemps.\n \nIl peut être décidé que la convention à durée déterminée se renouvellera par tacite reconduction pour une\ndurée déterminée ou indéterminée. A défaut d'un pareil accord, l'indivision sera régie par les articles 815 et\nsuivants à l'expiration de la convention à durée déterminée.",
+   "chunk_text": "La convention peut être conclue pour une durée déterminée qui ne saurait être supérieure à cinq ans. Elle est\nrenouvelable par une décision expresse des parties. Le partage ne peut être provoqué avant le terme convenu\nqu'autant qu'il y en a de justes motifs.\n \nLa convention peut également être conclue pour une durée indéterminée. Le partage peut, en ce cas, être\nprovoqué à tout moment, pourvu que ce ne soit pas de mauvaise foi ou à contretemps.\n \nIl peut être décidé que la convention à durée déterminée se renouvellera par tacite reconduction pour une\ndurée déterminée ou indéterminée. A défaut d'un pareil accord, l'indivision sera régie par les articles 815 et\nsuivants à l'expiration de la convention à durée déterminée.",
+   "chunk_idx": 0,
+   "score": 0.5184149136588153
+  },
+  {
+   "code": "Code civil",
+   "article": "942",
+   "text": "Les mineurs, les majeurs en tutelle ne seront point restitués contre le défaut d'acceptation ou de publication\ndes donations ; sauf leur recours contre leurs tuteurs, s'il y échet, et sans que la restitution puisse avoir lieu,\ndans le cas même où lesdits tuteurs se trouveraient insolvables.",
+   "chunk_text": "Les mineurs, les majeurs en tutelle ne seront point restitués contre le défaut d'acceptation ou de publication\ndes donations ; sauf leur recours contre leurs tuteurs, s'il y échet, et sans que la restitution puisse avoir lieu,\ndans le cas même où lesdits tuteurs se trouveraient insolvables.",
+   "chunk_idx": 0,
+   "score": 0.512405231367727
+  },
+  {
+   "code": "Code civil",
+   "article": "704",
+   "text": "Elles revivent si les choses sont rétablies de manière qu'on puisse en user ; à moins qu'il ne se soit déjà\nécoulé un espace de temps suffisant pour faire présumer l'extinction de la servitude, ainsi qu'il est dit à\nl'article 707.",
+   "chunk_text": "Elles revivent si les choses sont rétablies de manière qu'on puisse en user ; à moins qu'il ne se soit déjà\nécoulé un espace de temps suffisant pour faire présumer l'extinction de la servitude, ainsi qu'il est dit à\nl'article 707.",
+   "chunk_idx": 0,
+   "score": 0.5089171197786894
+  },
+  {
+   "code": "Règlement (UE) 596/2014 (MAR)",
+   "article": "17",
+   "text": "Publication d’informations privilégiées\n\n1.\n\nTout émetteur rend publiques, dès que possible, les informations privilégiées qui concernent directement ledit émetteur. Cette exigence ne s’applique pas aux informations privilégiées relatives aux étapes intermédiaires d’un processus en plusieurs étapes au sens de l’article 7, paragraphes 2 et 3, lorsque ces étapes ont partie liée au fait de donner lieu à, ou de résulter en des circonstances particulières ou à un événement particulier. Dans le cadre d’un processus en plusieurs étapes, seuls les circonstances finales ou l’événement final doivent être divulgués, dès que possible après qu’ils se sont produits.\n\nL’émetteur veille à ce que les informations privilégiées soient rendues publiques d’une façon permettant un accès rapide et complet à ces informations ainsi qu’une évaluation correcte et rapide de celles-ci par le public et, le cas échéant, par le biais du mécanisme officiellement désigné visé à l’article 21 de la directive 2004/109/CE du Parlement européen et du Conseil (\n9\n). L’émetteur ne combine pas la publication d’informations privilégiées avec la commercialisation de ses activités. L’émetteur affiche et conserve sur son site internet, pour une période d’au moins cinq ans, toutes les informations privilégiées qu’il est tenu de publier.\n\nLe présent article s’applique aux émetteurs qui ont sollicité ou approuvé l’admission de leurs instruments financiers à la négociation sur un marché réglementé dans un État membre ou, s’il s’agit d’un instrument qui est négocié uniquement sur un MTF ou sur un OTF, aux émetteurs qui ont approuvé la négociation de leurs instruments financiers sur un MTF ou sur un OTF, ou qui ont sollicité l’admission à la négociation de leurs instruments financiers sur un MTF dans un État membre.\n\n1 bis.\n\nUn émetteur garantit la confidentialité des informations qui remplissent les critères relatifs aux informations privilégiées comme prévu à l’article 7 jusqu’à ce que ces informations soient divulguées conformément au paragraphe 1 du présent article.\n\n2.\n\nTout participant au marché des quotas d’émission publie efficacement et en temps opportun les informations privilégiées relatives aux quotas d’émission qu’il détient du fait de ses activités, y compris les activités aéronautiques définies à l’annexe I de la directive 2003/87/CE ou les installations au sens de l’article 3, point e), de ladite directive que le participant concerné, son entreprise mère ou une entreprise liée possède ou contrôle ou pour lesquelles le participant, son entreprise mère ou une entreprise liée est chargé des questions opérationnelles, dans leur ensemble ou en partie. En ce qui concerne les installations, cette publication comprend des informations pertinentes sur leur capacité et leur utilisation, y compris toute indisponibilité prévue ou imprévue de ces installations.\n\nLe premier alinéa ne s’applique pas à un participant au marché des quotas d’émission lorsque les installations ou activités aéronautiques qu’il possède ou contrôle, ou dont il est responsable, ont présenté au cours de l’année précédente des émissions égales ou inférieures à un seuil minimal d’équivalent-dioxyde de carbone et, lorsqu’il exerce des activités de combustion, ont présenté une puissance thermique nominale égale ou inférieure à un seuil minimal.\n\nLa Commission est habilitée à adopter des actes délégués en conformité avec l’article 35 établissant un seuil minimal d’équivalent-dioxyde de carbone et un seuil minimal de puissance thermique nominale aux fins de l’application de la dérogation prévue par le deuxième alinéa du présent paragraphe.\n\n3.\n\nLa Commission est habilitée à adopter des actes délégués en conformité avec l’article 35 précisant l’autorité compétente pour les notifications visées aux paragraphes 4 et 5 du présent article.\n\n4.\n\nTout émetteur ou un participant au marché des quotas d’émission peut, sous sa propre responsabilité, différer la publication d’une information privilégiée pour autant que toutes les conditions suivantes soient réunies:\n\na)\n\nla publication immédiate est susceptible de porter atteinte aux intérêts légitimes de l’émetteur ou du participant au marché des quotas d’émission;\n\nb)\n\nl’information privilégiée dont l’émetteur ou le participant au marché des quotas d’émission entend différer la publication n’est pas en contradiction avec la dernière annonce publique ou un autre type de communication de l’émetteur ou du participant au marché des quotas d’émission sur la même matière que celle à laquelle l’information privilégiée se rapporte;\n\nc)\n\nl’émetteur ou le participant au marché des quotas d’émission est en mesure d’assurer la confidentialité de ladite information.\n\nLorsqu’un émetteur ou un participant au marché des quotas d’émission a différé la publication d’une information privilégiée au titre du présent paragraphe, il informe l’autorité compétente précisée au paragraphe 3, immédiatement après la publication de l’information, que la publication de l’information a été différée et fait état, par écrit, de la manière dont les conditions énoncées au présent paragraphe ont été satisfaites. À titre de solution de substitution, les États membres peuvent prévoir que l’enregistrement de ces explications ne doit être présenté que sur demande de l’autorité compétente précisée au paragraphe 3.\n\nPar dérogation au deuxième alinéa du présent paragraphe, un émetteur dont les instruments financiers ne sont admis à la négociation que sur un marché de croissance des PME ne fournit d’explications écrites à l’autorité compétente précisée au paragraphe 3 que sur demande. Aussi longtemps que l’émetteur est en mesure de justifier sa décision de différer la publication, il n’est pas tenu de conserver un enregistrement de ces explications.\n\n4 bis.\n\nLa non-divulgation par un émetteur d’informations privilégiées relatives aux étapes intermédiaires d’un processus en plusieurs étapes, conformément au paragraphe 1, n’est pas soumise aux exigences énoncées au paragraphe 4.\n\n5.\n\n►M5\n\nUn émetteur qui est un établissement de crédit ou un établissement financier ou un émetteur qui est l’entreprise mère d’un tel établissement peut, sous sa propre responsabilité, différer la publication d’une information privilégiée, y compris les informations liées à un problème temporaire de liquidité, et notamment la nécessité d’une aide d’urgence en matière de liquidité de la part d’une banque centrale ou d’un prêteur en dernier ressort, pour autant que toutes les conditions suivantes soient remplies: \n\na)\n\nla publication de l’information privilégiée risque de nuire à la stabilité financière de l’émetteur et du système financier;\n\nb)\n\nil est dans l’intérêt public de différer sa publication;\n\nc)\n\nla confidentialité de cette information peut être assurée; et\n\nd)\n\nl’autorité compétente précisée au paragraphe 3 a consenti à ce que la publication soit différée au motif que les conditions énoncées aux points a), b) et c) sont satisfaites.\n\n6.\n\nAux fins des points a) à d) du paragraphe 5, un émetteur notifie à l’autorité compétente précisée au paragraphe 3 son intention de différer la publication de l’information privilégiée et fournit la preuve que les conditions énoncées aux points a), b) et c) du paragraphe 5 sont satisfaites. L’autorité compétente précisée au paragraphe 3 consulte, s’il y a lieu, la banque centrale nationale ou l’autorité macroprudentielle, lorsqu’elle a été établie, ou, dans le cas contraire, les autorités suivantes:\n\na)\n\nsi l’émetteur est un établissement de crédit ou une entreprise d’investissement, l’autorité désignée conformément à l’article 133, paragraphe 1, de la directive 2013/36/UE du Parlement européen et du Conseil (\n10\n);\n\nb)\n\ndans les cas autres que ceux visés au point a), toute autre autorité nationale chargée de la surveillance de l’émetteur.\n\nL’autorité compétente précisée au paragraphe 3 veille à ce que la publication de l’information privilégiée ne soit différée que pour une durée nécessaire dans l’intérêt public. L’autorité compétente précisée au paragraphe 3 évalue au moins chaque semaine si les conditions énoncées aux points a), b) et c) du paragraphe 5 sont toujours satisfaites.\n\nSi l’autorité compétente précisée au paragraphe 3 n’autorise pas le report de la publication de l’information privilégiée, l’émetteur communique l’information privilégiée immédiatement.\n\nLe présent paragraphe s’applique aux cas où l’émetteur ne prend pas la décision de différer la publication d’une information privilégiée conformément au paragraphe 4.\n\nLa référence au présent paragraphe à l’autorité compétente précisée au paragraphe 3 contenue dans le présent paragraphe est sans préjudice de la capacité de l’autorité compétente à exercer ses fonctions selon n’importe laquelle des modalités visées à l’article 23, paragraphe 1.\n\n7.\n\nLorsque la publication d’une information privilégiée a été différée conformément au paragraphe 4 ou 5, ou lorsqu’une information privilégiée relative aux étapes intermédiaires d’un processus en plusieurs étapes n’a pas été divulguée conformément au paragraphe 1, et que la confidentialité de cette information privilégiée n’est plus assurée, l’émetteur ou le participant au marché des quotas d’émission publie cette information privilégiée dès que possible.\n\nLe présent paragraphe inclut les situations où une rumeur fait explicitement référence à une information privilégiée dont la publication a été différée conformément au paragraphe 4 ou 5, ou à une information privilégiée relative aux étapes intermédiaires d’un processus en plusieurs étapes qui n’a pas été divulguée conformément au paragraphe 1, lorsque cette rumeur est suffisamment précise pour que la confidentialité de cette information ne soit plus assurée.\n\n8.\n\nLorsqu’un émetteur ou un participant au marché des quotas d’émission, ou une personne agissant au nom ou pour le compte de ceux-ci, communique une information privilégiée à un tiers dans l’exercice normal d’un travail, d’une profession ou de fonctions, tels que visés à l’article 10, paragraphe 1, ils sont tenus de rendre cette information intégralement et effectivement publique, simultanément en cas de communication intentionnelle, et rapidement en cas de communication non intentionnelle. Le présent paragraphe ne s’applique pas lorsque la personne qui reçoit l’information est tenue par une obligation de confidentialité, que cette obligation soit légale, réglementaire, statutaire ou contractuelle.\n\n9.\n\nUne information privilégiée qui se rapporte aux émetteurs dont les instruments financiers sont admis à la négociation sur un marché de croissance des PME peut être publiée sur le site internet de la plate-forme de négociation au lieu du site internet de l’émetteur, lorsque celle-ci choisit de fournir ce service aux émetteurs opérant sur ce marché.\n\n10.\n\nAfin d’assurer des conditions uniformes d’application du présent article, l’AEMF élabore des projets de normes techniques d’exécution visant à définir:\n\na)\n\nles modalités techniques selon lesquelles les informations privilégiées sont publiées, comme le prévoient les paragraphes 1, 2, 8 et 9; et\n\nb)\n\nles modalités techniques selon lesquelles la publication d’informations privilégiées est différée, comme le prévoient les paragraphes 4 et 5.\n\nL’AEMF soumet les projets de normes techniques d’exécution à la Commission, au plus tard le 3 juillet 2016.\n\nLe pouvoir d’adopter les normes techniques d’exécution visées au premier alinéa est conféré à la Commission conformément à l’article 15 du règlement (UE) no 1095/2010.\n\n11.\n\nL’AEMF émet des orientations en vue de l’établissement d’une liste indicative et non exhaustive des intérêts légitimes des émetteurs visés au paragraphe 4, premier alinéa, point a).\n\n12.\n\nLa Commission est habilitée à adopter un acte délégué en vue d’établir et de réexaminer, si nécessaire, une liste non exhaustive de ce qui suit:\n\na)\n\nles événements ou circonstances finaux dans le cadre de processus en plusieurs étapes et, pour chaque événement ou circonstance, le moment où il est réputé s’être produit et doit être divulgué conformément au paragraphe 1;\n\nb)\n\nles situations dans lesquelles l’information privilégiée dont l’émetteur ou le participant au marché des quotas d’émission entend différer la publication est en contradiction avec la dernière annonce publique ou un autre type de communication de l’émetteur ou du participant au marché des quotas d’émission sur la même matière que celle à laquelle l’information privilégiée se rapporte, conformément au paragraphe 4, premier alinéa, point b).",
+   "chunk_text": "s les circonstances finales ou l’événement final doivent être divulgués, dès que possible après qu’ils se sont produits.\nL’émetteur veille à ce que les informations privilégiées soient rendues publiques d’une façon permettant un accès rapide et complet à ces informations ainsi qu’une évaluation correcte et rapide de celles-ci par le public et, le cas échéant, par le biais du mécanisme officiellement désigné visé à l’article 21 de la directive 2004/109/CE du Parlement européen et du Conseil (\n9\n). L’émetteur ne combine pas la publication d’informations privilégiées avec la commercialisation de ses activités. L’émetteur affiche et conserve sur son site internet, pour une période d’au moins cinq ans, toutes les informations privilégiées qu’il est tenu de publier.",
+   "chunk_idx": 1,
+   "score": 0.5031537716740999
+  },
+  {
+   "code": "Code civil",
+   "article": "13525",
+   "text": "Pour fixer le montant des restitutions, il est tenu compte à celui qui doit restituer des dépenses nécessaires à\nla conservation de la chose et de celles qui en ont augmenté la valeur, dans la limite de la plus-value estimée\nau jour de la restitution.",
+   "chunk_text": "Pour fixer le montant des restitutions, il est tenu compte à celui qui doit restituer des dépenses nécessaires à\nla conservation de la chose et de celles qui en ont augmenté la valeur, dans la limite de la plus-value estimée\nau jour de la restitution.",
+   "chunk_idx": 0,
+   "score": 0.5020153287597353
+  },
+  {
+   "code": "Code de commerce",
+   "article": "A7125",
+   "text": "Les indemnités prévues aux articles précédents ne peuvent en aucun cas se cumuler en faveur d'un même\nbénéficiaire.",
+   "chunk_text": "Les indemnités prévues aux articles précédents ne peuvent en aucun cas se cumuler en faveur d'un même\nbénéficiaire.",
+   "chunk_idx": 0,
+   "score": 0.4991805311760786
+  },
+  {
+   "code": "Règlement (UE) 596/2014 (MAR)",
+   "article": "11",
+   "text": "Sondages de marché\n\n1.\n\n►M5\n\nUn sondage de marché consiste en la communication d’informations avant l’annonce d’une transaction, qu’elle ait lieu ou non, afin d’évaluer l’intérêt d’investisseurs potentiels pour une transaction éventuelle et les conditions attachées à celle-ci, telles que son volume ou ses conditions tarifaires éventuelles, à un ou plusieurs investisseurs potentiels: \n\na)\n\npar un émetteur;\n\nb)\n\npar un offreur secondaire d’un instrument financier, concernant des quantités et valeurs telles que la transaction se distingue des négociations ordinaires et implique une méthode de vente basée sur l’évaluation préalable de l’intérêt éventuel des investisseurs potentiels;\n\nc)\n\npar un participant au marché des quotas d’émission; ou\n\nd)\n\npar un tiers agissant au nom ou pour le compte d’une personne visée au point a), b) ou c).\n\n1 bis.\n\nLorsqu’une offre de titres s’adresse uniquement à des investisseurs qualifiés au sens de l’article 2, point e), du règlement (UE) 2017/1129 du Parlement européen et du Conseil (\n7\n), la communication d’informations à ces investisseurs qualifiés aux fins de la négociation des conditions contractuelles de leur participation à une émission d’obligations par un émetteur dont des instruments financiers sont admis à la négociation sur une plate-forme de négociation ou par toute personne agissant au nom ou pour le compte de celui-ci ne constitue pas un sondage de marché. Une telle communication est réputée avoir été faite dans le cadre normal de l’exercice du travail, de la profession ou des fonctions d’une personne, tel qu’il est prévu à l’article 10, paragraphe 1, du présent règlement et ne constitue donc pas une divulgation illicite d’informations privilégiées. Cet émetteur ou toute personne agissant en son nom ou pour son compte s’assure que les investisseurs qualifiés qui reçoivent les informations connaissent, et reconnaissent par écrit, les obligations légales et réglementaires correspondantes et ont connaissance des sanctions applicables aux opérations d’initiés et à la divulgation illicite d’informations privilégiées.\n\n2.\n\nSans préjudice de l’article 23, paragraphe 3, la communication d’informations privilégiées par une personne ayant l’intention de faire une offre publique d’achat sur les titres d’une société ou de proposer une fusion avec une société, aux parties ayant des droits sur les titres, constitue également un sondage de marché, sous réserve que:\n\na)\n\nles informations soient nécessaires pour permettre aux parties ayant des droits sur les titres de décider si elles souhaitent, ou non, offrir leurs titres; et\n\nb)\n\nla volonté des parties ayant des droits sur les titres d’offrir leurs titres soit raisonnablement requise pour que soit prise la décision de procéder à l’offre publique d’achat ou à la fusion.\n\n3.\n\nUn participant au marché communicant, avant de procéder à un sondage de marché, détermine de façon spécifique si le sondage de marché impliquera la communication d’informations privilégiées. Le participant au marché communicant consigne par écrit sa conclusion ainsi que les raisons l’ayant amené à cette conclusion. Il fournit, sur demande, ces documents écrits à l’autorité compétente. Cette obligation s’applique à chaque communication d’informations tout au long du sondage de marché. Le participant au marché communicant met à jour les documents écrits visés au présent paragraphe en conséquence.\n\n4.\n\nLe participant au marché communicant est réputé avoir divulgué des informations privilégiées dans le cadre d’un sondage de marché dans le cadre normal de l’exercice du travail, de la profession ou des fonctions d’une personne aux fins de l’article 10, paragraphe 1, lorsque ledit participant au marché choisit de respecter les conditions suivantes:\n\na)\n\nil a obtenu le consentement de la personne visée par le sondage de marché à recevoir des informations privilégiées;\n\nb)\n\nil a informé la personne visée par le sondage de marché qu’il lui est interdit d’utiliser ces informations, ou de tenter d’utiliser ces informations, en acquérant ou en cédant, pour son propre compte ou pour le compte d’un tiers, directement ou indirectement, les instruments financiers auxquels se rapportent ces informations;\n\nc)\n\nil a informé la personne visée par le sondage de marché qu’il lui est interdit d’utiliser ces informations, ou de tenter d’utiliser ces informations, en annulant ou en modifiant un ordre qui a déjà été passé concernant un instrument financier auquel se rapportent ces informations;\n\nd)\n\nil a informé la personne visée par le sondage de marché qu’en acceptant de recevoir les informations, elle est obligée d’en préserver la confidentialité;\n\ne)\n\nil a réalisé et conservé un enregistrement de toutes les informations communiquées à la personne visée par le sondage de marché, y compris les informations fournies conformément aux points a) à d), et l’identité des investisseurs potentiels auxquels les informations ont été divulguées, y compris, mais pas uniquement, les personnes physiques et morales agissant au nom des investisseurs potentiels, et la date et l’heure de chaque communication d’informations;\n\nf)\n\nil a fourni cet enregistrement à l’autorité compétente, à la demande de celle-ci.\n\n —————\n\n6.\n\nLorsque des informations qui ont été divulguées dans le cadre d’un sondage de marché cessent d’être des informations privilégiées selon l’évaluation du participant au marché communicant, le participant au marché communicant en informe, dès que possible, la personne qui a reçu ces informations. Cette obligation ne s’applique pas dans les cas où les informations ont été annoncées publiquement d’une autre manière.\n\nLe participant au marché communicant conserve un enregistrement des informations communiquées conformément au présent paragraphe et le fournit à l’autorité compétente, à la demande de celle-ci.\n\n7.\n\nNonobstant le présent article, les personnes visées par le sondage de marché évaluent elles-mêmes si elles sont en possession d’informations privilégiées.\n\n8.\n\nLe participant au marché communicant conserve les enregistrements visés au présent article pour une période d’au moins cinq ans.\n\n9.\n\nAfin d’assurer une harmonisation cohérente du présent article, l’AEMF élabore des projets de normes techniques de réglementation visant à définir des mesures, des procédures et des obligations en matière d’enregistrement adéquates pour permettre aux personnes de respecter les obligations fixées aux paragraphes 4, 5, 6 et 8.\n\nL’AEMF soumet les projets de normes techniques de réglementation à la Commission au plus tard le 3 juillet 2015.\n\nLe pouvoir d’adopter les normes techniques de réglementation visées au premier alinéa est délégué à la Commission conformément aux articles 10 à 14 du règlement (UE) no 1095/2010.\n\n10.\n\nAfin d’assurer des conditions uniformes d’application du présent article, l’AEMF élabore des projets de normes techniques d’exécution déterminant les systèmes et les modèles de notification à utiliser par les personnes pour respecter les exigences établies aux paragraphes 4, 5, 6 et 8 du présent article, en particulier le format précis des registres visés aux paragraphes 4 à 8, les moyens techniques adéquats pour communiquer les informations visées au paragraphe 6 à la personne visée par le sondage de marché.\n\nL’AEMF soumet ces projets de normes techniques d’exécution à la Commission au plus tard le 3 juillet 2015.\n\nLe pouvoir d’adopter les normes techniques d’exécution visées au premier alinéa est conféré à la Commission conformément à l’article 15 du règlement (UE) no 1095/2010.\n\n11.\n\nL’AEMF émet des orientations conformément à l’article 16 du règlement (UE) no 1095/2010, destinées aux personnes visées par le sondage de marché, concernant:\n\na)\n\nles facteurs que ces personnes doivent prendre en compte lorsque des informations leur sont communiquées dans le cadre d’un sondage de marché afin d’évaluer si ces informations constituent des informations privilégiées;\n\nb)\n\nles mesures que ces personnes doivent prendre si des informations privilégiées leur ont été communiquées, pour respecter les articles 8 et 10 du présent règlement; et\n\nc)\n\nles enregistrements que ces personnes doivent conserver pour démontrer qu’elles ont respecté les articles 8 et 10 du présent règlement.",
+   "chunk_text": "ché. Le participant au marché communicant met à jour les documents écrits visés au présent paragraphe en conséquence.\n4.\nLe participant au marché communicant est réputé avoir divulgué des informations privilégiées dans le cadre d’un sondage de marché dans le cadre normal de l’exercice du travail, de la profession ou des fonctions d’une personne aux fins de l’article 10, paragraphe 1, lorsque ledit participant au marché choisit de respecter les conditions suivantes:\na)\nil a obtenu le consentement de la personne visée par le sondage de marché à recevoir des informations privilégiées;\nb)",
+   "chunk_idx": 5,
+   "score": 0.4964236353019535
+  }
+ ],
+ "_pages": 4
+}

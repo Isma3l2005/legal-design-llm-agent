@@ -1,0 +1,385 @@
+{
+ "mode": "contract",
+ "title": "AVENANT N°2 AU CONTRAT DE PRESTATION DE SERVICES",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Cet avenant prolonge le contrat initial de 12 mois, fixe un tarif journalier de 750 € HT indexé sur l'indice Syntec, et entre en vigueur le 1er juin 2026. Les parties restent soumises aux clauses de propriété intellectuelle et de confidentialité du contrat initial.",
+ "sections": [
+  {
+   "title": "Article 1 — TARIFS",
+   "text": "À compter du 1er juin 2026, le tarif journalier des prestations est porté à 750 euros hors taxes, puis indexé annuellement sur l'indice Syntec publié par l'INSEE.",
+   "key_points": [
+    "Tarif journalier de 750 € HT",
+    "Indexation annuelle sur l'indice Syntec"
+   ],
+   "claims": [
+    {
+     "text": "Le tarif journalier des prestations est de 750 euros hors taxes.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "À compter du 1er juin 2026, le tarif journalier des prestations est porté à 750 euros hors taxes, puis indexé annuellement sur l'indice Syntec publié par l'INSEE.",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — TARIFS"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [],
+      "to": [
+       "C1"
+      ],
+      "to_kind": "clause"
+     }
+    },
+    {
+     "text": "Le tarif est indexé annuellement sur l'indice Syntec.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "À compter du 1er juin 2026, le tarif journalier des prestations est porté à 750 euros hors taxes, puis indexé annuellement sur l'indice Syntec publié par l'INSEE.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — TARIFS"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [],
+      "to": [
+       "C1"
+      ],
+      "to_kind": "clause"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Article 2 — DURÉE",
+   "text": "La durée du contrat est prolongée de douze (12) mois à compter de l'échéance initiale, soit jusqu'au 12 janvier 2027. Les autres stipulations du contrat initial demeurent inchangées, notamment les clauses de propriété intellectuelle et de confidentialité.",
+   "key_points": [
+    "Durée prolongée de 12 mois",
+    "Fin le 12 janvier 2027"
+   ],
+   "claims": [
+    {
+     "text": "La durée du contrat est prolongée de douze mois, jusqu'au 12 janvier 2027.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "La durée du contrat est prolongée de douze (12) mois à compter de l'échéance initiale, soit jusqu'au 12 janvier 2027.",
+     "kind": "duree",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — DURÉE"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [],
+      "to": [
+       "C2"
+      ],
+      "to_kind": "clause"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Article 3 — MODALITÉS",
+   "text": "Le présent avenant entre en vigueur le 1er juin 2026 ; il sera établi en deux (2) exemplaires originaux.",
+   "key_points": [
+    "Entrée en vigueur le 1er juin 2026",
+    "Deux exemplaires originaux"
+   ],
+   "claims": [
+    {
+     "text": "Le présent avenant entre en vigueur le 1er juin 2026.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "Le présent avenant entre en vigueur le 1er juin 2026 ; il sera établi en deux (2) exemplaires originaux.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — MODALITÉS"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [],
+      "to": [
+       "C3"
+      ],
+      "to_kind": "clause"
+     }
+    },
+    {
+     "text": "Il sera établi en deux exemplaires originaux.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "Le présent avenant entre en vigueur le 1er juin 2026 ; il sera établi en deux (2) exemplaires originaux.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — MODALITÉS"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [],
+      "to": [
+       "C3"
+      ],
+      "to_kind": "clause"
+     }
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Tarif indexation",
+   "level": "high",
+   "deadline": "Annuel",
+   "sources": [
+    "L5",
+    "L6"
+   ],
+   "basis": "Article 1",
+   "basis_refs": [
+    "Code de commerce · art. R. 444-5",
+    "Code de commerce · art. L. 444-3"
+   ]
+  },
+  {
+   "label": "Durée prolongée",
+   "level": "medium",
+   "deadline": "12 mois",
+   "sources": [
+    "L2"
+   ],
+   "basis": "Article 2",
+   "basis_refs": [
+    "Code civil · art. 1212"
+   ]
+  },
+  {
+   "label": "Confidentialité",
+   "level": "medium",
+   "deadline": "Indéterminée",
+   "sources": [
+    "L1"
+   ],
+   "basis": "Article 3",
+   "basis_refs": [
+    "Code de commerce · art. L. 341-2"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Entrée en vigueur",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Tarif indexation",
+    "role": "action"
+   },
+   {
+    "id": "F",
+    "label": "Confidentialité",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Durée",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Fin du contrat",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "F",
+    "label": ""
+   },
+   {
+    "from": "E",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "F",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 202,
+  "_used_w": 390
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 2,
+   "priority": 1,
+   "why": "Durees des obligations post-cloture",
+   "spec": {
+    "milestones": [
+     {
+      "date": "2026-06-01",
+      "label": "Entrée en vigueur",
+      "status": "past"
+     },
+     {
+      "date": "2027-01-12",
+      "label": "Fin de la durée",
+      "status": "past"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 1,
+   "priority": 2,
+   "why": "Exposition aux risques principaux",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Tarif indexation",
+      "level": "high",
+      "description": "Augmentation du tarif due à l'indexation annuelle",
+      "deadline": "Annuel"
+     },
+     {
+      "concept": "Durée prolongée",
+      "level": "medium",
+      "description": "Engagement contractuel prolongé de 12 mois",
+      "deadline": "12 mois"
+     },
+     {
+      "concept": "Confidentialité",
+      "level": "medium",
+      "description": "Obligation de préserver la confidentialité des informations",
+      "deadline": "Indéterminée"
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 5,
+  "claims_supported": 5,
+  "claims_unsupported": 0,
+  "claims_unsourced": 0,
+  "claims_rebound_clause": 5,
+  "claims_rebound_law": 0,
+  "claims_downgraded": 0,
+  "score": 1.0
+ },
+ "_lang": "fr",
+ "number_warnings": [],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L3412",
+   "text": "I.-Toute clause ayant pour effet, après l'échéance ou la résiliation d'un des contrats mentionnés à l'article\nL. 341-1, de restreindre la liberté d'exercice de l'activité commerciale de l'exploitant qui a précédemment\nsouscrit ce contrat est réputée non écrite. \nII.-Ne sont pas soumises au I du présent article les clauses dont la personne qui s'en prévaut démontre\nqu'elles remplissent les conditions cumulatives suivantes : \n1° Elles concernent des biens et services en concurrence avec ceux qui font l'objet du contrat mentionné au\nI ; \n2° Elles sont limitées aux terrains et locaux à partir desquels l'exploitant exerce son activité pendant la durée\ndu contrat mentionné au I ; \n3° Elles sont indispensables à la protection du savoir-faire substantiel, spécifique et secret transmis dans le\ncadre du contrat mentionné au I ; \n4° Leur durée n'excède pas un an après l'échéance ou la résiliation d'un des contrats mentionnés à l'article L.\n341-1.\n\nTITRE Ier : Dispositions générales.",
+   "chunk_text": "es à la protection du savoir-faire substantiel, spécifique et secret transmis dans le\ncadre du contrat mentionné au I ; \n4° Leur durée n'excède pas un an après l'échéance ou la résiliation d'un des contrats mentionnés à l'article L.\n341-1.\nTITRE Ier : Dispositions générales.",
+   "chunk_idx": 1,
+   "score": 0.6192601098240396
+  },
+  {
+   "code": "Code civil",
+   "article": "1212",
+   "text": "Lorsque le contrat est conclu pour une durée déterminée, chaque partie doit l'exécuter jusqu'à son terme.\n \n \nNul ne peut exiger le renouvellement du contrat.",
+   "chunk_text": "Lorsque le contrat est conclu pour une durée déterminée, chaque partie doit l'exécuter jusqu'à son terme.\n \n \nNul ne peut exiger le renouvellement du contrat.",
+   "chunk_idx": 0,
+   "score": 0.5824411050071542
+  },
+  {
+   "code": "Code civil",
+   "article": "1214",
+   "text": "Le contrat à durée déterminée peut être renouvelé par l'effet de la loi ou par l'accord des parties.\n \n \nLe renouvellement donne naissance à un nouveau contrat dont le contenu est identique au précédent mais\ndont la durée est indéterminée.",
+   "chunk_text": "Le contrat à durée déterminée peut être renouvelé par l'effet de la loi ou par l'accord des parties.\n \n \nLe renouvellement donne naissance à un nouveau contrat dont le contenu est identique au précédent mais\ndont la durée est indéterminée.",
+   "chunk_idx": 0,
+   "score": 0.5758909067894877
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L4413",
+   "text": "I.-Une convention écrite conclue entre le fournisseur, à l'exception des fournisseurs de produits mentionnés\nà l'article L. 443-2, et le distributeur ou le prestataire de services mentionne les obligations réciproques\nauxquelles se sont engagées les parties à l'issue de la négociation commerciale, dans le respect des articles\nL. 442-1 à L. 442-3. Cette convention est établie soit dans un document unique, soit dans un ensemble formé\npar un contrat-cadre et des contrats d'application.\n \nI bis.-Les obligations réciproques en matière de logistique auxquelles s'engagent le fournisseur et le\ndistributeur ou le prestataire de service, notamment le montant des pénalités mentionnées à l'article L.\n441-17 et les modalités de détermination de ce montant, font l'objet d'une convention écrite, distincte de celle\nmentionnée au I du présent article. Les dispositions du IV du présent article relatives à l'échéance du 1er\nmars ne s'appliquent pas à cette convention.\n \nL'arrivée à échéance ou la résiliation de la convention mentionnée au premier alinéa du présent I bis ne peut\nentraîner la résiliation automatique, le cas échéant, de la convention écrite mentionnée au I.\n \nII.-Sans préjudice des articles L. 442-1 à L. 442-3, tout avenant à la convention mentionnée au I fait l'objet\nd'un écrit qui mentionne l'élément nouveau le justifiant.\n \nIII.-La convention mentionnée au I fixe, aux fins de concourir à la détermination du prix convenu, les\nobligations suivantes :\n \n1° Les conditions de l'opération de vente des produits ou des prestations de services, y compris les réductions\nde prix, et le cas échéant les types de situation dans lesquelles et les modalités selon lesquelles des conditions\ndérogatoires de l'opération de vente sont susceptibles d'être appliquées ;\n \n2° Les services de coopération commerciale, propres à favoriser la commercialisation des produits\nou services du fournisseur, que le distributeur ou le prestataire de service lui rend, ne relevant pas des\nobligations d'achat et de vente, en précisant l'objet, la date prévue, les modalités d'exécution, la rémunération\n\nde ces services ainsi que les produits ou services auxquels ils se rapportent et la rémunération globale\nafférente à l'ensemble de ces obligations ;\n \n3° Les autres obligations destinées à favoriser la relation commerciale entre le fournisseur et le distributeur\nou le prestataire de services, en précisant pour chacune l'objet, la date prévue et les modalités d'exécution,\nainsi que la rémunération ou la réduction de prix globale afférente à l'ensemble de ces obligations.\n \n4° L'objet, la date, les modalités d'exécution, la rémunération et les produits auxquels il se rapporte de tout\nservice ou obligation relevant d'un accord conclu avec une entité juridique située en dehors du territoire\nfrançais, avec laquelle le distributeur est directement ou indirectement lié.\n \nIV.-La convention mentionnée au I est conclue pour une durée d'un an, de deux ans ou de trois ans, au plus\ntard le 1er mars de l'année pendant laquelle elle prend effet ou dans les deux mois suivant le point de départ\nde la période de commercialisation des produits ou des services soumis à un cycle de commercialisation\nparticulier. Lorsqu'elle est conclue pour une durée de deux ou de trois ans, elle fixe les modalités selon\nlesquelles le prix convenu est révisé. Ces modalités peuvent prévoir la prise en compte d'un ou de plusieurs\nindicateurs disponibles reflétant l'évolution du prix des facteurs de production.\n \nV.-Le fournisseur communique ses conditions générales de vente au distributeur dans un délai raisonnable\navant le 1er mars ou, pour les produits ou services soumis à un cycle de commercialisation particulier, avant\nle point de départ de la période de commercialisation.",
+   "chunk_text": "ations ;\n3° Les autres obligations destinées à favoriser la relation commerciale entre le fournisseur et le distributeur\nou le prestataire de services, en précisant pour chacune l'objet, la date prévue et les modalités d'exécution,\nainsi que la rémunération ou la réduction de prix globale afférente à l'ensemble de ces obligations.\n4° L'objet, la date, les modalités d'exécution, la rémunération et les produits auxquels il se rapporte de tout\nservice ou obligation relevant d'un accord conclu avec une entité juridique située en dehors du territoire\nfrançais, avec laquelle le distributeur est directement ou indirectement lié.\nIV.-La convention mentionnée au I est conclue pour une durée d'un an, de deux ans ou de trois ans, au plus\ntard le 1er mars de l'année pendant laquelle elle prend effet ou dans les deux mois suivant le point de départ",
+   "chunk_idx": 3,
+   "score": 0.5238589737481933
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R4445",
+   "text": "Les tarifs régis par le présent titre prennent en compte les coûts pertinents du service rendu et une\nrémunération raisonnable. ls sont fixés selon les modalités prévues aux articles R. 444-6 et R. 444-7, sur la\nbase des données communiquées par les instances professionnelles nationales en application des articles R.\n444-18 à R. 444-21.\n \nIls assurent une péréquation pour l'ensemble des prestations servies, en vue de favoriser l'accès aux\nprestations, l'installation des professionnels sur l'ensemble du territoire et l'orientation de l'activité\néconomique.\n \nAux fins de la péréquation, des émoluments fixes ou proportionnels peuvent être prévus.",
+   "chunk_text": "Les tarifs régis par le présent titre prennent en compte les coûts pertinents du service rendu et une\nrémunération raisonnable. ls sont fixés selon les modalités prévues aux articles R. 444-6 et R. 444-7, sur la\nbase des données communiquées par les instances professionnelles nationales en application des articles R.\n444-18 à R. 444-21.\n \nIls assurent une péréquation pour l'ensemble des prestations servies, en vue de favoriser l'accès aux\nprestations, l'installation des professionnels sur l'ensemble du territoire et l'orientation de l'activité\néconomique.\n \nAux fins de la péréquation, des émoluments fixes ou proportionnels peuvent être prévus.",
+   "chunk_idx": 0,
+   "score": 0.5175756441052723
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L4443",
+   "text": "Le tarif de chaque prestation est arrêté conjointement par les ministres de la justice et de l'économie. \nCe tarif est révisé au moins tous les cinq ans.",
+   "chunk_text": "Le tarif de chaque prestation est arrêté conjointement par les ministres de la justice et de l'économie. \nCe tarif est révisé au moins tous les cinq ans.",
+   "chunk_idx": 0,
+   "score": 0.5040643166845745
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L44131",
+   "text": "I.-La convention écrite conclue soit entre le fournisseur et le grossiste, défini au I de l'article L. 441-1-2,\nsoit entre le grossiste et le distributeur ou le prestataire de services mentionne les obligations réciproques\nauxquelles se sont engagées les parties à l'issue de la négociation commerciale, dans le respect des articles\nL. 442-1 à L. 442-3. Cette convention est établie soit dans un document unique, soit dans un ensemble formé\npar un contrat-cadre et des contrats d'application.\n \nII.-Sans préjudice des articles L. 442-1 à L. 442-3, tout avenant à la convention mentionnée au I du présent\narticle fait l'objet d'un écrit qui mentionne l'élément nouveau le justifiant.\n \nIII.-La convention mentionnée au I fixe, aux fins de concourir à la détermination du prix convenu, les\nobligations suivantes :\n \n1° Les conditions de l'opération de vente des produits ou des prestations de services, y compris les réductions\nde prix et, le cas échéant, les types de situation et les modalités selon lesquelles des conditions dérogatoires\nde l'opération de vente sont susceptibles d'être appliquées ;\n \n2° Les services de coopération commerciale, propres à favoriser la commercialisation des produits ou\ndes services du fournisseur, que le grossiste lui rend, ou des produits ou des services du grossiste, que le\ndistributeur ou le prestataire de services lui rend, ne relevant pas des obligations d'achat et de vente, en\nprécisant l'objet, la date prévue, les modalités d'exécution et la rémunération de ces services ainsi que les\nproduits ou les services auxquels ils se rapportent et la rémunération globale afférente à l'ensemble de ces\nobligations ;\n \n3° Les autres obligations destinées à favoriser la relation commerciale, soit entre le fournisseur et le\ngrossiste, soit entre le grossiste et le distributeur ou le prestataire de services, en précisant pour chacune\nl'objet, la date prévue et les modalités d'exécution, ainsi que la rémunération ou la réduction de prix globale\nafférente à l'ensemble de ces obligations ;\n \n\n4° L'objet, la date, les modalités d'exécution, la rémunération et les produits auxquels se rapporte tout service\nou toute obligation relevant d'un accord conclu avec une entité juridique située en dehors du territoire\nfrançais, avec laquelle le distributeur est directement ou indirectement lié.\n \nIV.-La convention mentionnée au I est conclue pour une durée d'un an, de deux ans ou de trois ans, au plus\ntard le 1er mars de l'année pendant laquelle elle prend effet ou dans les deux mois suivant le point de départ\nde la période de commercialisation des produits ou des services soumis à un cycle de commercialisation\nparticulier. Lorsqu'elle est conclue pour une durée de deux ou de trois ans, elle fixe les modalités selon\nlesquelles le prix convenu est révisé. Ces modalités peuvent prévoir la prise en compte d'un ou de plusieurs\nindicateurs disponibles reflétant l'évolution du prix des facteurs de production.\n \nV.-Le fournisseur, dans sa relation avec le grossiste, et le grossiste, dans sa relation avec le distributeur ou\nle prestataire de services, communiquent leurs conditions générales de vente définies à l'article L. 441-1-2,\ndans un délai raisonnable avant le 1er mars ou, pour les produits ou les services soumis à un cycle de\ncommercialisation particulier, avant le point de départ de la période de commercialisation.\n \nVI.-Les articles L. 441-4 et L. 443-8 ne sont pas applicables aux grossistes tant dans leurs relations avec les\nfournisseurs que dans leurs relations avec les distributeurs ou les prestataires de services.",
+   "chunk_text": "I.-La convention écrite conclue soit entre le fournisseur et le grossiste, défini au I de l'article L. 441-1-2,\nsoit entre le grossiste et le distributeur ou le prestataire de services mentionne les obligations réciproques\nauxquelles se sont engagées les parties à l'issue de la négociation commerciale, dans le respect des articles\nL. 442-1 à L. 442-3. Cette convention est établie soit dans un document unique, soit dans un ensemble formé\npar un contrat-cadre et des contrats d'application.\nII.-Sans préjudice des articles L. 442-1 à L. 442-3, tout avenant à la convention mentionnée au I du présent\narticle fait l'objet d'un écrit qui mentionne l'élément nouveau le justifiant.\nIII.-La convention mentionnée au I fixe, aux fins de concourir à la détermination du prix convenu, les\nobligations suivantes :",
+   "chunk_idx": 0,
+   "score": 0.4960292718180627
+  },
+  {
+   "code": "Code civil",
+   "article": "11271",
+   "text": "Quiconque propose à titre professionnel, par voie électronique, la fourniture de biens ou la prestation\nde services, met à disposition les stipulations contractuelles applicables d'une manière qui permette leur\nconservation et leur reproduction.\n \nL'auteur d'une offre reste engagé par elle tant qu'elle est accessible par voie électronique de son fait.\n \nL'offre énonce en outre :\n \n1° Les différentes étapes à suivre pour conclure le contrat par voie électronique ;\n \n\n2° Les moyens techniques permettant au destinataire de l'offre, avant la conclusion du contrat, d'identifier\nd'éventuelles erreurs commises dans la saisie des données et de les corriger ;\n \n3° Les langues proposées pour la conclusion du contrat au nombre desquelles doit figurer la langue\nfrançaise ;\n \n4° Le cas échéant, les modalités d'archivage du contrat par l'auteur de l'offre et les conditions d'accès au\ncontrat archivé ;\n \n5° Les moyens de consulter par voie électronique les règles professionnelles et commerciales auxquelles\nl'auteur de l'offre entend, le cas échéant, se soumettre.",
+   "chunk_text": "Quiconque propose à titre professionnel, par voie électronique, la fourniture de biens ou la prestation\nde services, met à disposition les stipulations contractuelles applicables d'une manière qui permette leur\nconservation et leur reproduction.\nL'auteur d'une offre reste engagé par elle tant qu'elle est accessible par voie électronique de son fait.\nL'offre énonce en outre :\n1° Les différentes étapes à suivre pour conclure le contrat par voie électronique ;\n2° Les moyens techniques permettant au destinataire de l'offre, avant la conclusion du contrat, d'identifier\nd'éventuelles erreurs commises dans la saisie des données et de les corriger ;\n3° Les langues proposées pour la conclusion du contrat au nombre desquelles doit figurer la langue\nfrançaise ;\n4° Le cas échéant, les modalités d'archivage du contrat par l'auteur de l'offre et les conditions d'accès au\ncontrat archivé ;",
+   "chunk_idx": 0,
+   "score": 0.4850223972535938
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R4441",
+   "text": "La présente section est applicable aux tarifs mentionnés au premier alinéa de l'article L. 444-1. \nSous-",
+   "chunk_text": "La présente section est applicable aux tarifs mentionnés au premier alinéa de l'article L. 444-1. \nSous-",
+   "chunk_idx": 0,
+   "score": 0.46709299341985894
+  }
+ ],
+ "_pages": 4
+}

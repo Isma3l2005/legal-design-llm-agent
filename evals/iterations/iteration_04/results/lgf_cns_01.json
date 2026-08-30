@@ -1,0 +1,672 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT TYPE DE LOCATION OU DE COLOCATION DE LOGEMENT NU",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Ce contrat de location ou de colocation de logement nu fixe les parties, l’objet, la durée, les conditions financières, les travaux, les garanties, les solidarités, les clauses résolutoires et les honoraires. Il précise les annexes obligatoires et les mentions à inclure à la signature, et prévoit l’entrée en vigueur le 1ᵉʳ janvier 2025.",
+ "sections": [
+  {
+   "title": "Parties et désignation",
+   "text": "Le contrat identifie le bailleur, ses mandataires ou garants, ainsi que le locataire ou les colocataires, avec leurs coordonnées.",
+   "key_points": [
+    "Identification précise du bailleur et du locataire",
+    "Mention des mandataires ou garants éventuels"
+   ],
+   "claims": [
+    {
+     "text": "Le bailleur est identifié par la clause I du contrat.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le présent contrat est conclu entre les soussignés : - [nom et prénom, ou dénomination du bailleur / domicile ou siège social / qualité du bailleur (personne physique, personne morale",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause I — Désignation des parties"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [],
+      "to": [
+       "C1"
+      ],
+      "to_kind": "clause"
+     }
+    },
+    {
+     "text": "Le contrat est soumis aux règles générales du Code civil Art. 1105.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Les contrats, qu'ils aient ou non une dénomination propre, sont soumis à des règles générales, qui sont l'objet du présent sous-titre.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code civil · art. 1105"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Objet, durée et renouvellement",
+   "text": "Le contrat décrit le logement, sa localisation, sa surface, ses équipements et sa performance énergétique, ainsi que son usage. Il fixe la date de prise d’effet, la durée minimale (3 ou 6 ans) et les conditions de renouvellement tacite ou de résiliation.",
+   "key_points": [
+    "Description détaillée du logement",
+    "Durée minimale et conditions de renouvellement"
+   ],
+   "claims": [
+    {
+     "text": "La durée minimale du bail est de trois ou six ans.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "Durée du contrat : [durée minimale de trois ou si",
+     "kind": "duree",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause III — Date de prise d'effet et durée du contrat"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [],
+      "to": [
+       "C3"
+      ],
+      "to_kind": "clause"
+     }
+    },
+    {
+     "text": "Le bailleur et le locataire peuvent renouveler tacitement le bail.",
+     "sources": [],
+     "quote": "conditions de renouvellement tacite ou de résiliation",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    },
+    {
+     "text": "Le contrat est soumis aux règles du Code civil Art. 1105.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Les contrats, qu'ils aient ou non une dénomination propre, sont soumis à des règles générales, qui sont l'objet du présent sous-titre.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code civil · art. 1105"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Conditions financières et garanties",
+   "text": "Le loyer, les modalités de révision, les charges récupérables, les contributions, les assurances, le paiement et les majorations ou diminutions liées aux travaux sont fixés. Le dépôt de garantie est limité à un mois de loyer hors charges.",
+   "key_points": [
+    "Fixation du loyer et des charges",
+    "Limitation du dépôt de garantie à un mois de loyer hors charges"
+   ],
+   "claims": [
+    {
+     "text": "Le dépôt de garantie ne peut excéder un mois de loyer hors charges.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "Montant du dépôt de garantie de l'exécution des obligations du locataire / Garantie autonome : [inférieur ou égal à un mois de loyers hors charges].",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause VI — Garanties"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [],
+      "to": [
+       "C6"
+      ],
+      "to_kind": "clause"
+     }
+    },
+    {
+     "text": "Le loyer est révisable selon les modalités prévues.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Loyer 1° Fixation du loyer initial : a) Montant du loyer mensuel : […]",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause IV — Conditions financières"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [],
+      "to": [
+       "C4"
+      ],
+      "to_kind": "clause"
+     }
+    },
+    {
+     "text": "Le contrat est soumis aux règles du Code civil Art. 1105.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Les contrats, qu'ils aient ou non une dénomination propre, sont soumis à des règles générales, qui sont l'objet du présent sous-titre.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code civil · art. 1105"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Travaux, solidarités et clauses résolutoires",
+   "text": "Les travaux d’amélioration ou de mise en conformité réalisés depuis le dernier bail sont mentionnés. Les locataires sont solidaires en cas de pluralité. La clause résolutoire prévoit la résiliation de plein droit pour défaut de paiement, non‑souscription d’assurance ou troubles de voisinage.",
+   "key_points": [
+    "Mention des travaux effectués",
+    "Solidarité des locataires",
+    "Conditions de résiliation de plein droit"
+   ],
+   "claims": [
+    {
+     "text": "Les locataires sont solidaires en cas de pluralité.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "Clause de solidarité : Modalités particulières des obligations en cas de pluralité de locataires : [clause prévoyant la solidarité des locataires et l'indivisibilité de leurs obligations en ca",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause VII — Le cas échéant, Clause de solidarité"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [],
+      "to": [
+       "C7"
+      ],
+      "to_kind": "clause"
+     }
+    },
+    {
+     "text": "La clause résolutoire prévoit la résiliation pour défaut de paiement.",
+     "sources": [
+      "C8"
+     ],
+     "quote": "Clause résolutoire : Modalités de résiliation de plein droit du contrat : [clause prévoyant la résiliation de plein droit du contrat de location pour un défaut de paiement du loyer ou des cha",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause VIII — Le cas échéant, Clause résolutoire"
+     ],
+     "repair": {
+      "action": "rebind",
+      "from": [],
+      "to": [
+       "C8"
+      ],
+      "to_kind": "clause"
+     }
+    },
+    {
+     "text": "Le contrat est soumis aux règles du Code civil Art. 1105.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Les contrats, qu'ils aient ou non une dénomination propre, sont soumis à des règles générales, qui sont l'objet du présent sous-titre.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code civil · art. 1105"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Honoraires, annexes et signature",
+   "text": "Les honoraires de location sont répartis entre bailleur et locataire pour la visite, la constitution du dossier, la rédaction du bail et l’état des lieux. Les annexes obligatoires comprennent le règlement d’usage, les diagnostics techniques, la notice d’information, l’état des lieux, l’autorisation de mise en location et les références aux loyers du voisinage. La signature doit comporter plusieurs mentions spécifiques.",
+   "key_points": [
+    "Répartition des honoraires",
+    "Liste des annexes obligatoires",
+    "Mentions spécifiques à la signature"
+   ],
+   "claims": [
+    {
+     "text": "Les honoraires de location sont payés à la signature du bail.",
+     "sources": [],
+     "quote": "Les honoraires correspondants sont détaillés et doivent être payés à la signature du bail ou à compter de la réalisation de la prestation.",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    },
+    {
+     "text": "Les annexes obligatoires incluent le règlement d’usage et les diagnostics techniques.",
+     "sources": [],
+     "quote": "Les annexes suivantes doivent être jointes au contrat : un extrait du règlement d’usage, un dossier de diagnostic technique (performance énergétique, plomb, amiante, électricité, gaz, risques naturels), une notice d’information, un état des lieux, une autorisation de mise en location, et, le cas échéant, des références aux loyers du voisinage.",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    },
+    {
+     "text": "Le contrat est soumis aux règles du Code civil Art. 1105.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Les contrats, qu'ils aient ou non une dénomination propre, sont soumis à des règles générales, qui sont l'objet du présent sous-titre.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code civil · art. 1105"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Entrée en vigueur",
+   "text": "Conformément à l’article 7 du décret n° 2023‑796 du 18 août 2023, toutes les dispositions entrent en vigueur le 1ᵉʳ janvier 2025.",
+   "key_points": [
+    "Date d’entrée en vigueur fixée au 1ᵉʳ janvier 2025"
+   ],
+   "claims": [
+    {
+     "text": "Les dispositions du contrat entrent en vigueur le 1ᵉʳ janvier 2025.",
+     "sources": [],
+     "quote": "Conformément à l’article 7 du décret n° 2023‑796 du 18 août 2023, toutes les dispositions mentionnées entrent en vigueur le 1ᵉʳ janvier 2025.",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Clause résolutoire",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L7"
+   ],
+   "basis": "Clause VIII du contrat",
+   "basis_refs": [
+    "Code civil · art. 1728"
+   ]
+  },
+  {
+   "label": "Garanties",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "L7"
+   ],
+   "basis": "Clause VI du contrat",
+   "basis_refs": [
+    "Code civil · art. 1728"
+   ]
+  },
+  {
+   "label": "Conditions financières",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L7"
+   ],
+   "basis": "Clause IV du contrat",
+   "basis_refs": [
+    "Code civil · art. 1728"
+   ]
+  },
+  {
+   "label": "Honoraires de location",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "L7"
+   ],
+   "basis": "Clause IX du contrat",
+   "basis_refs": [
+    "Code civil · art. 1728"
+   ]
+  },
+  {
+   "label": "Annexes obligatoires",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "L7"
+   ],
+   "basis": "Clause X du contrat",
+   "basis_refs": [
+    "Code civil · art. 1728"
+   ]
+  },
+  {
+   "label": "Entrée en vigueur",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "L7"
+   ],
+   "basis": "Décret n° 2023‑796",
+   "basis_refs": [
+    "Code civil · art. 1728"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Conditions suspensives",
+    "role": "question"
+   },
+   {
+    "id": "C",
+    "label": "Clôture",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Paiement",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Garanties",
+    "role": "action"
+   },
+   {
+    "id": "F",
+    "label": "Clause résolutoire",
+    "role": "outcome"
+   },
+   {
+    "id": "G",
+    "label": "Annexes",
+    "role": "action"
+   },
+   {
+    "id": "H",
+    "label": "Entrée en vigueur",
+    "role": "outcome"
+   },
+   {
+    "id": "I",
+    "label": "Fin",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "F",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "G",
+    "label": ""
+   },
+   {
+    "from": "G",
+    "to": "H",
+    "label": ""
+   },
+   {
+    "from": "H",
+    "to": "I",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 56,
+  "_used_w": 682
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 2,
+   "priority": 1,
+   "why": "Durée du bail, renouvellement et entrée en vigueur",
+   "spec": {
+    "milestones": [
+     {
+      "date": "J0",
+      "label": "Signature",
+      "status": "past"
+     },
+     {
+      "date": "J+60",
+      "label": "Conditions suspensives",
+      "status": "past"
+     },
+     {
+      "date": "J+180",
+      "label": "Clôture",
+      "status": "past"
+     },
+     {
+      "date": "J+365",
+      "label": "Entrée en vigueur",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "table",
+   "anchor": 3,
+   "priority": 1,
+   "why": "Conditions financières détaillées",
+   "spec": {
+    "headers": [
+     "Élément",
+     "Montant",
+     "Modalités"
+    ],
+    "rows": [
+     [
+      "Loyer mensuel",
+      "X €",
+      "Révision annuelle"
+     ],
+     [
+      "Charges récupérables",
+      "Y €",
+      "Récupération à la fin du bail"
+     ],
+     [
+      "Dépôt de garantie",
+      "1 mois de loyer",
+      "Limité à un mois hors charges"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 4,
+   "priority": 2,
+   "why": "Exposition aux risques liés aux clauses résolutoire, garanties et honoraires",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Clause résolutoire",
+      "level": "high",
+      "description": "Résiliation de plein droit pour défaut de paiement",
+      "deadline": null
+     },
+     {
+      "concept": "Garanties",
+      "level": "medium",
+      "description": "Dépôt de garantie limité à un mois de loyer",
+      "deadline": null
+     },
+     {
+      "concept": "Honoraires",
+      "level": "medium",
+      "description": "Honoraires à la signature",
+      "deadline": null
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [
+  {
+   "code": "Code civil",
+   "article": "1105",
+   "exact_quote_from_context": "Les contrats, qu'ils aient ou non une dénomination propre, sont soumis à des règles générales, qui sont l'objet du présent sous-titre."
+  }
+ ],
+ "grounding": {
+  "claims_total": 15,
+  "claims_supported": 11,
+  "claims_unsupported": 0,
+  "claims_unsourced": 4,
+  "claims_rebound_clause": 6,
+  "claims_rebound_law": 0,
+  "claims_downgraded": 0,
+  "score": 0.73
+ },
+ "retrieved_articles": [
+  {
+   "code": "Code civil",
+   "article": "11271",
+   "text": "Quiconque propose à titre professionnel, par voie électronique, la fourniture de biens ou la prestation\nde services, met à disposition les stipulations contractuelles applicables d'une manière qui permette leur\nconservation et leur reproduction.\n \nL'auteur d'une offre reste engagé par elle tant qu'elle est accessible par voie électronique de son fait.\n \nL'offre énonce en outre :\n \n1° Les différentes étapes à suivre pour conclure le contrat par voie électronique ;\n \n\n2° Les moyens techniques permettant au destinataire de l'offre, avant la conclusion du contrat, d'identifier\nd'éventuelles erreurs commises dans la saisie des données et de les corriger ;\n \n3° Les langues proposées pour la conclusion du contrat au nombre desquelles doit figurer la langue\nfrançaise ;\n \n4° Le cas échéant, les modalités d'archivage du contrat par l'auteur de l'offre et les conditions d'accès au\ncontrat archivé ;\n \n5° Les moyens de consulter par voie électronique les règles professionnelles et commerciales auxquelles\nl'auteur de l'offre entend, le cas échéant, se soumettre.",
+   "chunk_text": "cas échéant, les modalités d'archivage du contrat par l'auteur de l'offre et les conditions d'accès au\ncontrat archivé ;\n5° Les moyens de consulter par voie électronique les règles professionnelles et commerciales auxquelles\nl'auteur de l'offre entend, le cas échéant, se soumettre.",
+   "chunk_idx": 1,
+   "score": 0.49709523815960555
+  },
+  {
+   "code": "Code civil",
+   "article": "18311",
+   "text": "Le contrat de promotion immobilière est un mandat d'intérêt commun par lequel une personne dite \"\npromoteur immobilier \" s'oblige envers le maître d'un ouvrage à faire procéder, pour un prix convenu, au\nmoyen de contrats de louage d'ouvrage, à la réalisation d'un programme de construction d'un ou de plusieurs\nédifices ainsi qu'à procéder elle-même ou à faire procéder, moyennant une rémunération convenue, à tout\nou partie des opérations juridiques, administratives et financières concourant au même objet. Ce promoteur\nest garant de l'exécution des obligations mises à la charge des personnes avec lesquelles il a traité au nom\ndu maître de l'ouvrage. Il est notamment tenu des obligations résultant des articles 1792, 1792-1, 1792-2 et\n1792-3 du présent code.\n \n \nSi le promoteur s'engage à exécuter lui-même partie des opérations du programme, il est tenu, quant à ces\nopérations, des obligations d'un locateur d'ouvrage.",
+   "chunk_text": "Le contrat de promotion immobilière est un mandat d'intérêt commun par lequel une personne dite \"\npromoteur immobilier \" s'oblige envers le maître d'un ouvrage à faire procéder, pour un prix convenu, au\nmoyen de contrats de louage d'ouvrage, à la réalisation d'un programme de construction d'un ou de plusieurs\nédifices ainsi qu'à procéder elle-même ou à faire procéder, moyennant une rémunération convenue, à tout\nou partie des opérations juridiques, administratives et financières concourant au même objet. Ce promoteur\nest garant de l'exécution des obligations mises à la charge des personnes avec lesquelles il a traité au nom\ndu maître de l'ouvrage. Il est notamment tenu des obligations résultant des articles 1792, 1792-1, 1792-2 et\n1792-3 du présent code.\nSi le promoteur s'engage à exécuter lui-même partie des opérations du programme, il est tenu, quant à ces",
+   "chunk_idx": 0,
+   "score": 0.4968658712086247
+  },
+  {
+   "code": "Code civil",
+   "article": "1105",
+   "text": "Les contrats, qu'ils aient ou non une dénomination propre, sont soumis à des règles générales, qui sont l'objet\ndu présent sous-titre.\n \n \nLes règles particulières à certains contrats sont établies dans les dispositions propres à chacun d'eux.\n \n \nLes règles générales s'appliquent sous réserve de ces règles particulières.",
+   "chunk_text": "Les contrats, qu'ils aient ou non une dénomination propre, sont soumis à des règles générales, qui sont l'objet\ndu présent sous-titre.\n \n \nLes règles particulières à certains contrats sont établies dans les dispositions propres à chacun d'eux.\n \n \nLes règles générales s'appliquent sous réserve de ces règles particulières.",
+   "chunk_idx": 0,
+   "score": 0.4952411905382851
+  },
+  {
+   "code": "Code civil",
+   "article": "1728",
+   "text": "Le preneur est tenu de deux obligations principales :\n \n \n1° D'user de la chose louée raisonnablement, et suivant la destination qui lui a été donnée par le bail, ou\nsuivant celle présumée d'après les circonstances, à défaut de convention ;\n \n \n2° De payer le prix du bail aux termes convenus.",
+   "chunk_text": "Le preneur est tenu de deux obligations principales :\n \n \n1° D'user de la chose louée raisonnablement, et suivant la destination qui lui a été donnée par le bail, ou\nsuivant celle présumée d'après les circonstances, à défaut de convention ;\n \n \n2° De payer le prix du bail aux termes convenus.",
+   "chunk_idx": 0,
+   "score": 0.4865556926608958
+  },
+  {
+   "code": "Code civil",
+   "article": "1741",
+   "text": "Le contrat de louage se résout par la perte de la chose louée, et par le défaut respectif du bailleur et du\npreneur de remplir leurs engagements.",
+   "chunk_text": "Le contrat de louage se résout par la perte de la chose louée, et par le défaut respectif du bailleur et du\npreneur de remplir leurs engagements.",
+   "chunk_idx": 0,
+   "score": 0.4754927088556721
+  },
+  {
+   "code": "Code civil",
+   "article": "1105",
+   "text": "Les contrats, qu'ils aient ou non une dénomination propre, sont soumis à des règles générales, qui sont l'objet\ndu présent sous-titre.\n \n \nLes règles particulières à certains contrats sont établies dans les dispositions propres à chacun d'eux.\n \n \nLes règles générales s'appliquent sous réserve de ces règles particulières.",
+   "chunk_text": "Les contrats, qu'ils aient ou non une dénomination propre, sont soumis à des règles générales, qui sont l'objet\ndu présent sous-titre.\n \n \nLes règles particulières à certains contrats sont établies dans les dispositions propres à chacun d'eux.\n \n \nLes règles générales s'appliquent sous réserve de ces règles particulières.",
+   "chunk_idx": 0,
+   "score": 0.5803819517604115
+  },
+  {
+   "code": "Code civil",
+   "article": "11271",
+   "text": "Quiconque propose à titre professionnel, par voie électronique, la fourniture de biens ou la prestation\nde services, met à disposition les stipulations contractuelles applicables d'une manière qui permette leur\nconservation et leur reproduction.\n \nL'auteur d'une offre reste engagé par elle tant qu'elle est accessible par voie électronique de son fait.\n \nL'offre énonce en outre :\n \n1° Les différentes étapes à suivre pour conclure le contrat par voie électronique ;\n \n\n2° Les moyens techniques permettant au destinataire de l'offre, avant la conclusion du contrat, d'identifier\nd'éventuelles erreurs commises dans la saisie des données et de les corriger ;\n \n3° Les langues proposées pour la conclusion du contrat au nombre desquelles doit figurer la langue\nfrançaise ;\n \n4° Le cas échéant, les modalités d'archivage du contrat par l'auteur de l'offre et les conditions d'accès au\ncontrat archivé ;\n \n5° Les moyens de consulter par voie électronique les règles professionnelles et commerciales auxquelles\nl'auteur de l'offre entend, le cas échéant, se soumettre.",
+   "chunk_text": "cas échéant, les modalités d'archivage du contrat par l'auteur de l'offre et les conditions d'accès au\ncontrat archivé ;\n5° Les moyens de consulter par voie électronique les règles professionnelles et commerciales auxquelles\nl'auteur de l'offre entend, le cas échéant, se soumettre.",
+   "chunk_idx": 1,
+   "score": 0.5408130222023053
+  },
+  {
+   "code": "Code civil",
+   "article": "639",
+   "text": "Elle dérive ou de la situation naturelle des lieux, ou des obligations imposées par la loi, ou des conventions\nentre les propriétaires.\n \n \nChapitre Ier : Des servitudes qui dérivent de la situation des lieux",
+   "chunk_text": "Elle dérive ou de la situation naturelle des lieux, ou des obligations imposées par la loi, ou des conventions\nentre les propriétaires.\n \n \nChapitre Ier : Des servitudes qui dérivent de la situation des lieux",
+   "chunk_idx": 0,
+   "score": 0.5303552047886851
+  },
+  {
+   "code": "Code civil",
+   "article": "2425",
+   "text": "Sont publiées au fichier immobilier, sous forme de mentions en marge des inscriptions existantes, les\nsubrogations aux hypothèques, mainlevées, réductions, cessions d'antériorité et transferts qui ont été\nconsentis, prorogations de délais, changements de domicile et, d'une manière générale, toutes modifications,\nnotamment dans la personne du créancier bénéficiaire de l'inscription, qui n'ont pas pour effet d'aggraver la\nsituation du débiteur.\n \nIl en est de même pour les dispositions par acte entre vifs ou testamentaires, à charge de restitution, portant\nsur des créances hypothécaires.\n \nSont publiées sous la même forme les conventions qui doivent l'être en application de l'article 2416.\n \nLes actes et décisions judiciaires constatant ces différentes conventions ou dispositions et les copies, extraits\nou expéditions déposés au service chargé de la publicité foncière en vue de l'exécution des mentions doivent\ncontenir la désignation des parties conformément au premier alinéa des articles 5 et 6 du décret du 4 janvier\n1955. Cette désignation n'a pas à être certifiée.\n \nEn outre, au cas où la modification mentionnée ne porte que sur parties des immeubles grevés, lesdits\nimmeubles doivent, sous peine de refus du dépôt, être individuellement désignés.",
+   "chunk_text": " 2416.\nLes actes et décisions judiciaires constatant ces différentes conventions ou dispositions et les copies, extraits\nou expéditions déposés au service chargé de la publicité foncière en vue de l'exécution des mentions doivent\ncontenir la désignation des parties conformément au premier alinéa des articles 5 et 6 du décret du 4 janvier\n1955. Cette désignation n'a pas à être certifiée.\nEn outre, au cas où la modification mentionnée ne porte que sur parties des immeubles grevés, lesdits\nimmeubles doivent, sous peine de refus du dépôt, être individuellement désignés.",
+   "chunk_idx": 1,
+   "score": 0.5260881423381285
+  },
+  {
+   "code": "Code civil",
+   "article": "51511",
+   "text": "L'ordonnance de protection est délivrée, par le juge aux affaires familiales, dans un délai maximal de six\njours à compter de la fixation de la date de l'audience, s'il estime, au vu des éléments produits devant lui\net contradictoirement débattus, qu'il existe des raisons sérieuses de considérer comme vraisemblables, y\ncompris lorsqu'il n'y a pas de cohabitation ou qu'il n'y a jamais eu de cohabitation, la commission des faits de\nviolence allégués et le danger auquel la victime ou un ou plusieurs enfants sont exposés. A l'occasion de sa\ndélivrance, après avoir recueilli les observations des parties sur chacune des mesures suivantes, le juge aux\naffaires familiales est compétent pour :\n \n1° Interdire à la partie défenderesse de recevoir ou de rencontrer certaines personnes spécialement désignées\npar le juge aux affaires familiales, ainsi que d'entrer en relation avec elles, de quelque façon que ce soit ;\n \n1° bis Interdire à la partie défenderesse de se rendre dans certains lieux spécialement désignés par le juge aux\naffaires familiales dans lesquels se trouve de façon habituelle la partie demanderesse ;\n \n2° Interdire à la partie défenderesse de détenir ou de porter une arme ; Lorsque l'ordonnance de protection\nédicte la mesure prévue au 1°, la décision de ne pas interdire la détention ou le port d'arme est spécialement\nmotivée ;\n \n2° bis Ordonner à la partie défenderesse de remettre au service de police ou de gendarmerie le plus proche du\nlieu de son domicile les armes dont elle est détentrice ;\n \n\n2° ter Proposer à la partie défenderesse une prise en charge sanitaire, sociale ou psychologique ou un stage\nde responsabilisation pour la prévention et la lutte contre les violences au sein du couple et sexistes. En cas\nde refus de la partie défenderesse, le juge aux affaires familiales en avise immédiatement le procureur de la\nRépublique ;\n \n3° Statuer sur la résidence séparée des époux. La jouissance du logement conjugal est attribuée, sauf\nordonnance spécialement motivée justifiée par des circonstances particulières, au conjoint qui n'est pas\nl'auteur des violences, et ce même s'il a bénéficié d'un hébergement d'urgence. Dans ce cas, la prise en charge\ndes frais afférents peut être à la charge du conjoint violent ;\n \n3° bis Attribuer à la partie demanderesse la jouissance de l'animal de compagnie détenu au sein du foyer ;\n \n4° Se prononcer sur le logement commun de partenaires liés par un pacte civil de solidarité ou de concubins.\nLa jouissance du logement commun est attribuée, sauf ordonnance spécialement motivée justifiée par des\ncirconstances particulières, au partenaire lié par un pacte civil de solidarité ou au concubin qui n'est pas\nl'auteur des violences, et ce même s'il a bénéficié d'un hébergement d'urgence. Dans ce cas, la prise en charge\ndes frais afférents peut être à la charge du partenaire ou concubin violent ;\n \n5° Se prononcer sur les modalités d'exercice de l'autorité parentale et, au sens de l'article 373-2-9, sur les\nmodalités du droit de visite et d'hébergement, ainsi que, le cas échéant, sur la contribution aux charges du\nmariage pour les couples mariés, sur l'aide matérielle au sens de l'article 515-4 pour les partenaires d'un\npacte civil de solidarité et sur la contribution à l'entretien et à l'éducation des enfants ; Lorsque l'ordonnance\nde protection édicte la mesure prévue au 1° du présent article, la décision de ne pas ordonner l'exercice du\ndroit de visite dans un espace de rencontre désigné ou en présence d'un tiers de confiance est spécialement\nmotivée ;\n \n6° Autoriser la partie demanderesse à dissimuler son domicile ou sa résidence et à élire domicile chez\nl'avocat qui l'assiste ou la représente ou auprès du procureur de la République près le tribunal judiciaire pour\ntoutes les instances civiles dans lesquelles elle est également partie. Si, pour les besoins de l'exécution d'une\ndécision de justice, le commissaire de justice chargé de cette exécution doit avoir connaissance de l'adresse\nde cette personne, celle-ci lui est communiquée, sans qu'il puisse la révéler à son mandant ;\n \n6° bis Autoriser la partie demanderesse à dissimuler son domicile ou sa résidence et à élire domicile pour les\nbesoins de la vie courante chez une personne morale qualifiée ;\n \n7° Prononcer l'admission provisoire à l'aide juridictionnelle des deux parties ou de l'une d'elles en application\ndu premier alinéa de l'article 20 de la loi n° 91-647 du 10 juillet 1991 relative à l'aide juridique.\n \nLe cas échéant, le juge présente à la partie demanderesse une liste des personnes morales qualifiées\nsusceptibles de l'accompagner pendant toute la durée de l'ordonnance de protection. Il peut, avec son accord,\ntransmettre à la personne morale qualifiée les coordonnées de la partie demanderesse, afin qu'elle la contacte.\n \nLorsque le juge délivre une ordonnance de protection, il en informe sans délai le procureur de la République,\nauquel il signale également les violences susceptibles de mettre en danger un ou plusieurs enfants.\n \nPour l'application du dernier alinéa de l'article L. 37 du code électoral, lorsque les mesures mentionnées\naux 6° et 6° bis du présent article sont prononcées, le maire et le représentant de l'Etat dans le département\nconcernés sont, sous réserve de l'accord de la personne bénéficiaire de l'ordonnance de protection,\ninformés par le procureur de la République de ces mesures afin que l'adresse de la personne ne puisse être\ncommuniquée à des tiers.",
+   "chunk_text": "n hébergement d'urgence. Dans ce cas, la prise en charge\ndes frais afférents peut être à la charge du conjoint violent ;\n3° bis Attribuer à la partie demanderesse la jouissance de l'animal de compagnie détenu au sein du foyer ;\n4° Se prononcer sur le logement commun de partenaires liés par un pacte civil de solidarité ou de concubins.\nLa jouissance du logement commun est attribuée, sauf ordonnance spécialement motivée justifiée par des\ncirconstances particulières, au partenaire lié par un pacte civil de solidarité ou au concubin qui n'est pas\nl'auteur des violences, et ce même s'il a bénéficié d'un hébergement d'urgence. Dans ce cas, la prise en charge\ndes frais afférents peut être à la charge du partenaire ou concubin violent ;\n5° Se prononcer sur les modalités d'exercice de l'autorité parentale et, au sens de l'article 373-2-9, sur les",
+   "chunk_idx": 3,
+   "score": 0.5255510734756506
+  }
+ ],
+ "regime_gap": {
+  "family": "bail_habitation",
+  "regime": "Bail d'habitation (loi n° 89-462 du 6 juillet 1989 + CCH)",
+  "corpus_complete": false,
+  "restricted_to": [
+   "Code civil"
+  ],
+  "score": 14
+ },
+ "number_warnings": [
+  {
+   "value": "60",
+   "context": "chiffre du visuel (milestones/date): « J+60 »"
+  },
+  {
+   "value": "180",
+   "context": "chiffre du visuel (milestones/date): « J+180 »"
+  },
+  {
+   "value": "365",
+   "context": "chiffre du visuel (milestones/date): « J+365 »"
+  }
+ ],
+ "template_placeholders": 36,
+ "_pages": 5
+}
