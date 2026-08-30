@@ -1,0 +1,499 @@
+{
+ "mode": "contract",
+ "title": "CONDITIONS GÉNÉRALES D'UTILISATION",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Ce contrat définit les modalités d’accès au service CLOUDLEGAL, son abonnement mensuel, le niveau de disponibilité, les obligations relatives aux données personnelles, la propriété intellectuelle, la limitation de responsabilité, les conditions de résiliation et le droit applicable. Le client paie 490 € HT par mois et peut résilier avec un préavis de 30 jours. Le service doit être disponible 99,5 % du temps mensuel.",
+ "sections": [
+  {
+   "title": "1. OBJET",
+   "text": "Les présentes conditions définissent les modalités d'accès au service CLOUDLEGAL.",
+   "key_points": [
+    "Définition des modalités d'accès au service."
+   ],
+   "claims": [
+    {
+     "text": "Les présentes conditions définissent les modalités d'accès au service CLOUDLEGAL.",
+     "sources": [],
+     "quote": "Les présentes conditions définissent les modalités d'accès au service CLOUDLEGAL.",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "2. ABONNEMENT ET PRIX",
+   "text": "L'abonnement est facturé 490 euros hors taxes par mois et par compte client.",
+   "key_points": [
+    "Tarif mensuel de 490 € HT par compte."
+   ],
+   "claims": [
+    {
+     "text": "L'abonnement est facturé 490 euros hors taxes par mois et par compte client.",
+     "sources": [],
+     "quote": "L'abonnement est facturé 490 euros hors taxes par mois et par compte client.",
+     "kind": "montant",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "3. NIVEAU DE SERVICE",
+   "text": "L'éditeur s'engage à un taux de disponibilité mensuel du service de 99,5 %.",
+   "key_points": [
+    "Disponibilité garantie de 99,5 %."
+   ],
+   "claims": [
+    {
+     "text": "L'éditeur s'engage à un taux de disponibilité mensuel du service de 99,5 %.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "L'éditeur s'engage à un taux de disponibilité mensuel du service de 99,5 %.",
+     "kind": "obligation",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. L. 442-1"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "4. DONNÉES PERSONNELLES ET SOUS-TRAITANCE",
+   "text": "Chaque partie agit en qualité de responsable de traitement au regard du règlement (UE) 2016/679.",
+   "key_points": [
+    "Responsabilité de traitement pour chaque partie."
+   ],
+   "claims": [
+    {
+     "text": "Chaque partie agit en qualité de responsable de traitement.",
+     "sources": [
+      "L2"
+     ],
+     "quote": "Chaque partie agit en qualité de responsable de traitement au regard du règlement (UE) 2016/679.",
+     "kind": "obligation",
+     "supported": false,
+     "cited": [
+      "Règlement (UE) 596/2014 (MAR) · art. 29"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "5. PROPRIÉTÉ INTELLECTUELLE",
+   "text": "L'éditeur demeure titulaire du logiciel, de ses développements et de la documentation.",
+   "key_points": [
+    "Titularité du logiciel par l'éditeur."
+   ],
+   "claims": [
+    {
+     "text": "L'éditeur demeure titulaire du logiciel, de ses développements et de la documentation.",
+     "sources": [],
+     "quote": "L'éditeur demeure titulaire du logiciel, de ses développements et de la documentation.",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "6. RESPONSABILITÉ",
+   "text": "La responsabilité totale de l'éditeur au titre de l'exécution du service ne pourra excéder l.",
+   "key_points": [
+    "Limitation de la responsabilité de l'éditeur."
+   ],
+   "claims": [
+    {
+     "text": "La responsabilité totale de l'éditeur est limitée.",
+     "sources": [],
+     "quote": "La responsabilité totale de l'éditeur au titre de l'exécution du service ne pourra excéder l.",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "7. RÉSILIATION",
+   "text": "Le client pourra résilier l'abonnement à tout moment moyennant un préavis de trente (30) jours.",
+   "key_points": [
+    "Résiliation possible avec 30 jours de préavis."
+   ],
+   "claims": [
+    {
+     "text": "Le client peut résilier l'abonnement avec un préavis de 30 jours.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Le client pourra résilier l'abonnement à tout moment moyennant un préavis de trente (30) jours.",
+     "kind": "obligation",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. L. 442-1"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "8. DROIT APPLICABLE",
+   "text": "Les présentes conditions sont soumises au droit français ; tout litige relève des tribunaux.",
+   "key_points": [
+    "Droit français applicable."
+   ],
+   "claims": [
+    {
+     "text": "Le droit applicable est le droit français.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Les présentes conditions sont soumises au droit français ; tout litige relève des tribunaux.",
+     "kind": "obligation",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. L. 442-1"
+     ]
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Responsabilité limitée",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L1"
+   ],
+   "basis": "Clause 6",
+   "basis_refs": [
+    "Code de commerce · art. L. 442-1"
+   ]
+  },
+  {
+   "label": "Disponibilité service",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "L1"
+   ],
+   "basis": "Clause 3",
+   "basis_refs": [
+    "Code de commerce · art. L. 442-1"
+   ]
+  },
+  {
+   "label": "Résiliation",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "L1"
+   ],
+   "basis": "Clause 7",
+   "basis_refs": [
+    "Code de commerce · art. L. 442-1"
+   ]
+  },
+  {
+   "label": "Données personnelles",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "L2"
+   ],
+   "basis": "Clause 4",
+   "basis_refs": [
+    "Règlement (UE) 596/2014 (MAR) · art. 29"
+   ]
+  },
+  {
+   "label": "Prix mensuel",
+   "level": "low",
+   "deadline": null,
+   "sources": [],
+   "basis": "Clause 2",
+   "basis_refs": []
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Abonnement",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Service",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Résiliation",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Litige",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "E",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 307,
+  "_used_w": 180
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 2,
+   "priority": 1,
+   "why": "Durees de l'abonnement et du préavis de résiliation",
+   "spec": {
+    "milestones": [
+     {
+      "date": "J0",
+      "label": "Signature",
+      "status": "past"
+     },
+     {
+      "date": "J+1",
+      "label": "Début de l'abonnement",
+      "status": "past"
+     },
+     {
+      "date": "J+30",
+      "label": "Préavis de résiliation",
+      "status": "future"
+     },
+     {
+      "date": "J+31",
+      "label": "Fin de l'abonnement",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 6,
+   "priority": 2,
+   "why": "Évaluation des risques liés aux obligations contractuelles",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Responsabilité limitée",
+      "level": "high",
+      "description": "Limitation de la responsabilité de l'éditeur",
+      "deadline": null
+     },
+     {
+      "concept": "Disponibilité service",
+      "level": "medium",
+      "description": "Garanties de disponibilité 99,5 %",
+      "deadline": null
+     },
+     {
+      "concept": "Résiliation",
+      "level": "medium",
+      "description": "Préavis de 30 jours",
+      "deadline": null
+     },
+     {
+      "concept": "Données personnelles",
+      "level": "medium",
+      "description": "Responsabilité de traitement",
+      "deadline": null
+     },
+     {
+      "concept": "Prix mensuel",
+      "level": "low",
+      "description": "Tarif de 490 € HT",
+      "deadline": null
+     }
+    ]
+   }
+  },
+  {
+   "type": "flowchart",
+   "anchor": 1,
+   "priority": 3,
+   "why": "Processus d'accès au service et de résiliation",
+   "spec": {
+    "nodes": [
+     {
+      "id": "S",
+      "label": "Signature",
+      "role": "action"
+     },
+     {
+      "id": "A",
+      "label": "Abonnement",
+      "role": "action"
+     },
+     {
+      "id": "V",
+      "label": "Vérification disponibilité",
+      "role": "action"
+     },
+     {
+      "id": "R",
+      "label": "Résiliation",
+      "role": "action"
+     },
+     {
+      "id": "L",
+      "label": "Litige",
+      "role": "outcome"
+     }
+    ],
+    "edges": [
+     {
+      "from": "S",
+      "to": "A"
+     },
+     {
+      "from": "A",
+      "to": "V"
+     },
+     {
+      "from": "V",
+      "to": "R"
+     },
+     {
+      "from": "R",
+      "to": "L"
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 8,
+  "claims_supported": 0,
+  "claims_unsupported": 4,
+  "claims_unsourced": 4,
+  "score": 0.0
+ },
+ "_lang": "fr",
+ "number_warnings": [
+  {
+   "value": "0",
+   "context": "chiffre du visuel (milestones/date): « J0 »"
+  },
+  {
+   "value": "31",
+   "context": "chiffre du visuel (milestones/date): « J+31 »"
+  }
+ ],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L4421",
+   "text": "I.-Engage la responsabilité de son auteur et l'oblige à réparer le préjudice causé le fait, dans le cadre de la\nnégociation commerciale, de la conclusion ou de l'exécution d'un contrat, par toute personne exerçant des\nactivités de production, de distribution ou de services :\n \n1° D'obtenir ou de tenter d'obtenir de l'autre partie un avantage ne correspondant à aucune contrepartie ou\nmanifestement disproportionné au regard de la valeur de la contrepartie consentie ;\n \n2° De soumettre ou de tenter de soumettre l'autre partie à des obligations créant un déséquilibre significatif\ndans les droits et obligations des parties ;\n \n3° D'imposer des pénalités logistiques ne respectant pas l'article L. 441-17 ;\n \n4° De pratiquer, à l'égard de l'autre partie, ou d'obtenir d'elle des prix, des délais de paiement, des conditions\nde vente ou des modalités de vente ou d'achat discriminatoires et non justifiés par des contreparties réelles\nprévues par la convention mentionnée à l'article L. 441-4 en créant, de ce fait, pour ce partenaire, un\ndésavantage ou un avantage dans la concurrence ;\n \n5° De ne pas avoir mené de bonne foi les négociations commerciales conformément à l'article L. 441-4,\nayant eu pour conséquence de ne pas aboutir à la conclusion d'un contrat dans le respect de la date butoir\nprévue à l'article L. 441-3.\n \nII.-Engage la responsabilité de son auteur et l'oblige à réparer le préjudice causé le fait, par toute\npersonne exerçant des activités de production, de distribution ou de services de rompre brutalement,\nmême partiellement, une relation commerciale établie, en l'absence d'un préavis écrit qui tienne compte\nnotamment de la durée de la relation commerciale, en référence aux usages du commerce ou aux accords\ninterprofessionnels, et, pour la détermination du prix applicable durant sa durée, des conditions économiques\ndu marché sur lequel opèrent les parties.\n \nEn cas de litige entre les parties sur la durée du préavis, la responsabilité de l'auteur de la rupture ne peut être\nengagée du chef d'une durée insuffisante dès lors qu'il a respecté un préavis de dix-huit mois.\n \nLes dispositions du présent II ne font pas obstacle à la faculté de résiliation sans préavis, en cas d'inexécution\npar l'autre partie de ses obligations ou en cas de force majeure.\n \n\nIII.-Engage la responsabilité de son auteur et l'oblige à réparer le préjudice causé le fait, par toute personne\nproposant un service d'intermédiation en ligne au sens du règlement (UE) 2019/1150 du Parlement européen\net du Conseil du 20 juin 2019 promouvant l'équité et la transparence pour les entreprises utilisatrices de\nservices d'intermédiation en ligne, de ne pas respecter les obligations expressément prévues par le même\nrèglement. \nToute clause ou pratique non expressément visée par ledit règlement est régie par les autres dispositions du\nprésent titre.",
+   "chunk_text": " le fait, par toute\npersonne exerçant des activités de production, de distribution ou de services de rompre brutalement,\nmême partiellement, une relation commerciale établie, en l'absence d'un préavis écrit qui tienne compte\nnotamment de la durée de la relation commerciale, en référence aux usages du commerce ou aux accords\ninterprofessionnels, et, pour la détermination du prix applicable durant sa durée, des conditions économiques\ndu marché sur lequel opèrent les parties.\nEn cas de litige entre les parties sur la durée du préavis, la responsabilité de l'auteur de la rupture ne peut être\nengagée du chef d'une durée insuffisante dès lors qu'il a respecté un préavis de dix-huit mois.\nLes dispositions du présent II ne font pas obstacle à la faculté de résiliation sans préavis, en cas d'inexécution\npar l'autre partie de ses obligations ou en cas de force majeure.",
+   "chunk_idx": 2,
+   "score": 0.6222317475337089
+  },
+  {
+   "code": "Règlement (UE) 596/2014 (MAR)",
+   "article": "29",
+   "text": "Communication de données à caractère personnel à des pays tiers\n\n1.\n\nLes autorités compétentes d’un État membre peuvent transférer des données à caractère personnel vers un pays tiers sous réserve du respect des exigences du règlement (UE) 2016/679 du Parlement européen et du Conseil (\n14\n) et uniquement au cas par cas. Les autorités compétentes s’assurent qu’un tel transfert est nécessaire aux fins du présent règlement et que le pays tiers ne transfère pas les données vers un autre pays tiers sauf autorisation écrite expresse à cet effet et sous réserve du respect des conditions fixées par l’autorité compétente de l’État membre concerné.\n\n2.\n\nLes autorités compétentes d’un État membre ne divulguent les données à caractère personnel qu’elles ont reçues d’une autorité compétente d’un autre État membre à une autorité de surveillance d’un pays tiers que lorsque l’autorité compétente de l’État membre concerné a obtenu le consentement exprès de l’autorité compétente qui lui a communiqué ces données et, le cas échéant, sous réserve que les données soient divulguées uniquement aux fins pour lesquelles cette autorité compétente a donné son consentement.\n\nCHAPITRE 5\n\nMESURES ET SANCTIONS ADMINISTRATIVES",
+   "chunk_text": "Communication de données à caractère personnel à des pays tiers\n1.\nLes autorités compétentes d’un État membre peuvent transférer des données à caractère personnel vers un pays tiers sous réserve du respect des exigences du règlement (UE) 2016/679 du Parlement européen et du Conseil (\n14\n) et uniquement au cas par cas. Les autorités compétentes s’assurent qu’un tel transfert est nécessaire aux fins du présent règlement et que le pays tiers ne transfère pas les données vers un autre pays tiers sauf autorisation écrite expresse à cet effet et sous réserve du respect des conditions fixées par l’autorité compétente de l’État membre concerné.\n2.",
+   "chunk_idx": 0,
+   "score": 0.597964438420538
+  },
+  {
+   "code": "Code civil",
+   "article": "124517",
+   "text": "Les dispositions du présent chapitre ne portent pas atteinte aux droits dont la victime d'un dommage peut\nse prévaloir au titre du droit de la responsabilité contractuelle ou extracontractuelle ou au titre d'un régime\nspécial de responsabilité.\n \nLe producteur reste responsable des conséquences de sa faute et de celle des personnes dont il répond.",
+   "chunk_text": "Les dispositions du présent chapitre ne portent pas atteinte aux droits dont la victime d'un dommage peut\nse prévaloir au titre du droit de la responsabilité contractuelle ou extracontractuelle ou au titre d'un régime\nspécial de responsabilité.\n \nLe producteur reste responsable des conséquences de sa faute et de celle des personnes dont il répond.",
+   "chunk_idx": 0,
+   "score": 0.5883582651786954
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L22836",
+   "text": "I.-Les données à caractère personnel collectées par les personnes mentionnées aux articles L. 228-2 à L.\n228-3-1 selon les modalités définies aux mêmes articles L. 228-2 à L. 228-3-1 font l'objet d'un traitement\nautomatisé mis en œuvre par la société émettrice aux fins d'identification des propriétaires de ses titres et de\ncommunication avec ces propriétaires pour faciliter leur participation aux assemblées générales, leur accès à\ntoute information intéressant l'activité de la société et, de façon générale, l'exercice de leurs droits. \nII.-Les données à caractère personnel collectées par les personnes mentionnées aux articles L. 228-2 à L.\n228-3-1 selon les modalités prévues aux mêmes articles L. 228-2 à L. 228-3-1 et par la société émettrice en\napplication du I du présent article ne peuvent être conservées que douze mois après que les responsables\nde traitement ont eu connaissance du fait que la personne dont les données à caractère personnel ont été\nenregistrées n'était plus propriétaire des titres. \nDurant la même période, lorsque le propriétaire des titres est une personne morale, celle-ci a le droit\nd'obtenir, dans les meilleurs délais, de toute personne traitant les informations recueillies selon les\nmodalités prévues aux articles L. 228-2 à L. 228-3-1 que les informations inexactes la concernant soient\nrectifiées et que les informations incomplètes soient complétées, y compris en fournissant une déclaration\ncomplémentaire.",
+   "chunk_text": "I.-Les données à caractère personnel collectées par les personnes mentionnées aux articles L. 228-2 à L.\n228-3-1 selon les modalités définies aux mêmes articles L. 228-2 à L. 228-3-1 font l'objet d'un traitement\nautomatisé mis en œuvre par la société émettrice aux fins d'identification des propriétaires de ses titres et de\ncommunication avec ces propriétaires pour faciliter leur participation aux assemblées générales, leur accès à\ntoute information intéressant l'activité de la société et, de façon générale, l'exercice de leurs droits. \nII.-Les données à caractère personnel collectées par les personnes mentionnées aux articles L. 228-2 à L.\n228-3-1 selon les modalités prévues aux mêmes articles L. 228-2 à L. 228-3-1 et par la société émettrice en\napplication du I du présent article ne peuvent être conservées que douze mois après que les responsables",
+   "chunk_idx": 0,
+   "score": 0.5837369507360002
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R123320",
+   "text": "Si le déclarant s'oppose à la mise à disposition de ses données à des fins de prospection en application du\nparagraphe 2 de l'article 21 du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril\n2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel\net à la libre circulation de ces données, son opposition est portée à la connaissance des administrations et du\npublic.\n \n\nPartie réglementaire\nLIVRE Ier : Du commerce en général.\n\nSous-",
+   "chunk_text": "Si le déclarant s'oppose à la mise à disposition de ses données à des fins de prospection en application du\nparagraphe 2 de l'article 21 du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril\n2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel\net à la libre circulation de ces données, son opposition est portée à la connaissance des administrations et du\npublic.\n \n\nPartie réglementaire\nLIVRE Ier : Du commerce en général.\n\nSous-",
+   "chunk_idx": 0,
+   "score": 0.5763156163466642
+  },
+  {
+   "code": "Code civil",
+   "article": "124510",
+   "text": "Le producteur est responsable de plein droit à moins qu'il ne prouve :\n \n1° Qu'il n'avait pas mis le produit en circulation ;\n \n2° Que, compte tenu des circonstances, il y a lieu d'estimer que le défaut ayant causé le dommage n'existait\npas au moment où le produit a été mis en circulation par lui ou que ce défaut est né postérieurement ;\n \n3° Que le produit n'a pas été destiné à la vente ou à toute autre forme de distribution ;\n \n\n4° Que l'état des connaissances scientifiques et techniques, au moment où il a mis le produit en circulation,\nn'a pas permis de déceler l'existence du défaut ;\n \n5° Ou que le défaut est dû à la conformité du produit avec des règles impératives d'ordre législatif ou\nréglementaire.\n \nLe producteur de la partie composante n'est pas non plus responsable s'il établit que le défaut est imputable\nà la conception du produit dans lequel cette partie a été incorporée ou aux instructions données par le\nproducteur de ce produit.",
+   "chunk_text": "Le producteur est responsable de plein droit à moins qu'il ne prouve :\n1° Qu'il n'avait pas mis le produit en circulation ;\n2° Que, compte tenu des circonstances, il y a lieu d'estimer que le défaut ayant causé le dommage n'existait\npas au moment où le produit a été mis en circulation par lui ou que ce défaut est né postérieurement ;\n3° Que le produit n'a pas été destiné à la vente ou à toute autre forme de distribution ;\n4° Que l'état des connaissances scientifiques et techniques, au moment où il a mis le produit en circulation,\nn'a pas permis de déceler l'existence du défaut ;\n5° Ou que le défaut est dû à la conformité du produit avec des règles impératives d'ordre législatif ou\nréglementaire.\nLe producteur de la partie composante n'est pas non plus responsable s'il établit que le défaut est imputable",
+   "chunk_idx": 0,
+   "score": 0.5580288991050577
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R221040",
+   "text": "I.-La politique de rémunération mentionnée au I de l'article L. 22-10-76 comprend les informations\nsuivantes, relatives au gérant ou aux gérants dans leur ensemble : \n1° La manière dont elle respecte l'intérêt social et contribue à la stratégie commerciale ainsi qu'à la pérennité\nde la société ; \n2° Le processus de décision suivi pour sa détermination, sa révision et sa mise en œuvre, y compris les\nmesures permettant d'éviter ou de gérer les conflits d'intérêts et, le cas échéant, le rôle du comité de\nrémunération ou d'autres comités concernés ; \n3° Dans le processus de décision suivi pour sa détermination et sa révision, la manière dont les conditions de\nrémunération et d'emploi des salariés de la société sont prises en compte ; \n4° Les méthodes d'évaluation appliquées pour déterminer dans quelle mesure il a été satisfait aux critères de\nperformance prévus pour la rémunération variable et les rémunérations en action ; \n5° Lorsque la politique de rémunération est modifiée, la description et l'explication de toutes les\nmodifications substantielles et la manière dont sont pris en compte les votes les plus récents des actionnaires\net des commandités sur la politique de rémunération et sur les informations mentionnées au I de l'article\nL. 22-10-9, le cas échéant adaptées aux sociétés en commandite par actions en application de l'article L.\n22-10-78 ainsi que, le cas échéant, les avis exprimés lors de la dernière assemblée générale ; \n6° Les modalités d'application des dispositions de la politique de rémunération aux gérants nouvellement\nnommés ou dont le mandat est renouvelé, dans l'attente, le cas échéant, de l'approbation des modifications\nimportantes de la politique de rémunération, mentionnée au II de l'article L. 22-10-76 ; \n7° Lorsque les commandités prévoient des dérogations à l'application de la politique de rémunération\nconformément au deuxième alinéa du IV de l'article L. 22-10-76, les conditions procédurales en vertu\ndesquelles ces dérogations peuvent être appliquées et les éléments de la politique auxquels il peut être\ndérogé. \nII.-La politique de rémunération précise, pour le gérant ou pour chaque gérant, les éléments suivants : \n\n \n1° Les éléments fixes, variables et exceptionnels composant la rémunération totale et les avantages de\ntoute nature qui peuvent leur être versés ou attribués en raison de son mandat, ainsi que leur importance\nrespective ; \n2° Lorsque la société attribue une rémunération en actions, les périodes d'acquisition et, le cas échéant,\nde conservation des actions applicables après l'acquisition et la manière dont la rémunération en actions\ncontribue aux objectifs de la politique de rémunération ; \n3° Les périodes de report éventuelles et, le cas échéant, la possibilité pour la société de demander la\nrestitution d'une rémunération variable ; \n4° La durée du ou des mandats et des contrats de travail ou de prestations de services passés avec la société,\nles périodes de préavis et les conditions de révocation ou de résiliation qui leurs sont applicables ; \n5° Les caractéristiques principales et les conditions de résiliation des engagements pris par la société\nelle-même ou par toute société contrôlée ou qui la contrôle, au sens des II et III de l'article L. 233-16, et\ncorrespondant à des éléments de rémunération, des indemnités ou des avantages dus ou susceptibles d'être\ndus à raison de la cessation ou d'un changement de fonctions, ou postérieurement à celles-ci, ou des droits\nconditionnels octroyés au titre d'engagements de retraite à prestations définies répondant aux caractéristiques\ndes régimes mentionnés aux articles L. 137-11 et L. 137-11-2 du code de la sécurité sociale ; \n6° Lorsque la société attribue des éléments de rémunérations variables, les critères clairs, détaillés et variés,\nde nature financière et non financière, y compris, le cas échéant, relatifs à la responsabilité sociale et\nenvironnementale de l'entreprise, qui conditionnent leur attribution et la manière dont ces critères contribuent\naux objectifs de la politique de rémunération ; \n7° Lorsque la société attribue des engagements et droits conditionnels, les critères clairs, détaillés et\nvariés, de nature financière et, le cas échéant, non financière, y compris relatifs à la responsabilité sociale\net environnementale de l'entreprise, qui conditionnent leur attribution et la manière dont ces critères\ncontribuent aux objectifs de la politique de rémunération. Ces critères ne s'appliquent pas aux engagements\ncorrespondant à des indemnités en contrepartie d'une clause interdisant au bénéficiaire, après la cessation de\nses fonctions dans la société, l'exercice d'une activité professionnelle concurrente portant atteinte aux intérêts\nde la société, ou aux engagements répondant aux caractéristiques des régimes collectifs et obligatoires de\nretraite et de prévoyance visés à l'article L. 242-1 du code de la sécurité sociale. \nIII.-Lorsque la politique de rémunération prévoit des indemnités représentant la contrepartie d'une clause\ninterdisant au bénéficiaire, après la cessation de ses fonctions dans la société, l'exercice d'une activité\nprofessionnelle concurrente portant atteinte aux intérêts de la société, son versement est exclu dès lors que\nl'intéressé fait valoir ses droits à la retraite. \nIV.-La politique de rémunération mentionnée au I de l'article L. 22-10-76 comprend, en tant qu'éléments\napplicables aux membres du conseil de surveillance, les informations suivantes : \n1° Les critères de répartition de la somme fixe annuelle allouée par l'assemblée générale aux membres du\nconseil de surveillance ; \n2° Les informations mentionnées aux I et, s'il y a lieu, II du présent article, le cas échéant adaptées aux\nmembres du conseil de surveillance. \nV.-La politique de rémunération, accompagnée de la date et du résultat du dernier vote de l'assemblée\ngénérale sur la résolution mentionnée au II de l'article L. 22-10-76, est rendue publique sur le site internet\nde la société le jour ouvré suivant celui du vote et restent gratuitement à la disposition du public au moins\npendant la période où elle s'applique.\n\nPartie réglementaire\n\néconomique.\n\ncommerciales.\nChapitre préliminaire : Des différentes tailles de sociétés et de groupes\nde sociétés",
+   "chunk_text": "avec la société,\nles périodes de préavis et les conditions de révocation ou de résiliation qui leurs sont applicables ; \n5° Les caractéristiques principales et les conditions de résiliation des engagements pris par la société\nelle-même ou par toute société contrôlée ou qui la contrôle, au sens des II et III de l'article L. 233-16, et\ncorrespondant à des éléments de rémunération, des indemnités ou des avantages dus ou susceptibles d'être\ndus à raison de la cessation ou d'un changement de fonctions, ou postérieurement à celles-ci, ou des droits\nconditionnels octroyés au titre d'engagements de retraite à prestations définies répondant aux caractéristiques\ndes régimes mentionnés aux articles L. 137-11 et L. 137-11-2 du code de la sécurité sociale ; \n6° Lorsque la société attribue des éléments de rémunérations variables, les critères clairs, détaillés et variés,",
+   "chunk_idx": 4,
+   "score": 0.5533633393410535
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R52626",
+   "text": "I.-Pour l'application du deuxième alinéa de l'article L. 526-22, les biens, droits, obligations et sûretés dont\nl'entrepreneur individuel est titulaire, utiles à l'activité professionnelle, s'entendent de ceux qui, par nature,\npar destination ou en fonction de leur objet, servent à cette activité, tels que : \n1° Le fonds de commerce, le fonds artisanal, le fonds agricole, tous les biens corporels ou incorporels qui les\nconstituent et les droits y afférents et le droit de présentation de la clientèle d'un professionnel libéral ; \n2° Les biens meubles comme la marchandise, le matériel et l'outillage, le matériel agricole, ainsi que les\nmoyens de mobilité pour les activités itinérantes telles que la vente et les prestations à domicile, les activités\nde transport ou de livraison ; \n3° Les biens immeubles servant à l'activité, y compris la partie de la résidence principale de l'entrepreneur\nindividuel utilisée pour un usage professionnel ; lorsque ces immeubles sont détenus par une société dont\nl'entrepreneur individuel est actionnaire ou associé et qui a pour activité principale leur mise à disposition au\nprofit de l'entrepreneur individuel, les actions ou parts d'une telle société ; \n4° Les biens incorporels comme les données relatives aux clients, les brevets d'invention, les licences,\nles marques, les dessins et modèles, et plus généralement les droits de propriété intellectuelle, le nom\ncommercial et l'enseigne ; \n5° Les fonds de caisse, toute somme en numéraire conservée sur le lieu d'exercice de l'activité\nprofessionnelle, les sommes inscrites aux comptes bancaires dédiés à cette activité, notamment au titre des\narticles L. 613-10 du code de la sécurité sociale et L. 123-24 du présent code, ainsi que les sommes destinées\nà pourvoir aux dépenses courantes relatives à cette même activité. \nII.-Lorsque l'entrepreneur individuel est tenu à des obligations comptables légales ou réglementaires, son\npatrimoine professionnel est présumé comprendre au moins l'ensemble des éléments enregistrés au titre\ndes documents comptables, sous réserve qu'ils soient réguliers et sincères et donnent une image fidèle du\npatrimoine, de la situation financière et du résultat de l'entreprise. Sous la même réserve, les documents\ncomptables sont présumés identifier la rémunération tirée de l'activité professionnelle indépendante, qui est\ncomprise dans le patrimoine personnel de l'entrepreneur individuel.",
+   "chunk_text": "vraison ; \n3° Les biens immeubles servant à l'activité, y compris la partie de la résidence principale de l'entrepreneur\nindividuel utilisée pour un usage professionnel ; lorsque ces immeubles sont détenus par une société dont\nl'entrepreneur individuel est actionnaire ou associé et qui a pour activité principale leur mise à disposition au\nprofit de l'entrepreneur individuel, les actions ou parts d'une telle société ; \n4° Les biens incorporels comme les données relatives aux clients, les brevets d'invention, les licences,\nles marques, les dessins et modèles, et plus généralement les droits de propriété intellectuelle, le nom\ncommercial et l'enseigne ; \n5° Les fonds de caisse, toute somme en numéraire conservée sur le lieu d'exercice de l'activité\nprofessionnelle, les sommes inscrites aux comptes bancaires dédiés à cette activité, notamment au titre des",
+   "chunk_idx": 1,
+   "score": 0.547557835432203
+  },
+  {
+   "code": "Code de commerce",
+   "article": "A81140",
+   "text": "Afin d'attester du respect des conditions posées par le premier alinéa de l'article D. 811-70, l'administrateur\njudiciaire justifie : \n1° De l'obtention de la spécialité civile ; \n2° Du nombre de dossiers de mandat ad hoc ou d'administration provisoire de copropriété dans lesquels il a\nété désigné dans les cinq dernières années, en précisant ceux en cours ; \n3° Des formations relatives à la gestion des copropriétés en difficulté suivies ou dispensées au cours des cinq\ndernières années ; \n4° Du nombre de salariés chargés de missions relatives à la gestion des copropriétés en difficulté, de leurs\nattributions, et des formations liées à ces missions qu'ils ont suivies dans les cinq dernières années ; \n5° Des logiciels utilisés pour le suivi des procédures de mandat ad hoc ou d'administration provisoire des\ncopropriétés ; \n6° De tout autre élément de nature à justifier de ses compétences ou d'expliquer le fonctionnement de l'étude\npour le traitement des dossiers de copropriétés en difficulté.",
+   "chunk_text": " Des logiciels utilisés pour le suivi des procédures de mandat ad hoc ou d'administration provisoire des\ncopropriétés ; \n6° De tout autre élément de nature à justifier de ses compétences ou d'expliquer le fonctionnement de l'étude\npour le traitement des dossiers de copropriétés en difficulté.",
+   "chunk_idx": 1,
+   "score": 0.5268661658333579
+  },
+  {
+   "code": "Code civil",
+   "article": "11271",
+   "text": "Quiconque propose à titre professionnel, par voie électronique, la fourniture de biens ou la prestation\nde services, met à disposition les stipulations contractuelles applicables d'une manière qui permette leur\nconservation et leur reproduction.\n \nL'auteur d'une offre reste engagé par elle tant qu'elle est accessible par voie électronique de son fait.\n \nL'offre énonce en outre :\n \n1° Les différentes étapes à suivre pour conclure le contrat par voie électronique ;\n \n\n2° Les moyens techniques permettant au destinataire de l'offre, avant la conclusion du contrat, d'identifier\nd'éventuelles erreurs commises dans la saisie des données et de les corriger ;\n \n3° Les langues proposées pour la conclusion du contrat au nombre desquelles doit figurer la langue\nfrançaise ;\n \n4° Le cas échéant, les modalités d'archivage du contrat par l'auteur de l'offre et les conditions d'accès au\ncontrat archivé ;\n \n5° Les moyens de consulter par voie électronique les règles professionnelles et commerciales auxquelles\nl'auteur de l'offre entend, le cas échéant, se soumettre.",
+   "chunk_text": "Quiconque propose à titre professionnel, par voie électronique, la fourniture de biens ou la prestation\nde services, met à disposition les stipulations contractuelles applicables d'une manière qui permette leur\nconservation et leur reproduction.\nL'auteur d'une offre reste engagé par elle tant qu'elle est accessible par voie électronique de son fait.\nL'offre énonce en outre :\n1° Les différentes étapes à suivre pour conclure le contrat par voie électronique ;\n2° Les moyens techniques permettant au destinataire de l'offre, avant la conclusion du contrat, d'identifier\nd'éventuelles erreurs commises dans la saisie des données et de les corriger ;\n3° Les langues proposées pour la conclusion du contrat au nombre desquelles doit figurer la langue\nfrançaise ;\n4° Le cas échéant, les modalités d'archivage du contrat par l'auteur de l'offre et les conditions d'accès au\ncontrat archivé ;",
+   "chunk_idx": 0,
+   "score": 0.525315026217357
+  }
+ ],
+ "_pages": 4
+}

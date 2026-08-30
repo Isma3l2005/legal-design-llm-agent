@@ -1,0 +1,443 @@
+{
+ "mode": "contract",
+ "title": "ACCORD DE CONFIDENTIALITÉ",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Ce contrat de confidentialité engage le Bénéficiaire à ne pas divulguer les informations techniques, commerciales et financières de la Divulgatrice. Les obligations durent [DURÉE] et incluent une clause pénale en cas de violation. Le Bénéficiaire doit restituer ou détruire les documents à la demande.",
+ "sections": [
+  {
+   "title": "Article 1 — OBJET",
+   "text": "La Divulgatrice communiquera au Bénéficiaire des informations techniques, commerciales et financières relatives à ses procédés de formulation. Le Bénéficiaire s'engage à ne pas les divulguer à des tiers et à ne les utiliser que pour l'évaluation du partenariat.",
+   "key_points": [
+    "Obligation de confidentialité du Bénéficiaire",
+    "Usage limité aux évaluations de partenariat"
+   ],
+   "claims": [
+    {
+     "text": "Le Bénéficiaire doit garder confidentielles les informations communiquées par la Divulgatrice.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "La Haute autorité peut communiquer des informations confidentielles à l'Autorité des marchés financiers, ...",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. L82022"
+     ]
+    },
+    {
+     "text": "Le Bénéficiaire ne doit pas utiliser les informations pour d'autres fins que l'évaluation du partenariat.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "La Haute autorité peut communiquer des informations confidentielles à l'Autorité des marchés financiers, ...",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. L82022"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Article 2 — EXCEPTIONS",
+   "text": "Les obligations de confidentialité ne couvrent pas les informations tombées dans le domaine public sans faute du Bénéficiaire, celles dont il démontre la connaissance antérieure, ou celles développées indépendamment.",
+   "key_points": [
+    "Exclusion des informations publiques",
+    "Exclusion des connaissances antérieures",
+    "Exclusion des développements indépendants"
+   ],
+   "claims": [
+    {
+     "text": "Les obligations de confidentialité ne s'appliquent pas aux informations déjà publiques.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "La Haute autorité peut communiquer des informations confidentielles à l'Autorité des marchés financiers, ...",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. L82022"
+     ]
+    },
+    {
+     "text": "Les obligations de confidentialité ne s'appliquent pas aux informations dont le Bénéficiaire a connaissance antérieure.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "La Haute autorité peut communiquer des informations confidentielles à l'Autorité des marchés financiers, ...",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. L82022"
+     ]
+    },
+    {
+     "text": "Les obligations de confidentialité ne s'appliquent pas aux informations développées indépendamment par le Bénéficiaire.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "La Haute autorité peut communiquer des informations confidentielles à l'Autorité des marchés financiers, ...",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. L82022"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Article 3 — DURÉE",
+   "text": "Le présent accord est conclu pour une durée de [DURÉE] à compter de sa signature, les obligations de confidentialité survivant à son expiration pendant la même durée.",
+   "key_points": [
+    "Durée du contrat",
+    "Survie des obligations après expiration"
+   ],
+   "claims": [
+    {
+     "text": "La durée du présent accord est de [DURÉE] à compter de la signature.",
+     "sources": [],
+     "quote": "",
+     "kind": "duree",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Les obligations de confidentialité survivent à l'expiration du contrat pendant la même durée.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 4 — CLAUSE PÉNALE",
+   "text": "Toute violation des obligations ci-dessus exposera le Bénéficiaire au paiement d'une indemnité forfaitaire de [PÉNALITÉ] par infraction constatée, sans préjudice de dommages et intérêts complémentaires.",
+   "key_points": [
+    "Indemnité forfaitaire en cas de violation",
+    "Pas de préjudice de dommages et intérêts"
+   ],
+   "claims": [
+    {
+     "text": "En cas de violation, le Bénéficiaire doit payer une indemnité forfaitaire de [PÉNALITÉ] par infraction constatée.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "La Haute autorité peut communiquer des informations confidentielles à l'Autorité des marchés financiers, ...",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. L82022"
+     ]
+    },
+    {
+     "text": "La clause pénale ne prévient pas les dommages et intérêts complémentaires.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "La Haute autorité peut communiquer des informations confidentielles à l'Autorité des marchés financiers, ...",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. L82022"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Article 5 — RESTITUTION",
+   "text": "À première demande, le Bénéficiaire restituera ou détruira tout support contenant les informations confidentielles, et ne pourra conserver copie d'aucun document.",
+   "key_points": [
+    "Restitution ou destruction des supports",
+    "Interdiction de conserver des copies"
+   ],
+   "claims": [
+    {
+     "text": "Le Bénéficiaire doit restituer ou détruire tout support contenant les informations confidentielles à première demande.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "La Haute autorité peut communiquer des informations confidentielles à l'Autorité des marchés financiers, ...",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. L82022"
+     ]
+    },
+    {
+     "text": "Le Bénéficiaire ne peut conserver aucune copie des documents confidentiels.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "La Haute autorité peut communiquer des informations confidentielles à l'Autorité des marchés financiers, ...",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. L82022"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Article 6 — DROIT APPLICABLE",
+   "text": "Le présent accord est régi par le droit français. Tout litige relève de la compétence exclusive du tribunal de commerce de Paris.",
+   "key_points": [
+    "Droit français applicable",
+    "Compétence exclusive du tribunal de commerce de Paris"
+   ],
+   "claims": [
+    {
+     "text": "Le présent accord est régi par le droit français.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Tout litige relève de la compétence exclusive du tribunal de commerce de Paris.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Confidentialité",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L1"
+   ],
+   "basis": "Article 1",
+   "basis_refs": [
+    "Code de commerce · art. L82022"
+   ]
+  },
+  {
+   "label": "Clause pénale",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L1"
+   ],
+   "basis": "Article 4",
+   "basis_refs": [
+    "Code de commerce · art. L82022"
+   ]
+  },
+  {
+   "label": "Restitution",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "L1"
+   ],
+   "basis": "Article 5",
+   "basis_refs": [
+    "Code de commerce · art. L82022"
+   ]
+  },
+  {
+   "label": "Droit applicable",
+   "level": "medium",
+   "deadline": null,
+   "sources": [],
+   "basis": "Article 6",
+   "basis_refs": []
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Obligations",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Exceptions",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Durée",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Clause pénale",
+    "role": "action"
+   },
+   {
+    "id": "F",
+    "label": "Restitution",
+    "role": "action"
+   },
+   {
+    "id": "G",
+    "label": "Droit applicable",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "A",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "E",
+    "to": "F",
+    "label": ""
+   },
+   {
+    "from": "F",
+    "to": "G",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 202,
+  "_used_w": 390
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 3,
+   "priority": 1,
+   "why": "Durée du contrat et survie des obligations",
+   "spec": {
+    "milestones": [
+     {
+      "date": "J0",
+      "label": "Signature",
+      "status": "past"
+     },
+     {
+      "date": "J0 + [DURÉE]",
+      "label": "Fin de la durée",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 1,
+   "priority": 2,
+   "why": "Exposition aux risques de confidentialité et pénalité",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Confidentialité",
+      "level": "high",
+      "description": "Obligation de garder les informations secrètes",
+      "deadline": null
+     },
+     {
+      "concept": "Clause pénale",
+      "level": "high",
+      "description": "Indemnité forfaitaire en cas de violation",
+      "deadline": null
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [
+  {
+   "code": "Code de commerce",
+   "article": "L82022",
+   "exact_quote_from_context": "La Haute autorité peut communiquer des informations confidentielles à l'Autorité des marchés financiers, ...",
+   "_span": "L1"
+  },
+  {
+   "code": "L1",
+   "article": "Code de commerce Art. L82022",
+   "exact_quote_from_context": "La Haute autorité peut communiquer des informations confidentielles à l'Autorité des marchés financiers, à l'Autorité de contrôle prudentiel et de résolution, à l'Autorité de la concurrence, à la Banque de France, au Système européen de banques centrales, à la Banque centrale européenne et au Comité européen du risque systémique, lorsque ces informations sont destinées à l'exécution de leurs tâches au titre du règlement (UE) du 16 avril 2014."
+  }
+ ],
+ "grounding": {
+  "claims_total": 13,
+  "claims_supported": 9,
+  "claims_unsupported": 0,
+  "claims_unsourced": 4,
+  "score": 0.69
+ },
+ "_lang": "fr",
+ "number_warnings": [],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L82022",
+   "text": "La Haute autorité peut communiquer des informations confidentielles à l'Autorité des marchés financiers, à\nl'Autorité de contrôle prudentiel et de résolution, à l'Autorité de la concurrence, à la Banque de France, au\nSystème européen de banques centrales, à la Banque centrale européenne et au Comité européen du risque\nsystémique, lorsque ces informations sont destinées à l'exécution de leurs tâches au titre du règlement (UE)\ndu 16 avril 2014.\n \nElle peut demander à ces mêmes autorités de lui communiquer toute information nécessaire à\nl'accomplissement de ses missions.\n \nLes informations transmises sont couvertes par le secret professionnel dans les conditions applicables à\nl'autorité qui les a communiquées et à l'autorité destinataire.\n \nCes renseignements ne peuvent être utilisés par l'autorité destinataire que pour l'accomplissement de ses\nmissions. Lorsque l'autorité destinataire communique, dans le cadre de ses missions, les renseignements\nainsi obtenus à des tiers, elle tient compte de l'intérêt légitime des entreprises à la protection de leurs secrets\nd'affaires, sans préjudice de l'article L. 463-4 du code de commerce.\n \nUne convention établie entre la Haute autorité et le comité français d'accréditation détermine les\nconditions et les modalités selon lesquelles ils peuvent se communiquer des informations, le cas échéant\n\nconfidentielles, nécessaires à l'accomplissement de leurs missions. Ces informations sont couvertes par le\nsecret professionnel mentionné à l'article L. 820-8.\n\nindépendants et des auditeurs des informations en matière de\ndurabilité.\nChapitre préliminaire : De la Haute autorité de l'audit.",
+   "chunk_text": " destinataire.\nCes renseignements ne peuvent être utilisés par l'autorité destinataire que pour l'accomplissement de ses\nmissions. Lorsque l'autorité destinataire communique, dans le cadre de ses missions, les renseignements\nainsi obtenus à des tiers, elle tient compte de l'intérêt légitime des entreprises à la protection de leurs secrets\nd'affaires, sans préjudice de l'article L. 463-4 du code de commerce.\nUne convention établie entre la Haute autorité et le comité français d'accréditation détermine les\nconditions et les modalités selon lesquelles ils peuvent se communiquer des informations, le cas échéant\nconfidentielles, nécessaires à l'accomplissement de leurs missions. Ces informations sont couvertes par le\nsecret professionnel mentionné à l'article L. 820-8.\nindépendants et des auditeurs des informations en matière de\ndurabilité.",
+   "chunk_idx": 1,
+   "score": 0.4922683479385552
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L46210",
+   "text": "I.-Doit être communiqué à l'Autorité de la concurrence, à titre d'information, au moins quatre mois avant\nsa mise en œuvre, tout accord entre des entreprises ou des groupes de personnes physiques ou morales\nexploitant, directement ou indirectement, un ou plusieurs magasins de commerce de détail de produits de\ngrande consommation, ou intervenant dans le secteur de la distribution comme centrale de référencement ou\nd'achat d'entreprises de commerce de détail, visant à négocier de manière groupée l'achat ou le référencement\nde produits ou la vente de services aux fournisseurs.\n \nLe premier alinéa du présent I s'applique lorsque le chiffre d'affaires total mondial hors taxes de l'ensemble\ndes entreprises ou des groupes de personnes physiques ou morales parties à l'accord et le chiffre d'affaires\ntotal hors taxes réalisé à l'achat en France dans le cadre de l'accord par l'ensemble des parties à l'accord\nexcèdent des seuils fixés par décret en Conseil d'Etat.\n \nL'Autorité de la concurrence transmet au ministre chargé de l'économie, à sa demande, les accords\nmentionnés au premier alinéa du présent I. \nII.-Un bilan concurrentiel de la mise en œuvre d'un accord défini au premier alinéa du I est effectué par\nl'Autorité de la concurrence, de sa propre initiative ou à la demande du ministre chargé de l'économie. A\ncet effet, l'Autorité de la concurrence peut demander aux parties à l'accord de lui transmettre un rapport\nprésentant l'effet sur la concurrence de cet accord. \nL'engagement de la procédure de bilan concurrentiel est rendu public par l'Autorité de la concurrence, afin\nde permettre aux tiers intéressés de lui adresser leurs observations. La procédure applicable est celle prévue\nau deuxième alinéa de l'article L. 463-2 et aux articles L. 463-4, L. 463-6 et L. 463-7. Avant de statuer,\nl'Autorité de la concurrence peut entendre des tiers en l'absence des parties à l'accord en cause. \nAfin de réaliser le bilan concurrentiel, l'Autorité de la concurrence examine si cet accord, tel qu'il a été mis\nen œuvre, est de nature à porter une atteinte sensible à la concurrence au sens des articles L. 420-1 et L.\n420-2. A cette occasion, elle apprécie si l'accord apporte au progrès économique une contribution suffisante\npour compenser d'éventuelles atteintes à la concurrence, en prenant en compte son impact tant pour les\nproducteurs, les transformateurs et les distributeurs que pour les consommateurs. \nSi des atteintes à la concurrence telles que mentionnées au troisième alinéa du présent II ou des effets\nanticoncurrentiels ont été identifiés, les parties à l'accord s'engagent à prendre des mesures visant à y\nremédier dans un délai fixé par l'Autorité de la concurrence. L'Autorité de la concurrence peut également se\nsaisir d'office en application du III de l'article L. 462-5 ou être saisie par le ministre chargé de l'économie en\napplication du I du même article L. 462-5. \nIII.-L'Autorité de la concurrence peut prendre des mesures conservatoires selon les modalités et dans les\nconditions prévues au dernier alinéa de l'article L. 464-1 pour tout accord mentionné au I du présent article\n\ndès lors que l'une des atteintes à la concurrence mentionnées au II, que cet accord entraîne ou est susceptible\nd'entraîner immédiatement après son entrée en vigueur, présente un caractère suffisant de gravité. \nElles peuvent comporter une injonction aux parties de revenir à l'état antérieur ou demander une\nmodification dudit accord. \nIV.-Un arrêté du ministre chargé de l'économie, pris après avis de l'Autorité de la concurrence, fixe le\ncontenu du dossier d'information communiqué à cette autorité en application du premier alinéa du I ainsi que\nles éléments d'information et les documents devant figurer dans le rapport prévu au premier alinéa du II.",
+   "chunk_text": "I.-Doit être communiqué à l'Autorité de la concurrence, à titre d'information, au moins quatre mois avant\nsa mise en œuvre, tout accord entre des entreprises ou des groupes de personnes physiques ou morales\nexploitant, directement ou indirectement, un ou plusieurs magasins de commerce de détail de produits de\ngrande consommation, ou intervenant dans le secteur de la distribution comme centrale de référencement ou\nd'achat d'entreprises de commerce de détail, visant à négocier de manière groupée l'achat ou le référencement\nde produits ou la vente de services aux fournisseurs.\nLe premier alinéa du présent I s'applique lorsque le chiffre d'affaires total mondial hors taxes de l'ensemble\ndes entreprises ou des groupes de personnes physiques ou morales parties à l'accord et le chiffre d'affaires",
+   "chunk_idx": 0,
+   "score": 0.46240276419037185
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R4201",
+   "text": "Les accords présentés au ministre chargé de l'économie, en application du II de l'article L. 420-4, sont\naccompagnés des informations suivantes :\n \n \n1° L'identification détaillée des entreprises parties à l'accord ;\n \n \n2° Les objectifs fixés par l'accord ;\n \n \n3° La délimitation du marché concerné par l'accord ;\n \n \n4° Les produits, biens ou services concernés ;\n \n \n5° Les produits, biens ou services substituables ;\n \n \n6° Les parts de marché détenues par chaque partie à l'accord (en volume et en chiffre d'affaires) ;\n \n \n7° L'impact sur la concurrence.\n \n \nSi les entreprises estiment que certains des documents inclus dans ce dossier présentent un caractère\nconfidentiel, elles peuvent porter sur ce document la mention : \" secret des affaires \". Dans ce cas, le ministre\nchargé de l'économie leur demande de lui indiquer les informations dont elles souhaitent qu'il ne soit pas fait\nmention dans le décret et dans l'avis de l'Autorité de la concurrence.",
+   "chunk_text": "Les accords présentés au ministre chargé de l'économie, en application du II de l'article L. 420-4, sont\naccompagnés des informations suivantes :\n1° L'identification détaillée des entreprises parties à l'accord ;\n2° Les objectifs fixés par l'accord ;\n3° La délimitation du marché concerné par l'accord ;\n4° Les produits, biens ou services concernés ;\n5° Les produits, biens ou services substituables ;\n6° Les parts de marché détenues par chaque partie à l'accord (en volume et en chiffre d'affaires) ;\n7° L'impact sur la concurrence.\nSi les entreprises estiment que certains des documents inclus dans ce dossier présentent un caractère\nconfidentiel, elles peuvent porter sur ce document la mention : \" secret des affaires \". Dans ce cas, le ministre\nchargé de l'économie leur demande de lui indiquer les informations dont elles souhaitent qu'il ne soit pas fait",
+   "chunk_idx": 0,
+   "score": 0.4539551276137902
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R221017",
+   "text": "La publication mentionnée à l'article L. 22-10-13 contient les informations suivantes : le nom ou la\ndénomination sociale de la personne directement ou indirectement intéressée, la nature de sa relation avec la\nsociété, la date et les conditions financières de la convention. \nElle contient également toute autre information nécessaire pour évaluer l'intérêt de la convention pour la\nsociété et les actionnaires, y compris minoritaires, qui n'y sont pas directement ou indirectement intéressés.\nCes informations comportent notamment l'objet de la convention et l'indication du rapport entre son prix\npour la société et le dernier bénéfice annuel de celle-ci.",
+   "chunk_text": "La publication mentionnée à l'article L. 22-10-13 contient les informations suivantes : le nom ou la\ndénomination sociale de la personne directement ou indirectement intéressée, la nature de sa relation avec la\nsociété, la date et les conditions financières de la convention. \nElle contient également toute autre information nécessaire pour évaluer l'intérêt de la convention pour la\nsociété et les actionnaires, y compris minoritaires, qui n'y sont pas directement ou indirectement intéressés.\nCes informations comportent notamment l'objet de la convention et l'indication du rapport entre son prix\npour la société et le dernier bénéfice annuel de celle-ci.",
+   "chunk_idx": 0,
+   "score": 0.44836581707974443
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R221019",
+   "text": "La publication mentionnée à l'article L. 22-10-30 contient les informations suivantes : le nom ou la\ndénomination sociale de la personne directement ou indirectement intéressée, la nature de sa relation avec la\nsociété, la date et les conditions financières de la convention. \nElle contient également toute autre information nécessaire pour évaluer l'intérêt de la convention pour la\nsociété et les actionnaires, y compris minoritaires, qui n'y sont pas directement ou indirectement intéressés.\nCes informations comportent notamment l'objet de la convention et l'indication du rapport entre son prix\npour la société et le dernier bénéfice annuel de celle-ci.",
+   "chunk_text": "La publication mentionnée à l'article L. 22-10-30 contient les informations suivantes : le nom ou la\ndénomination sociale de la personne directement ou indirectement intéressée, la nature de sa relation avec la\nsociété, la date et les conditions financières de la convention. \nElle contient également toute autre information nécessaire pour évaluer l'intérêt de la convention pour la\nsociété et les actionnaires, y compris minoritaires, qui n'y sont pas directement ou indirectement intéressés.\nCes informations comportent notamment l'objet de la convention et l'indication du rapport entre son prix\npour la société et le dernier bénéfice annuel de celle-ci.",
+   "chunk_idx": 0,
+   "score": 0.4479400158960716
+  }
+ ],
+ "_pages": 4
+}

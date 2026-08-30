@@ -1,0 +1,506 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE CESSION DE PARTS SOCIALES",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Le Cédant transfère 1 000 parts sociales de TECHNOSERV au Cessionnaire contre 120 000 € payables à l’agrément des associés. La cession est subordonnée à la renonciation des autres associés, à des garanties plafonnées, à une clause de non‑concurrence d’un an et à une clause pénale de 10 000 €. Le contrat est soumis au droit français et aux tribunaux de Lyon.",
+ "sections": [
+  {
+   "title": "Objet",
+   "text": "Le Cédant cède au Cessionnaire mille (1 000) parts sociales de la société TECHNOSERV, SARL au capital de 100 000 €, d’une valeur nominale de 100 € chacune, représentant la totalité des droits sociaux du Cédant.",
+   "key_points": [
+    "Cession de 1 000 parts sociales",
+    "Valeur nominale 100 € chacune"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant cède 1 000 parts sociales de TECHNOSERV au Cessionnaire.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le Cédant cède au Cessionnaire mille (1 000) parts sociales de la société TECHNOSERV, SARL au capital de 100 000 euros, d'une valeur nominale de 100 euros chacune, représentant la totalité des droits sociaux du Cédant dans la société.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prix",
+   "text": "Le prix de cession est fixé à 120 000 € et est payable comptant après conditions suspensives, par virement sur le compte du Cédant.",
+   "key_points": [
+    "Prix de 120 000 €",
+    "Paiement comptant après conditions suspensives"
+   ],
+   "claims": [
+    {
+     "text": "Le prix de cession est de 120 000 €.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Le prix de cession est fixé à 120 000 euros, payables comptant à la réalisation des conditions suspensives, par virement sur le compte du Cédant.",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — PRIX"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Agrément des associés",
+   "text": "La cession est subordonnée à l’agrément des associés dans un délai de 60 jours à compter de la signature. En l’absence d’agrément, la cession devient caduque et le prix est restitué.",
+   "key_points": [
+    "Agrément requis dans 60 jours",
+    "Cession caduque sans agrément"
+   ],
+   "claims": [
+    {
+     "text": "La cession est subordonnée à l’agrément des associés dans un délai de 60 jours.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "Le Cessionnaire se rapprochera du gérant afin d'obtenir cet agrément dans un délai de soixante (60) jours à compter de la signature des présentes.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — AGRÉMENT DES ASSOCIÉS"
+     ]
+    },
+    {
+     "text": "En l’absence d’agrément, la cession devient caduque et le prix est restitué.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "À défaut d'agrément, la présente cession sera caduque et le prix restitué.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — AGRÉMENT DES ASSOCIÉS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Conditions suspensives",
+   "text": "La cession est subordonnée à la renonciation des autres associés à exercer un droit de préférence sur les parts cédées.",
+   "key_points": [
+    "Renonciation des droits de préférence requise"
+   ],
+   "claims": [
+    {
+     "text": "La cession est subordonnée à la renonciation des autres associés à exercer un droit de préférence.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "à la renonciation des autres associés à exercer un droit de préférence sur les parts cédées, la société n'ayant institué aucun pacte de préférence en la matière.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — CONDITIONS SUSPENSIVES"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Garanties",
+   "text": "Le Cédant garantit l’exactitude de la situation comptable et l’absence de passif hors bilan, à hauteur d’un plafond de 30 000 €. Les garanties légales des articles 1641 et suivants du code civil demeurent applicables.",
+   "key_points": [
+    "Plafond de garantie 30 000 €",
+    "Garanties légales applicables"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant garantit l’absence de passif hors bilan à hauteur de 30 000 €.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "Le Cédant garantit le Cessionnaire de l'exactitude de la situation comptable et de l'absence de passif hors bilan, à concurrence d'un plafond de 30 000 euros.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — GARANTIES"
+     ]
+    },
+    {
+     "text": "Les garanties légales des articles 1641 et suivants du code civil demeurent applicables.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "Les garanties légales des articles 1641 et suivants du code civil demeurent applicables de plein droit.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — GARANTIES"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Non-concurrence",
+   "text": "Le Cédant s’engage à ne pas exercer d’activité concurrente de celle de la société pendant un an à compter de la cession, sur l’ensemble du territoire métropolitain.",
+   "key_points": [
+    "Engagement de non‑concurrence d’un an"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant s'engage à ne pas exercer d'activité concurrente pendant un an.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "Le Cédant s'engage à ne pas exercer d'activité concurrente de celle de la société pendant un (1) an à compter de la cession, sur l'ensemble du territoire métropolitain.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — NON-CONCURRENCE"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Clause pénale",
+   "text": "En cas de manquement du Cédant à l’une quelconque de ses obligations, une indemnité forfaitaire de 10 000 € sera due de plein droit.",
+   "key_points": [
+    "Indemnité forfaitaire de 10 000 € en cas de manquement"
+   ],
+   "claims": [
+    {
+     "text": "En cas de manquement, une indemnité forfaitaire de 10 000 € est due.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "En cas de manquement du Cédant à l'une quelconque de ses obligations, une indemnité forfaitaire de dix mille (10 000) euros sera due de plein droit.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — CLAUSE PÉNALE"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Droit applicable",
+   "text": "Le contrat est régie par le droit français ; tout litige relève des tribunaux de Lyon.",
+   "key_points": [
+    "Droit français applicable",
+    "Litiges à Lyon"
+   ],
+   "claims": [
+    {
+     "text": "Le contrat est soumis au droit français et aux tribunaux de Lyon.",
+     "sources": [
+      "C8"
+     ],
+     "quote": "La présente cession est régie par le droit français ; tout litige relève des tribunaux de Lyon.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — DROIT APPLICABLE"
+     ]
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Agrément des associés",
+   "level": "high",
+   "deadline": "60 jours",
+   "sources": [
+    "C3"
+   ],
+   "basis": "Clause 3",
+   "basis_refs": [
+    "Contrat · art. Clause 3 — AGRÉMENT DES ASSOCIÉS"
+   ]
+  },
+  {
+   "label": "Conditions suspensives",
+   "level": "medium",
+   "deadline": "60 jours",
+   "sources": [
+    "C4"
+   ],
+   "basis": "Clause 4",
+   "basis_refs": [
+    "Contrat · art. Clause 4 — CONDITIONS SUSPENSIVES"
+   ]
+  },
+  {
+   "label": "Garanties plafonnées",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "C5"
+   ],
+   "basis": "Clause 5",
+   "basis_refs": [
+    "Contrat · art. Clause 5 — GARANTIES"
+   ]
+  },
+  {
+   "label": "Non-concurrence",
+   "level": "medium",
+   "deadline": "1 an",
+   "sources": [
+    "C6"
+   ],
+   "basis": "Clause 6",
+   "basis_refs": [
+    "Contrat · art. Clause 6 — NON-CONCURRENCE"
+   ]
+  },
+  {
+   "label": "Clause pénale",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "C7"
+   ],
+   "basis": "Clause 7",
+   "basis_refs": [
+    "Contrat · art. Clause 7 — CLAUSE PÉNALE"
+   ]
+  },
+  {
+   "label": "Droit applicable",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C8"
+   ],
+   "basis": "Clause 8",
+   "basis_refs": [
+    "Contrat · art. Clause 8 — DROIT APPLICABLE"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Conditions suspensives",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Clôture",
+    "role": "outcome"
+   },
+   {
+    "id": "D",
+    "label": "Post-clôture",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 307,
+  "_used_w": 180
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 3,
+   "priority": 1,
+   "why": "Délai de l’agrément des associés",
+   "spec": {
+    "milestones": [
+     {
+      "date": "J0",
+      "label": "Signature",
+      "status": "past"
+     },
+     {
+      "date": "J+60",
+      "label": "Agrément obtenu",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 5,
+   "priority": 2,
+   "why": "Exposition aux garanties, non-concurrence et pénalité",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Garanties plafonnées",
+      "level": "high",
+      "description": "Plafond de 30 000 €",
+      "deadline": null
+     },
+     {
+      "concept": "Non-concurrence",
+      "level": "medium",
+      "description": "1 an",
+      "deadline": "1 an"
+     },
+     {
+      "concept": "Clause pénale",
+      "level": "high",
+      "description": "10 000 €",
+      "deadline": null
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [
+  {
+   "code": "C",
+   "article": "1",
+   "exact_quote_from_context": "Le Cédant cède au Cessionnaire mille (1 000) parts sociales de la société TECHNOSERV, SARL au capital de 100 000 euros, d'une valeur nominale de 100 euros chacune, représentant la totalité des droits sociaux du Cédant dans la société."
+  },
+  {
+   "code": "C",
+   "article": "2",
+   "exact_quote_from_context": "Le prix de cession est fixé à 120 000 euros, payables comptant à la réalisation des conditions suspensives, par virement sur le compte du Cédant."
+  },
+  {
+   "code": "C",
+   "article": "3",
+   "exact_quote_from_context": "Le Cessionnaire se rapprochera du gérant afin d'obtenir cet agrément dans un délai de soixante (60) jours à compter de la signature des présentes. À défaut d'agrément, la présente cession sera caduque et le prix restitué."
+  },
+  {
+   "code": "C",
+   "article": "4",
+   "exact_quote_from_context": "à la renonciation des autres associés à exercer un droit de préférence sur les parts cédées, la société n'ayant institué aucun pacte de préférence en la matière."
+  },
+  {
+   "code": "C",
+   "article": "5",
+   "exact_quote_from_context": "Le Cédant garantit le Cessionnaire de l'exactitude de la situation comptable et de l'absence de passif hors bilan, à concurrence d'un plafond de 30 000 euros. Les garanties légales des articles 1641 et suivants du code civil demeurent applicables de plein droit."
+  },
+  {
+   "code": "C",
+   "article": "6",
+   "exact_quote_from_context": "Le Cédant s'engage à ne pas exercer d'activité concurrente de celle de la société pendant un (1) an à compter de la cession, sur l'ensemble du territoire métropolitain."
+  },
+  {
+   "code": "C",
+   "article": "7",
+   "exact_quote_from_context": "En cas de manquement du Cédant à l'une quelconque de ses obligations, une indemnité forfaitaire de dix mille (10 000) euros sera due de plein droit."
+  },
+  {
+   "code": "C",
+   "article": "8",
+   "exact_quote_from_context": "La présente cession est régie par le droit français ; tout litige relève des tribunaux de Lyon."
+  }
+ ],
+ "grounding": {
+  "claims_total": 10,
+  "claims_supported": 10,
+  "claims_unsupported": 0,
+  "claims_unsourced": 0,
+  "score": 1.0
+ },
+ "_lang": "fr",
+ "number_warnings": [],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L22314",
+   "text": "Les parts sociales ne peuvent être cédées à des tiers étrangers à la société qu'avec le consentement de la\nmajorité des associés représentant au moins la moitié des parts sociales, à moins que les statuts prévoient une\nmajorité plus forte.\n \n \nLorsque la société comporte plus d'un associé, le projet de cession est notifié à la société et à chacun des\nassociés. Si la société n'a pas fait connaître sa décision dans le délai de trois mois à compter de la dernière\ndes notifications prévues au présent alinéa, le consentement à la cession est réputé acquis.\n \n \nSi la société a refusé de consentir à la cession, les associés sont tenus, dans le délai de trois mois à compter\nde ce refus, d'acquérir ou de faire acquérir les parts à un prix fixé dans les conditions prévues à l'article\n1843-4 du code civil, sauf si le cédant renonce à la cession de ses parts. Les frais d'expertise sont à la charge\nde la société. A la demande du gérant, ce délai peut être prolongé par décision de justice, sans que cette\nprolongation puisse excéder six mois.\n \n \nLa société peut également, avec le consentement de l'associé cédant, décider, dans le même délai, de\nréduire son capital du montant de la valeur nominale des parts de cet associé et de racheter ces parts au prix\ndéterminé dans les conditions prévues ci-dessus. Un délai de paiement qui ne saurait excéder deux ans peut,\nsur justification, être accordé à la société par décision de justice. Les sommes dues portent intérêt au taux\nlégal en matière commerciale.\n \n \nSi, à l'expiration du délai imparti, aucune des solutions prévues aux troisième et quatrième alinéas ci-dessus\nn'est intervenue, l'associé peut réaliser la cession initialement prévue.\n \n \nSauf en cas de succession, de liquidation de communauté de biens entre époux, ou de donation au profit d'un\nconjoint, ascendant ou descendant, l'associé cédant ne peut se prévaloir des dispositions des troisième et\ncinquième alinéas ci-dessus s'il ne détient ses parts depuis au moins deux ans.\n \n \nToute clause contraire aux dispositions du présent article est réputée non écrite.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1861",
+   "text": "Les parts sociales ne peuvent être cédées qu'avec l'agrément de tous les associés.\n \n \nLes statuts peuvent toutefois convenir que cet agrément sera obtenu à une majorité qu'ils déterminent, ou\nqu'il peut être accordé par les gérants. Ils peuvent aussi dispenser d'agrément les cessions consenties à\ndes associés ou au conjoint de l'un d'eux. Sauf dispositions contraires des statuts, ne sont pas soumises à\nagrément les cessions consenties à des ascendants ou descendants du cédant.\n \n \nLe projet de cession est notifié, avec demande d'agrément, à la société et à chacun des associés. Il n'est\nnotifié qu'à la société quand les statuts prévoient que l'agrément peut être accordé par les gérants.\n \n \nLorsque deux époux sont simultanément membres d'une société, les cessions faites par l'un d'eux à l'autre\ndoivent, pour être valables, résulter d'un acte notarié ou d'un acte sous seing privé ayant acquis date certaine\nautrement que par le décès du cédant.",
+   "chunk_text": "Les parts sociales ne peuvent être cédées qu'avec l'agrément de tous les associés.\nLes statuts peuvent toutefois convenir que cet agrément sera obtenu à une majorité qu'ils déterminent, ou\nqu'il peut être accordé par les gérants. Ils peuvent aussi dispenser d'agrément les cessions consenties à\ndes associés ou au conjoint de l'un d'eux. Sauf dispositions contraires des statuts, ne sont pas soumises à\nagrément les cessions consenties à des ascendants ou descendants du cédant.\nLe projet de cession est notifié, avec demande d'agrément, à la société et à chacun des associés. Il n'est\nnotifié qu'à la société quand les statuts prévoient que l'agrément peut être accordé par les gérants.\nLorsque deux époux sont simultanément membres d'une société, les cessions faites par l'un d'eux à l'autre",
+   "chunk_idx": 0,
+   "score": 0.7398680663601946
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L22824",
+   "text": "Si une clause d'agrément est stipulée, la demande d'agrément indiquant les nom, prénoms et adresse du\ncessionnaire, le nombre des titres de capital ou valeurs mobilières donnant accès au capital dont la cession\nest envisagée et le prix offert, est notifiée à la société. L'agrément résulte, soit d'une notification, soit du\ndéfaut de réponse dans un délai de trois mois à compter de la demande.\n \nSi la société n'agrée pas le cessionnaire proposé, le conseil d'administration, le directoire ou les gérants, selon\nle cas, sont tenus, dans le délai de trois mois à compter de la notification du refus, de faire acquérir les titres\nde capital ou valeurs mobilières donnant accès au capital, soit par un actionnaire ou par un tiers, soit, avec le\nconsentement du cédant, par la société en vue d'une réduction du capital. A défaut d'accord entre les parties,\nle prix des titres de capital ou valeurs mobilières donnant accès au capital est déterminé dans les conditions\nprévues à l'article 1843-4 du code civil. Le cédant peut à tout moment renoncer à la cession de ses titres de\ncapital ou valeurs mobilières donnant accès au capital. Toute clause contraire à l'article 1843-4 dudit code est\nréputée non écrite.\n \nSi, à l'expiration du délai prévu à l'alinéa précédent, l'achat n'est pas réalisé, l'agrément est considéré comme\ndonné. Toutefois, ce délai peut être prolongé par décision de justice à la demande de la société.",
+   "chunk_text": "Si une clause d'agrément est stipulée, la demande d'agrément indiquant les nom, prénoms et adresse du\ncessionnaire, le nombre des titres de capital ou valeurs mobilières donnant accès au capital dont la cession\nest envisagée et le prix offert, est notifiée à la société. L'agrément résulte, soit d'une notification, soit du\ndéfaut de réponse dans un délai de trois mois à compter de la demande.\nSi la société n'agrée pas le cessionnaire proposé, le conseil d'administration, le directoire ou les gérants, selon\nle cas, sont tenus, dans le délai de trois mois à compter de la notification du refus, de faire acquérir les titres\nde capital ou valeurs mobilières donnant accès au capital, soit par un actionnaire ou par un tiers, soit, avec le\nconsentement du cédant, par la société en vue d'une réduction du capital. A défaut d'accord entre les parties,",
+   "chunk_idx": 0,
+   "score": 0.7003510923438103
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R814126",
+   "text": "Si la société refuse de consentir à la cession, elle est tenue, dans les six mois de la notification de son refus,\nde notifier à l'associé par lettre recommandée avec demande d'avis de réception un projet de cession ou de\nrachat de ses parts qui implique engagement du cessionnaire ou de la société de se porter acquéreur.\n \n \nSi le prix proposé pour la cession ou le rachat n'est pas accepté par le cédant, il est fixé conformément aux\ndispositions de l'article 1843-4 du code civil.\n \n \nSi l'associé cédant refuse de signer l'acte portant cession de ses parts au prix ainsi fixé, il est passé outre à\nce refus deux mois après la sommation qui lui est adressée par lettre recommandée avec demande d'avis de\nréception par la société et qui est demeurée infructueuse.\n \n \nSi la cession porte sur la totalité des parts sociales détenues par l'associé, celui-ci perd sa qualité d'associé à\nl'expiration du délai prévu à l'alinéa précédent.\n \n \nLe prix de cession des parts est consigné à la diligence du cessionnaire à la Caisse des dépôts et\nconsignations.",
+   "chunk_text": "Si la société refuse de consentir à la cession, elle est tenue, dans les six mois de la notification de son refus,\nde notifier à l'associé par lettre recommandée avec demande d'avis de réception un projet de cession ou de\nrachat de ses parts qui implique engagement du cessionnaire ou de la société de se porter acquéreur.\nSi le prix proposé pour la cession ou le rachat n'est pas accepté par le cédant, il est fixé conformément aux\ndispositions de l'article 1843-4 du code civil.\nSi l'associé cédant refuse de signer l'acte portant cession de ses parts au prix ainsi fixé, il est passé outre à\nce refus deux mois après la sommation qui lui est adressée par lettre recommandée avec demande d'avis de\nréception par la société et qui est demeurée infructueuse.\nSi la cession porte sur la totalité des parts sociales détenues par l'associé, celui-ci perd sa qualité d'associé à",
+   "chunk_idx": 0,
+   "score": 0.6536368861041845
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R743126",
+   "text": "Si la société n'agrée pas le cessionnaire proposé, il est procédé conformément aux dispositions desarticles L.\n223-14 et L. 228-24.\n \nSi l'acquéreur est un tiers à la société, les dispositions desarticles R. 743-44 et R. 743-125sont applicables.\n \nSi les titres de capital ou parts sociales sont acquis par la société ou par un ou plusieurs associés exerçant en\nson sein, il est procédé conformément à l'article R. 743-45. En ce cas, l'expédition ou l'un des originaux de\nl'acte de cession est adressé au garde des sceaux, ministre de la justice, par téléprocédure sur le site internet\ndu ministère de la justice.\n \nLe cessionnaire prend, par écrit, l'engagement de payer le prix fixé ; son engagement est joint à sa requête et\nune copie du projet d'acte de cession tient lieu de l'expédition ou de l'un des originaux prévus au quatrième\nalinéa de l'article R. 743-44.\n \nLorsque l'associé cédant refuse de signer l'acte portant cession de ses titres de capital ou parts sociales à la\nsociété, à ses coassociés, à l'un ou plusieurs d'entre eux ou à un tiers, il est passé outre à son refus deux mois\naprès la sommation par lettre recommandée avec demande d'avis de réception à lui faite par la société et\n\ndemeurée infructueuse. Son retrait de la société est prononcé par arrêté du garde des sceaux, ministre de la\njustice, et le prix de cession des parts est consigné à la diligence du cessionnaire.",
+   "chunk_text": "d'acte de cession tient lieu de l'expédition ou de l'un des originaux prévus au quatrième\nalinéa de l'article R. 743-44.\nLorsque l'associé cédant refuse de signer l'acte portant cession de ses titres de capital ou parts sociales à la\nsociété, à ses coassociés, à l'un ou plusieurs d'entre eux ou à un tiers, il est passé outre à son refus deux mois\naprès la sommation par lettre recommandée avec demande d'avis de réception à lui faite par la société et\ndemeurée infructueuse. Son retrait de la société est prononcé par arrêté du garde des sceaux, ministre de la\njustice, et le prix de cession des parts est consigné à la diligence du cessionnaire.",
+   "chunk_idx": 1,
+   "score": 0.6527833714566913
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R74344",
+   "text": "Toute convention par laquelle l'un des associés cède la totalité ou une fraction de ses titres de capital ou parts\nsociales à un tiers, en vue de l'exercice par celui-ci de la profession de greffier de tribunal de commerce,\nest passée sous la condition suspensive de l'acceptation du cessionnaire par les associés, et, s'il y a lieu, de\nl'approbation du retrait du cédant.\n \nLorsqu'il sélectionne un lauréat du concours prévu à l'article R. 742-6-1, le cédant désigne, parmi les\ncandidats issus d'une même promotion, le candidat le mieux classé, sous réserve que celui-ci s'engage à\ns'acquitter du prix demandé, et qu'il recueille le consentement de la société. En cas de refus de la société\nde consentir à la cession au profit du candidat désigné, le cédant peut désigner, sous les mêmes réserves,\nle candidat de la même promotion classé immédiatement après, ou le candidat le mieux classé d'une autre\npromotion, ou un candidat précédemment nommé greffier.\n \nLorsque le consentement de la société est acquis dans les conditions prévues par les articles R. 743-99 et\nR. 743-125, le cessionnaire adresse au garde des sceaux, ministre de la justice, une requête tendant à sa\nnomination en qualité de greffier de tribunal de commerce associé exerçant au sein de la société.\n \nCette requête est transmise par téléprocédure sur le site internet du ministère de la justice.\n \nElle est accompagnée de l'expédition de l'acte de cession des titres de capital ou des parts sociales, si celui-\nci a été établi dans la forme authentique, ou de l'un des originaux de cet acte dans le cas contraire, ainsi que\nde toutes pièces justificatives, notamment de celles établissant le consentement exprès ou tacite donné par la\nsociété à la cession, et de celles exigées de tout candidat aux fonctions de greffier de tribunal de commerce.\nLorsque le futur associé doit contracter un emprunt, la requête est accompagnée des éléments permettant\nd'apprécier ses possibilités financières au regard des engagements contractés.\n \nLe prix de cession et ses modalités de paiement sont fixés par les parties.\n \nLe conseil national des greffiers des tribunaux de commerce communique au garde des sceaux, ministre de\nla justice, dans les vingt jours suivant sa demande toute information dont il dispose permettant à celui-ci\nd'apprécier les capacités professionnelles et l'honorabilité du cessionnaire",
+   "chunk_text": "Toute convention par laquelle l'un des associés cède la totalité ou une fraction de ses titres de capital ou parts\nsociales à un tiers, en vue de l'exercice par celui-ci de la profession de greffier de tribunal de commerce,\nest passée sous la condition suspensive de l'acceptation du cessionnaire par les associés, et, s'il y a lieu, de\nl'approbation du retrait du cédant.\nLorsqu'il sélectionne un lauréat du concours prévu à l'article R. 742-6-1, le cédant désigne, parmi les\ncandidats issus d'une même promotion, le candidat le mieux classé, sous réserve que celui-ci s'engage à\ns'acquitter du prix demandé, et qu'il recueille le consentement de la société. En cas de refus de la société\nde consentir à la cession au profit du candidat désigné, le cédant peut désigner, sous les mêmes réserves,\nle candidat de la même promotion classé immédiatement après, ou le candidat le mieux classé d'une autre",
+   "chunk_idx": 0,
+   "score": 0.6488778362286881
+  },
+  {
+   "code": "Code civil",
+   "article": "23744",
+   "text": "Lorsque le cessionnaire n'a pas la libre disposition de la somme cédée, les fruits et intérêts produits par celle-\nci accroissent l'assiette de la garantie, sauf clause contraire. \nLorsque le cessionnaire a la libre disposition de la somme cédée, il peut être convenu d'un intérêt au profit du\ncédant.",
+   "chunk_text": "Lorsque le cessionnaire n'a pas la libre disposition de la somme cédée, les fruits et intérêts produits par celle-\nci accroissent l'assiette de la garantie, sauf clause contraire. \nLorsque le cessionnaire a la libre disposition de la somme cédée, il peut être convenu d'un intérêt au profit du\ncédant.",
+   "chunk_idx": 0,
+   "score": 0.6380233029470664
+  },
+  {
+   "code": "Code civil",
+   "article": "1326",
+   "text": "Celui qui cède une créance à titre onéreux garantit l'existence de la créance et de ses accessoires, à moins que\nle cessionnaire l'ait acquise à ses risques et périls ou qu'il ait connu le caractère incertain de la créance.\n \nIl ne répond de la solvabilité du débiteur que lorsqu'il s'y est engagé, et jusqu'à concurrence du prix qu'il a pu\nretirer de la cession de sa créance.\n \nLorsque le cédant a garanti la solvabilité du débiteur, cette garantie ne s'entend que de la solvabilité actuelle ;\nelle peut toutefois s'étendre à la solvabilité à l'échéance, mais à la condition que le cédant l'ait expressément\nspécifié.",
+   "chunk_text": "Celui qui cède une créance à titre onéreux garantit l'existence de la créance et de ses accessoires, à moins que\nle cessionnaire l'ait acquise à ses risques et périls ou qu'il ait connu le caractère incertain de la créance.\n \nIl ne répond de la solvabilité du débiteur que lorsqu'il s'y est engagé, et jusqu'à concurrence du prix qu'il a pu\nretirer de la cession de sa créance.\n \nLorsque le cédant a garanti la solvabilité du débiteur, cette garantie ne s'entend que de la solvabilité actuelle ;\nelle peut toutefois s'étendre à la solvabilité à l'échéance, mais à la condition que le cédant l'ait expressément\nspécifié.",
+   "chunk_idx": 0,
+   "score": 0.6328874859147688
+  },
+  {
+   "code": "Code civil",
+   "article": "23732",
+   "text": "Les sommes payées au cessionnaire au titre de la créance cédée s'imputent sur la créance garantie lorsqu'elle\nest échue. \n\nDans le cas contraire, le cessionnaire les conserve dans les conditions prévues aux articles 2374-3 à 2374-6.",
+   "chunk_text": "Les sommes payées au cessionnaire au titre de la créance cédée s'imputent sur la créance garantie lorsqu'elle\nest échue. \n\nDans le cas contraire, le cessionnaire les conserve dans les conditions prévues aux articles 2374-3 à 2374-6.",
+   "chunk_idx": 0,
+   "score": 0.6296428724938201
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R821111",
+   "text": "Les statuts peuvent prévoir que tout actionnaire ou associé condamné à la sanction disciplinaire ou pénale de\nl'interdiction temporaire pour une durée égale ou supérieure à trois mois, est contraint, par l'unanimité des\nautres actionnaires ou associés, de se retirer de la société. Lorsqu'il s'agit d'une société civile professionnelle,\nses parts sociales sont alors cédées dans les conditions prévues à l'article R. 821-139. Lorsqu'il s'agit d'une\nautre société de commissaires aux comptes, l'actionnaire ou l'associé dispose d'un délai de six mois à\ncompter du jour où la décision prononçant son exclusion lui a été notifiée pour céder ses actions ou parts\nsociales dans la société. Les conditions et modalités de la cession, applicables lorsque l'actionnaire ou\nl'associé n'a pas procédé à la cession dans ce délai, sont déterminées par les statuts.\n \nL'actionnaire ou associé interdit temporairement ou suspendu provisoirement conserve, en dépit de son\nincapacité à exercer toute activité professionnelle de commissaire aux comptes, sa qualité d'actionnaire ou\nd'associé avec tous les droits et obligations qui en découlent. Il ne perçoit dans ce cas aucune rémunération\nautre que celle liée à la détention de ses actions ou parts sociales.\n \nLes dispositions du deuxième alinéa du présent article sont applicables jusqu'à ce que la cession soit\ndéfinitive.\n \nToutefois, lorsqu'il est membre de l'organe de gestion, de direction, d'administration ou de surveillance\nd'une société de commissaire aux comptes, il ne peut pas exercer ses fonctions au sein de l'un de ces organes\npendant la durée de la mesure de suspension ou d'interdiction dont il est l'objet.",
+   "chunk_text": "icables lorsque l'actionnaire ou\nl'associé n'a pas procédé à la cession dans ce délai, sont déterminées par les statuts.\nL'actionnaire ou associé interdit temporairement ou suspendu provisoirement conserve, en dépit de son\nincapacité à exercer toute activité professionnelle de commissaire aux comptes, sa qualité d'actionnaire ou\nd'associé avec tous les droits et obligations qui en découlent. Il ne perçoit dans ce cas aucune rémunération\nautre que celle liée à la détention de ses actions ou parts sociales.\nLes dispositions du deuxième alinéa du présent article sont applicables jusqu'à ce que la cession soit\ndéfinitive.\nToutefois, lorsqu'il est membre de l'organe de gestion, de direction, d'administration ou de surveillance\nd'une société de commissaire aux comptes, il ne peut pas exercer ses fonctions au sein de l'un de ces organes",
+   "chunk_idx": 1,
+   "score": 0.5954770248739654
+  }
+ ],
+ "_pages": 5
+}

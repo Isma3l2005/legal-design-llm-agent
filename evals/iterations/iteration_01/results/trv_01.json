@@ -1,0 +1,477 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE TRAVAIL À DURÉE INDÉTERMINÉE",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Le salarié est engagé en tant qu'ingénieur logiciel confirmé à partir du 1er septembre 2026, avec une rémunération brute annuelle de 52 000 € et une prime variable de 8 %. Le contrat comporte une période d'essai de quatre mois, une clause de mobilité et une clause de non-concurrence d'un an, ainsi qu'un forfait de 35 heures hebdomadaires.",
+ "sections": [
+  {
+   "title": "Article 1 — ENGAGEMENT ET FONCTIONS",
+   "text": "Le salarié est engagé en qualité d'ingénieur logiciel confirmé, cadre position 2.1, à durée indéterminée, à compter du 1er septembre 2026.",
+   "key_points": [
+    "Engagement à durée indéterminée",
+    "Fonction d'ingénieur logiciel confirmé",
+    "Date de prise d'effet : 1er septembre 2026"
+   ],
+   "claims": [
+    {
+     "text": "Le Salarié est engagé en qualité d'ingénieur logiciel confirmé",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Le contrat est à durée indéterminée",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Le contrat commence le 1er septembre 2026",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 2 — RÉMUNÉRATION",
+   "text": "Le salarié perçoit une rémunération brute annuelle de 52 000 €, versée mensuellement, plus une prime variable cible de 8 % de la rémunération brute, conditionnée à l'atteinte des objectifs annuels.",
+   "key_points": [
+    "Rémunération brute annuelle : 52 000 €",
+    "Prime variable cible : 8 % de la rémunération brute",
+    "Prime conditionnée aux objectifs"
+   ],
+   "claims": [
+    {
+     "text": "Le Salarié perçoit une rémunération brute annuelle de 52 000 euros",
+     "sources": [],
+     "quote": "",
+     "kind": "montant",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "La prime variable cible est égale à 8 % de la rémunération brute annuelle",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "La prime variable est conditionnée à l'atteinte des objectifs fixés annuellement",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 3 — PÉRIODE D'ESSAI",
+   "text": "Le contrat comporte une période d'essai de quatre mois, renouvelable une fois, pendant laquelle chaque partie peut mettre fin sans préavis ni indemnité.",
+   "key_points": [
+    "Période d'essai : 4 mois",
+    "Renouvelable une fois",
+    "Fin sans préavis ni indemnité pendant l'essai"
+   ],
+   "claims": [
+    {
+     "text": "Le contrat comporte une période d'essai de quatre mois",
+     "sources": [],
+     "quote": "",
+     "kind": "duree",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "La période d'essai est renouvelable une fois",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Article L1",
+     "kind": "condition",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. R7431395"
+     ]
+    },
+    {
+     "text": "Pendant la période d'essai, chaque partie peut mettre fin sans préavis ni indemnité",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 4 — LIEU DE TRAVAIL ET MOBILITÉ",
+   "text": "Le salarié exercera ses fonctions sur le site de Grenoble. Il accepte une clause de mobilité couvrant tout le territoire français, avec un préavis de deux mois.",
+   "key_points": [
+    "Lieu de travail : Grenoble",
+    "Clause de mobilité nationale",
+    "Préavis de changement : 2 mois"
+   ],
+   "claims": [
+    {
+     "text": "Le Salarié exercera ses fonctions sur le site de Grenoble",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Le Salarié accepte une clause de mobilité couvrant le territoire français",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Article L1",
+     "kind": "obligation",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. R7431395"
+     ]
+    },
+    {
+     "text": "Le préavis de changement de lieu est de deux mois",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Article L1",
+     "kind": "obligation",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. R7431395"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Article 5 — CONFIDENTIALITÉ ET NON-CONCURRENCE",
+   "text": "Le salarié s'interdit de divulguer toute information confidentielle. Une clause de non-concurrence d'un an après la cessation du contrat est assortie d'une contrepartie financière mensuelle de 250 €, soit 3 000 € au total, versée uniquement en cas d'exécution.",
+   "key_points": [
+    "Interdiction de divulgation d'informations confidentielles",
+    "Non-concurrence d'un an après la cessation",
+    "Contrepartie financière : 250 € mensuels (3 000 € total)"
+   ],
+   "claims": [
+    {
+     "text": "Le Salarié s'interdit de divulguer toute information confidentielle relative à l'Employeur",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Article L1",
+     "kind": "interdiction",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. R7431395"
+     ]
+    },
+    {
+     "text": "Le Salarié s'interdit de concurrencer pendant un an après la cessation du contrat",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Article L1",
+     "kind": "interdiction",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. R7431395"
+     ]
+    },
+    {
+     "text": "La contrepartie financière mensuelle est de 250 euros, soit 3 000 euros au total",
+     "sources": [],
+     "quote": "",
+     "kind": "montant",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 6 — TEMPS DE TRAVAIL",
+   "text": "La durée du travail est de 35 heures hebdomadaires, réparties du lundi au vendredi, avec un forfait-jours annuel de 217 jours.",
+   "key_points": [
+    "35 heures hebdomadaires",
+    "Organisation autonome du temps",
+    "Forfait-jours annuel : 217 jours"
+   ],
+   "claims": [
+    {
+     "text": "La durée du travail est de 35 heures hebdomadaires",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Le Salarié est autonome dans l'organisation de son emploi du temps",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Le forfait-jours annuel est de 217 jours",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 7 — DROIT APPLICABLE",
+   "text": "Le contrat est régi par le droit français et la convention collective Syntec. Tout litige relève du conseil de prud'hommes de Grenoble.",
+   "key_points": [
+    "Droit français et convention collective Syntec",
+    "Litige : conseil de prud'hommes de Grenoble"
+   ],
+   "claims": [
+    {
+     "text": "Le contrat est régi par le droit français",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Le litige relève du conseil de prud'hommes de Grenoble",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Période d'essai",
+   "level": "high",
+   "deadline": "4 mois",
+   "sources": [],
+   "basis": null,
+   "basis_refs": []
+  },
+  {
+   "label": "Prime variable",
+   "level": "medium",
+   "deadline": "annuel",
+   "sources": [],
+   "basis": null,
+   "basis_refs": []
+  },
+  {
+   "label": "Clause de mobilité",
+   "level": "medium",
+   "deadline": "2 mois préavis",
+   "sources": [],
+   "basis": null,
+   "basis_refs": []
+  },
+  {
+   "label": "Non-concurrence",
+   "level": "high",
+   "deadline": "1 an",
+   "sources": [],
+   "basis": null,
+   "basis_refs": []
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Engagement",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Période d'essai",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Contrat en cours",
+    "role": "outcome"
+   },
+   {
+    "id": "E",
+    "label": "Résiliation",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "E",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 307,
+  "_used_w": 180
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 3,
+   "priority": 1,
+   "why": "Calendrier des obligations clés",
+   "spec": {
+    "milestones": [
+     {
+      "date": "2026-09-01",
+      "label": "Début contrat",
+      "status": "past"
+     },
+     {
+      "date": "2026-12-31",
+      "label": "Fin période d'essai",
+      "status": "past"
+     },
+     {
+      "date": "2027-09-01",
+      "label": "Fin non-concurrence",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 5,
+   "priority": 2,
+   "why": "Évaluation des risques contractuels",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Non-concurrence",
+      "level": "high",
+      "description": "Interdiction de concurrencer pendant 1 an",
+      "deadline": "1 an"
+     },
+     {
+      "concept": "Prime variable",
+      "level": "medium",
+      "description": "Prime dépend de l'atteinte d'objectifs",
+      "deadline": "annuel"
+     },
+     {
+      "concept": "Clause de mobilité",
+      "level": "medium",
+      "description": "Mobilité sur tout le territoire français",
+      "deadline": "2 mois préavis"
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 20,
+  "claims_supported": 0,
+  "claims_unsupported": 5,
+  "claims_unsourced": 15,
+  "score": 0.0
+ },
+ "_lang": "fr",
+ "number_warnings": [
+  {
+   "value": "9",
+   "context": "chiffre du visuel (milestones/date): « 2026-09-01 »"
+  },
+  {
+   "value": "12",
+   "context": "chiffre du visuel (milestones/date): « 2026-12-31 »"
+  },
+  {
+   "value": "31",
+   "context": "chiffre du visuel (milestones/date): « 2026-12-31 »"
+  },
+  {
+   "value": "2027",
+   "context": "chiffre du visuel (milestones/date): « 2027-09-01 »"
+  }
+ ],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "R7431395",
+   "text": "Tout projet de recrutement d'un greffier salarié est porté à la connaissance du garde des sceaux, ministre de\nla justice, par téléprocédure sur le site internet du ministère de la justice. Le garde des sceaux, ministre de la\njustice, assure la publicité de cette annonce, par un arrêté qui précise la date limite de dépôt des candidatures.\nLe délai imparti aux candidats pour adresser leur candidature ne peut être inférieur à trente jours à compter\nde la publication de l'arrêté au Journal officiel de la République française. Les candidatures sont adressées\npar lettre recommandée avec demande d'avis de réception ou tout autre moyen permettant d'en assurer la\nréception, au greffier du tribunal de commerce.\n \nLorsqu'est sélectionné un lauréat du concours prévu à l'article R. 742-6-1, est recruté, parmi les candidats\nissus d'une même promotion, le candidat le mieux classé.\n \nLe contrat de travail est établi par écrit, sous la condition suspensive de la nomination du salarié en qualité de\ngreffier de tribunal de commerce et de sa prestation de serment. La condition est réputée acquise à la date de\nla prestation de serment.\n \nIl ne peut comporter aucune clause susceptible de limiter la liberté d'établissement ultérieur du salarié ou de\nporter atteinte à son indépendance. Il précise les conditions de sa rémunération.\n \nUne copie du contrat de travail est adressée, dès sa signature, au président du Conseil national des greffiers\ndes tribunaux de commerce ; il en est de même pour toute modification à ce contrat.",
+   "chunk_text": " prévu à l'article R. 742-6-1, est recruté, parmi les candidats\nissus d'une même promotion, le candidat le mieux classé.\nLe contrat de travail est établi par écrit, sous la condition suspensive de la nomination du salarié en qualité de\ngreffier de tribunal de commerce et de sa prestation de serment. La condition est réputée acquise à la date de\nla prestation de serment.\nIl ne peut comporter aucune clause susceptible de limiter la liberté d'établissement ultérieur du salarié ou de\nporter atteinte à son indépendance. Il précise les conditions de sa rémunération.\nUne copie du contrat de travail est adressée, dès sa signature, au président du Conseil national des greffiers\ndes tribunaux de commerce ; il en est de même pour toute modification à ce contrat.",
+   "chunk_idx": 1,
+   "score": 0.4249415054175329
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R81162",
+   "text": "Le contrat de travail est établi par écrit, sous la condition suspensive de l'inscription sur la liste mentionnée à\nl'article L. 811-2 du salarié en qualité d'administrateur judiciaire et de sa prestation de serment. La condition\nest réputée acquise à la date de la prestation de serment.\n\n \nIl ne peut comporter aucune clause susceptible de limiter la liberté d'établissement ultérieur du salarié ou de\nporter atteinte à son indépendance. Il précise les conditions de sa rémunération.\n \nUne copie du contrat de travail est adressée, dès sa signature, au président du Conseil national des\nadministrateurs judiciaires et des mandataires judiciaires ; il en est de même pour toute modification à ce\ncontrat.",
+   "chunk_text": "Le contrat de travail est établi par écrit, sous la condition suspensive de l'inscription sur la liste mentionnée à\nl'article L. 811-2 du salarié en qualité d'administrateur judiciaire et de sa prestation de serment. La condition\nest réputée acquise à la date de la prestation de serment.\n\n \nIl ne peut comporter aucune clause susceptible de limiter la liberté d'établissement ultérieur du salarié ou de\nporter atteinte à son indépendance. Il précise les conditions de sa rémunération.\n \nUne copie du contrat de travail est adressée, dès sa signature, au président du Conseil national des\nadministrateurs judiciaires et des mandataires judiciaires ; il en est de même pour toute modification à ce\ncontrat.",
+   "chunk_idx": 0,
+   "score": 0.413192719917232
+  },
+  {
+   "code": "Code civil",
+   "article": "11271",
+   "text": "Quiconque propose à titre professionnel, par voie électronique, la fourniture de biens ou la prestation\nde services, met à disposition les stipulations contractuelles applicables d'une manière qui permette leur\nconservation et leur reproduction.\n \nL'auteur d'une offre reste engagé par elle tant qu'elle est accessible par voie électronique de son fait.\n \nL'offre énonce en outre :\n \n1° Les différentes étapes à suivre pour conclure le contrat par voie électronique ;\n \n\n2° Les moyens techniques permettant au destinataire de l'offre, avant la conclusion du contrat, d'identifier\nd'éventuelles erreurs commises dans la saisie des données et de les corriger ;\n \n3° Les langues proposées pour la conclusion du contrat au nombre desquelles doit figurer la langue\nfrançaise ;\n \n4° Le cas échéant, les modalités d'archivage du contrat par l'auteur de l'offre et les conditions d'accès au\ncontrat archivé ;\n \n5° Les moyens de consulter par voie électronique les règles professionnelles et commerciales auxquelles\nl'auteur de l'offre entend, le cas échéant, se soumettre.",
+   "chunk_text": "Quiconque propose à titre professionnel, par voie électronique, la fourniture de biens ou la prestation\nde services, met à disposition les stipulations contractuelles applicables d'une manière qui permette leur\nconservation et leur reproduction.\nL'auteur d'une offre reste engagé par elle tant qu'elle est accessible par voie électronique de son fait.\nL'offre énonce en outre :\n1° Les différentes étapes à suivre pour conclure le contrat par voie électronique ;\n2° Les moyens techniques permettant au destinataire de l'offre, avant la conclusion du contrat, d'identifier\nd'éventuelles erreurs commises dans la saisie des données et de les corriger ;\n3° Les langues proposées pour la conclusion du contrat au nombre desquelles doit figurer la langue\nfrançaise ;\n4° Le cas échéant, les modalités d'archivage du contrat par l'auteur de l'offre et les conditions d'accès au\ncontrat archivé ;",
+   "chunk_idx": 0,
+   "score": 0.4055331986707248
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R1271",
+   "text": "Le contrat d'appui au projet d'entreprise pour la création ou la reprise d'une activité économique défini à\nl'article L. 127-1 :\n \n \n1° Fixe le programme de préparation à la création ou à la reprise et à la gestion d'une activité économique\nainsi que les engagements respectifs des parties contractantes, en distinguant d'une part les stipulations\nprévues jusqu'au début d'une activité économique au sens de l'article L. 127-4 et, d'autre part, les stipulations\napplicables après le début de cette activité ;\n \n \n2° Précise la nature, le montant et les conditions d'utilisation des moyens mis à la disposition du bénéficiaire\npar la personne morale responsable de l'appui ainsi que leur évolution éventuelle au cours de l'exécution du\ncontrat ;\n \n \n3° Prévoit, le cas échéant, les modalités de calcul ou le montant forfaitaire de la rétribution de la personne\nmorale responsable de l'appui ainsi que leur évolution éventuelle au cours de l'exécution du contrat ;\n \n \n4° Détermine la nature, le montant maximal et les conditions des engagements pris par le bénéficiaire à\nl'égard des tiers au cours de l'exécution du contrat ainsi que la partie qui en assume la charge financière à\ntitre définitif ;\n \n \n5° Détermine, après le début d'une activité économique, les modalités et la périodicité selon lesquelles la\npersonne responsable de l'appui est informée des données comptables du bénéficiaire ;\n \n \n6° Précise les modalités de rupture anticipée ;\n \n \n7° Peut prévoir, avant le début d'une activité économique, une rémunération du bénéficiaire du contrat ainsi\nque, le cas échéant, ses modalités de calcul et de versement ainsi que son montant ;\n \n \n8° Prévoit, après le début d'une activité économique, les conditions dans lesquelles le bénéficiaire du contrat\ns'acquitte auprès de la personne morale responsable de l'appui du règlement des sommes correspondant au\n\nmontant des cotisations et contributions sociales versées par celle-ci pour son compte en application du\ndeuxième alinéa de l'article L. 783-1 du code du travail.",
+   "chunk_text": "contrat ;\n3° Prévoit, le cas échéant, les modalités de calcul ou le montant forfaitaire de la rétribution de la personne\nmorale responsable de l'appui ainsi que leur évolution éventuelle au cours de l'exécution du contrat ;\n4° Détermine la nature, le montant maximal et les conditions des engagements pris par le bénéficiaire à\nl'égard des tiers au cours de l'exécution du contrat ainsi que la partie qui en assume la charge financière à\ntitre définitif ;\n5° Détermine, après le début d'une activité économique, les modalités et la périodicité selon lesquelles la\npersonne responsable de l'appui est informée des données comptables du bénéficiaire ;\n6° Précise les modalités de rupture anticipée ;\n7° Peut prévoir, avant le début d'une activité économique, une rémunération du bénéficiaire du contrat ainsi\nque, le cas échéant, ses modalités de calcul et de versement ainsi que son montant ;",
+   "chunk_idx": 1,
+   "score": 0.39814055432913964
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R81117",
+   "text": "Le stage correspond à la durée normale du travail telle qu'elle résulte des règlements, conventions\ncollectives, accords ou usages en vigueur pour la catégorie professionnelle considérée ; il est rémunéré\nconformément à ces mêmes règlements, conventions collectives, accords ou usages. Il ne doit pas avoir été\ninterrompu pendant plus d'un an sauf motif légitime.",
+   "chunk_text": "Le stage correspond à la durée normale du travail telle qu'elle résulte des règlements, conventions\ncollectives, accords ou usages en vigueur pour la catégorie professionnelle considérée ; il est rémunéré\nconformément à ces mêmes règlements, conventions collectives, accords ou usages. Il ne doit pas avoir été\ninterrompu pendant plus d'un an sauf motif légitime.",
+   "chunk_idx": 0,
+   "score": 0.39703354793207657
+  }
+ ],
+ "_pages": 5
+}

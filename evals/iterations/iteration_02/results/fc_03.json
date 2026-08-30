@@ -1,0 +1,724 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE CESSION DE FONDS DE COMMERCE",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Le contrat prévoit la cession d’un fonds de commerce sous l’enseigne « Le Paradis » pour 450 000 € avec un complément variable de 10 % du chiffre d’affaires sur 24 mois. La transaction est soumise à trois conditions suspensives à réaliser dans deux mois et à un paiement échelonné via un compte séquestre. Des garanties d’actif, d’évacuation et de non-concurrence sont intégrées, ainsi qu’une clause pénale de 500 € par jour de retard.",
+ "sections": [
+  {
+   "title": "1. Objet",
+   "text": "Le Cédant cède l’universalité du fonds de commerce de restauration exploité sous l’enseigne « Le Paradis ».",
+   "key_points": [
+    "Cession de l’ensemble du fonds",
+    "Enseigne, clientèle, matériel, stocks inclus"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant cède l’universalité du fonds de commerce de restauration exploité sous l’enseigne « Le Paradis ».",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le Cédant cède et transporte au Cessionnaire, qui accepte, l'universalité du fonds de commerce de restauration exploité sous l'enseigne ? Le Paradis ?, comprenant notamment : la clientèle et l'achalandage, le nom commercial, le droit au bail portant sur les locaux situés 27 rue de la République, 69002 Lyon, le matériel et les installations professionnelles, ainsi que les approvisionnements et stocks figurant à l'annexe 1 pour une valeur de 10 000 euros.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "2. Prix",
+   "text": "Le prix de la cession est fixé à 450 000 €.",
+   "key_points": [
+    "Prix fixe",
+    "Paiement sans privilège"
+   ],
+   "claims": [
+    {
+     "text": "Le prix de la cession est fixé à 450 000 €.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Le prix de la cession est fixé à 450 000 euros, que le Cessionnaire s'engage à payer aux conditions définies à l'article 4.",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — â€” PRIX"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "3. Complément de prix",
+   "text": "Un complément variable de 10 % du chiffre d’affaires hors taxes sur 24 mois suivant la prise de possession.",
+   "key_points": [
+    "Variable selon CA",
+    "Avenant avant 30 avril de l’année suivante"
+   ],
+   "claims": [
+    {
+     "text": "Un complément de prix variable égal à 10 % du chiffre d’affaires hors taxes réalisé sur 24 mois suivant la prise de possession.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "Il est convenu entre les parties un complément de prix variable égal à 10 % du chiffre d'affaires hors taxes réalisé par le fonds au cours des vingt-quatre (24) mois suivant la prise de possession effective, à constater par avenant avant le 30 avril de l'année suivante.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — COMPLÉMENT DE PRIX"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "4. Modalités de paiement et séquestre",
+   "text": "Paiement échelonné via un compte séquestre avec libération des tranches selon calendrier.",
+   "key_points": [
+    "50 % à la réalisation des conditions suspensives",
+    "30 % le 15 juin 2026",
+    "20 % le 15 décembre 2026"
+   ],
+   "claims": [
+    {
+     "text": "Le prix sera versé sur le compte séquestre ouvert à la SCP BERTHIER & ASSOCIÉS.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Le prix sera versé sur le compte séquestre ouvert à la SCP BERTHIER & ASSOCIÉS, notaires associés à Lyon, qui en assurera la répartition.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — MODALITÉS DE PAIEMENT ET SÉQUESTRE"
+     ]
+    },
+    {
+     "text": "50 % du prix libérés à la réalisation de la dernière condition suspensive.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "- 50 % du prix, soit 225 000 euros, libérés à la réalisation de la dernière condition suspensive ;",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — MODALITÉS DE PAIEMENT ET SÉQUESTRE"
+     ]
+    },
+    {
+     "text": "30 % du prix libérés le 15 juin 2026.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "- 30 % du prix, soit 135 000 euros, libérés au 15 juin 2026, à titre de première tranche de garantie d'actif et de passif ;",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — MODALITÉS DE PAIEMENT ET SÉQUESTRE"
+     ]
+    },
+    {
+     "text": "20 % du prix libérés le 15 décembre 2026.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "- 20 % du prix, soit 90 000 euros, libérés au 15 décembre 2026, à titre de seconde tranche de garantie d'actif et de passif.",
+     "kind": "condition",
+     "supported": false,
+     "cited": [
+      "Contrat · Clause 4 — MODALITÉS DE PAIEMENT ET SÉQUESTRE"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "5. Conditions suspensives",
+   "text": "Trois conditions à réaliser dans deux mois : accord bailleur, purge du droit de préemption urbain, certificat d'urbanisme opérationnel.",
+   "key_points": [
+    "Délai de 2 mois",
+    "Accord bailleur requis",
+    "Purge préemption obligatoire"
+   ],
+   "claims": [
+    {
+     "text": "La cession est subordonnée à trois conditions suspensives à réaliser dans deux mois.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "La réalisation de la présente cession est subordonnée aux conditions suspensives suivantes, devant être réalisées au plus tard dans un délai de deux (2) mois à compter de la signature :",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — CONDITIONS SUSPENSIVES"
+     ]
+    },
+    {
+     "text": "Accord écrit et préalable du bailleur des locaux d'exploitation au transfert du bail commercial.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "5.1 L'accord écrit et préalable du bailleur des locaux d'exploitation au transfert du bail commercial ;",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — CONDITIONS SUSPENSIVES"
+     ]
+    },
+    {
+     "text": "Purge du droit de préemption urbain prévu par l'article L. 214-2 du code de l'urbanisme.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "5.2 La purge du droit de préemption urbain prévu par l'article L. 214-2 du code de l'urbanisme dans sa rédaction applicable aux fonds artisanaux et commerciaux ;",
+     "kind": "condition",
+     "supported": false,
+     "cited": [
+      "Contrat · Clause 5 — CONDITIONS SUSPENSIVES"
+     ]
+    },
+    {
+     "text": "Remise d'un certificat d'urbanisme opérationnel pour les locaux.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "5.3 La remise au Cessionnaire d'un certificat d'urbanisme opérationnel pour les locaux.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — CONDITIONS SUSPENSIVES"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "6. Garantie d'actif et de passif",
+   "text": "Garanties d’exactitude du bilan et de passif avec plafond de 60 000 € par année.",
+   "key_points": [
+    "Plafond 60 000 €",
+    "Action garantie selon L.141-4",
+    "Vices cachés selon 1641/1644"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant garantit l’exactitude du bilan et des énonciations relatives au fonds.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "Le Cédant garantit au Cessionnaire, à compter de la prise de possession, l'exactitude du bilan et des énonciations relatives au fonds.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — GARANTIE D'ACTIF ET DE PASSIF"
+     ]
+    },
+    {
+     "text": "Plafond de 60 000 € par année concernée.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "la garantie étant limitée à un plafond de 60 000 euros par année concernée.",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — GARANTIE D'ACTIF ET DE PASSIF"
+     ]
+    },
+    {
+     "text": "Action en garantie à intenter selon l'article L.141-4 du code de commerce.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "Le Cessionnaire disposera d'une action en garantie qu'il devra intenter dans les conditions de l'article L. 141-4 du code de commerce.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — GARANTIE D'ACTIF ET DE PASSIF"
+     ]
+    },
+    {
+     "text": "Garanties des vices cachés selon les articles 1641 et 1644 du code civil.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "Les dispositions des articles 1641 et 1644 du code civil relatives à la garantie des vices cachés demeurent applicables de plein droit.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — GARANTIE D'ACTIF ET DE PASSIF"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "7. Garantie d'éviction",
+   "text": "Garanties contre toute éviction, suspension du paiement en cas de trouble.",
+   "key_points": [
+    "Eviction garantie",
+    "Suspension paiement possible"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant garantit le Cessionnaire contre toute éviction.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "Le Cédant garantit le Cessionnaire contre toute éviction, y compris celle résultant d'un fait personnel du Cédant, conformément aux articles 1626 et 1628 du code civil.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — GARANTIE D'ÉVICTION"
+     ]
+    },
+    {
+     "text": "Suspension du paiement possible en cas de trouble.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "En cas de trouble ou de juste sujet de craindre une action en revendication, le Cessionnaire pourra suspendre le paiement du prix conformément à l'article 1653 du code civil.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — GARANTIE D'ÉVICTION"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "8. Non-concurrence",
+   "text": "Interdiction de concurrencer pendant 2 ans et 50 km autour des locaux.",
+   "key_points": [
+    "Durée 2 ans",
+    "Rayon 50 km"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant s'interdit pendant deux ans et dans un rayon de cinquante kilomètres d'exploiter toute activité de restauration de même nature.",
+     "sources": [
+      "C8"
+     ],
+     "quote": "Le Cédant s'interdit, pendant deux (2) ans à compter de la prise de possession, et dans un rayon de cinquante (50) kilomètres autour des locaux d'exploitation, d'exploiter, directement ou indirectement, toute activité de restauration de même nature, de se porter concurrent du fonds cédé ou de favoriser un concurrent, sous quelque forme que ce soit.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — NON-CONCURRENCE"
+     ]
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Non-concurrence",
+   "level": "high",
+   "deadline": "2 ans",
+   "sources": [
+    "C8"
+   ],
+   "basis": "Clause 8",
+   "basis_refs": [
+    "Contrat · art. Clause 8 — NON-CONCURRENCE"
+   ]
+  },
+  {
+   "label": "Clause pénale",
+   "level": "medium",
+   "deadline": "Chaque jour de retard",
+   "sources": [
+    "C9"
+   ],
+   "basis": "Clause 9",
+   "basis_refs": [
+    "Contrat · art. Clause 9 — CLAUSE PÉNALE"
+   ]
+  },
+  {
+   "label": "Garantie d'actif",
+   "level": "medium",
+   "deadline": "Annuel",
+   "sources": [
+    "C6"
+   ],
+   "basis": "Clause 6",
+   "basis_refs": [
+    "Contrat · art. Clause 6 — GARANTIE D'ACTIF ET DE PASSIF"
+   ]
+  },
+  {
+   "label": "Garantie d'éviction",
+   "level": "medium",
+   "deadline": "En cas de trouble",
+   "sources": [
+    "C7"
+   ],
+   "basis": "Clause 7",
+   "basis_refs": [
+    "Contrat · art. Clause 7 — GARANTIE D'ÉVICTION"
+   ]
+  },
+  {
+   "label": "Conditions suspensives",
+   "level": "medium",
+   "deadline": "2 mois",
+   "sources": [
+    "C5"
+   ],
+   "basis": "Clause 5",
+   "basis_refs": [
+    "Contrat · art. Clause 5 — CONDITIONS SUSPENSIVES"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Conditions suspensives",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Prise de possession",
+    "role": "outcome"
+   },
+   {
+    "id": "D",
+    "label": "Paiement séquestre",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Résolution",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "E",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 202,
+  "_used_w": 390
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 4,
+   "priority": 1,
+   "why": "Durees des paiements et des garanties",
+   "spec": {
+    "milestones": [
+     {
+      "date": "J+60",
+      "label": "Conditions suspensives réalisées",
+      "status": "future"
+     },
+     {
+      "date": "15 juin 2026",
+      "label": "30 % tranche 1",
+      "status": "future"
+     },
+     {
+      "date": "15 décembre 2026",
+      "label": "20 % tranche 2",
+      "status": "future"
+     },
+     {
+      "date": "J+60",
+      "label": "50 % tranche 0",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "anchor": 5,
+   "priority": 2,
+   "why": "Realisation des conditions suspensives",
+   "spec": {
+    "milestones": [
+     {
+      "date": "J+60",
+      "label": "Conditions suspensives",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 6,
+   "priority": 3,
+   "why": "Exposition aux risques clés",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Non-concurrence",
+      "level": "high",
+      "description": "Interdiction de concurrencer pendant 2 ans et 50 km",
+      "deadline": "2 ans"
+     },
+     {
+      "concept": "Clause pénale",
+      "level": "medium",
+      "description": "Indemnité de 500 € par jour de retard",
+      "deadline": "Chaque jour"
+     },
+     {
+      "concept": "Garantie d'actif",
+      "level": "medium",
+      "description": "Plafond 60 €k/an",
+      "deadline": "Annuel"
+     },
+     {
+      "concept": "Garantie d'éviction",
+      "level": "medium",
+      "description": "Suspension paiement en cas de trouble",
+      "deadline": "En cas de trouble"
+     },
+     {
+      "concept": "Conditions suspensives",
+      "level": "medium",
+      "description": "Délai de 2 mois",
+      "deadline": "2 mois"
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [
+  {
+   "code": "Contrat",
+   "article": "2",
+   "exact_quote_from_context": "Le prix de la cession est fixé à 450 000 euros, que le Cessionnaire s'engage à payer aux conditions définies à l'article 4."
+  },
+  {
+   "code": "Contrat",
+   "article": "3",
+   "exact_quote_from_context": "Il est convenu entre les parties un complément de prix variable égal à 10 % du chiffre d'affaires hors taxes réalisé par le fonds au cours des vingt-quatre (24) mois suivant la prise de possession effective, à constater par avenant avant le 30 avril de l'année suivante."
+  },
+  {
+   "code": "Contrat",
+   "article": "4",
+   "exact_quote_from_context": "Le prix sera versé sur le compte séquestre ouvert à la SCP BERTHIER & ASSOCIÉS, notaires associés à Lyon, qui en assurera la répartition. La mainlevée du séquestre interviendra selon le calendrier suivant : - 50 % du prix, soit 225 000 euros, libérés à la réalisation de la dernière condition suspensive ; - 30 % du prix, soit 135 000 euros, libérés au 15 juin 2026, à titre de première tranche de garantie d'actif et de passif ; - 20 % du prix, soit 90 000 euros, libérés au 15 décembre 2026, à titre de seconde tranche de garantie d'actif et de passif."
+  },
+  {
+   "code": "Contrat",
+   "article": "5",
+   "exact_quote_from_context": "La réalisation de la présente cession est subordonnée aux conditions suspensives suivantes, devant être réalisées au plus tard dans un délai de deux (2) mois à compter de la signature : 5.1 L'accord écrit et préalable du bailleur des locaux d'exploitation au transfert du bail commercial ; 5.2 La purge du droit de préemption urbain prévu par l'article L. 214-2 du code de l'urbanisme dans sa rédaction applicable aux fonds artisanaux et commerciaux ; 5.3 La remise au Cessionnaire d'un certificat d'urbanisme opérationnel pour les locaux."
+  },
+  {
+   "code": "Contrat",
+   "article": "6",
+   "exact_quote_from_context": "Le Cédant garantit au Cessionnaire, à compter de la prise de possession, l'exactitude du bilan et des énonciations relatives au fonds. Toute insuffisance d'actif ou tout passif omis ou sous-évalué donnera lieu à indemnisation à hauteur du préjudice subi, la garantie étant limitée à un plafond de 60 000 euros par année concernée. Le Cessionnaire disposera d'une action en garantie qu'il devra intenter dans les conditions de l'article L. 141-4 du code de commerce. Les dispositions des articles 1641 et 1644 du code civil relatives à la garantie des vices cachés demeurent applicables de plein droit."
+  },
+  {
+   "code": "Contrat",
+   "article": "7",
+   "exact_quote_from_context": "Le Cédant garantit le Cessionnaire contre toute éviction, y compris celle résultant d'un fait personnel du Cédant, conformément aux articles 1626 et 1628 du code civil. En cas de trouble ou de juste sujet de craindre une action en revendication, le Cessionnaire pourra suspendre le paiement du prix conformément à l'article 1653 du code civil."
+  },
+  {
+   "code": "Contrat",
+   "article": "8",
+   "exact_quote_from_context": "Le Cédant s'interdit, pendant deux (2) ans à compter de la prise de possession, et dans un rayon de cinquante (50) kilomètres autour des locaux d'exploitation, d'exploiter, directement ou indirectement, toute activité de restauration de même nature, de se porter concurrent du fonds cédé ou de favoriser un concurrent, sous quelque forme que ce soit."
+  },
+  {
+   "code": "Contrat",
+   "article": "9",
+   "exact_quote_from_context": "En cas d'inexécution de l'une quelconque des obligations du Cédant, et notamment de l'article 8, il sera dû de plein droit, sans procédure judiciaire préalable, une indemnité forfaitaire de cinq cents (500) euros par jour de retard, indépendamment des dommages et intérêts complémentaires qui pourraient être alloués conformément à l'article 1231-2 du code civil."
+  },
+  {
+   "code": "Contrat",
+   "article": "10",
+   "exact_quote_from_context": "Le Cédant s'oblige à conserver le fonds avec tous les soins d'une personne raisonnable jusqu'à la délivrance effective, à poursuivre l'exploitation dans les conditions normales et à ne pas modifier l'état du fonds sans l'accord écrit du Cessionnaire."
+  },
+  {
+   "code": "Contrat",
+   "article": "11",
+   "exact_quote_from_context": "Les salariés attachés au fonds seront transférés au Cessionnaire conformément à l'article L. 1224-10 du code du travail, le Cessionnaire reprenant les contrats en cours au jour de la prise de possession, ainsi qu'il ressort de la liste nominative figurant à l'annexe 2."
+  },
+  {
+   "code": "Contrat",
+   "article": "12",
+   "exact_quote_from_context": "La présente cession sera publiée dans un support d'annonces légales. Le privilège du vendeur, garanti par les dispositions des articles L. 141-5 et suivants du code de commerce, sera inscrit au greffe du tribunal de commerce de Lyon dans les délais légaux."
+  },
+  {
+   "code": "Contrat",
+   "article": "13",
+   "exact_quote_from_context": "En cas d'inexécution grave de ses obligations par l'une des parties, la présente cession pourra être résolue de plein droit ou judiciairement, la clause résolutoire ne produisant ses effets que dans les conditions des articles L. 141-7 et L. 141-8 du code de commerce et de l'article 1224 du code civil, la reprise des éléments du fonds s'effectuant alors conformément aux dispositions légales."
+  },
+  {
+   "code": "Contrat",
+   "article": "14",
+   "exact_quote_from_context": "La présente cession est régie par le droit français. Tout litige relatif à sa validité, son interprétation, son exécution ou sa résolution sera soumis à la compétence exclusive du tribunal de commerce de Lyon."
+  },
+  {
+   "code": "Code civil",
+   "article": "1641",
+   "exact_quote_from_context": "Le vendeur est tenu de la garantie à raison des défauts cachés de la chose vendue qui la rendent impropre à l'usage auquel on la destine, ou qui diminuent tellement cet usage que l'acheteur ne l'aurait pas acquise, ou n'en aurait donné qu'un moindre prix, s'il les avait connus."
+  },
+  {
+   "code": "Code civil",
+   "article": "1644",
+   "exact_quote_from_context": "Dans le cas des articles 1641 et 1643, l'acheteur a le choix de rendre la chose et de se faire restituer le prix, ou de garder la chose et de se faire rendre une partie du prix."
+  },
+  {
+   "code": "Code civil",
+   "article": "1626",
+   "exact_quote_from_context": "Quoique lors de la vente il n'ait été fait aucune stipulation sur la garantie, le vendeur est obligé de droit à garantir l'acquéreur de l'éviction qu'il souffre dans la totalité ou partie de l'objet vendu, ou des charges prétendues sur cet objet, et non déclarées lors de la vente."
+  },
+  {
+   "code": "Code civil",
+   "article": "1628",
+   "exact_quote_from_context": "Quoiqu'il soit dit que le vendeur ne sera soumis à aucune garantie, il demeure cependant tenu de celle qui résulte d'un fait qui lui est personnel : toute convention contraire est nulle."
+  },
+  {
+   "code": "Code civil",
+   "article": "1653",
+   "exact_quote_from_context": "Si l'acheteur est troublé ou a juste sujet de craindre d'être troublé par une action, soit hypothécaire, soit en revendication, il peut suspendre le paiement du prix jusqu'à ce que le vendeur ait fait cesser le trouble, si mieux n'aime celui-ci donner caution, ou à moins qu'il n'ait été stipulé que, nonobstant le trouble, l'acheteur paiera."
+  }
+ ],
+ "grounding": {
+  "claims_total": 18,
+  "claims_supported": 16,
+  "claims_unsupported": 2,
+  "claims_unsourced": 0,
+  "score": 0.89
+ },
+ "_lang": "fr",
+ "number_warnings": [],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L1414",
+   "text": "L'action résultant de l'article L. 141-3 doit être intentée par l'acquéreur dans le délai d'une année, à compter\nde la date de sa prise de possession.\n \n \n\nLIVRE Ier : Du commerce en général.\n\nChapitre Ier : De la vente du fonds de commerce.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1641",
+   "text": "Le vendeur est tenu de la garantie à raison des défauts cachés de la chose vendue qui la rendent impropre à\nl'usage auquel on la destine, ou qui diminuent tellement cet usage que l'acheteur ne l'aurait pas acquise, ou\nn'en aurait donné qu'un moindre prix, s'il les avait connus.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1644",
+   "text": "Dans le cas des articles 1641 et 1643, l'acheteur a le choix de rendre la chose et de se faire restituer le prix,\nou de garder la chose et de se faire rendre une partie du prix.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1626",
+   "text": "Quoique lors de la vente il n'ait été fait aucune stipulation sur la garantie, le vendeur est obligé de droit\nà garantir l'acquéreur de l'éviction qu'il souffre dans la totalité ou partie de l'objet vendu, ou des charges\nprétendues sur cet objet, et non déclarées lors de la vente.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1628",
+   "text": "Quoiqu'il soit dit que le vendeur ne sera soumis à aucune garantie, il demeure cependant tenu de celle qui\nrésulte d'un fait qui lui est personnel : toute convention contraire est nulle.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1653",
+   "text": "Si l'acheteur est troublé ou a juste sujet de craindre d'être troublé par une action, soit hypothécaire, soit en\nrevendication, il peut suspendre le paiement du prix jusqu'à ce que le vendeur ait fait cesser le trouble, si\nmieux n'aime celui-ci donner caution, ou à moins qu'il n'ait été stipulé que, nonobstant le trouble, l'acheteur\npaiera.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "12312",
+   "text": "Les dommages et intérêts dus au créancier sont, en général, de la perte qu'il a faite et du gain dont il a été\nprivé, sauf les exceptions et modifications ci-après.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1417",
+   "text": "En cas de résolution judiciaire ou amiable de la vente, le vendeur est tenu de reprendre tous les éléments du\nfonds qui ont fait partie de la vente, même ceux pour lesquels son privilège et l'action résolutoire sont éteints.\nIl est comptable du prix des marchandises et du matériel existant au moment de sa reprise de possession\nd'après l'estimation qui en est faite par expertise contradictoire, amiable ou judiciaire, sous la déduction de ce\nqui peut lui rester dû par privilège sur les prix respectifs des marchandises et du matériel, le surplus, s'il y en\na, devant rester le gage des créanciers inscrits et, à défaut, des créanciers chirographaires.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1418",
+   "text": "Le vendeur qui exerce l'action résolutoire doit la notifier aux créanciers inscrits sur le fonds au domicile\npar eux déclaré dans leurs inscriptions. Le jugement ne peut intervenir qu'après un mois écoulé depuis la\nnotification.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1224",
+   "text": "La résolution résulte soit de l'application d'une clause résolutoire soit, en cas d'inexécution suffisamment\ngrave, d'une notification du créancier au débiteur ou d'une décision de justice.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "23",
+   "text": "Toute personne majeure de nationalité française, résidant habituellement à l'étranger, qui acquiert\nvolontairement une nationalité étrangère ne perd la nationalité française que si elle le déclare expressément,\ndans les conditions prévues aux articles 26 et suivants du présent titre.",
+   "chunk_text": "Toute personne majeure de nationalité française, résidant habituellement à l'étranger, qui acquiert\nvolontairement une nationalité étrangère ne perd la nationalité française que si elle le déclare expressément,\ndans les conditions prévues aux articles 26 et suivants du présent titre.",
+   "chunk_idx": 0,
+   "score": 4.797058500534973
+  },
+  {
+   "code": "Code civil",
+   "article": "17",
+   "text": "La nationalité française est attribuée, s'acquiert ou se perd selon les dispositions fixées par le présent titre,\nsous la réserve de l'application des traités et autres engagements internationaux de la France.",
+   "chunk_text": "La nationalité française est attribuée, s'acquiert ou se perd selon les dispositions fixées par le présent titre,\nsous la réserve de l'application des traités et autres engagements internationaux de la France.",
+   "chunk_idx": 0,
+   "score": 4.528552954567918
+  },
+  {
+   "code": "Code civil",
+   "article": "22",
+   "text": "La personne qui a acquis la nationalité française jouit de tous les droits et est tenue à toutes les obligations\nattachées à la qualité de Français, à dater du jour de cette acquisition.",
+   "chunk_text": "La personne qui a acquis la nationalité française jouit de tous les droits et est tenue à toutes les obligations\nattachées à la qualité de Français, à dater du jour de cette acquisition.",
+   "chunk_idx": 0,
+   "score": 4.390135507061769
+  },
+  {
+   "code": "Code civil",
+   "article": "1640",
+   "text": "La garantie pour cause d'éviction cesse lorsque l'acquéreur s'est laissé condamner par un jugement en dernier\nressort, ou dont l'appel n'est plus recevable, sans appeler son vendeur, si celui-ci prouve qu'il existait des\nmoyens suffisants pour faire rejeter la demande.\n \n \nParagraphe 2 : De la garantie des défauts de la chose vendue.",
+   "chunk_text": "La garantie pour cause d'éviction cesse lorsque l'acquéreur s'est laissé condamner par un jugement en dernier\nressort, ou dont l'appel n'est plus recevable, sans appeler son vendeur, si celui-ci prouve qu'il existait des\nmoyens suffisants pour faire rejeter la demande.\n \n \nParagraphe 2 : De la garantie des défauts de la chose vendue.",
+   "chunk_idx": 0,
+   "score": 0.7028917533808687
+  },
+  {
+   "code": "Code civil",
+   "article": "1625",
+   "text": "La garantie que le vendeur doit à l'acquéreur a deux objets : le premier est la possession paisible de la chose\nvendue ; le second, les défauts cachés de cette chose ou les vices rédhibitoires.\n \n \nParagraphe 1 : De la garantie en cas d'éviction.",
+   "chunk_text": "La garantie que le vendeur doit à l'acquéreur a deux objets : le premier est la possession paisible de la chose\nvendue ; le second, les défauts cachés de cette chose ou les vices rédhibitoires.\n \n \nParagraphe 1 : De la garantie en cas d'éviction.",
+   "chunk_idx": 0,
+   "score": 0.6754059902737596
+  }
+ ],
+ "_pages": 5
+}

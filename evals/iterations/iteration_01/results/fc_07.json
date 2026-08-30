@@ -1,0 +1,446 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE CESSION DE FONDS DE COMMERCE",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Le Cédant, BISTRO PARADIS, cède son fonds de commerce à GASTROINVEST pour 450 € 000, avec un complément de prix de 10 % du chiffre d’affaires. Le paiement se fait via un compte séquestre, libéré en trois tranches, sous réserve de trois conditions suspensives. Le contrat prévoit des garanties d’actif, d’évacuation, une clause de non-concurrence de deux ans et une clause pénale en cas d’inexécution.",
+ "sections": [
+  {
+   "title": "1 — OBJET",
+   "text": "Le Cédant cède l’universalité du fonds de commerce à GASTROINVEST.",
+   "key_points": [
+    "Cession du fonds complet",
+    "Acceptation par le Cessionnaire"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant cède l’universalité du fonds de commerce au Cessionnaire.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "2 — PRIX",
+   "text": "Le prix de la cession est fixé à 450 000 €.",
+   "key_points": [
+    "Montant fixe",
+    "Base de négociation"
+   ],
+   "claims": [
+    {
+     "text": "Le prix de la cession est fixé à 450 000 €.",
+     "sources": [],
+     "quote": "",
+     "kind": "montant",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "3 — COMPLÉMENT DE PRIX",
+   "text": "Un complément de prix variable égal à 10 % du chiffre d’affaires est convenu.",
+   "key_points": [
+    "Variable selon chiffre d’affaires",
+    "Lien à la performance"
+   ],
+   "claims": [
+    {
+     "text": "Un complément de prix variable égal à 10 % du chiffre d’affaires est convenu.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "4 — MODALITÉS DE PAIEMENT ET SÉQUESTRE",
+   "text": "Le paiement se fait via un compte séquestre, libéré en trois tranches : 50 % à la réalisation de la dernière condition suspensive, 30 % le 15 juin 2026, 20 % le 15 décembre 2026.",
+   "key_points": [
+    "Paiement séquestre",
+    "Libération par tranches"
+   ],
+   "claims": [
+    {
+     "text": "Le paiement est effectué via un compte séquestre.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "50 % du prix est libéré à la réalisation de la dernière condition suspensive.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "30 % du prix est libéré le 15 juin 2026.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "20 % du prix est libéré le 15 décembre 2026.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "5 — CONDITIONS SUSPENSIVES",
+   "text": "La cession est subordonnée à l’accord écrit du bailleur, à la purge du droit de préemption urbain et à la remise d’un certificat d’urbanisme opérationnel.",
+   "key_points": [
+    "Accord bailleur requis",
+    "Purge préemption obligatoire",
+    "Certificat d’urbanisme nécessaire"
+   ],
+   "claims": [
+    {
+     "text": "La réalisation de la cession est subordonnée à l’accord écrit du bailleur des locaux.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Toute convention par laquelle l'un des associés cède la totalité ou une fraction de ses titres de capital ou parts sociales à un tiers, en vue de l'exercice par celui-ci de la profession de greffier de tribunal de commerce, est passée sous la condition suspensive de l'acceptation du cessionnaire par les associés, et, s'il y a lieu, de l'approbation du retrait du cédant.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. R74344"
+     ]
+    },
+    {
+     "text": "La purge du droit de préemption urbain prévu par l'article L. 214-2 du code de l'urbanisme est requise.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "La remise d'un certificat d'urbanisme opérationnel est obligatoire.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "6 — GARANTIE D'ACTIF ET DE PASSIF",
+   "text": "Le Cédant garantit l’exactitude du bilan à la prise de possession.",
+   "key_points": [
+    "Exactitude du bilan",
+    "Responsabilité du Cédant"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant garantit l’exactitude du bilan à la prise de possession.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Toute convention par laquelle l'un des associés cède la totalité ou une fraction de ses titres de capital ou parts sociales à un tiers, en vue de l'exercice par celui-ci de la profession de greffier de tribunal de commerce, est passée sous la condition suspensive de l'acceptation du cessionnaire par les associés, et, s'il y a lieu, de l'approbation du retrait du cédant.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. R74344"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "7 — GARANTIE D'ÉVICTION",
+   "text": "Le Cédant garantit contre toute éviction, y compris celle résultant d'un fait de tiers.",
+   "key_points": [
+    "Protection contre éviction",
+    "Responsabilité étendue"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant garantit le Cessionnaire contre toute éviction.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Toute convention par laquelle l'un des associés cède la totalité ou une fraction de ses titres de capital ou parts sociales à un tiers, en vue de l'exercice par celui-ci de la profession de greffier de tribunal de commerce, est passée sous la condition suspensive de l'acceptation du cessionnaire par les associés, et, s'il y a lieu, de l'approbation du retrait du cédant.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. R74344"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "8 — NON-CONCURRENCE",
+   "text": "Le Cédant s'interdit de concurrencer pendant deux ans à compter de la prise de possession.",
+   "key_points": [
+    "Interdiction de concurrence",
+    "Durée de deux ans"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant s'interdit de concurrencer pendant deux ans à compter de la prise de possession.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Toute convention par laquelle l'un des associés cède la totalité ou une fraction de ses titres de capital ou parts sociales à un tiers, en vue de l'exercice par celui-ci de la profession de greffier de tribunal de commerce, est passée sous la condition suspensive de l'acceptation du cessionnaire par les associés, et, s'il y a lieu, de l'approbation du retrait du cédant.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. R74344"
+     ]
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Conditions suspensives",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L1"
+   ],
+   "basis": "Article 5.1-5.3",
+   "basis_refs": [
+    "Code de commerce · art. R74344"
+   ]
+  },
+  {
+   "label": "Clause pénale",
+   "level": "medium",
+   "deadline": null,
+   "sources": [],
+   "basis": "Article 9",
+   "basis_refs": []
+  },
+  {
+   "label": "Non-concurrence",
+   "level": "high",
+   "deadline": "2 ans",
+   "sources": [],
+   "basis": "Article 8",
+   "basis_refs": []
+  },
+  {
+   "label": "Garantie d'actif/passif",
+   "level": "medium",
+   "deadline": null,
+   "sources": [],
+   "basis": "Article 6",
+   "basis_refs": []
+  },
+  {
+   "label": "Transfert du personnel",
+   "level": "medium",
+   "deadline": null,
+   "sources": [],
+   "basis": "Article 11",
+   "basis_refs": []
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Conditions suspensives",
+    "role": "question"
+   },
+   {
+    "id": "C",
+    "label": "Paiement séquestre",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Clôture",
+    "role": "outcome"
+   },
+   {
+    "id": "E",
+    "label": "Résolution",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": "Oui"
+   },
+   {
+    "from": "B",
+    "to": "E",
+    "label": "Non"
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 202,
+  "_used_w": 390
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 4,
+   "priority": 1,
+   "why": "Calendrier des libérations de paiement",
+   "spec": {
+    "milestones": [
+     {
+      "date": "J0",
+      "label": "Signature",
+      "status": "past"
+     },
+     {
+      "date": "J+0",
+      "label": "50% libéré à condition suspensive",
+      "status": "past"
+     },
+     {
+      "date": "15 juin 2026",
+      "label": "30% libéré",
+      "status": "future"
+     },
+     {
+      "date": "15 déc 2026",
+      "label": "20% libéré",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 5,
+   "priority": 2,
+   "why": "Évaluation des risques liés aux conditions suspensives et garanties",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Conditions suspensives",
+      "level": "high",
+      "description": "Non-acceptation du bailleur ou non-purge du droit de préemption",
+      "deadline": null
+     },
+     {
+      "concept": "Clause pénale",
+      "level": "medium",
+      "description": "Pénalité financière en cas d’inexécution",
+      "deadline": null
+     },
+     {
+      "concept": "Non-concurrence",
+      "level": "high",
+      "description": "Violation de l’interdiction de concurrencer",
+      "deadline": "2 ans"
+     },
+     {
+      "concept": "Garantie d'actif/passif",
+      "level": "medium",
+      "description": "Non-conformité du bilan",
+      "deadline": null
+     },
+     {
+      "concept": "Transfert du personnel",
+      "level": "medium",
+      "description": "Litige potentiel sur le transfert des salariés",
+      "deadline": null
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [
+  {
+   "code": "Code de commerce",
+   "article": "R74344",
+   "exact_quote_from_context": "Toute convention par laquelle l'un des associés cède la totalité ou une fraction de ses titres de capital ou parts sociales à un tiers, en vue de l'exercice par celui-ci de la profession de greffier de tribunal de commerce, est passée sous la condition suspensive de l'acceptation du cessionnaire par les associés, et, s'il y a lieu, de l'approbation du retrait du cédant.",
+   "_span": "L1"
+  },
+  {
+   "code": "L1",
+   "article": "R74344",
+   "exact_quote_from_context": "Toute convention par laquelle l'un des associés cède la totalité ou une fraction de ses titres de capital ou parts sociales à un tiers, en vue de l'exercice par celui-ci de la profession de greffier de tribunal de commerce, est passée sous la condition suspensive de l'acceptation du cessionnaire par les associés, et, s'il y a lieu, de l'approbation du retrait du cédant."
+  }
+ ],
+ "grounding": {
+  "claims_total": 13,
+  "claims_supported": 4,
+  "claims_unsupported": 0,
+  "claims_unsourced": 9,
+  "score": 0.31
+ },
+ "_lang": "fr",
+ "number_warnings": [],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "R74344",
+   "text": "Toute convention par laquelle l'un des associés cède la totalité ou une fraction de ses titres de capital ou parts\nsociales à un tiers, en vue de l'exercice par celui-ci de la profession de greffier de tribunal de commerce,\nest passée sous la condition suspensive de l'acceptation du cessionnaire par les associés, et, s'il y a lieu, de\nl'approbation du retrait du cédant.\n \nLorsqu'il sélectionne un lauréat du concours prévu à l'article R. 742-6-1, le cédant désigne, parmi les\ncandidats issus d'une même promotion, le candidat le mieux classé, sous réserve que celui-ci s'engage à\ns'acquitter du prix demandé, et qu'il recueille le consentement de la société. En cas de refus de la société\nde consentir à la cession au profit du candidat désigné, le cédant peut désigner, sous les mêmes réserves,\nle candidat de la même promotion classé immédiatement après, ou le candidat le mieux classé d'une autre\npromotion, ou un candidat précédemment nommé greffier.\n \nLorsque le consentement de la société est acquis dans les conditions prévues par les articles R. 743-99 et\nR. 743-125, le cessionnaire adresse au garde des sceaux, ministre de la justice, une requête tendant à sa\nnomination en qualité de greffier de tribunal de commerce associé exerçant au sein de la société.\n \nCette requête est transmise par téléprocédure sur le site internet du ministère de la justice.\n \nElle est accompagnée de l'expédition de l'acte de cession des titres de capital ou des parts sociales, si celui-\nci a été établi dans la forme authentique, ou de l'un des originaux de cet acte dans le cas contraire, ainsi que\nde toutes pièces justificatives, notamment de celles établissant le consentement exprès ou tacite donné par la\nsociété à la cession, et de celles exigées de tout candidat aux fonctions de greffier de tribunal de commerce.\nLorsque le futur associé doit contracter un emprunt, la requête est accompagnée des éléments permettant\nd'apprécier ses possibilités financières au regard des engagements contractés.\n \nLe prix de cession et ses modalités de paiement sont fixés par les parties.\n \nLe conseil national des greffiers des tribunaux de commerce communique au garde des sceaux, ministre de\nla justice, dans les vingt jours suivant sa demande toute information dont il dispose permettant à celui-ci\nd'apprécier les capacités professionnelles et l'honorabilité du cessionnaire",
+   "chunk_text": "Toute convention par laquelle l'un des associés cède la totalité ou une fraction de ses titres de capital ou parts\nsociales à un tiers, en vue de l'exercice par celui-ci de la profession de greffier de tribunal de commerce,\nest passée sous la condition suspensive de l'acceptation du cessionnaire par les associés, et, s'il y a lieu, de\nl'approbation du retrait du cédant.\nLorsqu'il sélectionne un lauréat du concours prévu à l'article R. 742-6-1, le cédant désigne, parmi les\ncandidats issus d'une même promotion, le candidat le mieux classé, sous réserve que celui-ci s'engage à\ns'acquitter du prix demandé, et qu'il recueille le consentement de la société. En cas de refus de la société\nde consentir à la cession au profit du candidat désigné, le cédant peut désigner, sous les mêmes réserves,\nle candidat de la même promotion classé immédiatement après, ou le candidat le mieux classé d'une autre",
+   "chunk_idx": 0,
+   "score": 0.545320804277351
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L23114",
+   "text": "Après la cession, le montant en résultant est versé, dans un délai d'un mois à compter de la date de la cession\nou, le cas échéant, à compter de la date de perception d'un complément de prix afférent à cette cession, par\nle ou les détenteurs de titres cédants à la société dont les titres ont été cédés. Ce montant est insaisissable et\nincessible. \nLa société ayant reçu les sommes conformément au premier alinéa du présent article les répartit entre les\nsalariés concernés conformément au contrat et les verse sur le plan d'épargne entreprise des bénéficiaires\ndans les conditions prévues à l'article L. 3332-11 du code du travail. Elle prélève sur ce montant les sommes\nnécessaires à l'acquittement des charges fiscales et sociales induites. \nConformément au deuxième alinéa du présent article, la répartition et l'attribution aux bénéficiaires doivent\navoir lieu dans les quatre-vingt-dix jours de la réception du versement. Le cas échéant, le dépassement de\nce délai est sanctionné par la majoration des versements dus à chaque bénéficiaire au taux d'intérêt légal à\ncompter de la date de ce dépassement ; cette majoration reste à la charge de la société.\n\néconomique.\n\ncommerciales.\n\ncommerciales",
+   "chunk_text": "Après la cession, le montant en résultant est versé, dans un délai d'un mois à compter de la date de la cession\nou, le cas échéant, à compter de la date de perception d'un complément de prix afférent à cette cession, par\nle ou les détenteurs de titres cédants à la société dont les titres ont été cédés. Ce montant est insaisissable et\nincessible. \nLa société ayant reçu les sommes conformément au premier alinéa du présent article les répartit entre les\nsalariés concernés conformément au contrat et les verse sur le plan d'épargne entreprise des bénéficiaires\ndans les conditions prévues à l'article L. 3332-11 du code du travail. Elle prélève sur ce montant les sommes\nnécessaires à l'acquittement des charges fiscales et sociales induites. \nConformément au deuxième alinéa du présent article, la répartition et l'attribution aux bénéficiaires doivent",
+   "chunk_idx": 0,
+   "score": 0.5107057420278798
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R64210",
+   "text": "Le prix de cession de l'entreprise est réparti par le liquidateur conformément aux dispositions de la première\nsection du chapitre III du présent titre.\n \n \nLorsque la cession porte sur un fonds de commerce, le cessionnaire peut, après avoir payé le prix, saisir le\njuge-commissaire pour faire prononcer la radiation des inscriptions grevant le fonds ; les dispositions de\nl'article R. 642-38 sont applicables. Toutefois aucune justification de la purge n'est nécessaire.",
+   "chunk_text": "Le prix de cession de l'entreprise est réparti par le liquidateur conformément aux dispositions de la première\nsection du chapitre III du présent titre.\n \n \nLorsque la cession porte sur un fonds de commerce, le cessionnaire peut, après avoir payé le prix, saisir le\njuge-commissaire pour faire prononcer la radiation des inscriptions grevant le fonds ; les dispositions de\nl'article R. 642-38 sont applicables. Toutefois aucune justification de la purge n'est nécessaire.",
+   "chunk_idx": 0,
+   "score": 0.5039648077541554
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L4431",
+   "text": "I.-Toute publicité à destination du consommateur, diffusée sur tout support ou visible de l'extérieur du lieu\nde vente, mentionnant une réduction de prix ou un prix promotionnel sur les produits alimentaires périssables\nprécise la nature et l'origine des produits offerts et la période pendant laquelle est maintenue l'offre proposée\npar l'annonceur. La mention relative à l'origine est inscrite en caractères d'une taille égale à celle de la\nmention du prix.\n \nDans la promotion par les opérateurs de vente d'un produit alimentaire, le terme “ gratuit ” ne peut être utilisé\ncomme outil marketing et promotionnel dans le cadre d'une relation commerciale.\n \nLorsque de telles opérations promotionnelles sont susceptibles, par leur ampleur ou leur fréquence, de\ndésorganiser les marchés, un arrêté interministériel ou, à défaut, préfectoral fixe, pour les produits concernés,\nla périodicité et la durée de telles opérations.\n \nToute infraction aux dispositions des premier à troisième alinéas est punie d'une amende de 15 000 €.\n \nLa cessation de la publicité réalisée en violation du présent I peut être ordonnée dans les conditions prévues à\nl'article L. 121-3 du code de la consommation.\n \nII.-Pour un fruit ou légume frais ayant fait l'objet, entre le fournisseur et son acheteur, d'un accord sur le prix\nde cession, l'annonce du prix, hors lieu de vente, est autorisée dans un délai maximal de trois jours précédant\nle premier jour de l'application du prix annoncé, pour une durée qui ne peut excéder cinq jours à compter de\ncette date.\n \nL'accord sur le prix de cession est formalisé dans un contrat écrit signé par les parties, dont un exemplaire est\ndétenu par chacune d'entre elles avant la diffusion de l'annonce du prix hors lieu de vente. Le présent alinéa\nne s'applique pas aux annonces de prix réalisées sur le lieu des ventes au déballage mentionnées à l'article L.\n310-2 du présent code.\n \nIII.-Dans les cas où les conditions mentionnées au premier alinéa du II ne sont pas réunies, toute annonce de\nprix, hors lieu de vente, portant sur un fruit ou légume frais, quelle que soit l'origine de celui-ci, fait l'objet\nd'un accord interprofessionnel d'une durée d'un an renouvelable, conclu conformément à l'article L. 632-1\ndu code rural et de la pêche maritime. Cet accord précise les périodes durant lesquelles une telle annonce est\npossible et ses modalités.\n \nCet accord peut être étendu conformément aux articles L. 632-3 et L. 632-4 du même code.\n\n \nIV.-Les II et III ne sont pas applicables aux fruits et légumes frais appartenant à des variétés non produites en\nFrance métropolitaine.",
+   "chunk_text": "ce, de\ndésorganiser les marchés, un arrêté interministériel ou, à défaut, préfectoral fixe, pour les produits concernés,\nla périodicité et la durée de telles opérations.\nToute infraction aux dispositions des premier à troisième alinéas est punie d'une amende de 15 000 €.\nLa cessation de la publicité réalisée en violation du présent I peut être ordonnée dans les conditions prévues à\nl'article L. 121-3 du code de la consommation.\nII.-Pour un fruit ou légume frais ayant fait l'objet, entre le fournisseur et son acheteur, d'un accord sur le prix\nde cession, l'annonce du prix, hors lieu de vente, est autorisée dans un délai maximal de trois jours précédant\nle premier jour de l'application du prix annoncé, pour une durée qui ne peut excéder cinq jours à compter de\ncette date.\nL'accord sur le prix de cession est formalisé dans un contrat écrit signé par les parties, dont un exemplaire est",
+   "chunk_idx": 1,
+   "score": 0.5037282619056238
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R743100",
+   "text": "Dans le cas où la société refuse de consentir à la cession, elle dispose d'un délai de six mois à compter de\nla notification de son refus par lettre recommandée avec demande d'avis de réception pour notifier, dans\nla même forme, à l'associé qui persiste dans son intention de céder ses parts sociales un projet de cession\nou d'achat de celles-ci, conformément aux dispositions du troisième alinéa de l'article 23 de l'ordonnance\nn° 2023-77 du 8 février 2023 relative à l'exercice en société des professions libérales réglementées. Par\ndérogation aux dispositions du dernier alinéa de l'article 14 de la même ordonnance, la valeur des parts\nsociales prend en considération une valeur représentative du droit de présentation. Ce délai de six mois peut\nêtre renouvelé par le garde des sceaux, ministre de la justice, à la demande de tous les associés, y compris le\ncédant. La demande est faite par téléprocédure sur le site internet du ministère de la justice.\n \nSi l'acquéreur est un tiers, les dispositions des articles R. 743-44 et R. 743-99 sont applicables, à l'exception\nde celles concernant la notification à la société elle-même et de celles du deuxième alinéa de l'article\n\nR. 743-99. La requête du cessionnaire doit être remise au garde des sceaux, ministre de la justice, avant\nl'expiration du délai mentionné au premier alinéa, par téléprocédure sur le site internet du ministère de la\njustice.\n \nA défaut d'accord entre les parties, le prix de cession est fixé par un expert désigné dans les conditions\nprévues à l'article 1843-4 du code civil. Toute clause contraire est réputée non écrite.\n \nLe cessionnaire prend, par écrit, l'engagement de payer le prix ainsi fixé ; son engagement est joint à sa\nrequête et une copie du projet d'acte de cession tient lieu de l'expédition ou de l'un des originaux visés au\ntroisième alinéa de l'article R. 743-44.\n \nSi les parts sociales sont acquises par la société, par les associés ou par l'un ou plusieurs d'entre eux, il est\nprocédé conformément à l'article R. 743-45 ; en ce cas, l'expédition ou l'un des originaux de l'acte de cession\nest adressé au garde des sceaux, ministre de la justice, avant l'expiration du délai mentionné au premier\nalinéa.\n \nLorsque l'associé cédant refuse de signer l'acte portant cession de ses parts à la société, à ses coassociés,\nà l'un ou plusieurs d'entre eux ou à un tiers, il est passé outre à son refus deux mois après la sommation\npar lettre recommandée avec demande d'avis de réception qui lui est faite par la société et demeurée\ninfructueuse ; son retrait de la société est prononcé par arrêté du garde des sceaux, ministre de la justice, et le\nprix de cession des parts est consigné à la diligence du cessionnaire.",
+   "chunk_text": "ert désigné dans les conditions\nprévues à l'article 1843-4 du code civil. Toute clause contraire est réputée non écrite.\nLe cessionnaire prend, par écrit, l'engagement de payer le prix ainsi fixé ; son engagement est joint à sa\nrequête et une copie du projet d'acte de cession tient lieu de l'expédition ou de l'un des originaux visés au\ntroisième alinéa de l'article R. 743-44.\nSi les parts sociales sont acquises par la société, par les associés ou par l'un ou plusieurs d'entre eux, il est\nprocédé conformément à l'article R. 743-45 ; en ce cas, l'expédition ou l'un des originaux de l'acte de cession\nest adressé au garde des sceaux, ministre de la justice, avant l'expiration du délai mentionné au premier\nalinéa.\nLorsque l'associé cédant refuse de signer l'acte portant cession de ses parts à la société, à ses coassociés,",
+   "chunk_idx": 2,
+   "score": 0.4985610066899652
+  }
+ ],
+ "_pages": 5
+}

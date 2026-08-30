@@ -1,0 +1,486 @@
+{
+ "mode": "contract",
+ "title": "CONVENTION DE PRÊT ET CAUTIONNEMENT SOLIDAIRE",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Ce contrat prévoit un prêt de 30 000 € à la société ATELIER BOIS D'ANNECY, remboursable en fin de cinq ans avec un taux d’intérêt de 3,5 %. La société Hélène CHANEL se porte caution solidaire jusqu’à 50 000 €, renonçant aux bénéfices de division et de discussion. Le prêt et la caution sont régis par le droit français, avec litiges soumis aux tribunaux d’Annecy.",
+ "sections": [
+  {
+   "title": "Article 1 — PRÊT",
+   "text": "La Prêteuse consent à l'Emprunteuse un prêt de 30 000 €, remboursable in fine après cinq ans, avec un taux d’intérêt fixe de 3,5 % payable annuellement à terme échu.",
+   "key_points": [
+    "Montant du prêt : 30 000 €",
+    "Durée : 5 ans",
+    "Intérêt : 3,5 % annuel",
+    "Remboursement : in fine"
+   ],
+   "claims": [
+    {
+     "text": "La Prêteuse doit fournir un prêt de 30 000 € à l'Emprunteuse.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Le cautionnement prévu au 3° de l'article L. 131-15 ne peut être consenti que par l'un des établissements de crédit ou l'une des sociétés de financement habilités à cet effet ou l'une des institutions ou l'un des établissements mentionnés à l'article L. 518-1 du code monétaire et financier, une société d'assurances ou une société de caution mutuelle, habilités à donner caution.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. R1317"
+     ]
+    },
+    {
+     "text": "La Prêteuse doit verser des intérêts de 3,5 % par an sur le capital.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Le cautionnement prévu au 3° de l'article L. 131-15 ne peut être consenti que par l'un des établissements de crédit ou l'une des sociétés de financement habilités à cet effet ou l'une des institutions ou l'un des établissements mentionnés à l'article L. 518-1 du code monétaire et financier, une société d'assurances ou une société de caution mutuelle, habilités à donner caution.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. R1317"
+     ]
+    },
+    {
+     "text": "L'Emprunteuse doit rembourser le capital et les intérêts à la fin de la période de cinq ans.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Le cautionnement prévu au 3° de l'article L. 131-15 ne peut être consenti que par l'un des établissements de crédit ou l'une des sociétés de financement habilités à cet effet ou l'une des institutions ou l'un des établissements mentionnés à l'article L. 518-1 du code monétaire et financier, une société d'assurances ou une société de caution mutuelle, habilités à donner caution.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. R1317"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Article 2 — CAUTIONNEMENT",
+   "text": "La Caution se porte caution solidaire de l'Emprunteuse pour un plafond de 50 000 €, capital et intérêts compris, pendant cinq ans à compter de la signature.",
+   "key_points": [
+    "Caution solidaire",
+    "Plafond : 50 000 €",
+    "Durée : 5 ans"
+   ],
+   "claims": [
+    {
+     "text": "La Caution doit garantir le remboursement du capital, des intérêts et des accessoires jusqu’à 50 000 €.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Le cautionnement prévu au 3° de l'article L. 131-15 ne peut être consenti que par l'un des établissements de crédit ou l'une des sociétés de financement habilités à cet effet ou l'une des institutions ou l'un des établissements mentionnés à l'article L. 518-1 du code monétaire et financier, une société d'assurances ou une société de caution mutuelle, habilités à donner caution.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. R1317"
+     ]
+    },
+    {
+     "text": "La garantie de la Caution est limitée à 50 000 €.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "La durée de la garantie de la Caution est de cinq ans à compter de la signature.",
+     "sources": [],
+     "quote": "",
+     "kind": "duree",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 3 — RENONCIATION",
+   "text": "La Caution renonce expressément au bénéfice de division et au bénéfice de discussion, permettant à la Prêteuse de la poursuivre en premier recours.",
+   "key_points": [
+    "Renonciation au bénéfice de division",
+    "Renonciation au bénéfice de discussion"
+   ],
+   "claims": [
+    {
+     "text": "La Caution renonce au bénéfice de division.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Le cautionnement prévu au 3° de l'article L. 131-15 ne peut être consenti que par l'un des établissements de crédit ou l'une des sociétés de financement habilités à cet effet ou l'une des institutions ou l'un des établissements mentionnés à l'article L. 518-1 du code monétaire et financier, une société d'assurances ou une société de caution mutuelle, habilités à donner caution.",
+     "kind": "interdiction",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. R1317"
+     ]
+    },
+    {
+     "text": "La Caution renonce au bénéfice de discussion.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Le cautionnement prévu au 3° de l'article L. 131-15 ne peut être consenti que par l'un des établissements de crédit ou l'une des sociétés de financement habilités à cet effet ou l'une des institutions ou l'un des établissements mentionnés à l'article L. 518-1 du code monétaire et financier, une société d'assurances ou une société de caution mutuelle, habilités à donner caution.",
+     "kind": "interdiction",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. R1317"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Article 4 — OBLIGATIONS D'INFORMATION",
+   "text": "La Prêteuse s'engage à informer annuellement la Caution de l'état de la dette, sous peine de décharge partielle.",
+   "key_points": [
+    "Information annuelle",
+    "Décharge partielle en cas de non-information"
+   ],
+   "claims": [
+    {
+     "text": "La Prêteuse doit informer la Caution chaque année de l'état de la dette.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Le cautionnement prévu au 3° de l'article L. 131-15 ne peut être consenti que par l'un des établissements de crédit ou l'une des sociétés de financement habilités à cet effet ou l'une des institutions ou l'un des établissements mentionnés à l'article L. 518-1 du code monétaire et financier, une société d'assurances ou une société de caution mutuelle, habilités à donner caution.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. R1317"
+     ]
+    },
+    {
+     "text": "En cas de non-information, la Caution peut demander une décharge partielle.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 5 — SUBROGATION",
+   "text": "La Caution subrogera les droits de la Prêteuse après paiement, et sera déchargée en cas de faute de la Prêteuse.",
+   "key_points": [
+    "Subrogation après paiement",
+    "Décharge en cas de faute de la Prêteuse"
+   ],
+   "claims": [
+    {
+     "text": "La Caution subrogera les droits de la Prêteuse après avoir payé.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Le cautionnement prévu au 3° de l'article L. 131-15 ne peut être consenti que par l'un des établissements de crédit ou l'une des sociétés de financement habilités à cet effet ou l'une des institutions ou l'un des établissements mentionnés à l'article L. 518-1 du code monétaire et financier, une société d'assurances ou une société de caution mutuelle, habilités à donner caution.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. R1317"
+     ]
+    },
+    {
+     "text": "Si la subrogation ne peut s'opérer par faute de la Prêteuse, la Caution sera déchargée à concurrence du préjudice subi.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 6 — DROIT APPLICABLE",
+   "text": "Le contrat est régi par le droit français et tout litige sera porté devant les tribunaux d'Annecy.",
+   "key_points": [
+    "Droit français",
+    "Tribunaux d'Annecy"
+   ],
+   "claims": [
+    {
+     "text": "Le contrat est soumis au droit français.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Le cautionnement prévu au 3° de l'article L. 131-15 ne peut être consenti que par l'un des établissements de crédit ou l'une des sociétés de financement habilités à cet effet ou l'une des institutions ou l'un des établissements mentionnés à l'article L. 518-1 du code monétaire et financier, une société d'assurances ou une société de caution mutuelle, habilités à donner caution.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. R1317"
+     ]
+    },
+    {
+     "text": "Les litiges seront portés devant les tribunaux d'Annecy.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Le cautionnement prévu au 3° de l'article L. 131-15 ne peut être consenti que par l'un des établissements de crédit ou l'une des sociétés de financement habilités à cet effet ou l'une des institutions ou l'un des établissements mentionnés à l'article L. 518-1 du code monétaire et financier, une société d'assurances ou une société de caution mutuelle, habilités à donner caution.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. R1317"
+     ]
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Caution non habilitée",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L1"
+   ],
+   "basis": "Article L. 131-15",
+   "basis_refs": [
+    "Code de commerce · art. R1317"
+   ]
+  },
+  {
+   "label": "Plafond de garantie insuffisant",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "L1"
+   ],
+   "basis": "Article L. 131-15",
+   "basis_refs": [
+    "Code de commerce · art. R1317"
+   ]
+  },
+  {
+   "label": "Renonciation à bénéfice de division",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L1"
+   ],
+   "basis": null,
+   "basis_refs": [
+    "Code de commerce · art. R1317"
+   ]
+  },
+  {
+   "label": "Subrogation conditionnelle",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "L1"
+   ],
+   "basis": null,
+   "basis_refs": [
+    "Code de commerce · art. R1317"
+   ]
+  },
+  {
+   "label": "Droit applicable",
+   "level": "low",
+   "deadline": null,
+   "sources": [
+    "L1"
+   ],
+   "basis": null,
+   "basis_refs": [
+    "Code de commerce · art. R1317"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Prêt accordé",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Cautionnement",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Remboursement",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Fin",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "E",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 307,
+  "_used_w": 180
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 1,
+   "priority": 1,
+   "why": "Durée du prêt et des obligations de la caution",
+   "spec": {
+    "milestones": [
+     {
+      "date": "J0",
+      "label": "Signature",
+      "status": "past"
+     },
+     {
+      "date": "J+5 ans",
+      "label": "Remboursement in fine",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 6,
+   "priority": 2,
+   "why": "Évaluation des risques liés à la caution et aux garanties",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Caution non habilitée",
+      "level": "high",
+      "description": "La caution n’est pas une institution habilitée à donner caution.",
+      "deadline": null
+     },
+     {
+      "concept": "Plafond de garantie insuffisant",
+      "level": "medium",
+      "description": "Le plafond de 50 000 € peut être insuffisant par rapport aux obligations.",
+      "deadline": null
+     },
+     {
+      "concept": "Renonciation à bénéfice de division",
+      "level": "high",
+      "description": "La caution renonce à ses droits de division.",
+      "deadline": null
+     },
+     {
+      "concept": "Subrogation conditionnelle",
+      "level": "medium",
+      "description": "La subrogation dépend de la faute de la Prêteuse.",
+      "deadline": null
+     },
+     {
+      "concept": "Droit applicable",
+      "level": "low",
+      "description": "Le contrat est soumis au droit français.",
+      "deadline": null
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [
+  {
+   "code": "Code de commerce",
+   "article": "R1317",
+   "exact_quote_from_context": "Le cautionnement prévu au 3° de l'article L. 131-15 ne peut être consenti que par l'un des établissements de crédit ou l'une des sociétés de financement habilités à cet effet ou l'une des institutions ou l'un des établissements mentionnés à l'article L. 518-1 du code monétaire et financier, une société d'assurances ou une société de caution mutuelle, habilités à donner caution.",
+   "_span": "L1"
+  },
+  {
+   "code": "L1",
+   "article": "R1317",
+   "exact_quote_from_context": "Le cautionnement prévu au 3° de l'article L. 131-15 ne peut être consenti que par l'un des établissements de crédit ou l'une des sociétés de financement habilités à cet effet ou l'une des institutions ou l'un des établissements mentionnés à l'article L. 518-1 du code monétaire et financier, une société d'assurances ou une société de caution mutuelle, habilités à donner caution."
+  },
+  {
+   "code": "L2",
+   "article": "R1271",
+   "exact_quote_from_context": "Le contrat d'appui au projet d'entreprise pour la création ou la reprise d'une activité économique défini à l'article L. 127-1 : 1° Fixe le programme de préparation à la création ou la reprise et à la gestion d'une activité économique ainsi que les engagements respectifs des parties contractantes, en distinguant d'une part les stipulations prévues jusqu'au début d'une activité économique au sens de l'article L. 127-4 et, d'autre part, les stipulations applicables après le début de cette activité ;"
+  },
+  {
+   "code": "L3",
+   "article": "R32112",
+   "exact_quote_from_context": "La caution ou l'assureur délivre à l'opérateur de ventes volontaires de meubles aux enchères publiques une attestation de cautionnement ou d'assurance précisant la dénomination de l'établissement de crédit auprès duquel est ouvert le compte prévu au 1° de l'article L. 321-6, ainsi que le numéro de ce compte, le montant et la durée de la garantie accordée et les restrictions éventuelles apportées à celle-ci."
+  },
+  {
+   "code": "L4",
+   "article": "R1318",
+   "exact_quote_from_context": "La caution ou l'assureur, selon le cas, délivre au courtier de marchandises assermenté une attestation de cautionnement ou d'assurance précisant la dénomination de l'établissement de crédit auprès duquel est ouvert le compte prévu au 1° de l'article L. 131-15 ainsi que le numéro de ce compte, le montant et la durée de la garantie accordée et les restrictions éventuelles apportées à celle-ci."
+  },
+  {
+   "code": "L5",
+   "article": "R32110",
+   "exact_quote_from_context": "Le cautionnement prévu au 3° de l'article L. 321-6 ne peut être consenti que par l'un des établissements de crédit ou l'une des sociétés de financement habilités à cet effet ou l'une des institutions ou l'un des établissements mentionnés à l'article L. 518-1 du code monétaire et financier, une société d'assurances ou une société de caution mutuelle, habilités à donner caution."
+  }
+ ],
+ "grounding": {
+  "claims_total": 14,
+  "claims_supported": 10,
+  "claims_unsupported": 0,
+  "claims_unsourced": 4,
+  "score": 0.71
+ },
+ "_lang": "fr",
+ "number_warnings": [],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "R1317",
+   "text": "Le cautionnement prévu au 3° de l'article L. 131-15 ne peut être consenti que par l'un des établissements\nde crédit ou l'une des sociétés de financement habilités à cet effet ou l'une des institutions ou l'un des\nétablissements mentionnés à l'article L. 518-1 du code monétaire et financier, une société d'assurances ou\nune société de caution mutuelle, habilités à donner caution. \nLe cautionnement résulte d'une convention écrite qui, outre les conditions générales, précise notamment le\nmontant de la garantie accordée, les conditions de rémunération, les modalités de contrôle comptable ainsi\nque les contre-garanties éventuellement exigées par la caution.",
+   "chunk_text": "Le cautionnement prévu au 3° de l'article L. 131-15 ne peut être consenti que par l'un des établissements\nde crédit ou l'une des sociétés de financement habilités à cet effet ou l'une des institutions ou l'un des\nétablissements mentionnés à l'article L. 518-1 du code monétaire et financier, une société d'assurances ou\nune société de caution mutuelle, habilités à donner caution. \nLe cautionnement résulte d'une convention écrite qui, outre les conditions générales, précise notamment le\nmontant de la garantie accordée, les conditions de rémunération, les modalités de contrôle comptable ainsi\nque les contre-garanties éventuellement exigées par la caution.",
+   "chunk_idx": 0,
+   "score": 0.5050244644757003
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R1271",
+   "text": "Le contrat d'appui au projet d'entreprise pour la création ou la reprise d'une activité économique défini à\nl'article L. 127-1 :\n \n \n1° Fixe le programme de préparation à la création ou à la reprise et à la gestion d'une activité économique\nainsi que les engagements respectifs des parties contractantes, en distinguant d'une part les stipulations\nprévues jusqu'au début d'une activité économique au sens de l'article L. 127-4 et, d'autre part, les stipulations\napplicables après le début de cette activité ;\n \n \n2° Précise la nature, le montant et les conditions d'utilisation des moyens mis à la disposition du bénéficiaire\npar la personne morale responsable de l'appui ainsi que leur évolution éventuelle au cours de l'exécution du\ncontrat ;\n \n \n3° Prévoit, le cas échéant, les modalités de calcul ou le montant forfaitaire de la rétribution de la personne\nmorale responsable de l'appui ainsi que leur évolution éventuelle au cours de l'exécution du contrat ;\n \n \n4° Détermine la nature, le montant maximal et les conditions des engagements pris par le bénéficiaire à\nl'égard des tiers au cours de l'exécution du contrat ainsi que la partie qui en assume la charge financière à\ntitre définitif ;\n \n \n5° Détermine, après le début d'une activité économique, les modalités et la périodicité selon lesquelles la\npersonne responsable de l'appui est informée des données comptables du bénéficiaire ;\n \n \n6° Précise les modalités de rupture anticipée ;\n \n \n7° Peut prévoir, avant le début d'une activité économique, une rémunération du bénéficiaire du contrat ainsi\nque, le cas échéant, ses modalités de calcul et de versement ainsi que son montant ;\n \n \n8° Prévoit, après le début d'une activité économique, les conditions dans lesquelles le bénéficiaire du contrat\ns'acquitte auprès de la personne morale responsable de l'appui du règlement des sommes correspondant au\n\nmontant des cotisations et contributions sociales versées par celle-ci pour son compte en application du\ndeuxième alinéa de l'article L. 783-1 du code du travail.",
+   "chunk_text": "contrat ;\n3° Prévoit, le cas échéant, les modalités de calcul ou le montant forfaitaire de la rétribution de la personne\nmorale responsable de l'appui ainsi que leur évolution éventuelle au cours de l'exécution du contrat ;\n4° Détermine la nature, le montant maximal et les conditions des engagements pris par le bénéficiaire à\nl'égard des tiers au cours de l'exécution du contrat ainsi que la partie qui en assume la charge financière à\ntitre définitif ;\n5° Détermine, après le début d'une activité économique, les modalités et la périodicité selon lesquelles la\npersonne responsable de l'appui est informée des données comptables du bénéficiaire ;\n6° Précise les modalités de rupture anticipée ;\n7° Peut prévoir, avant le début d'une activité économique, une rémunération du bénéficiaire du contrat ainsi\nque, le cas échéant, ses modalités de calcul et de versement ainsi que son montant ;",
+   "chunk_idx": 1,
+   "score": 0.4810936076362373
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R32112",
+   "text": "La caution ou l'assureur délivre à l'opérateur de ventes volontaires de meubles aux enchères publiques une\nattestation de cautionnement ou d'assurance précisant la dénomination de l'établissement de crédit auprès\nduquel est ouvert le compte prévu au 1° de l'article L. 321-6, ainsi que le numéro de ce compte, le montant et\nla durée de la garantie accordée et les restrictions éventuelles apportées à celle-ci.",
+   "chunk_text": "La caution ou l'assureur délivre à l'opérateur de ventes volontaires de meubles aux enchères publiques une\nattestation de cautionnement ou d'assurance précisant la dénomination de l'établissement de crédit auprès\nduquel est ouvert le compte prévu au 1° de l'article L. 321-6, ainsi que le numéro de ce compte, le montant et\nla durée de la garantie accordée et les restrictions éventuelles apportées à celle-ci.",
+   "chunk_idx": 0,
+   "score": 0.46035944488229763
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R1318",
+   "text": "La caution ou l'assureur, selon le cas, délivre au courtier de marchandises assermenté une attestation de\ncautionnement ou d'assurance précisant la dénomination de l'établissement de crédit auprès duquel est ouvert\nle compte prévu au 1° de l'article L. 131-15 ainsi que le numéro de ce compte, le montant et la durée de la\ngarantie accordée et les restrictions éventuelles apportées à celle-ci.",
+   "chunk_text": "La caution ou l'assureur, selon le cas, délivre au courtier de marchandises assermenté une attestation de\ncautionnement ou d'assurance précisant la dénomination de l'établissement de crédit auprès duquel est ouvert\nle compte prévu au 1° de l'article L. 131-15 ainsi que le numéro de ce compte, le montant et la durée de la\ngarantie accordée et les restrictions éventuelles apportées à celle-ci.",
+   "chunk_idx": 0,
+   "score": 0.4535288658958556
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R32110",
+   "text": "Le cautionnement prévu au 3° de l'article L. 321-6 ne peut être consenti que par l'un des établissements\nde crédit ou l'une des sociétés de financement habilités à cet effet ou l'une des institutions ou l'un des\nétablissements mentionnés à l'article L. 518-1 du code monétaire et financier, une société d'assurances ou\nune société de caution mutuelle, habilités à donner caution.",
+   "chunk_text": "Le cautionnement prévu au 3° de l'article L. 321-6 ne peut être consenti que par l'un des établissements\nde crédit ou l'une des sociétés de financement habilités à cet effet ou l'une des institutions ou l'un des\nétablissements mentionnés à l'article L. 518-1 du code monétaire et financier, une société d'assurances ou\nune société de caution mutuelle, habilités à donner caution.",
+   "chunk_idx": 0,
+   "score": 0.4512933832842152
+  }
+ ],
+ "_pages": 4
+}

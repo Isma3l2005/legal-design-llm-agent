@@ -1,0 +1,528 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE DISTRIBUTION EXCLUSIVE",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Ce contrat de distribution exclusive engage le Fournisseur à fournir ses parfums au Distributeur, qui s'engage à les vendre exclusivement en France métropolitaine pendant cinq ans, avec obligations de promotion, stock, service après‑vente et chiffre d'affaires minimum. Le prix est fixé par le barème, l'exclusivité est garantie, et des clauses de résiliation, non‑concurrence et pénalité sont prévues.",
+ "sections": [
+  {
+   "title": "Article 1 — OBJET ET TERRITOIRE",
+   "text": "Le Fournisseur confie au Distributeur, qui accepte, la distribution exclusive de ses gammes de parfumerie sur le territoire de la France métropolitaine, à l'exclusion de tout autre distributeur conventionné pour ledit territoire.",
+   "key_points": [
+    "Distribution exclusive en France métropolitaine",
+    "Exclusion de tout autre distributeur conventionné"
+   ],
+   "claims": [
+    {
+     "text": "Le Fournisseur confie au Distributeur la distribution exclusive de ses gammes de parfumerie sur la France métropolitaine.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    },
+    {
+     "text": "Le Distributeur accepte cette distribution exclusive.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    },
+    {
+     "text": "La distribution est exclusive, excluant tout autre distributeur conventionné.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Article 2 — DURÉE",
+   "text": "Le présent contrat est conclu pour une durée de cinq (5) ans à compter du [DATE]. Il se renouvellera par tacite reconduction par périodes successives d'un (1) an, sauf dénonciation dans les formes de l'article 6.",
+   "key_points": [
+    "Durée initiale de 5 ans",
+    "Renouvellement tacite annuel",
+    "Préavis de résiliation de 6 mois"
+   ],
+   "claims": [
+    {
+     "text": "Le contrat dure 5 ans à compter du [DATE].",
+     "sources": [],
+     "quote": "",
+     "kind": "duree",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    },
+    {
+     "text": "Il se renouvellera tacitement par périodes d'un an.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    },
+    {
+     "text": "La résiliation avant l'échéance nécessite un préavis de 6 mois.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Article 3 — OBLIGATIONS DU DISTRIBUTEUR",
+   "text": "Le Distributeur s'engage à promouvoir activement les produits, à tenir un stock représentatif, à assurer le service après‑vente et à réaliser un chiffre d'affaires annuel minimum de 150 000 euros hors taxes. Le défaut d'atteinte des objectifs deux années consécutives pourra justifier la résiliation du contrat par le Fournisseur.",
+   "key_points": [
+    "Promotion, stock, service après‑vente",
+    "CA minimum annuel de 150 000 € HT",
+    "Résiliation possible après deux années d'échec"
+   ],
+   "claims": [
+    {
+     "text": "Le défaut d'atteinte des objectifs deux années consécutives peut justifier la résiliation par le Fournisseur.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Article 4 — PRIX",
+   "text": "Les prix de vente au Distributeur sont ceux du barème en vigueur. Le Fournisseur se borne à communiquer des prix de revente recommandés, toute clause imposant un prix minimal de revente étant proscrite par l'article L. 442-6 du code de commerce.",
+   "key_points": [
+    "Prix selon barème en vigueur",
+    "Recommandation de prix, pas de prix minimal"
+   ],
+   "claims": [
+    {
+     "text": "Les prix de vente au Distributeur sont ceux du barème en vigueur.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    },
+    {
+     "text": "Le Fournisseur communique des prix de revente recommandés.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Article 5 — EXCLUSIVITÉ",
+   "text": "Pendant la durée du contrat, le Fournisseur s'interdit de vendre les produits sur le territoire à tout autre distributeur, et le Distributeur s'interdit de distribuer des produits concurrents de même nature. Le refus de vente ou la rupture brutale des relations commerciales établies demeurent régis par l'article L. 442-1 du code de commerce.",
+   "key_points": [
+    "Interdiction de vente par le Fournisseur à d'autres distributeurs",
+    "Interdiction de produits concurrents par le Distributeur",
+    "Règles de refus de vente et rupture brutale"
+   ],
+   "claims": []
+  },
+  {
+   "title": "Article 6 — RÉSILIATION",
+   "text": "Chacune des parties pourra résilier le contrat à l'échéance, moyennant un préavis de six (6) mois notifié par lettre recommandée. En cas de manquement grave, la résiliation pourra être immédiate, sans préjudice de dommages et intérêts.",
+   "key_points": [
+    "Préavis de 6 mois pour résiliation à l'échéance",
+    "Résiliation immédiate en cas de manquement grave"
+   ],
+   "claims": [
+    {
+     "text": "Chaque partie peut résilier le contrat à l'échéance avec un préavis de six mois.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    },
+    {
+     "text": "En cas de manquement grave, la résiliation peut être immédiate.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Article 7 — NON-CONCURRENCE POST-CONTRACTUELLE",
+   "text": "Pendant [NON-CONCURRENCE] suivant l'expiration du contrat, le Distributeur s'interdit toute activité de distribution de parfumerie sur le territoire. Cette stipulation est assortie du versement d'une contrepartie mensuelle égale à 30 % de la dernière rémunération moyenne mensuelle perçue.",
+   "key_points": [
+    "Interdiction de distribution post‑contrat",
+    "Contrepartie mensuelle de 30 %"
+   ],
+   "claims": [
+    {
+     "text": "Cette stipulation est assortie d'une contrepartie mensuelle égale à 30 % de la dernière rémunération moyenne mensuelle perçue.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Article 8 — CLAUSE PÉNALE",
+   "text": "Le manquement à l'exclusivité exposera son auteur au paiement d'une indemnité forfaitaire de [CLAUSE PÉNALE], les dommages et intérêts complémentaires restant ouverts.",
+   "key_points": [
+    "Indemnité forfaitaire pour manquement à l'exclusivité",
+    "Droits aux dommages et intérêts complémentaires"
+   ],
+   "claims": [
+    {
+     "text": "Le manquement à l'exclusivité expose l'auteur à une indemnité forfaitaire de [CLAUSE PÉNALE].",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    },
+    {
+     "text": "Les dommages et intérêts complémentaires restent ouverts.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": null
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Exclusivité",
+   "level": "high",
+   "deadline": null,
+   "sources": [],
+   "basis": "Article 5",
+   "basis_refs": []
+  },
+  {
+   "label": "Non-concurrence post-contractuelle",
+   "level": "high",
+   "deadline": null,
+   "sources": [],
+   "basis": "Article 7",
+   "basis_refs": []
+  },
+  {
+   "label": "Clause pénale",
+   "level": "medium",
+   "deadline": null,
+   "sources": [],
+   "basis": "Article 8",
+   "basis_refs": []
+  },
+  {
+   "label": "Résiliation immédiate en cas de manquement grave",
+   "level": "high",
+   "deadline": null,
+   "sources": [],
+   "basis": "Article 6",
+   "basis_refs": []
+  },
+  {
+   "label": "Renouvellement tacite",
+   "level": "medium",
+   "deadline": null,
+   "sources": [],
+   "basis": "Article 2",
+   "basis_refs": []
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Obligations",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Prix",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Renouvellement",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Non‑concurrence",
+    "role": "action"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "A",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "E",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 202,
+  "_used_w": 390
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 2,
+   "priority": 1,
+   "why": "Durée et renouvellement du contrat",
+   "spec": {
+    "milestones": [
+     {
+      "date": "J0",
+      "label": "Signature",
+      "status": "past"
+     },
+     {
+      "date": "J+5 ans",
+      "label": "Fin première période",
+      "status": "future"
+     },
+     {
+      "date": "J+6 ans",
+      "label": "Renouvellement tacite",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 5,
+   "priority": 2,
+   "why": "Exposition aux risques contractuels",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Exclusivité",
+      "level": "high",
+      "description": "Violation possible",
+      "deadline": null
+     },
+     {
+      "concept": "Non-concurrence",
+      "level": "high",
+      "description": "Obligation post‑contrat",
+      "deadline": null
+     },
+     {
+      "concept": "Clause pénale",
+      "level": "medium",
+      "description": "Indemnité forfaitaire",
+      "deadline": null
+     }
+    ]
+   }
+  },
+  {
+   "type": "flowchart",
+   "anchor": 1,
+   "priority": 3,
+   "why": "Processus de mise en œuvre du contrat",
+   "spec": {
+    "nodes": [
+     {
+      "id": "A",
+      "label": "Signature",
+      "role": "action"
+     },
+     {
+      "id": "B",
+      "label": "Obligations",
+      "role": "action"
+     },
+     {
+      "id": "E",
+      "label": "Prix",
+      "role": "action"
+     },
+     {
+      "id": "C",
+      "label": "Renouvellement",
+      "role": "action"
+     },
+     {
+      "id": "D",
+      "label": "Non‑concurrence",
+      "role": "action"
+     }
+    ],
+    "edges": [
+     {
+      "from": "A",
+      "to": "B",
+      "label": ""
+     },
+     {
+      "from": "A",
+      "to": "E",
+      "label": ""
+     },
+     {
+      "from": "B",
+      "to": "C",
+      "label": ""
+     },
+     {
+      "from": "E",
+      "to": "C",
+      "label": ""
+     },
+     {
+      "from": "C",
+      "to": "D",
+      "label": ""
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 14,
+  "claims_supported": 0,
+  "claims_unsupported": 0,
+  "claims_unsourced": 14,
+  "claims_rebound_clause": 0,
+  "claims_rebound_law": 0,
+  "claims_downgraded": 0,
+  "score": 0.0
+ },
+ "_lang": "fr",
+ "number_warnings": [],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L4426",
+   "text": "Est puni d'une amende de 15 000 € le fait par toute personne d'imposer, directement ou indirectement, un\ncaractère minimal au prix de revente d'un produit ou d'un bien, au prix d'une prestation de service ou à une\nmarge commerciale.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L4421",
+   "text": "I.-Engage la responsabilité de son auteur et l'oblige à réparer le préjudice causé le fait, dans le cadre de la\nnégociation commerciale, de la conclusion ou de l'exécution d'un contrat, par toute personne exerçant des\nactivités de production, de distribution ou de services :\n \n1° D'obtenir ou de tenter d'obtenir de l'autre partie un avantage ne correspondant à aucune contrepartie ou\nmanifestement disproportionné au regard de la valeur de la contrepartie consentie ;\n \n2° De soumettre ou de tenter de soumettre l'autre partie à des obligations créant un déséquilibre significatif\ndans les droits et obligations des parties ;\n \n3° D'imposer des pénalités logistiques ne respectant pas l'article L. 441-17 ;\n \n4° De pratiquer, à l'égard de l'autre partie, ou d'obtenir d'elle des prix, des délais de paiement, des conditions\nde vente ou des modalités de vente ou d'achat discriminatoires et non justifiés par des contreparties réelles\nprévues par la convention mentionnée à l'article L. 441-4 en créant, de ce fait, pour ce partenaire, un\ndésavantage ou un avantage dans la concurrence ;\n \n5° De ne pas avoir mené de bonne foi les négociations commerciales conformément à l'article L. 441-4,\nayant eu pour conséquence de ne pas aboutir à la conclusion d'un contrat dans le respect de la date butoir\nprévue à l'article L. 441-3.\n \nII.-Engage la responsabilité de son auteur et l'oblige à réparer le préjudice causé le fait, par toute\npersonne exerçant des activités de production, de distribution ou de services de rompre brutalement,\nmême partiellement, une relation commerciale établie, en l'absence d'un préavis écrit qui tienne compte\nnotamment de la durée de la relation commerciale, en référence aux usages du commerce ou aux accords\ninterprofessionnels, et, pour la détermination du prix applicable durant sa durée, des conditions économiques\ndu marché sur lequel opèrent les parties.\n \nEn cas de litige entre les parties sur la durée du préavis, la responsabilité de l'auteur de la rupture ne peut être\nengagée du chef d'une durée insuffisante dès lors qu'il a respecté un préavis de dix-huit mois.\n \nLes dispositions du présent II ne font pas obstacle à la faculté de résiliation sans préavis, en cas d'inexécution\npar l'autre partie de ses obligations ou en cas de force majeure.\n \n\nIII.-Engage la responsabilité de son auteur et l'oblige à réparer le préjudice causé le fait, par toute personne\nproposant un service d'intermédiation en ligne au sens du règlement (UE) 2019/1150 du Parlement européen\net du Conseil du 20 juin 2019 promouvant l'équité et la transparence pour les entreprises utilisatrices de\nservices d'intermédiation en ligne, de ne pas respecter les obligations expressément prévues par le même\nrèglement. \nToute clause ou pratique non expressément visée par ledit règlement est régie par les autres dispositions du\nprésent titre.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L4417",
+   "text": "I.-Le contrat conclu entre un fournisseur et un distributeur portant sur la conception et la production de\nproduits alimentaires selon des modalités répondant aux besoins particuliers de l'acheteur et vendus sous\nmarque de distributeur mentionne le prix ou les critères et modalités de détermination du prix d'achat des\nproduits agricoles entrant dans la composition de ces produits alimentaires.\n \nLa détermination du prix tient compte des efforts d'innovation réalisés par le fabricant à la demande du\ndistributeur. La négociation du prix ne porte pas sur la part, dans le prix proposé par le fabricant, du prix des\nmatières premières agricoles et des produits transformés mentionnés au I de l'article L. 441-1-1.\n \nLe contrat comporte une clause de révision automatique des prix en fonction de la variation du coût de\nla matière première agricole ou des produits transformés soumis au I de l'article L. 441-1-1 du présent\ncode entrant dans la composition des produits alimentaires. Les parties déterminent librement la formule\nde révision, en tenant compte notamment des indicateurs relatifs aux coûts de production en agriculture\nmentionnés au III de l'article L. 631-24 du code rural et de la pêche maritime.\n \nLe distributeur peut demander au fabricant de mandater un tiers indépendant pour attester, sous quinze\njours, l'exactitude de la variation du coût de la matière première agricole supportée par le fabricant. Dans\nce cas, le fabricant remet au tiers indépendant, sous dix jours, les pièces justifiant l'exactitude de ces\néléments. Les frais d'intervention du tiers indépendant sont à la charge du distributeur. En cas d'inexactitude\nou de tromperie volontaire de la part du fabricant quant à la variation du coût de la matière première\nagricole ou du produit transformé, constatée par le tiers indépendant et entraînant l'impossibilité de délivrer\nl'attestation mentionnée à la première phrase du présent alinéa, ces frais sont à la charge du fabricant. Le\ntiers indépendant est astreint au secret professionnel pour les faits, actes et renseignements dont il a pu avoir\nconnaissance à raison de ses fonctions.\n \nI bis A.-Lorsque le contrat porte sur une période supérieure à douze mois, il fixe une date annuelle à laquelle\nle prix est renégocié pour tenir compte des fluctuations des prix des matières premières entrant dans la\ncomposition du produit.\n \nLa négociation ne porte pas sur la part, dans le prix proposé par le fabricant à l'occasion de cette\nrenégociation, que représente le prix des matières premières agricoles et des produits transformés composés\nde plus de 50 % de matières premières agricoles qui entrent dans la composition du produit. Le dernier alinéa\ndu I du présent article s'applique lors de cette renégociation.\n \nI bis.-En cas d'appel d'offres portant sur la conception et la production de produits alimentaires selon des\nmodalités répondant aux besoins particuliers de l'acheteur et vendus sous marque de distributeur, l'appel\nd'offres comporte un engagement du distributeur relatif au volume prévisionnel qu'il souhaite faire produire.\n \nI ter.-Le contrat mentionné au I comporte une clause relative au volume prévisionnel que le distributeur\ns'engage à faire produire sur une période donnée ainsi qu'un délai raisonnable de prévenance permettant au\nfabricant d'anticiper des éventuelles variations de volume.\n \nI quater.-Le contrat définit la durée minimale du préavis contractuel à respecter en cas de rupture de la\nrelation contractuelle. Il prévoit le sort et les modalités d'écoulement des emballages et des produits finis en\ncas de cessation de contrat.\n \nII.-L'obligation prévue au I s'applique uniquement lorsque la vente des produits agricoles fait l'objet d'un\ncontrat écrit. Elle s'applique, le cas échéant, lorsque le vendeur est une société mentionnée à l'article L. 521-1\ndu code rural et de la pêche maritime.\n \n\nIII.-Le contrat mentionné au I comporte une clause de répartition entre le distributeur et le fournisseur des\ndifférents coûts additionnels survenant au cours de l'exécution du contrat.\n \nIV.-Aucune dépense liée aux opérations promotionnelles d'un produit vendu sous marque de distributeur ne\npeut être mise à la charge du fabricant.\n \nV.-Le contrat établit un système d'alerte et d'échanges d'informations périodiques entre le distributeur et le\nfabricant afin d'optimiser les conditions d'approvisionnement et de limiter les risques de ruptures.\n \nVI.-Tout manquement au présent article est passible d'une amende administrative dont le montant ne peut\nexcéder 75 000 € pour une personne physique et 375 000 € pour une personne morale.\n \nLe maximum de l'amende encourue est porté à 150 000 € pour une personne physique et à 750 000 € pour\nune personne morale en cas de réitération du manquement dans un délai de deux ans à compter de la date à\nlaquelle la première décision de sanction est devenue définitive.\n\nconcurrence et d'autres pratiques prohibées.\nChapitre Ier : De la transparence dans la relation commerciale\n\ncommerciale\nSous-",
+   "chunk_text": "de contrat.\nII.-L'obligation prévue au I s'applique uniquement lorsque la vente des produits agricoles fait l'objet d'un\ncontrat écrit. Elle s'applique, le cas échéant, lorsque le vendeur est une société mentionnée à l'article L. 521-1\ndu code rural et de la pêche maritime.\nIII.-Le contrat mentionné au I comporte une clause de répartition entre le distributeur et le fournisseur des\ndifférents coûts additionnels survenant au cours de l'exécution du contrat.\nIV.-Aucune dépense liée aux opérations promotionnelles d'un produit vendu sous marque de distributeur ne\npeut être mise à la charge du fabricant.\nV.-Le contrat établit un système d'alerte et d'échanges d'informations périodiques entre le distributeur et le\nfabricant afin d'optimiser les conditions d'approvisionnement et de limiter les risques de ruptures.",
+   "chunk_idx": 5,
+   "score": 0.6652778443723774
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L4413",
+   "text": "I.-Une convention écrite conclue entre le fournisseur, à l'exception des fournisseurs de produits mentionnés\nà l'article L. 443-2, et le distributeur ou le prestataire de services mentionne les obligations réciproques\nauxquelles se sont engagées les parties à l'issue de la négociation commerciale, dans le respect des articles\nL. 442-1 à L. 442-3. Cette convention est établie soit dans un document unique, soit dans un ensemble formé\npar un contrat-cadre et des contrats d'application.\n \nI bis.-Les obligations réciproques en matière de logistique auxquelles s'engagent le fournisseur et le\ndistributeur ou le prestataire de service, notamment le montant des pénalités mentionnées à l'article L.\n441-17 et les modalités de détermination de ce montant, font l'objet d'une convention écrite, distincte de celle\nmentionnée au I du présent article. Les dispositions du IV du présent article relatives à l'échéance du 1er\nmars ne s'appliquent pas à cette convention.\n \nL'arrivée à échéance ou la résiliation de la convention mentionnée au premier alinéa du présent I bis ne peut\nentraîner la résiliation automatique, le cas échéant, de la convention écrite mentionnée au I.\n \nII.-Sans préjudice des articles L. 442-1 à L. 442-3, tout avenant à la convention mentionnée au I fait l'objet\nd'un écrit qui mentionne l'élément nouveau le justifiant.\n \nIII.-La convention mentionnée au I fixe, aux fins de concourir à la détermination du prix convenu, les\nobligations suivantes :\n \n1° Les conditions de l'opération de vente des produits ou des prestations de services, y compris les réductions\nde prix, et le cas échéant les types de situation dans lesquelles et les modalités selon lesquelles des conditions\ndérogatoires de l'opération de vente sont susceptibles d'être appliquées ;\n \n2° Les services de coopération commerciale, propres à favoriser la commercialisation des produits\nou services du fournisseur, que le distributeur ou le prestataire de service lui rend, ne relevant pas des\nobligations d'achat et de vente, en précisant l'objet, la date prévue, les modalités d'exécution, la rémunération\n\nde ces services ainsi que les produits ou services auxquels ils se rapportent et la rémunération globale\nafférente à l'ensemble de ces obligations ;\n \n3° Les autres obligations destinées à favoriser la relation commerciale entre le fournisseur et le distributeur\nou le prestataire de services, en précisant pour chacune l'objet, la date prévue et les modalités d'exécution,\nainsi que la rémunération ou la réduction de prix globale afférente à l'ensemble de ces obligations.\n \n4° L'objet, la date, les modalités d'exécution, la rémunération et les produits auxquels il se rapporte de tout\nservice ou obligation relevant d'un accord conclu avec une entité juridique située en dehors du territoire\nfrançais, avec laquelle le distributeur est directement ou indirectement lié.\n \nIV.-La convention mentionnée au I est conclue pour une durée d'un an, de deux ans ou de trois ans, au plus\ntard le 1er mars de l'année pendant laquelle elle prend effet ou dans les deux mois suivant le point de départ\nde la période de commercialisation des produits ou des services soumis à un cycle de commercialisation\nparticulier. Lorsqu'elle est conclue pour une durée de deux ou de trois ans, elle fixe les modalités selon\nlesquelles le prix convenu est révisé. Ces modalités peuvent prévoir la prise en compte d'un ou de plusieurs\nindicateurs disponibles reflétant l'évolution du prix des facteurs de production.\n \nV.-Le fournisseur communique ses conditions générales de vente au distributeur dans un délai raisonnable\navant le 1er mars ou, pour les produits ou services soumis à un cycle de commercialisation particulier, avant\nle point de départ de la période de commercialisation.",
+   "chunk_text": "ations ;\n3° Les autres obligations destinées à favoriser la relation commerciale entre le fournisseur et le distributeur\nou le prestataire de services, en précisant pour chacune l'objet, la date prévue et les modalités d'exécution,\nainsi que la rémunération ou la réduction de prix globale afférente à l'ensemble de ces obligations.\n4° L'objet, la date, les modalités d'exécution, la rémunération et les produits auxquels il se rapporte de tout\nservice ou obligation relevant d'un accord conclu avec une entité juridique située en dehors du territoire\nfrançais, avec laquelle le distributeur est directement ou indirectement lié.\nIV.-La convention mentionnée au I est conclue pour une durée d'un an, de deux ans ou de trois ans, au plus\ntard le 1er mars de l'année pendant laquelle elle prend effet ou dans les deux mois suivant le point de départ",
+   "chunk_idx": 3,
+   "score": 0.6551966001222166
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L4415",
+   "text": "Une convention écrite est établie, dans le respect des articles L. 441-1 et L. 442-1 à L. 442-3, pour tout\nachat de produits manufacturés, fabriqués à la demande de l'acheteur en vue d'être intégrés dans sa propre\nproduction, dont le montant est supérieur à un seuil fixé par décret. Elle mentionne les conditions convenues\nentre les parties, notamment :\n \n1° L'objet de la convention et les obligations respectives des parties ;\n \n2° Le prix ou les modalités de sa détermination ;\n \n3° Les conditions de facturation et de règlement ;\n \n4° Les responsabilités respectives des parties et les garanties, telles que, le cas échéant, les modalités\nd'application d'une réserve de propriété ;\n \n5° Les règles régissant la propriété intellectuelle entre les parties lorsque la nature de la convention le\njustifie ;\n \n6° La durée de la convention ainsi que les modalités de sa résiliation ;\n \n7° Les modalités de règlement des différends quant à l'exécution de la convention et, si les parties décident\nd'y recourir, les modalités de mise en place d'une médiation.",
+   "chunk_text": "orsque la nature de la convention le\njustifie ;\n6° La durée de la convention ainsi que les modalités de sa résiliation ;\n7° Les modalités de règlement des différends quant à l'exécution de la convention et, si les parties décident\nd'y recourir, les modalités de mise en place d'une médiation.",
+   "chunk_idx": 1,
+   "score": 0.6551352309634938
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L62213",
+   "text": "I. - Nonobstant toute disposition légale ou toute clause contractuelle, aucune indivisibilité, résiliation ou\nrésolution d'un contrat en cours ne peut résulter du seul fait de l'ouverture d'une procédure de sauvegarde.\n \nLe cocontractant doit remplir ses obligations malgré le défaut d'exécution par le débiteur d'engagements\nantérieurs au jugement d'ouverture. Le défaut d'exécution de ces engagements n'ouvre droit au profit des\ncréanciers qu'à déclaration au passif.\n \nII. - L'administrateur a seul la faculté d'exiger l'exécution des contrats en cours en fournissant la prestation\npromise au cocontractant du débiteur.\n \nAu vu des documents prévisionnels dont il dispose, l'administrateur s'assure, au moment où il demande\nl'exécution du contrat, qu'il disposera des fonds nécessaires pour assurer le paiement en résultant. S'il s'agit\nd'un contrat à exécution ou paiement échelonnés dans le temps, l'administrateur y met fin s'il lui apparaît\nqu'il ne disposera pas des fonds nécessaires pour remplir les obligations du terme suivant.\n \nIII. - Le contrat en cours est résilié de plein droit :\n \n1° Après une mise en demeure de prendre parti sur la poursuite du contrat adressée par le cocontractant à\nl'administrateur et restée plus d'un mois sans réponse. Avant l'expiration de ce délai, le juge-commissaire\npeut impartir à l'administrateur un délai plus court ou lui accorder une prolongation, qui ne peut excéder\ndeux mois, pour se prononcer ;\n \n2° A défaut de paiement dans les conditions définies au II et d'accord du cocontractant pour poursuivre\nles relations contractuelles. En ce cas, le ministère public, l'administrateur, le mandataire judiciaire ou un\ncontrôleur peut saisir le tribunal aux fins de mettre fin à la période d'observation.\n \n\nIV. - A la demande de l'administrateur, la résiliation est prononcée par le juge-commissaire si elle est\nnécessaire à la sauvegarde du débiteur et ne porte pas une atteinte excessive aux intérêts du cocontractant.\n \nV. - Si l'administrateur n'use pas de la faculté de poursuivre le contrat ou y met fin dans les conditions du II\nou encore si la résiliation est prononcée en application du IV, l'inexécution peut donner lieu à des dommages\net intérêts au profit du cocontractant, dont le montant doit être déclaré au passif. Le cocontractant peut\nnéanmoins différer la restitution des sommes versées en excédent par le débiteur en exécution du contrat\njusqu'à ce qu'il ait été statué sur les dommages et intérêts.\n \nVI. - Les dispositions du présent article ne concernent pas les contrats de travail. Elles ne concernent pas non\nplus le contrat de fiducie, à l'exception de la convention en exécution de laquelle le débiteur conserve l'usage\nou la jouissance de biens ou droits transférés dans un patrimoine fiduciaire.",
+   "chunk_text": "demande\nl'exécution du contrat, qu'il disposera des fonds nécessaires pour assurer le paiement en résultant. S'il s'agit\nd'un contrat à exécution ou paiement échelonnés dans le temps, l'administrateur y met fin s'il lui apparaît\nqu'il ne disposera pas des fonds nécessaires pour remplir les obligations du terme suivant.\nIII. - Le contrat en cours est résilié de plein droit :\n1° Après une mise en demeure de prendre parti sur la poursuite du contrat adressée par le cocontractant à\nl'administrateur et restée plus d'un mois sans réponse. Avant l'expiration de ce délai, le juge-commissaire\npeut impartir à l'administrateur un délai plus court ou lui accorder une prolongation, qui ne peut excéder\ndeux mois, pour se prononcer ;\n2° A défaut de paiement dans les conditions définies au II et d'accord du cocontractant pour poursuivre",
+   "chunk_idx": 1,
+   "score": 0.6539387745644661
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L44117",
+   "text": "I.-Le contrat peut prévoir la fixation de pénalités infligées au fournisseur en cas d'inexécution d'engagements\ncontractuels. Il prévoit une marge d'erreur suffisante au regard du volume de livraisons prévues par le\ncontrat. Un délai suffisant doit être respecté pour informer l'autre partie en cas d'aléa.\n \nLes pénalités infligées au fournisseur par le distributeur sont proportionnées au préjudice subi au regard\nde l'inexécution d'engagements contractuels, dans la limite d'un plafond équivalent à 2 % de la valeur des\nproduits commandés relevant de la catégorie de produits au sein de laquelle l'inexécution d'engagements\ncontractuels a été constatée.\n \nAucune pénalité logistique ne peut être infligée pour l'inexécution d'engagements contractuels survenue plus\nd'un an auparavant.\n \nIl est interdit de procéder au refus ou au retour de marchandises, sauf en cas de non-conformité de celles-ci\nou de non-respect de la date de livraison.\n \nLorsque le distributeur, conformément au premier alinéa du présent I, transmet au fournisseur un avis de\npénalité logistique en raison d'une inexécution d'engagement contractuel, il apporte en même temps, par\ntout moyen, la preuve du manquement constaté et celle du préjudice subi. Le fournisseur dispose d'un délai\nraisonnable pour vérifier et, le cas échéant, contester la réalité du grief correspondant.\n \nIl est interdit de déduire d'office du montant de la facture établie par le fournisseur les pénalités ou rabais\ncorrespondant au non-respect d'un engagement contractuel.\n \nSeules les situations ayant entraîné des ruptures de stocks peuvent justifier l'application de pénalités\nlogistiques. Par dérogation, le distributeur peut infliger des pénalités logistiques dans d'autres cas dès lors\nqu'il démontre et documente par écrit l'existence d'un préjudice.\n \nDès lors qu'il est envisagé d'infliger des pénalités logistiques, il est tenu compte des circonstances\nindépendantes de la volonté des parties. En cas de force majeure, aucune pénalité logistique ne peut être\ninfligée.\n \nII.-Le distributeur ne peut exiger du fournisseur un délai de paiement des pénalités mentionnées au présent\narticle inférieur au délai de paiement qu'il applique à compter de la réception des marchandises.\n \n\nIII.-En cas de situation exceptionnelle, extérieure aux distributeurs et aux fournisseurs, affectant gravement\nles chaînes d'approvisionnement dans un ou plusieurs secteurs, l'application des pénalités logistiques\nprévues par les contrats conclus en application du présent titre entre les distributeurs et le ou les fournisseurs\nintervenant dans ces secteurs et concernés par ladite situation peut être suspendue par décret en Conseil\nd'Etat, pour une durée maximale de six mois renouvelable.\n \nIV.-Le présent article n'est pas applicable aux relations commerciales avec les grossistes au sens du II de\nl'article L. 441-4.",
+   "chunk_text": "handises.\nIII.-En cas de situation exceptionnelle, extérieure aux distributeurs et aux fournisseurs, affectant gravement\nles chaînes d'approvisionnement dans un ou plusieurs secteurs, l'application des pénalités logistiques\nprévues par les contrats conclus en application du présent titre entre les distributeurs et le ou les fournisseurs\nintervenant dans ces secteurs et concernés par ladite situation peut être suspendue par décret en Conseil\nd'Etat, pour une durée maximale de six mois renouvelable.\nIV.-Le présent article n'est pas applicable aux relations commerciales avec les grossistes au sens du II de\nl'article L. 441-4.",
+   "chunk_idx": 3,
+   "score": 0.6472178331713688
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L44131",
+   "text": "I.-La convention écrite conclue soit entre le fournisseur et le grossiste, défini au I de l'article L. 441-1-2,\nsoit entre le grossiste et le distributeur ou le prestataire de services mentionne les obligations réciproques\nauxquelles se sont engagées les parties à l'issue de la négociation commerciale, dans le respect des articles\nL. 442-1 à L. 442-3. Cette convention est établie soit dans un document unique, soit dans un ensemble formé\npar un contrat-cadre et des contrats d'application.\n \nII.-Sans préjudice des articles L. 442-1 à L. 442-3, tout avenant à la convention mentionnée au I du présent\narticle fait l'objet d'un écrit qui mentionne l'élément nouveau le justifiant.\n \nIII.-La convention mentionnée au I fixe, aux fins de concourir à la détermination du prix convenu, les\nobligations suivantes :\n \n1° Les conditions de l'opération de vente des produits ou des prestations de services, y compris les réductions\nde prix et, le cas échéant, les types de situation et les modalités selon lesquelles des conditions dérogatoires\nde l'opération de vente sont susceptibles d'être appliquées ;\n \n2° Les services de coopération commerciale, propres à favoriser la commercialisation des produits ou\ndes services du fournisseur, que le grossiste lui rend, ou des produits ou des services du grossiste, que le\ndistributeur ou le prestataire de services lui rend, ne relevant pas des obligations d'achat et de vente, en\nprécisant l'objet, la date prévue, les modalités d'exécution et la rémunération de ces services ainsi que les\nproduits ou les services auxquels ils se rapportent et la rémunération globale afférente à l'ensemble de ces\nobligations ;\n \n3° Les autres obligations destinées à favoriser la relation commerciale, soit entre le fournisseur et le\ngrossiste, soit entre le grossiste et le distributeur ou le prestataire de services, en précisant pour chacune\nl'objet, la date prévue et les modalités d'exécution, ainsi que la rémunération ou la réduction de prix globale\nafférente à l'ensemble de ces obligations ;\n \n\n4° L'objet, la date, les modalités d'exécution, la rémunération et les produits auxquels se rapporte tout service\nou toute obligation relevant d'un accord conclu avec une entité juridique située en dehors du territoire\nfrançais, avec laquelle le distributeur est directement ou indirectement lié.\n \nIV.-La convention mentionnée au I est conclue pour une durée d'un an, de deux ans ou de trois ans, au plus\ntard le 1er mars de l'année pendant laquelle elle prend effet ou dans les deux mois suivant le point de départ\nde la période de commercialisation des produits ou des services soumis à un cycle de commercialisation\nparticulier. Lorsqu'elle est conclue pour une durée de deux ou de trois ans, elle fixe les modalités selon\nlesquelles le prix convenu est révisé. Ces modalités peuvent prévoir la prise en compte d'un ou de plusieurs\nindicateurs disponibles reflétant l'évolution du prix des facteurs de production.\n \nV.-Le fournisseur, dans sa relation avec le grossiste, et le grossiste, dans sa relation avec le distributeur ou\nle prestataire de services, communiquent leurs conditions générales de vente définies à l'article L. 441-1-2,\ndans un délai raisonnable avant le 1er mars ou, pour les produits ou les services soumis à un cycle de\ncommercialisation particulier, avant le point de départ de la période de commercialisation.\n \nVI.-Les articles L. 441-4 et L. 443-8 ne sont pas applicables aux grossistes tant dans leurs relations avec les\nfournisseurs que dans leurs relations avec les distributeurs ou les prestataires de services.",
+   "chunk_text": "te tout service\nou toute obligation relevant d'un accord conclu avec une entité juridique située en dehors du territoire\nfrançais, avec laquelle le distributeur est directement ou indirectement lié.\nIV.-La convention mentionnée au I est conclue pour une durée d'un an, de deux ans ou de trois ans, au plus\ntard le 1er mars de l'année pendant laquelle elle prend effet ou dans les deux mois suivant le point de départ\nde la période de commercialisation des produits ou des services soumis à un cycle de commercialisation\nparticulier. Lorsqu'elle est conclue pour une durée de deux ou de trois ans, elle fixe les modalités selon\nlesquelles le prix convenu est révisé. Ces modalités peuvent prévoir la prise en compte d'un ou de plusieurs\nindicateurs disponibles reflétant l'évolution du prix des facteurs de production.",
+   "chunk_idx": 3,
+   "score": 0.640361677533216
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L4202",
+   "text": "Est prohibée, dans les conditions prévues à l'article L. 420-1, l'exploitation abusive par une entreprise ou\nun groupe d'entreprises d'une position dominante sur le marché intérieur ou une partie substantielle de\ncelui-ci. Ces abus peuvent notamment consister en refus de vente, en ventes liées ou en conditions de vente\ndiscriminatoires ainsi que dans la rupture de relations commerciales établies, au seul motif que le partenaire\nrefuse de se soumettre à des conditions commerciales injustifiées.\n \nEst en outre prohibée, dès lors qu'elle est susceptible d'affecter le fonctionnement ou la structure de la\nconcurrence, l'exploitation abusive par une entreprise ou un groupe d'entreprises de l'état de dépendance\néconomique dans lequel se trouve à son égard une entreprise cliente ou fournisseur. Ces abus peuvent\nnotamment consister en refus de vente, en ventes liées, en pratiques discriminatoires visées aux articles L.\n442-1 à L. 442-3 ou en accords de gamme.",
+   "chunk_text": "Est prohibée, dans les conditions prévues à l'article L. 420-1, l'exploitation abusive par une entreprise ou\nun groupe d'entreprises d'une position dominante sur le marché intérieur ou une partie substantielle de\ncelui-ci. Ces abus peuvent notamment consister en refus de vente, en ventes liées ou en conditions de vente\ndiscriminatoires ainsi que dans la rupture de relations commerciales établies, au seul motif que le partenaire\nrefuse de se soumettre à des conditions commerciales injustifiées.\nEst en outre prohibée, dès lors qu'elle est susceptible d'affecter le fonctionnement ou la structure de la\nconcurrence, l'exploitation abusive par une entreprise ou un groupe d'entreprises de l'état de dépendance\néconomique dans lequel se trouve à son égard une entreprise cliente ou fournisseur. Ces abus peuvent",
+   "chunk_idx": 0,
+   "score": 0.6354415195791925
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L4411",
+   "text": "I. - Les conditions générales de vente comprennent notamment les conditions de règlement, ainsi que les\néléments de détermination du prix tels que le barème des prix unitaires et les éventuelles réductions de prix.\n \nII. - Toute personne exerçant des activités de production, de distribution ou de services qui établit des\nconditions générales de vente est tenue de les communiquer à tout acheteur qui en fait la demande pour une\nactivité professionnelle. Cette communication s'effectue par tout moyen constituant un support durable.\n \nCes conditions générales de vente peuvent être différenciées selon les catégories d'acheteurs de produits ou\nde prestations de services. Dans ce cas, l'obligation de communication prescrite au premier alinéa du présent\nII porte uniquement sur les conditions générales de vente applicables à une même catégorie d'acheteurs.\n \nIII. - Dès lors que les conditions générales de vente sont établies, elles constituent le socle unique de la\nnégociation commerciale.\n \nDans le cadre de cette négociation, les parties peuvent convenir de conditions particulières de vente qui ne\nsont pas soumises à l'obligation de communication prescrite au II.\n \nLorsque le prix d'un service ne peut être déterminé a priori ou indiqué avec exactitude, le prestataire de\nservices est tenu de communiquer au destinataire qui en fait la demande la méthode de calcul du prix\npermettant de vérifier ce dernier, ou un devis suffisamment détaillé.\n \nIV. - Tout manquement au II est passible d'une amende administrative dont le montant ne peut excéder 15\n000 € pour une personne physique et 75 000 € pour une personne morale.",
+   "chunk_text": "I. - Les conditions générales de vente comprennent notamment les conditions de règlement, ainsi que les\néléments de détermination du prix tels que le barème des prix unitaires et les éventuelles réductions de prix.\nII. - Toute personne exerçant des activités de production, de distribution ou de services qui établit des\nconditions générales de vente est tenue de les communiquer à tout acheteur qui en fait la demande pour une\nactivité professionnelle. Cette communication s'effectue par tout moyen constituant un support durable.\nCes conditions générales de vente peuvent être différenciées selon les catégories d'acheteurs de produits ou\nde prestations de services. Dans ce cas, l'obligation de communication prescrite au premier alinéa du présent\nII porte uniquement sur les conditions générales de vente applicables à une même catégorie d'acheteurs.",
+   "chunk_idx": 0,
+   "score": 0.6272659325811335
+  }
+ ],
+ "_pages": 5
+}

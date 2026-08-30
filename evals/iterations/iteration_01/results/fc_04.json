@@ -1,0 +1,480 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE CESSION DE FONDS DE COMMERCE",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Ce contrat de cession de fonds de commerce entre BISTRO PARADIS et GASTROINVEST prévoit le transfert complet du fonds de restauration « Le Paradis », incluant clientèle, matériel et bail. Le prix est fixé à [PRIX DE CESSION] euros, avec un complément variable basé sur le chiffre d'affaires et un paiement échelonné via un compte séquestre. La cession est soumise à des conditions suspensives, garanties d'actif/passif, non-concurrence et clause pénale.",
+ "sections": [
+  {
+   "title": "Article 1 — OBJET",
+   "text": "Le Cédant cède et transporte au Cessionnaire, qui accepte, l'universalité du fonds de commerce de restauration exploité sous l'enseigne « Le Paradis », comprenant notamment la clientèle, le nom commercial, le droit au bail, le matériel, les installations professionnelles et les stocks.",
+   "key_points": [
+    "Transfert complet du fonds de commerce",
+    "Enseigne « Le Paradis »",
+    "Inclusion du bail, du matériel et des stocks"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant cède le fonds de commerce de restauration sous l'enseigne « Le Paradis ».",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 2 — PRIX",
+   "text": "Le prix de la cession est fixé à [PRIX DE CESSION] euros, que le Cessionnaire s'engage à payer aux conditions définies à l'article 4.",
+   "key_points": [
+    "Prix fixe de la cession",
+    "Montant à payer selon modalités de paiement"
+   ],
+   "claims": [
+    {
+     "text": "Le prix de la cession est fixé à [PRIX DE CESSION] euros.",
+     "sources": [],
+     "quote": "",
+     "kind": "montant",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 3 — COMPLÉMENT DE PRIX",
+   "text": "Il est convenu un complément de prix variable égal à [POURCENTAGE COMPLÉMENT] % du chiffre d'affaires hors taxes réalisé sur [DURÉE COMPLÉMENT] suivant la prise de possession.",
+   "key_points": [
+    "Complément de prix basé sur le chiffre d'affaires",
+    "Durée de référence pour le complément"
+   ],
+   "claims": [
+    {
+     "text": "Un complément de prix variable égal à [POURCENTAGE COMPLÉMENT] % du chiffre d'affaires hors taxes réalisé sur [DURÉE COMPLÉMENT] suivant la prise de possession.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 4 — MODALITÉS DE PAIEMENT ET SÉQUESTRE",
+   "text": "Le prix sera versé sur le compte séquestre ouvert à la SCP [NOTAIRE SÉQUESTRE]. La mainlevée du séquestre interviendra selon le calendrier suivant : 50 % à la réalisation de la dernière condition suspensive, 30 % à [DATE ESCROW 1], 20 % à [DATE ESCROW 2].",
+   "key_points": [
+    "Paiement via compte séquestre",
+    "Tranches de libération du séquestre"
+   ],
+   "claims": [
+    {
+     "text": "Le prix sera versé sur le compte séquestre ouvert à la SCP [NOTAIRE SÉQUESTRE].",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "50 % du prix libérés à la réalisation de la dernière condition suspensive.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 5 — CONDITIONS SUSPENSIVES",
+   "text": "La réalisation de la présente cession est subordonnée aux conditions suspensives suivantes, à réaliser au plus tard dans un délai de [DÉLAI PRÉEMPTION] : accord écrit du bailleur, purge du droit de préemption urbain, remise d'un certificat d'urbanisme opérationnel.",
+   "key_points": [
+    "Trois conditions suspensives",
+    "Délai de réalisation : [DÉLAI PRÉEMPTION]"
+   ],
+   "claims": [
+    {
+     "text": "La cession est subordonnée à trois conditions suspensives à réaliser dans un délai de [DÉLAI PRÉEMPTION].",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 6 — GARANTIE D'ACTIF ET DE PASSIF",
+   "text": "Le Cédant garantit l'exactitude du bilan et des énonciations relatives au fonds, avec un plafond de [PLAFOND GARANTIE] euros par année.",
+   "key_points": [
+    "Garantie d'actif et de passif",
+    "Plafond de garantie : [PLAFOND GARANTIE] euros"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant garantit l'exactitude du bilan et des énonciations relatives au fonds, avec un plafond de [PLAFOND GARANTIE] euros par année.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 7 — GARANTIE D'ÉVICTION",
+   "text": "Le Cédant garantit le Cessionnaire contre toute éviction, y compris celle résultant d'un fait personnel du Cédant.",
+   "key_points": [
+    "Garantie contre l'éviction"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant garantit le Cessionnaire contre toute éviction.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 8 — NON-CONCURRENCE",
+   "text": "Le Cédant s'interdit, pendant [DURÉE NON-CONCURRENCE] à compter de la prise de possession, et dans un rayon de [RAYON NON-CONCURRENCE] autour des locaux d'exploitation, d'exploiter toute activité de restauration de même nature.",
+   "key_points": [
+    "Interdiction de concurrence pendant [DURÉE NON-CONCURRENCE]",
+    "Rayon de non-concurrence : [RAYON NON-CONCURRENCE]"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant s'interdit d'exploiter une activité de restauration similaire pendant [DURÉE NON-CONCURRENCE] dans un rayon de [RAYON NON-CONCURRENCE].",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Non-concurrence",
+   "level": "high",
+   "deadline": "[DURÉE NON-CONCURRENCE]",
+   "sources": [],
+   "basis": "Clause 8",
+   "basis_refs": []
+  },
+  {
+   "label": "Clause pénale",
+   "level": "high",
+   "deadline": null,
+   "sources": [],
+   "basis": "Clause 9",
+   "basis_refs": []
+  },
+  {
+   "label": "Garantie d'actif/passif",
+   "level": "medium",
+   "deadline": null,
+   "sources": [],
+   "basis": "Clause 6",
+   "basis_refs": []
+  },
+  {
+   "label": "Garantie d'éviction",
+   "level": "medium",
+   "deadline": null,
+   "sources": [],
+   "basis": "Clause 7",
+   "basis_refs": []
+  },
+  {
+   "label": "Conditions suspensives",
+   "level": "high",
+   "deadline": "[DÉLAI PRÉEMPTION]",
+   "sources": [],
+   "basis": "Clause 5",
+   "basis_refs": []
+  },
+  {
+   "label": "Résolution",
+   "level": "medium",
+   "deadline": null,
+   "sources": [],
+   "basis": "Clause 13",
+   "basis_refs": []
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Conditions suspensives",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Escrow tranche 1",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Transfert personnel",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Escrow tranche 2",
+    "role": "action"
+   },
+   {
+    "id": "F",
+    "label": "Escrow tranche 3",
+    "role": "action"
+   },
+   {
+    "id": "G",
+    "label": "Clôture",
+    "role": "outcome"
+   },
+   {
+    "id": "H",
+    "label": "Post-clôture",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "E",
+    "to": "F",
+    "label": ""
+   },
+   {
+    "from": "F",
+    "to": "G",
+    "label": ""
+   },
+   {
+    "from": "G",
+    "to": "H",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 202,
+  "_used_w": 390
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 4,
+   "priority": 1,
+   "why": "Durees des obligations post-cloture",
+   "spec": {
+    "milestones": [
+     {
+      "date": "[DATE SIGNATURE]",
+      "label": "Signature",
+      "status": "past"
+     },
+     {
+      "date": "[DÉLAI PRÉEMPTION]",
+      "label": "Conditions suspensives",
+      "status": "past"
+     },
+     {
+      "date": "[DATE ESCROW 1]",
+      "label": "Escrow tranche 1",
+      "status": "past"
+     },
+     {
+      "date": "[DATE ESCROW 2]",
+      "label": "Escrow tranche 2",
+      "status": "past"
+     },
+     {
+      "date": "[DATE ESCROW 3]",
+      "label": "Escrow tranche 3",
+      "status": "past"
+     },
+     {
+      "date": "[DATE SIGNATURE] + X",
+      "label": "Clôture",
+      "status": "future"
+     },
+     {
+      "date": "[DATE SIGNATURE] + Y",
+      "label": "Post-clôture",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 8,
+   "priority": 2,
+   "why": "Enjeux de conformité et de pénalités",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Non-concurrence",
+      "level": "high",
+      "description": "Interdiction d'exploiter une activité concurrente pendant [DURÉE NON-CONCURRENCE]"
+     },
+     {
+      "concept": "Clause pénale",
+      "level": "high",
+      "description": "Indemnité forfaitaire de [MONTANT CLAUSE PÉNALE] en cas d'inexécution"
+     },
+     {
+      "concept": "Garantie d'actif/passif",
+      "level": "medium",
+      "description": "Plafond de garantie de [PLAFOND GARANTIE] euros par année"
+     },
+     {
+      "concept": "Garantie d'éviction",
+      "level": "medium",
+      "description": "Protection contre toute éviction"
+     },
+     {
+      "concept": "Conditions suspensives",
+      "level": "high",
+      "description": "Réussite des conditions dans le délai de [DÉLAI PRÉEMPTION]"
+     },
+     {
+      "concept": "Résolution",
+      "level": "medium",
+      "description": "Possibilité de résiliation en cas d'inexécution grave"
+     }
+    ]
+   }
+  },
+  {
+   "type": "waterfall",
+   "anchor": 2,
+   "priority": 3,
+   "why": "Répartition du prix et des tranches",
+   "spec": {
+    "bars": [
+     {
+      "label": "Prix de base",
+      "value": "[PRIX DE CESSION]",
+      "type": "base"
+     },
+     {
+      "label": "Complément variable",
+      "value": "[POURCENTAGE COMPLÉMENT] % du CA",
+      "type": "positive"
+     },
+     {
+      "label": "Tranche 1 (50%)",
+      "value": "[MONTANT TRANCHE 1]",
+      "type": "positive"
+     },
+     {
+      "label": "Tranche 2 (30%)",
+      "value": "[MONTANT TRANCHE 2]",
+      "type": "positive"
+     },
+     {
+      "label": "Tranche 3 (20%)",
+      "value": "[MONTANT TRANCHE 3]",
+      "type": "positive"
+     },
+     {
+      "label": "Total payé",
+      "value": "[PRIX DE CESSION] + complément",
+      "type": "total"
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 9,
+  "claims_supported": 0,
+  "claims_unsupported": 0,
+  "claims_unsourced": 9,
+  "score": 0.0
+ },
+ "_lang": "fr",
+ "number_warnings": [],
+ "template_placeholders": 19,
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L1441",
+   "text": "Nonobstant toute clause contraire, tout contrat ou convention par lequel le propriétaire ou l'exploitant d'un\nfonds de commerce ou d'un établissement artisanal en concède totalement ou partiellement la location à un\ngérant qui l'exploite à ses risques et périls est régi par les dispositions du présent chapitre.",
+   "chunk_text": "Nonobstant toute clause contraire, tout contrat ou convention par lequel le propriétaire ou l'exploitant d'un\nfonds de commerce ou d'un établissement artisanal en concède totalement ou partiellement la location à un\ngérant qui l'exploite à ses risques et périls est régi par les dispositions du présent chapitre.",
+   "chunk_idx": 0,
+   "score": 0.4765805691744217
+  },
+  {
+   "code": "Code de commerce",
+   "article": "D52630",
+   "text": "I.-Le cédant , le donateur ou l'apporteur publie, à sa diligence, le transfert universel du patrimoine\nprofessionnel prévu à l'article L. 526-27, sous forme d'avis au Bulletin officiel des annonces civiles et\ncommerciales ou d'annonce dans un support habilité à recevoir des annonces légales dans le département\ndans lequel est exercée l'activité professionnelle, au plus tard un mois après sa réalisation. \nCet avis ou l'annonce contient les indications suivantes : \n1° S'agissant du cédant, du donateur ou de l'apporteur : les nom de naissance, nom d'usage, prénoms, le\ncas échéant nom commercial ou professionnel, l'activité professionnelle ou les activités professionnelles\nexercées ainsi que les numéros et codes caractérisant cette activité ou ces activités visés aux 1° à 3° de\nl'article R. 123-223, l'adresse de l'établissement principal ou, à défaut d'établissement, l'adresse du local\nd'habitation où l'entreprise est fixée et le numéro unique d'identification de l'entreprise délivré conformément\nà l'article D. 123-235 ; \n2° S'agissant du cessionnaire, du donataire ou du bénéficiaire de l'apport : les nom de naissance, nom\nd'usage, prénoms, le cas échéant nom commercial ou professionnel, l'adresse de l'établissement principal\nou, à défaut d'établissement, l'adresse du local d'habitation où l'entreprise est fixée, le cas échéant, la raison\n\nsociale ou la dénomination sociale suivie du sigle, de la forme, de l'adresse du siège, du montant du capital et\ndu numéro unique d'identification de l'entreprise délivré conformément à l'article D. 123-235 ainsi que, le cas\néchéant, les numéros et codes caractérisant l'activité ou les activités professionnelles exercées visés aux 1° à\n3° de l'article R. 123-223. \nII.-L'avis ou l'annonce mentionné au I est accompagné d'un état descriptif des biens, droits, obligations\nou sûretés composant le patrimoine professionnel, tel qu'il résulte du dernier exercice comptable clos\nactualisé à la date du transfert, ou, pour les entrepreneurs individuels qui ne sont pas soumis à des obligations\ncomptables, à la date qui résulte de l'accord des parties. \nL'état descriptif est établi dans des formes prévues par arrêté du ministre chargé de l'économie.",
+   "chunk_text": "I.-Le cédant , le donateur ou l'apporteur publie, à sa diligence, le transfert universel du patrimoine\nprofessionnel prévu à l'article L. 526-27, sous forme d'avis au Bulletin officiel des annonces civiles et\ncommerciales ou d'annonce dans un support habilité à recevoir des annonces légales dans le département\ndans lequel est exercée l'activité professionnelle, au plus tard un mois après sa réalisation. \nCet avis ou l'annonce contient les indications suivantes : \n1° S'agissant du cédant, du donateur ou de l'apporteur : les nom de naissance, nom d'usage, prénoms, le\ncas échéant nom commercial ou professionnel, l'activité professionnelle ou les activités professionnelles\nexercées ainsi que les numéros et codes caractérisant cette activité ou ces activités visés aux 1° à 3° de\nl'article R. 123-223, l'adresse de l'établissement principal ou, à défaut d'établissement, l'adresse du local",
+   "chunk_idx": 0,
+   "score": 0.45606884230122746
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R74344",
+   "text": "Toute convention par laquelle l'un des associés cède la totalité ou une fraction de ses titres de capital ou parts\nsociales à un tiers, en vue de l'exercice par celui-ci de la profession de greffier de tribunal de commerce,\nest passée sous la condition suspensive de l'acceptation du cessionnaire par les associés, et, s'il y a lieu, de\nl'approbation du retrait du cédant.\n \nLorsqu'il sélectionne un lauréat du concours prévu à l'article R. 742-6-1, le cédant désigne, parmi les\ncandidats issus d'une même promotion, le candidat le mieux classé, sous réserve que celui-ci s'engage à\ns'acquitter du prix demandé, et qu'il recueille le consentement de la société. En cas de refus de la société\nde consentir à la cession au profit du candidat désigné, le cédant peut désigner, sous les mêmes réserves,\nle candidat de la même promotion classé immédiatement après, ou le candidat le mieux classé d'une autre\npromotion, ou un candidat précédemment nommé greffier.\n \nLorsque le consentement de la société est acquis dans les conditions prévues par les articles R. 743-99 et\nR. 743-125, le cessionnaire adresse au garde des sceaux, ministre de la justice, une requête tendant à sa\nnomination en qualité de greffier de tribunal de commerce associé exerçant au sein de la société.\n \nCette requête est transmise par téléprocédure sur le site internet du ministère de la justice.\n \nElle est accompagnée de l'expédition de l'acte de cession des titres de capital ou des parts sociales, si celui-\nci a été établi dans la forme authentique, ou de l'un des originaux de cet acte dans le cas contraire, ainsi que\nde toutes pièces justificatives, notamment de celles établissant le consentement exprès ou tacite donné par la\nsociété à la cession, et de celles exigées de tout candidat aux fonctions de greffier de tribunal de commerce.\nLorsque le futur associé doit contracter un emprunt, la requête est accompagnée des éléments permettant\nd'apprécier ses possibilités financières au regard des engagements contractés.\n \nLe prix de cession et ses modalités de paiement sont fixés par les parties.\n \nLe conseil national des greffiers des tribunaux de commerce communique au garde des sceaux, ministre de\nla justice, dans les vingt jours suivant sa demande toute information dont il dispose permettant à celui-ci\nd'apprécier les capacités professionnelles et l'honorabilité du cessionnaire",
+   "chunk_text": "Toute convention par laquelle l'un des associés cède la totalité ou une fraction de ses titres de capital ou parts\nsociales à un tiers, en vue de l'exercice par celui-ci de la profession de greffier de tribunal de commerce,\nest passée sous la condition suspensive de l'acceptation du cessionnaire par les associés, et, s'il y a lieu, de\nl'approbation du retrait du cédant.\nLorsqu'il sélectionne un lauréat du concours prévu à l'article R. 742-6-1, le cédant désigne, parmi les\ncandidats issus d'une même promotion, le candidat le mieux classé, sous réserve que celui-ci s'engage à\ns'acquitter du prix demandé, et qu'il recueille le consentement de la société. En cas de refus de la société\nde consentir à la cession au profit du candidat désigné, le cédant peut désigner, sous les mêmes réserves,\nle candidat de la même promotion classé immédiatement après, ou le candidat le mieux classé d'une autre",
+   "chunk_idx": 0,
+   "score": 0.4551268414939899
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L14516",
+   "text": "Sont également réputées non écrites, quelle qu'en soit la forme, les conventions tendant à interdire au\nlocataire de céder son bail ou les droits qu'il tient du présent chapitre à l'acquéreur de son fonds de commerce\nou de son entreprise ou au bénéficiaire du transfert universel de son patrimoine professionnel.\n \nEn cas de fusion ou de scission de sociétés, en cas de transmission universelle de patrimoine d'une société\nréalisée dans les conditions prévues à l'article 1844-5 du code civil ou en cas d'apport d'une partie de l'actif\nd'une société réalisé dans les conditions prévues à l'article L. 236-27 du présent code, la société issue de\nla fusion, la société désignée par le contrat de scission ou, à défaut, les sociétés issues de la scission, la\nsociété bénéficiaire de la transmission universelle de patrimoine ou la société bénéficiaire de l'apport sont,\nnonobstant toute stipulation contraire, substituées à celle au profit de laquelle le bail était consenti dans tous\nles droits et obligations découlant de ce bail.\n \n\nEn cas de cession ou dans les cas prévus au deuxième alinéa, si l'obligation de garantie ne peut plus être\nassurée dans les termes de la convention, le tribunal peut y substituer toutes garanties qu'il juge suffisantes.",
+   "chunk_text": "Sont également réputées non écrites, quelle qu'en soit la forme, les conventions tendant à interdire au\nlocataire de céder son bail ou les droits qu'il tient du présent chapitre à l'acquéreur de son fonds de commerce\nou de son entreprise ou au bénéficiaire du transfert universel de son patrimoine professionnel.\nEn cas de fusion ou de scission de sociétés, en cas de transmission universelle de patrimoine d'une société\nréalisée dans les conditions prévues à l'article 1844-5 du code civil ou en cas d'apport d'une partie de l'actif\nd'une société réalisé dans les conditions prévues à l'article L. 236-27 du présent code, la société issue de\nla fusion, la société désignée par le contrat de scission ou, à défaut, les sociétés issues de la scission, la\nsociété bénéficiaire de la transmission universelle de patrimoine ou la société bénéficiaire de l'apport sont,",
+   "chunk_idx": 0,
+   "score": 0.4505548280202577
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R12338",
+   "text": "La personne physique déclare, en outre, en ce qui concerne son activité et son établissement :\n \n1° La ou les activités exercées correspondant à la nomenclature d'activités définie par décret, éventuellement\nprécisée par le déclarant ;\n \n2° L'adresse de l'établissement ;\n \n3° A défaut d'établissement, l'adresse de l'entreprise fixée au local d'habitation déclaré au titre de l'article L.\n123-10 et, pour les ressortissants de la Communauté européenne ou d'un Etat partie à l'accord sur l'Espace\néconomique européen non domiciliés en France qui exercent une activité ambulante, la commune où s'exerce\nle principal de l'activité ;\n \n4° La date de commencement d'activité ;\n \n5° S'il en est utilisé, le nom commercial et l'enseigne ;\n \n6° Qu'il s'agit soit de la création d'un fonds de commerce, soit de l'acquisition d'un fonds existant, soit\nd'une modification du régime juridique sous lequel il était exploité, ou, à défaut, l'origine de l'activité. Sont\nindiqués : en cas de reprise, les nom, nom d'usage, pseudonyme et prénoms du précédent exploitant et son\nnuméro unique d'identification ; en cas d'achat, de licitation ou de partage d'un fonds de commerce, le titre et\nla date du support d'annonces légales dans lequel a été publiée l'insertion prescrite par l'article L. 141-12 ;\n \n7° En cas de propriété indivise des éléments d'exploitation, les nom, nom d'usage, pseudonyme, prénoms et\ndomicile des personnes physiques ou dénomination sociale et adresse des personnes morales indivisaires ;\n \n8° En cas de location-gérance, les nom, nom d'usage, pseudonyme, prénoms et domicile ou dénomination\nsociale et adresse du siège du loueur de fonds ; les dates du début et du terme de la location-gérance avec, le\ncas échéant, l'indication que le contrat est renouvelable par tacite reconduction ;\n \n9° Les nom, nom d'usage, pseudonyme, prénoms, date et lieu de naissance, domicile et nationalité des\npersonnes ayant le pouvoir d'engager à titre habituel par leur signature sa responsabilité ;\n \n10° En cas de gérance-mandat : les nom, nom d'usage, prénoms et domicile ou la dénomination sociale\net l'adresse du siège social du gérant-mandataire de l'établissement ainsi que les mentions prévues aux\n1° et 2° de l'article R. 123-237 ; les nom, nom d'usage, prénoms, domicile ou la dénomination sociale et\n\nl'adresse du siège social du mandant ainsi que les mentions prévues aux 1° et 2° de l'article R. 123-237 ; les\ndates du début et du terme du contrat de gérance-mandat avec, le cas échéant, l'indication que le contrat est\nrenouvelable par tacite reconduction.\n \nElle peut déclarer en outre le nom de domaine de son site internet.",
+   "chunk_text": "l'enseigne ;\n6° Qu'il s'agit soit de la création d'un fonds de commerce, soit de l'acquisition d'un fonds existant, soit\nd'une modification du régime juridique sous lequel il était exploité, ou, à défaut, l'origine de l'activité. Sont\nindiqués : en cas de reprise, les nom, nom d'usage, pseudonyme et prénoms du précédent exploitant et son\nnuméro unique d'identification ; en cas d'achat, de licitation ou de partage d'un fonds de commerce, le titre et\nla date du support d'annonces légales dans lequel a été publiée l'insertion prescrite par l'article L. 141-12 ;\n7° En cas de propriété indivise des éléments d'exploitation, les nom, nom d'usage, pseudonyme, prénoms et\ndomicile des personnes physiques ou dénomination sociale et adresse des personnes morales indivisaires ;\n8° En cas de location-gérance, les nom, nom d'usage, pseudonyme, prénoms et domicile ou dénomination",
+   "chunk_idx": 1,
+   "score": 0.4499973465492936
+  }
+ ],
+ "_pages": 5
+}

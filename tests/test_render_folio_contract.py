@@ -178,3 +178,55 @@ def test_render_folio_no_edge_to_missing_node():
     for e in of.edges:
         assert e.from_node in node_ids, f"edge from missing node: {e.from_node}"
         assert e.to_node in node_ids, f"edge to missing node: {e.to_node}"
+
+def test_folio_has_no_tofu_glyphs():
+    """P4a vision round: ⚠ (U+26A0) and ✓ (U+2713) rendered as tofu boxes
+    '□' in cairo rasterization — ~11 broken alert marks per folio, on the
+    honesty signal itself. Warning/check marks must now be DRAWN (paths),
+    never text codepoints the font stack may lack."""
+    result = {
+        "mode": "contract", "title": "CONTRAT DE CESSION", "subtitle": "S",
+        "summary": "Un prix de 450 000 euros est prévu.",
+        "sections": [
+            {"title": "Prix", "text": "Le prix est fixé à 450 000 euros.",
+             "key_points": [], "claims": [
+                 {"text": "Le prix est de 450 000 euros.", "sources": [],
+                  "kind": "montant", "supported": False}]},
+            {"title": "Garantie", "text": "Garantie d'éviction.",
+             "key_points": [], "claims": [
+                 {"text": "Le vendeur garantit l'acquéreur.", "sources": ["L1"],
+                  "kind": "obligation", "quote": "Le vendeur est obligé de droit à garantir l'acquéreur.",
+                  "supported": False, "cited": ["Code civil · art. 1626"]}]},
+        ],
+        "risk_chips": [{"label": "Prix", "level": "high", "deadline": None}],
+        "overview_flowchart": None, "visuals": [],
+        "grounding": {"claims_total": 2, "claims_supported": 0,
+                      "claims_unsupported": 1, "claims_unsourced": 1, "score": 0.0},
+        "firewall_valid": False,
+    }
+    pages, _, _ = render_folio(result)
+    joined = "".join(pages)
+    assert "⚠" not in joined, "⚠ codepoint must be replaced by a drawn icon"
+    assert "✓" not in joined, "✓ codepoint must be replaced by a drawn icon"
+    # the drawn icons carry the semantics instead
+    assert joined.count("<path") >= 2, "drawn warning/ok icons missing"
+    # the unverified claim still shows the visible honesty mark
+    assert any("non vérifi" in p for p in pages)
+
+
+def test_timeline_milestones_chronological():
+    """P4a vision round: a folio drew 'J+3 ans' AFTER 'J+6 ans'. Milestones
+    must be sorted chronologically (relative J+N by day offset, then real
+    dates), unparseable labels staying stable at the end."""
+    from svg_renderer import _dg_timeline
+    spec = {"milestones": [
+        {"date": "J+6 ans", "label": "Fin"}, {"date": "J+3 ans", "label": "Sortie"},
+        {"date": "J0", "label": "Signature"}, {"date": "J+60", "label": "Purge"},
+        {"date": "à définir", "label": "Option"}]}
+    # draw at a fake spec width: _dg_timeline returns (h, svg) — extract labels
+    h, svg = _dg_timeline(spec)
+    import re as _re
+    labels = _re.findall(r">([^<>]{2,28})</text>", svg)
+    order = {lab: i for i, lab in enumerate(labels)}
+    assert order["J0"] < order["J+60"] < order["J+3 ans"] < order["J+6 ans"], \
+        f"chronology broken: {labels}"

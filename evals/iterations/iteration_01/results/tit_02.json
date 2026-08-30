@@ -1,0 +1,428 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE CESSION DE PARTS SOCIALES",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Le Cédant vend 1 000 parts sociales de TECHNOSERV à HOLDING NUMÉRIC pour 120 000 €, sous réserve de l’agrément des associés et de la renonciation des autres associés. Le paiement intervient après réalisation des conditions suspensives, avec garanties limitées à 30 000 € et une clause pénale de 10 000 € en cas de manquement.",
+ "sections": [
+  {
+   "title": "Article 1 — Objet",
+   "text": "Le Cédant cède au Cessionnaire mille (1 000) parts sociales de la société TECHNOSERV, SARL au capital de 100 000 euros, d'une valeur nominale de 100 euros chacune, représentant la totalité des droits sociaux du Cédant dans la société.",
+   "key_points": [
+    "Cession de 1 000 parts sociales",
+    "Valeur nominale 100 € par part"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant cède 1 000 parts sociales.",
+     "sources": [],
+     "quote": "",
+     "kind": "montant",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 2 — Prix",
+   "text": "Le prix de cession est fixé à 120 000 euros, payables comptant à la réalisation des conditions suspensives, par virement sur le compte du Cédant.",
+   "key_points": [
+    "Prix de 120 000 €",
+    "Paiement comptant après conditions suspensives"
+   ],
+   "claims": [
+    {
+     "text": "Le prix de cession est de 120 000 euros.",
+     "sources": [],
+     "quote": "",
+     "kind": "montant",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 3 — Agrément des associés",
+   "text": "La cession de parts à des tiers est subordonnée à l'agrément de la collectivité des associés dans les conditions de l'article L. 223‑14 du code de commerce. Le Cessionnaire se rapprochera du gérant afin d'obtenir cet agrément dans un délai de soixante (60) jours à compter de la signature des présentes. À défaut d'agrément, la présente cession sera caduque et le prix restitué.",
+   "key_points": [
+    "Agrément des associés requis",
+    "Délai de 60 jours pour l'agrément",
+    "Cession caduque sans agrément"
+   ],
+   "claims": [
+    {
+     "text": "La cession est subordonnée à l'agrément des associés conformément à l'article L. 223‑14 du code de commerce.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Les parts sociales ne peuvent être cédées à des tiers étrangers à la société qu'avec le consentement de la majorité des associés représentant au moins la moitié des parts sociales",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. L22314"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Article 4 — Conditions suspensives",
+   "text": "La cession est subordonnée : (i) à l'agrément des associés prévu à l'article 3 ; (ii) à la renonciation des autres associés à exercer un droit de préférence sur les parts cédées, la société n'ayant institué aucun pacte de préférence en la matière.",
+   "key_points": [
+    "Agrément des associés",
+    "Renonciation des droits de préférence"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant garantit l'absence de passif hors bilan à hauteur de 30 000 euros.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Les parts sociales ne peuvent être cédées à des tiers étrangers à la société qu'avec le consentement de la majorité des associés représentant au moins la moitié des parts sociales",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. L22314"
+     ]
+    },
+    {
+     "text": "Les garanties légales des articles 1641 et suivants du code civil demeurent applicables.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Les parts sociales ne peuvent être cédées à des tiers étrangers à la société qu'avec le consentement de la majorité des associés représentant au moins la moitié des parts sociales",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. L22314"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Article 5 — Garanties",
+   "text": "Le Cédant garantit le Cessionnaire de l'exactitude de la situation comptable et de l'absence de passif hors bilan, à concurrence d'un plafond de 30 000 euros. Les garanties légales des articles 1641 et suivants du code civil demeurent applicables de plein droit.",
+   "key_points": [
+    "Garanties limitées à 30 000 €",
+    "Garanties légales applicables"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant s'engage à ne pas exercer d'activité concurrente pendant 1 an.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Les parts sociales ne peuvent être cédées à des tiers étrangers à la société qu'avec le consentement de la majorité des associés représentant au moins la moitié des parts sociales",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. L22314"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Article 6 — Non-concurrence",
+   "text": "Le Cédant s'engage à ne pas exercer d'activité concurrente de celle de la société pendant un (1) an à compter de la cession, sur l'ensemble du territoire métropolitain.",
+   "key_points": [
+    "Engagement de non-concurrence d'un an",
+    "Territoire métropolitain"
+   ],
+   "claims": [
+    {
+     "text": "En cas de manquement, une indemnité forfaitaire de 10 000 euros sera due.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "Les parts sociales ne peuvent être cédées à des tiers étrangers à la société qu'avec le consentement de la majorité des associés représentant au moins la moitié des parts sociales",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. L22314"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Article 7 — Clause pénale",
+   "text": "En cas de manquement du Cédant à l'une quelconque de ses obligations, une indemnité forfaitaire de dix mille (10 000) euros sera due de plein droit.",
+   "key_points": [
+    "Clause pénale de 10 000 €",
+    "Indemnité forfaitaire en cas de manquement"
+   ],
+   "claims": [
+    {
+     "text": "La cession est régie par le droit français et les litiges relèvent des tribunaux de Lyon.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Agrément des associés",
+   "level": "high",
+   "deadline": "60 jours",
+   "sources": [
+    "L1"
+   ],
+   "basis": "Article 3 + L. 223-14",
+   "basis_refs": [
+    "Code de commerce · art. L22314"
+   ]
+  },
+  {
+   "label": "Conditions suspensives",
+   "level": "high",
+   "deadline": "60 jours",
+   "sources": [
+    "L1"
+   ],
+   "basis": "Article 4 + L. 223-14",
+   "basis_refs": [
+    "Code de commerce · art. L22314"
+   ]
+  },
+  {
+   "label": "Garanties",
+   "level": "medium",
+   "deadline": null,
+   "sources": [],
+   "basis": "Article 5",
+   "basis_refs": []
+  },
+  {
+   "label": "Non-concurrence",
+   "level": "medium",
+   "deadline": "1 an",
+   "sources": [],
+   "basis": "Article 6",
+   "basis_refs": []
+  },
+  {
+   "label": "Clause pénale",
+   "level": "medium",
+   "deadline": null,
+   "sources": [],
+   "basis": "Article 7",
+   "basis_refs": []
+  },
+  {
+   "label": "Droit applicable",
+   "level": "low",
+   "deadline": null,
+   "sources": [],
+   "basis": "Article 8",
+   "basis_refs": []
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Agrément",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Renonciation",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Cession",
+    "role": "outcome"
+   },
+   {
+    "id": "E",
+    "label": "Paiement",
+    "role": "outcome"
+   },
+   {
+    "id": "F",
+    "label": "Restitution",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "A",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "F",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 202,
+  "_used_w": 390
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 3,
+   "priority": 1,
+   "why": "Durees des conditions suspensives",
+   "spec": {
+    "milestones": [
+     {
+      "date": "J0",
+      "label": "Signature"
+     },
+     {
+      "date": "J+60",
+      "label": "Agrément des associés"
+     },
+     {
+      "date": "J+60",
+      "label": "Renonciation des droits de préférence"
+     },
+     {
+      "date": "J+60",
+      "label": "Cession effective"
+     },
+     {
+      "date": "J+60",
+      "label": "Paiement du prix"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 5,
+   "priority": 2,
+   "why": "Exposition aux principaux risques contractuels",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Agrément des associés",
+      "level": "high",
+      "description": "Sans agrément, la cession est caduque",
+      "deadline": "60 jours"
+     },
+     {
+      "concept": "Renonciation",
+      "level": "high",
+      "description": "Renonciation des droits de préférence nécessaire",
+      "deadline": "60 jours"
+     },
+     {
+      "concept": "Garanties",
+      "level": "medium",
+      "description": "Limite de 30 000 € pour passif hors bilan",
+      "deadline": null
+     },
+     {
+      "concept": "Non-concurrence",
+      "level": "medium",
+      "description": "Engagement d'un an",
+      "deadline": "1 an"
+     },
+     {
+      "concept": "Clause pénale",
+      "level": "medium",
+      "description": "Indemnité forfaitaire de 10 000 € en cas de manquement",
+      "deadline": null
+     },
+     {
+      "concept": "Droit applicable",
+      "level": "low",
+      "description": "Droit français, tribunaux de Lyon",
+      "deadline": null
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [
+  {
+   "code": "Code de commerce",
+   "article": "L22314",
+   "exact_quote_from_context": "Les parts sociales ne peuvent être cédées à des tiers étrangers à la société qu'avec le consentement de la majorité des associés représentant au moins la moitié des parts sociales",
+   "_span": "L1"
+  }
+ ],
+ "grounding": {
+  "claims_total": 8,
+  "claims_supported": 5,
+  "claims_unsupported": 0,
+  "claims_unsourced": 3,
+  "score": 0.62
+ },
+ "_lang": "fr",
+ "number_warnings": [],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L22314",
+   "text": "Les parts sociales ne peuvent être cédées à des tiers étrangers à la société qu'avec le consentement de la\nmajorité des associés représentant au moins la moitié des parts sociales, à moins que les statuts prévoient une\nmajorité plus forte.\n \n \nLorsque la société comporte plus d'un associé, le projet de cession est notifié à la société et à chacun des\nassociés. Si la société n'a pas fait connaître sa décision dans le délai de trois mois à compter de la dernière\ndes notifications prévues au présent alinéa, le consentement à la cession est réputé acquis.\n \n \nSi la société a refusé de consentir à la cession, les associés sont tenus, dans le délai de trois mois à compter\nde ce refus, d'acquérir ou de faire acquérir les parts à un prix fixé dans les conditions prévues à l'article\n1843-4 du code civil, sauf si le cédant renonce à la cession de ses parts. Les frais d'expertise sont à la charge\nde la société. A la demande du gérant, ce délai peut être prolongé par décision de justice, sans que cette\nprolongation puisse excéder six mois.\n \n \nLa société peut également, avec le consentement de l'associé cédant, décider, dans le même délai, de\nréduire son capital du montant de la valeur nominale des parts de cet associé et de racheter ces parts au prix\ndéterminé dans les conditions prévues ci-dessus. Un délai de paiement qui ne saurait excéder deux ans peut,\nsur justification, être accordé à la société par décision de justice. Les sommes dues portent intérêt au taux\nlégal en matière commerciale.\n \n \nSi, à l'expiration du délai imparti, aucune des solutions prévues aux troisième et quatrième alinéas ci-dessus\nn'est intervenue, l'associé peut réaliser la cession initialement prévue.\n \n \nSauf en cas de succession, de liquidation de communauté de biens entre époux, ou de donation au profit d'un\nconjoint, ascendant ou descendant, l'associé cédant ne peut se prévaloir des dispositions des troisième et\ncinquième alinéas ci-dessus s'il ne détient ses parts depuis au moins deux ans.\n \n \nToute clause contraire aux dispositions du présent article est réputée non écrite.",
+   "chunk_text": "Les parts sociales ne peuvent être cédées à des tiers étrangers à la société qu'avec le consentement de la\nmajorité des associés représentant au moins la moitié des parts sociales, à moins que les statuts prévoient une\nmajorité plus forte.\nLorsque la société comporte plus d'un associé, le projet de cession est notifié à la société et à chacun des\nassociés. Si la société n'a pas fait connaître sa décision dans le délai de trois mois à compter de la dernière\ndes notifications prévues au présent alinéa, le consentement à la cession est réputé acquis.\nSi la société a refusé de consentir à la cession, les associés sont tenus, dans le délai de trois mois à compter\nde ce refus, d'acquérir ou de faire acquérir les parts à un prix fixé dans les conditions prévues à l'article\n1843-4 du code civil, sauf si le cédant renonce à la cession de ses parts. Les frais d'expertise sont à la charge",
+   "chunk_idx": 0,
+   "score": 0.514163495469281
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R743125",
+   "text": "Le consentement de la société à la cession de la totalité ou d'une fraction de titres de capital ou parts\nsociales est acquis dans les conditions prévues par les articles L. 223-14 et L. 228-24 et par l'article 52\nde l'ordonnance n° 2023-77 du 8 février 2023 relative à l'exercice en société des professions libérales\nréglementées.",
+   "chunk_text": "Le consentement de la société à la cession de la totalité ou d'une fraction de titres de capital ou parts\nsociales est acquis dans les conditions prévues par les articles L. 223-14 et L. 228-24 et par l'article 52\nde l'ordonnance n° 2023-77 du 8 février 2023 relative à l'exercice en société des professions libérales\nréglementées.",
+   "chunk_idx": 0,
+   "score": 0.5107404828577373
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L2228",
+   "text": "I. - Les parts sociales ne peuvent être cédées qu'avec le consentement de tous les associés.\n \n \nII. - Toutefois, les statuts peuvent stipuler :\n \n \n1° Que les parts des associés commanditaires sont librement cessibles entre associés ;\n \n \n2° Que les parts des associés commanditaires peuvent être cédées à des tiers étrangers à la société avec le\nconsentement de tous les commandités et de la majorité en nombre et en capital des commanditaires ;\n \n \n\n3° Qu'un associé commandité peut céder une partie de ses parts à un commanditaire ou à un tiers étranger à\nla société dans les conditions prévues au 2° ci-dessus.",
+   "chunk_text": "I. - Les parts sociales ne peuvent être cédées qu'avec le consentement de tous les associés.\n \n \nII. - Toutefois, les statuts peuvent stipuler :\n \n \n1° Que les parts des associés commanditaires sont librement cessibles entre associés ;\n \n \n2° Que les parts des associés commanditaires peuvent être cédées à des tiers étrangers à la société avec le\nconsentement de tous les commandités et de la majorité en nombre et en capital des commanditaires ;\n \n \n\n3° Qu'un associé commandité peut céder une partie de ses parts à un commanditaire ou à un tiers étranger à\nla société dans les conditions prévues au 2° ci-dessus.",
+   "chunk_idx": 0,
+   "score": 0.4996216014620205
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L22113",
+   "text": "Les parts sociales ne peuvent être représentées par des titres négociables. Toute émission réalisée en\nméconnaissance de cette règle est sanctionnée dans les conditions prévues au premier alinéa de l'article L.\n411-1 du code monétaire et financier. \nLes parts sociales ne peuvent être cédées qu'avec le consentement de tous les associés. \nToute clause contraire aux dispositions du présent article est réputée non écrite.",
+   "chunk_text": "Les parts sociales ne peuvent être représentées par des titres négociables. Toute émission réalisée en\nméconnaissance de cette règle est sanctionnée dans les conditions prévues au premier alinéa de l'article L.\n411-1 du code monétaire et financier. \nLes parts sociales ne peuvent être cédées qu'avec le consentement de tous les associés. \nToute clause contraire aux dispositions du présent article est réputée non écrite.",
+   "chunk_idx": 0,
+   "score": 0.49154088057415823
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R821152",
+   "text": "Le consentement de la société, requis pour la cession, par l'un des associés, de la totalité ou d'une fraction de\nses titres de capital ou parts sociales à un tiers en vue de l'exercice par ce dernier de la profession au sein de\nla société, est acquis dans les conditions prévues par les articles L. 223-14 et L. 228-24 et, selon le cas, 52,\n75, 76 et 93 de l'ordonnance n° 2023-77 du 8 février 2023.",
+   "chunk_text": "Le consentement de la société, requis pour la cession, par l'un des associés, de la totalité ou d'une fraction de\nses titres de capital ou parts sociales à un tiers en vue de l'exercice par ce dernier de la profession au sein de\nla société, est acquis dans les conditions prévues par les articles L. 223-14 et L. 228-24 et, selon le cas, 52,\n75, 76 et 93 de l'ordonnance n° 2023-77 du 8 février 2023.",
+   "chunk_idx": 0,
+   "score": 0.49123286665287547
+  }
+ ],
+ "_pages": 5
+}

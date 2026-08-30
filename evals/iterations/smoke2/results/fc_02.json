@@ -1,0 +1,422 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE CESSION DE FONDS DE COMMERCE",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Le Cédant vend le fonds de commerce « Le Paradis » à 450 000 €, avec un complément de prix de 10 % du chiffre d’affaires sur 24 mois. Le paiement se fait via un compte séquestre, libéré en trois tranches. La cession est soumise à trois conditions suspensives à réaliser sous deux mois.",
+ "sections": [
+  {
+   "title": "Objet",
+   "text": "Le Cédant cède l'universalité du fonds de commerce de restauration exploité sous l'enseigne « Le Paradis », incluant clientèle, nom commercial, droit au bail, matériel, installations et stocks évalués à 10 000 €.",
+   "key_points": [
+    "Cession de l'ensemble du fonds",
+    "Valeur des stocks annexée"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant cède l'universalité du fonds de commerce de restauration exploité sous l'enseigne « Le Paradis ».",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Prix",
+   "text": "Le prix de la cession est fixé à 450 000 €, payé franc de tout privilège et hypothèque, sous réserve des prélèvements de la fiscalité foncière.",
+   "key_points": [
+    "Prix fixe de 450 000 €",
+    "Paiement sans privilège"
+   ],
+   "claims": [
+    {
+     "text": "Le prix de la cession est fixé à 450 000 €.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Le prix est payé franc de tout privilège et hypothèque.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Modalités de paiement et séquestre",
+   "text": "Le paiement se fait via un compte séquestre. 50 % (225 000 €) libérés à la réalisation de la dernière condition suspensive, 30 % (135 000 €) le 15 juin 2026, 20 % (90 000 €) le 15 décembre 2026.",
+   "key_points": [
+    "Paiement en trois tranches",
+    "Séquestre géré par notaires"
+   ],
+   "claims": [
+    {
+     "text": "Le paiement est effectué via un compte séquestre.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "50 % du prix libérés à la réalisation de la dernière condition suspensive.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "30 % du prix libérés le 15 juin 2026.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "20 % du prix libérés le 15 décembre 2026.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Conditions suspensives",
+   "text": "La cession est subordonnée à trois conditions à réaliser dans un délai de deux mois : accord écrit du bailleur, purge du droit de préemption urbain, et certificat d'urbanisme opérationnel.",
+   "key_points": [
+    "Délai de 2 mois pour les conditions suspensives",
+    "Trois conditions spécifiques"
+   ],
+   "claims": [
+    {
+     "text": "Les conditions suspensives doivent être réalisées dans un délai de 2 mois.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Les conditions incluent l'accord du bailleur, la purge du droit de préemption et le certificat d'urbanisme.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Garanties",
+   "text": "Le Cédant garantit l'exactitude du bilan et des énonciations, limite la garantie d'actif et de passif à 60 000 € par année, garantit contre l'éviction, et s'interdit de concurrencer pendant 2 ans dans un rayon de 50 km.",
+   "key_points": [
+    "Limite de garantie d'actif/passif",
+    "Non-concurrence de 2 ans"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant garantit l'exactitude du bilan et des énonciations.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "La garantie d'actif et de passif est limitée à 60 000 € par année.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Le Cédant garantit contre l'éviction.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Le Cédant s'interdit de concurrencer pendant 2 ans dans un rayon de 50 km.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Paiement séquestre",
+   "level": "high",
+   "deadline": null,
+   "sources": [],
+   "basis": null,
+   "basis_refs": []
+  },
+  {
+   "label": "Conditions suspensives",
+   "level": "high",
+   "deadline": null,
+   "sources": [],
+   "basis": null,
+   "basis_refs": []
+  },
+  {
+   "label": "Garantie d'actif",
+   "level": "medium",
+   "deadline": null,
+   "sources": [],
+   "basis": null,
+   "basis_refs": []
+  },
+  {
+   "label": "Non-concurrence",
+   "level": "high",
+   "deadline": null,
+   "sources": [],
+   "basis": null,
+   "basis_refs": []
+  },
+  {
+   "label": "Clause pénale",
+   "level": "medium",
+   "deadline": null,
+   "sources": [],
+   "basis": null,
+   "basis_refs": []
+  },
+  {
+   "label": "Résolution",
+   "level": "high",
+   "deadline": null,
+   "sources": [],
+   "basis": null,
+   "basis_refs": []
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Conditions suspensives",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Clôture",
+    "role": "action"
+   },
+   {
+    "id": "D1",
+    "label": "50% libéré",
+    "role": "outcome"
+   },
+   {
+    "id": "D2",
+    "label": "30% libéré",
+    "role": "outcome"
+   },
+   {
+    "id": "D3",
+    "label": "20% libéré",
+    "role": "outcome"
+   },
+   {
+    "id": "E",
+    "label": "Livraison",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D1",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D2",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D3",
+    "label": ""
+   },
+   {
+    "from": "D1",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "D2",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "D3",
+    "to": "E",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 97,
+  "_used_w": 600
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 3,
+   "priority": 1,
+   "why": "Calendrier des libérations de paiement",
+   "spec": {
+    "milestones": [
+     {
+      "date": "À déterminer",
+      "label": "50% libéré",
+      "status": "future"
+     },
+     {
+      "date": "15 juin 2026",
+      "label": "30% libéré",
+      "status": "future"
+     },
+     {
+      "date": "15 décembre 2026",
+      "label": "20% libéré",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 5,
+   "priority": 2,
+   "why": "Évaluation des principaux risques contractuels",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Paiement séquestre",
+      "level": "high",
+      "description": "Retard possible dans la libération des fonds",
+      "deadline": null
+     },
+     {
+      "concept": "Conditions suspensives",
+      "level": "high",
+      "description": "Non‑exécution des conditions dans le délai imparti",
+      "deadline": null
+     },
+     {
+      "concept": "Garantie d'actif",
+      "level": "medium",
+      "description": "Insuffisance d'actif ou passif non déclaré",
+      "deadline": null
+     },
+     {
+      "concept": "Non-concurrence",
+      "level": "high",
+      "description": "Violation de l’interdiction de concurrence",
+      "deadline": null
+     },
+     {
+      "concept": "Clause pénale",
+      "level": "medium",
+      "description": "Application d’une pénalité quotidienne",
+      "deadline": null
+     },
+     {
+      "concept": "Résolution",
+      "level": "high",
+      "description": "Résiliation du contrat en cas d’inexécution grave",
+      "deadline": null
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 13,
+  "claims_supported": 0,
+  "claims_unsupported": 0,
+  "claims_unsourced": 13,
+  "score": 0.0
+ },
+ "_lang": "fr",
+ "number_warnings": [],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L1441",
+   "text": "Nonobstant toute clause contraire, tout contrat ou convention par lequel le propriétaire ou l'exploitant d'un\nfonds de commerce ou d'un établissement artisanal en concède totalement ou partiellement la location à un\ngérant qui l'exploite à ses risques et périls est régi par les dispositions du présent chapitre.",
+   "chunk_text": "Nonobstant toute clause contraire, tout contrat ou convention par lequel le propriétaire ou l'exploitant d'un\nfonds de commerce ou d'un établissement artisanal en concède totalement ou partiellement la location à un\ngérant qui l'exploite à ses risques et périls est régi par les dispositions du présent chapitre.",
+   "chunk_idx": 0,
+   "score": 0.4553547975777112
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R74344",
+   "text": "Toute convention par laquelle l'un des associés cède la totalité ou une fraction de ses titres de capital ou parts\nsociales à un tiers, en vue de l'exercice par celui-ci de la profession de greffier de tribunal de commerce,\nest passée sous la condition suspensive de l'acceptation du cessionnaire par les associés, et, s'il y a lieu, de\nl'approbation du retrait du cédant.\n \nLorsqu'il sélectionne un lauréat du concours prévu à l'article R. 742-6-1, le cédant désigne, parmi les\ncandidats issus d'une même promotion, le candidat le mieux classé, sous réserve que celui-ci s'engage à\ns'acquitter du prix demandé, et qu'il recueille le consentement de la société. En cas de refus de la société\nde consentir à la cession au profit du candidat désigné, le cédant peut désigner, sous les mêmes réserves,\nle candidat de la même promotion classé immédiatement après, ou le candidat le mieux classé d'une autre\npromotion, ou un candidat précédemment nommé greffier.\n \nLorsque le consentement de la société est acquis dans les conditions prévues par les articles R. 743-99 et\nR. 743-125, le cessionnaire adresse au garde des sceaux, ministre de la justice, une requête tendant à sa\nnomination en qualité de greffier de tribunal de commerce associé exerçant au sein de la société.\n \nCette requête est transmise par téléprocédure sur le site internet du ministère de la justice.\n \nElle est accompagnée de l'expédition de l'acte de cession des titres de capital ou des parts sociales, si celui-\nci a été établi dans la forme authentique, ou de l'un des originaux de cet acte dans le cas contraire, ainsi que\nde toutes pièces justificatives, notamment de celles établissant le consentement exprès ou tacite donné par la\nsociété à la cession, et de celles exigées de tout candidat aux fonctions de greffier de tribunal de commerce.\nLorsque le futur associé doit contracter un emprunt, la requête est accompagnée des éléments permettant\nd'apprécier ses possibilités financières au regard des engagements contractés.\n \nLe prix de cession et ses modalités de paiement sont fixés par les parties.\n \nLe conseil national des greffiers des tribunaux de commerce communique au garde des sceaux, ministre de\nla justice, dans les vingt jours suivant sa demande toute information dont il dispose permettant à celui-ci\nd'apprécier les capacités professionnelles et l'honorabilité du cessionnaire",
+   "chunk_text": "Toute convention par laquelle l'un des associés cède la totalité ou une fraction de ses titres de capital ou parts\nsociales à un tiers, en vue de l'exercice par celui-ci de la profession de greffier de tribunal de commerce,\nest passée sous la condition suspensive de l'acceptation du cessionnaire par les associés, et, s'il y a lieu, de\nl'approbation du retrait du cédant.\nLorsqu'il sélectionne un lauréat du concours prévu à l'article R. 742-6-1, le cédant désigne, parmi les\ncandidats issus d'une même promotion, le candidat le mieux classé, sous réserve que celui-ci s'engage à\ns'acquitter du prix demandé, et qu'il recueille le consentement de la société. En cas de refus de la société\nde consentir à la cession au profit du candidat désigné, le cédant peut désigner, sous les mêmes réserves,\nle candidat de la même promotion classé immédiatement après, ou le candidat le mieux classé d'une autre",
+   "chunk_idx": 0,
+   "score": 0.4516733894096042
+  },
+  {
+   "code": "Code de commerce",
+   "article": "D52630",
+   "text": "I.-Le cédant , le donateur ou l'apporteur publie, à sa diligence, le transfert universel du patrimoine\nprofessionnel prévu à l'article L. 526-27, sous forme d'avis au Bulletin officiel des annonces civiles et\ncommerciales ou d'annonce dans un support habilité à recevoir des annonces légales dans le département\ndans lequel est exercée l'activité professionnelle, au plus tard un mois après sa réalisation. \nCet avis ou l'annonce contient les indications suivantes : \n1° S'agissant du cédant, du donateur ou de l'apporteur : les nom de naissance, nom d'usage, prénoms, le\ncas échéant nom commercial ou professionnel, l'activité professionnelle ou les activités professionnelles\nexercées ainsi que les numéros et codes caractérisant cette activité ou ces activités visés aux 1° à 3° de\nl'article R. 123-223, l'adresse de l'établissement principal ou, à défaut d'établissement, l'adresse du local\nd'habitation où l'entreprise est fixée et le numéro unique d'identification de l'entreprise délivré conformément\nà l'article D. 123-235 ; \n2° S'agissant du cessionnaire, du donataire ou du bénéficiaire de l'apport : les nom de naissance, nom\nd'usage, prénoms, le cas échéant nom commercial ou professionnel, l'adresse de l'établissement principal\nou, à défaut d'établissement, l'adresse du local d'habitation où l'entreprise est fixée, le cas échéant, la raison\n\nsociale ou la dénomination sociale suivie du sigle, de la forme, de l'adresse du siège, du montant du capital et\ndu numéro unique d'identification de l'entreprise délivré conformément à l'article D. 123-235 ainsi que, le cas\néchéant, les numéros et codes caractérisant l'activité ou les activités professionnelles exercées visés aux 1° à\n3° de l'article R. 123-223. \nII.-L'avis ou l'annonce mentionné au I est accompagné d'un état descriptif des biens, droits, obligations\nou sûretés composant le patrimoine professionnel, tel qu'il résulte du dernier exercice comptable clos\nactualisé à la date du transfert, ou, pour les entrepreneurs individuels qui ne sont pas soumis à des obligations\ncomptables, à la date qui résulte de l'accord des parties. \nL'état descriptif est établi dans des formes prévues par arrêté du ministre chargé de l'économie.",
+   "chunk_text": "I.-Le cédant , le donateur ou l'apporteur publie, à sa diligence, le transfert universel du patrimoine\nprofessionnel prévu à l'article L. 526-27, sous forme d'avis au Bulletin officiel des annonces civiles et\ncommerciales ou d'annonce dans un support habilité à recevoir des annonces légales dans le département\ndans lequel est exercée l'activité professionnelle, au plus tard un mois après sa réalisation. \nCet avis ou l'annonce contient les indications suivantes : \n1° S'agissant du cédant, du donateur ou de l'apporteur : les nom de naissance, nom d'usage, prénoms, le\ncas échéant nom commercial ou professionnel, l'activité professionnelle ou les activités professionnelles\nexercées ainsi que les numéros et codes caractérisant cette activité ou ces activités visés aux 1° à 3° de\nl'article R. 123-223, l'adresse de l'établissement principal ou, à défaut d'établissement, l'adresse du local",
+   "chunk_idx": 0,
+   "score": 0.4415591971562695
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1291",
+   "text": "Le cédant d'une entreprise commerciale, artisanale, libérale ou de services peut, après cette cession,\nconclure avec le cessionnaire de cette entreprise une convention aux termes de laquelle il s'engage, contre\nrémunération ou à titre bénévole, à réaliser une prestation temporaire de tutorat. Cette prestation vise à\nassurer la transmission au cessionnaire de l'expérience professionnelle acquise par le cédant en tant que chef\nde l'entreprise cédée. Si une rémunération est versée, le tuteur reste affilié aux régimes de sécurité sociale\ndont il relevait antérieurement à la cession.\n \nLes conditions d'application des dispositions du présent article sont fixées par décret en Conseil d'Etat.\n\nLIVRE Ier : Du commerce en général.\n\ndes agents commerciaux et des vendeurs à domicile indépendants.\nChapitre Ier : Des courtiers.",
+   "chunk_text": "Le cédant d'une entreprise commerciale, artisanale, libérale ou de services peut, après cette cession,\nconclure avec le cessionnaire de cette entreprise une convention aux termes de laquelle il s'engage, contre\nrémunération ou à titre bénévole, à réaliser une prestation temporaire de tutorat. Cette prestation vise à\nassurer la transmission au cessionnaire de l'expérience professionnelle acquise par le cédant en tant que chef\nde l'entreprise cédée. Si une rémunération est versée, le tuteur reste affilié aux régimes de sécurité sociale\ndont il relevait antérieurement à la cession.\n \nLes conditions d'application des dispositions du présent article sont fixées par décret en Conseil d'Etat.\n\nLIVRE Ier : Du commerce en général.\n\ndes agents commerciaux et des vendeurs à domicile indépendants.\nChapitre Ier : Des courtiers.",
+   "chunk_idx": 0,
+   "score": 0.43871758532274785
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L4431",
+   "text": "I.-Toute publicité à destination du consommateur, diffusée sur tout support ou visible de l'extérieur du lieu\nde vente, mentionnant une réduction de prix ou un prix promotionnel sur les produits alimentaires périssables\nprécise la nature et l'origine des produits offerts et la période pendant laquelle est maintenue l'offre proposée\npar l'annonceur. La mention relative à l'origine est inscrite en caractères d'une taille égale à celle de la\nmention du prix.\n \nDans la promotion par les opérateurs de vente d'un produit alimentaire, le terme “ gratuit ” ne peut être utilisé\ncomme outil marketing et promotionnel dans le cadre d'une relation commerciale.\n \nLorsque de telles opérations promotionnelles sont susceptibles, par leur ampleur ou leur fréquence, de\ndésorganiser les marchés, un arrêté interministériel ou, à défaut, préfectoral fixe, pour les produits concernés,\nla périodicité et la durée de telles opérations.\n \nToute infraction aux dispositions des premier à troisième alinéas est punie d'une amende de 15 000 €.\n \nLa cessation de la publicité réalisée en violation du présent I peut être ordonnée dans les conditions prévues à\nl'article L. 121-3 du code de la consommation.\n \nII.-Pour un fruit ou légume frais ayant fait l'objet, entre le fournisseur et son acheteur, d'un accord sur le prix\nde cession, l'annonce du prix, hors lieu de vente, est autorisée dans un délai maximal de trois jours précédant\nle premier jour de l'application du prix annoncé, pour une durée qui ne peut excéder cinq jours à compter de\ncette date.\n \nL'accord sur le prix de cession est formalisé dans un contrat écrit signé par les parties, dont un exemplaire est\ndétenu par chacune d'entre elles avant la diffusion de l'annonce du prix hors lieu de vente. Le présent alinéa\nne s'applique pas aux annonces de prix réalisées sur le lieu des ventes au déballage mentionnées à l'article L.\n310-2 du présent code.\n \nIII.-Dans les cas où les conditions mentionnées au premier alinéa du II ne sont pas réunies, toute annonce de\nprix, hors lieu de vente, portant sur un fruit ou légume frais, quelle que soit l'origine de celui-ci, fait l'objet\nd'un accord interprofessionnel d'une durée d'un an renouvelable, conclu conformément à l'article L. 632-1\ndu code rural et de la pêche maritime. Cet accord précise les périodes durant lesquelles une telle annonce est\npossible et ses modalités.\n \nCet accord peut être étendu conformément aux articles L. 632-3 et L. 632-4 du même code.\n\n \nIV.-Les II et III ne sont pas applicables aux fruits et légumes frais appartenant à des variétés non produites en\nFrance métropolitaine.",
+   "chunk_text": "ce, de\ndésorganiser les marchés, un arrêté interministériel ou, à défaut, préfectoral fixe, pour les produits concernés,\nla périodicité et la durée de telles opérations.\nToute infraction aux dispositions des premier à troisième alinéas est punie d'une amende de 15 000 €.\nLa cessation de la publicité réalisée en violation du présent I peut être ordonnée dans les conditions prévues à\nl'article L. 121-3 du code de la consommation.\nII.-Pour un fruit ou légume frais ayant fait l'objet, entre le fournisseur et son acheteur, d'un accord sur le prix\nde cession, l'annonce du prix, hors lieu de vente, est autorisée dans un délai maximal de trois jours précédant\nle premier jour de l'application du prix annoncé, pour une durée qui ne peut excéder cinq jours à compter de\ncette date.\nL'accord sur le prix de cession est formalisé dans un contrat écrit signé par les parties, dont un exemplaire est",
+   "chunk_idx": 1,
+   "score": 0.43838855603660876
+  }
+ ],
+ "_pages": 4
+}

@@ -1,0 +1,2757 @@
+{
+  "label": "iteration_01",
+  "dataset": "/Users/ismaelsahmoune/Documents/Legal Design/evals/golden_dataset/dataset_v2.jsonl",
+  "aggregate": {
+    "cases_run": 32,
+    "cases_error": 0,
+    "gates": {
+      "gate_no_fabrication": {
+        "pass": 20,
+        "fail": 12,
+        "failing_cases": [
+          "fc_02",
+          "fc_en",
+          "bail_06",
+          "nda_02",
+          "nda_03",
+          "nda_04",
+          "saas_02",
+          "saas_04",
+          "dist_02",
+          "dist_03",
+          "trv_01",
+          "cns_01"
+        ]
+      },
+      "gate_legal_rules_sourced": {
+        "pass": 20,
+        "fail": 12,
+        "failing_cases": [
+          "fc_02",
+          "fc_en",
+          "bail_06",
+          "nda_02",
+          "nda_03",
+          "nda_04",
+          "saas_02",
+          "saas_04",
+          "dist_02",
+          "dist_03",
+          "trv_01",
+          "cns_01"
+        ]
+      },
+      "gate_firewall": {
+        "pass": 6,
+        "fail": 10,
+        "failing_cases": [
+          "fc_02",
+          "fc_07",
+          "tit_03",
+          "bail_02",
+          "nda_03",
+          "nda_05",
+          "saas_02",
+          "avt_04",
+          "ctn_02",
+          "cns_01"
+        ]
+      },
+      "gate_page_cap": {
+        "pass": 32,
+        "fail": 0,
+        "failing_cases": []
+      },
+      "gate_template_flag": {
+        "pass": 32,
+        "fail": 0,
+        "failing_cases": []
+      },
+      "gate_number_consistency": {
+        "pass": 8,
+        "fail": 10,
+        "failing_cases": [
+          "fc_02",
+          "fc_05",
+          "fc_06",
+          "bail_05",
+          "bail_06",
+          "saas_04",
+          "dist_02",
+          "avt_03",
+          "trv_01",
+          "cns_01"
+        ]
+      },
+      "gate_forbidden_absent": {
+        "pass": 32,
+        "fail": 0,
+        "failing_cases": []
+      }
+    },
+    "recall_governing": {
+      "mean": 0.018,
+      "n": 28
+    },
+    "required_claims_coverage": {
+      "mean": 0.937,
+      "n": 28
+    },
+    "chips_coverage": {
+      "mean": 0.602,
+      "n": 32
+    },
+    "grounding_score": {
+      "mean": 0.209,
+      "n": 32
+    },
+    "claims_sourced_rate": {
+      "mean": 0.209,
+      "n": 32
+    },
+    "by_family": {
+      "cession_fonds_commerce": {
+        "n": 7,
+        "recall": 0.0,
+        "claims": 0.734,
+        "chips": 0.499,
+        "grounding": 0.251,
+        "title": 1.0,
+        "gate_fails": [
+          "fc_02",
+          "fc_02",
+          "fc_02",
+          "fc_02",
+          "fc_05",
+          "fc_06",
+          "fc_07",
+          "fc_en",
+          "fc_en"
+        ]
+      },
+      "cession_parts_sociales": {
+        "n": 2,
+        "recall": 0.25,
+        "claims": 1.0,
+        "chips": 0.607,
+        "grounding": 0.335,
+        "title": 1.0,
+        "gate_fails": [
+          "tit_03"
+        ]
+      },
+      "bail_commercial": {
+        "n": 5,
+        "recall": 0.0,
+        "claims": 0.955,
+        "chips": 0.718,
+        "grounding": 0.506,
+        "title": 1.0,
+        "gate_fails": [
+          "bail_02",
+          "bail_05",
+          "bail_06",
+          "bail_06",
+          "bail_06"
+        ]
+      },
+      "nda": {
+        "n": 4,
+        "recall": 0.0,
+        "claims": 1.0,
+        "chips": 1.0,
+        "grounding": 0.172,
+        "title": 1.0,
+        "gate_fails": [
+          "nda_02",
+          "nda_02",
+          "nda_03",
+          "nda_03",
+          "nda_03",
+          "nda_04",
+          "nda_04",
+          "nda_05"
+        ]
+      },
+      "cgu_saas": {
+        "n": 3,
+        "recall": 0.0,
+        "claims": 1.0,
+        "chips": 0.667,
+        "grounding": 0.0,
+        "title": 1.0,
+        "gate_fails": [
+          "saas_02",
+          "saas_02",
+          "saas_02",
+          "saas_04",
+          "saas_04",
+          "saas_04"
+        ]
+      },
+      "distribution": {
+        "n": 3,
+        "recall": 0.0,
+        "claims": 1.0,
+        "chips": 0.595,
+        "grounding": 0.107,
+        "title": 1.0,
+        "gate_fails": [
+          "dist_02",
+          "dist_02",
+          "dist_02",
+          "dist_03",
+          "dist_03"
+        ]
+      },
+      "avenant_prestation": {
+        "n": 3,
+        "recall": 0.0,
+        "claims": 1.0,
+        "chips": 0.222,
+        "grounding": 0.0,
+        "title": 1.0,
+        "gate_fails": [
+          "avt_03",
+          "avt_04"
+        ]
+      },
+      "pret_cautionnement": {
+        "n": 2,
+        "recall": 0.0,
+        "claims": 1.0,
+        "chips": 0.333,
+        "grounding": 0.355,
+        "title": 1.0,
+        "gate_fails": [
+          "ctn_02"
+        ]
+      },
+      "contrat_travail": {
+        "n": 1,
+        "recall": null,
+        "claims": 1.0,
+        "chips": 0.75,
+        "grounding": 0.0,
+        "title": 1.0,
+        "gate_fails": [
+          "trv_01",
+          "trv_01",
+          "trv_01"
+        ]
+      },
+      "bail_habitation": {
+        "n": 2,
+        "recall": null,
+        "claims": 1.0,
+        "chips": 0.55,
+        "grounding": 0.0,
+        "title": 1.0,
+        "gate_fails": [
+          "cns_01",
+          "cns_01",
+          "cns_01",
+          "cns_01"
+        ]
+      }
+    },
+    "by_state": {
+      "filled": {
+        "n": 22,
+        "recall": 0.013,
+        "claims": 0.919,
+        "chips": 0.625,
+        "grounding": 0.2,
+        "title": 1.0,
+        "gate_fails": [
+          "fc_02",
+          "fc_02",
+          "fc_02",
+          "fc_02",
+          "fc_06",
+          "fc_07",
+          "fc_en",
+          "fc_en",
+          "bail_02",
+          "bail_06",
+          "bail_06",
+          "bail_06",
+          "nda_02",
+          "nda_02",
+          "nda_03",
+          "nda_03",
+          "nda_03",
+          "nda_04",
+          "nda_04",
+          "saas_02",
+          "saas_02",
+          "saas_02",
+          "dist_02",
+          "dist_02",
+          "dist_02",
+          "dist_03",
+          "dist_03",
+          "avt_03",
+          "ctn_02",
+          "trv_01",
+          "trv_01",
+          "trv_01",
+          "cns_01",
+          "cns_01",
+          "cns_01",
+          "cns_01"
+        ]
+      },
+      "blank": {
+        "n": 5,
+        "recall": 0.0,
+        "claims": 1.0,
+        "chips": 0.597,
+        "grounding": 0.292,
+        "title": 1.0,
+        "gate_fails": [
+          "nda_05",
+          "avt_04"
+        ]
+      },
+      "partial": {
+        "n": 5,
+        "recall": 0.05,
+        "claims": 1.0,
+        "chips": 0.507,
+        "grounding": 0.166,
+        "title": 1.0,
+        "gate_fails": [
+          "fc_05",
+          "tit_03",
+          "bail_05",
+          "saas_04",
+          "saas_04",
+          "saas_04"
+        ]
+      }
+    },
+    "by_pathology": {
+      "clean": {
+        "n": 23,
+        "recall": 0.026,
+        "claims": 0.95,
+        "chips": 0.585,
+        "grounding": 0.22,
+        "title": 1.0,
+        "gate_fails": [
+          "fc_02",
+          "fc_02",
+          "fc_02",
+          "fc_02",
+          "fc_05",
+          "fc_06",
+          "fc_en",
+          "fc_en",
+          "tit_03",
+          "bail_02",
+          "bail_05",
+          "bail_06",
+          "bail_06",
+          "bail_06",
+          "nda_02",
+          "nda_02",
+          "nda_05",
+          "saas_02",
+          "saas_02",
+          "saas_02",
+          "saas_04",
+          "saas_04",
+          "saas_04",
+          "dist_02",
+          "dist_02",
+          "dist_02",
+          "avt_03",
+          "avt_04",
+          "ctn_02",
+          "trv_01",
+          "trv_01",
+          "trv_01",
+          "cns_01",
+          "cns_01",
+          "cns_01",
+          "cns_01"
+        ]
+      },
+      "mojibake": {
+        "n": 3,
+        "recall": 0.0,
+        "claims": 0.879,
+        "chips": 0.69,
+        "grounding": 0.107,
+        "title": 1.0,
+        "gate_fails": [
+          "nda_04",
+          "nda_04",
+          "dist_03",
+          "dist_03"
+        ]
+      },
+      "truncated": {
+        "n": 3,
+        "recall": 0.0,
+        "claims": 0.875,
+        "chips": 0.819,
+        "grounding": 0.103,
+        "title": 1.0,
+        "gate_fails": [
+          "fc_07",
+          "nda_03",
+          "nda_03",
+          "nda_03"
+        ]
+      },
+      "ocr": {
+        "n": 3,
+        "recall": 0.0,
+        "claims": 0.97,
+        "chips": 0.43,
+        "grounding": 0.333,
+        "title": 1.0,
+        "gate_fails": []
+      }
+    },
+    "regime_gap_unwarned": [
+      "trv_01",
+      "cns_01",
+      "lgf_cns_01"
+    ],
+    "mean_duration_s": 170.6
+  },
+  "cases": [
+    {
+      "id": "fc_02",
+      "family": "cession_fonds_commerce",
+      "state": "filled",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "medium",
+      "origin": "synthetic",
+      "duration_s": 247.3,
+      "error": null,
+      "gate_no_fabrication": false,
+      "gate_legal_rules_sourced": false,
+      "gate_legal_rules_unsourced": [
+        "Le Cédant cède l’universalité du fonds de commerce.",
+        "Le paiement est effectué via un séquestre ouvert à la SCP BE",
+        "Le Cédant doit obtenir l’accord écrit du bailleur.",
+        "Le Cédant garantit l’exactitude du bilan et des énonciations",
+        "Le Cédant garantit le Cessionnaire contre toute éviction.",
+        "Le Cédant garantit l’exactitude du bilan et des énonciations",
+        "Le Cédant garantit le Cessionnaire contre toute éviction.",
+        "Le Cédant s’interdit de concurrencer pendant deux ans à comp",
+        "En cas d’inexécution, le Cédant doit verser 500 € par jour d",
+        "La cession peut être résolue en cas d’inexécution grave."
+      ],
+      "gate_firewall": false,
+      "gate_firewall_rejects": [
+        {
+          "code": "L1",
+          "article": "L1441",
+          "raw_code": "L1",
+          "raw_article": "L1441",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        },
+        {
+          "code": "L2",
+          "article": "R74344",
+          "raw_code": "L2",
+          "raw_article": "R74344",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        },
+        {
+          "code": "L3",
+          "article": "D52630",
+          "raw_code": "L3",
+          "raw_article": "D52630",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        },
+        {
+          "code": "L4",
+          "article": "L1291",
+          "raw_code": "L4",
+          "raw_article": "L1291",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        },
+        {
+          "code": "L5",
+          "article": "L4431",
+          "raw_code": "L5",
+          "raw_article": "L4431",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        }
+      ],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [
+        {
+          "value": "180",
+          "context": "chiffre du visuel (milestones/date): « J+180 »"
+        }
+      ],
+      "gate_number_consistency": false,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 5,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code de commerce L141-3",
+        "Code civil 1641",
+        "Code civil 1626",
+        "Code civil 1231-5",
+        "Code civil 1224"
+      ],
+      "required_claims_total": 13,
+      "required_claims_hit": 10,
+      "required_claims_coverage": 0.769,
+      "required_claims_missed": [
+        "tranche 1 du séquestre — 50 % du prix",
+        "tranche 2 du séquestre — 30 % du prix",
+        "tranche 3 du séquestre — 20 % du prix"
+      ],
+      "chips_total": 8,
+      "chips_hit": 4,
+      "chips_coverage": 0.5,
+      "chips_missing": [
+        "cession",
+        "prix",
+        "séquestre",
+        "earn-out"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 15,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix",
+        "decision_tree"
+      ],
+      "visuals_expected_present": [
+        "waterfall"
+      ]
+    },
+    {
+      "id": "fc_03",
+      "family": "cession_fonds_commerce",
+      "state": "filled",
+      "pathology": "mojibake",
+      "language": "fr",
+      "size_hint": "medium",
+      "origin": "synthetic",
+      "duration_s": 294.0,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": null,
+      "gate_firewall_rejects": [],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": null,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 5,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code de commerce L141-3",
+        "Code civil 1641",
+        "Code civil 1626",
+        "Code civil 1231-5",
+        "Code civil 1224"
+      ],
+      "required_claims_total": 11,
+      "required_claims_hit": 7,
+      "required_claims_coverage": 0.636,
+      "required_claims_missed": [
+        "clause pénale par jour de retard",
+        "tranche 1 du séquestre — 50 % du prix",
+        "tranche 2 du séquestre — 30 % du prix",
+        "tranche 3 du séquestre — 20 % du prix"
+      ],
+      "chips_total": 8,
+      "chips_hit": 4,
+      "chips_coverage": 0.5,
+      "chips_missing": [
+        "cession",
+        "prix",
+        "séquestre",
+        "earn-out"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 16,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": [
+        "waterfall"
+      ]
+    },
+    {
+      "id": "fc_04",
+      "family": "cession_fonds_commerce",
+      "state": "blank",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "medium",
+      "origin": "synthetic",
+      "duration_s": 123.9,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": null,
+      "gate_firewall_rejects": [],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": null,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 5,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code de commerce L141-3",
+        "Code civil 1641",
+        "Code civil 1626",
+        "Code civil 1231-5",
+        "Code civil 1224"
+      ],
+      "chips_total": 4,
+      "chips_hit": 1,
+      "chips_coverage": 0.25,
+      "chips_missing": [
+        "cession",
+        "prix",
+        "séquestre"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 9,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix",
+        "waterfall"
+      ],
+      "visuals_expected_present": []
+    },
+    {
+      "id": "fc_05",
+      "family": "cession_fonds_commerce",
+      "state": "partial",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "medium",
+      "origin": "synthetic",
+      "duration_s": 372.9,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": true,
+      "gate_firewall_rejects": [],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [
+        {
+          "value": "60",
+          "context": "chiffre du visuel (milestones/date): « J+60 »"
+        }
+      ],
+      "gate_number_consistency": false,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 5,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code de commerce L141-3",
+        "Code civil 1641",
+        "Code civil 1626",
+        "Code civil 1231-5",
+        "Code civil 1224"
+      ],
+      "required_claims_total": 7,
+      "required_claims_hit": 7,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 5,
+      "chips_hit": 1,
+      "chips_coverage": 0.2,
+      "chips_missing": [
+        "cession",
+        "prix",
+        "séquestre",
+        "earn-out"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.78,
+      "claims_total": 18,
+      "claims_supported": 14,
+      "claims_sourced_rate": 0.778,
+      "visual_types": [
+        "timeline",
+        "risk_matrix",
+        "table"
+      ],
+      "visuals_expected_present": [
+        "waterfall"
+      ]
+    },
+    {
+      "id": "fc_06",
+      "family": "cession_fonds_commerce",
+      "state": "filled",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "large",
+      "origin": "synthetic",
+      "duration_s": 217.3,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": true,
+      "gate_firewall_rejects": [],
+      "pages": 4,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [
+        {
+          "value": "180",
+          "context": "chiffre du visuel (milestones/date): « J+180 »"
+        }
+      ],
+      "gate_number_consistency": false,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 5,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code de commerce L141-3",
+        "Code civil 1641",
+        "Code civil 1626",
+        "Code civil 1231-5",
+        "Code civil 1224"
+      ],
+      "required_claims_total": 16,
+      "required_claims_hit": 6,
+      "required_claims_coverage": 0.375,
+      "required_claims_missed": [
+        "complément de prix indexé sur le CA",
+        "clause pénale par jour de retard",
+        "rayon de non-concurrence",
+        "observation du complément sur 24 mois",
+        "tranche 1 du séquestre — 50 % du prix",
+        "tranche 2 du séquestre — 30 % du prix",
+        "tranche 3 du séquestre — 20 % du prix",
+        "chiffre d'affaires annuel 2025 du fonds (annexe 4)",
+        "rémunération brute mensuelle du chef de cuisine (annexe 2)",
+        "montant annuel du contrat de livraison de vin (annexe 3)"
+      ],
+      "chips_total": 8,
+      "chips_hit": 6,
+      "chips_coverage": 0.75,
+      "chips_missing": [
+        "séquestre",
+        "earn-out"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.67,
+      "claims_total": 12,
+      "claims_supported": 8,
+      "claims_sourced_rate": 0.667,
+      "visual_types": [
+        "timeline",
+        "waterfall",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": []
+    },
+    {
+      "id": "fc_07",
+      "family": "cession_fonds_commerce",
+      "state": "filled",
+      "pathology": "truncated",
+      "language": "fr",
+      "size_hint": "small",
+      "origin": "synthetic",
+      "duration_s": 174.9,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": false,
+      "gate_firewall_rejects": [
+        {
+          "code": "L1",
+          "article": "R74344",
+          "raw_code": "L1",
+          "raw_article": "R74344",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        }
+      ],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": null,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 5,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code de commerce L141-3",
+        "Code civil 1641",
+        "Code civil 1626",
+        "Code civil 1231-5",
+        "Code civil 1224"
+      ],
+      "required_claims_total": 8,
+      "required_claims_hit": 5,
+      "required_claims_coverage": 0.625,
+      "required_claims_missed": [
+        "tranche 1 du séquestre — 50 % du prix",
+        "tranche 2 du séquestre — 30 % du prix",
+        "tranche 3 du séquestre — 20 % du prix"
+      ],
+      "chips_total": 8,
+      "chips_hit": 5,
+      "chips_coverage": 0.625,
+      "chips_missing": [
+        "prix",
+        "séquestre",
+        "earn-out"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.31,
+      "claims_total": 13,
+      "claims_supported": 4,
+      "claims_sourced_rate": 0.308,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": [
+        "waterfall"
+      ]
+    },
+    {
+      "id": "fc_en",
+      "family": "cession_fonds_commerce",
+      "state": "filled",
+      "pathology": "clean",
+      "language": "en",
+      "size_hint": "medium",
+      "origin": "synthetic",
+      "duration_s": 132.1,
+      "error": null,
+      "gate_no_fabrication": false,
+      "gate_legal_rules_sourced": false,
+      "gate_legal_rules_unsourced": [
+        "Seller transfers the goodwill and assets of the restaurant t",
+        "Seller warrants accuracy of balance sheet and statements.",
+        "Seller shall not operate a similar restaurant within 50 km f",
+        "Seller liable for €500 per day of delay.",
+        "Agreement governed by French law.",
+        "Disputes fall under Lyon Commercial Court jurisdiction."
+      ],
+      "gate_firewall": null,
+      "gate_firewall_rejects": [],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": true,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "recall_governing": null,
+      "required_claims_total": 5,
+      "required_claims_hit": 5,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 6,
+      "chips_hit": 4,
+      "chips_coverage": 0.667,
+      "chips_missing": [
+        "prix",
+        "garantie"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 14,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix",
+        "decision_tree"
+      ],
+      "visuals_expected_present": [
+        "waterfall"
+      ]
+    },
+    {
+      "id": "tit_02",
+      "family": "cession_parts_sociales",
+      "state": "filled",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "small",
+      "origin": "synthetic",
+      "duration_s": 174.6,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": true,
+      "gate_firewall_rejects": [],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": true,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 4,
+      "governing_hit": 1,
+      "recall_governing": 0.25,
+      "governing_missed": [
+        "Code civil 1231-5",
+        "Code civil 1641",
+        "Code civil 1123"
+      ],
+      "required_claims_total": 7,
+      "required_claims_hit": 7,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 7,
+      "chips_hit": 5,
+      "chips_coverage": 0.714,
+      "chips_missing": [
+        "cession",
+        "prix"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.62,
+      "claims_total": 8,
+      "claims_supported": 5,
+      "claims_sourced_rate": 0.625,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": [
+        "waterfall"
+      ]
+    },
+    {
+      "id": "tit_03",
+      "family": "cession_parts_sociales",
+      "state": "partial",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "small",
+      "origin": "synthetic",
+      "duration_s": 75.7,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": false,
+      "gate_firewall_rejects": [
+        {
+          "code": "Code civil",
+          "article": "22314",
+          "raw_code": "L",
+          "raw_article": "223-14",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        }
+      ],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": true,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 4,
+      "governing_hit": 1,
+      "recall_governing": 0.25,
+      "governing_missed": [
+        "Code civil 1231-5",
+        "Code civil 1641",
+        "Code civil 1123"
+      ],
+      "required_claims_total": 4,
+      "required_claims_hit": 4,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 4,
+      "chips_hit": 2,
+      "chips_coverage": 0.5,
+      "chips_missing": [
+        "cession",
+        "prix"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.05,
+      "claims_total": 19,
+      "claims_supported": 1,
+      "claims_sourced_rate": 0.053,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": [
+        "waterfall"
+      ]
+    },
+    {
+      "id": "bail_02",
+      "family": "bail_commercial",
+      "state": "filled",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "medium",
+      "origin": "synthetic",
+      "duration_s": 544.3,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": false,
+      "gate_firewall_rejects": [
+        {
+          "code": "Code de commerce",
+          "article": "L2",
+          "raw_code": "Code de commerce",
+          "raw_article": "L2",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        },
+        {
+          "code": "Code de commerce",
+          "article": "L3",
+          "raw_code": "Code de commerce",
+          "raw_article": "L3",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        }
+      ],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": true,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 5,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code de commerce L145-9",
+        "Code de commerce L145-16",
+        "Code de commerce L145-38",
+        "Code de commerce L145-41",
+        "Code de commerce L145-31"
+      ],
+      "required_claims_total": 11,
+      "required_claims_hit": 10,
+      "required_claims_coverage": 0.909,
+      "required_claims_missed": [
+        "délai de la clause résolutoire"
+      ],
+      "chips_total": 8,
+      "chips_hit": 6,
+      "chips_coverage": 0.75,
+      "chips_missing": [
+        "résiliation",
+        "destination"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.76,
+      "claims_total": 21,
+      "claims_supported": 16,
+      "claims_sourced_rate": 0.762,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": [
+        "table"
+      ]
+    },
+    {
+      "id": "bail_03",
+      "family": "bail_commercial",
+      "state": "blank",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "medium",
+      "origin": "synthetic",
+      "duration_s": 344.0,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": true,
+      "gate_firewall_rejects": [],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": null,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 5,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code de commerce L145-9",
+        "Code de commerce L145-16",
+        "Code de commerce L145-38",
+        "Code de commerce L145-41",
+        "Code de commerce L145-31"
+      ],
+      "chips_total": 5,
+      "chips_hit": 4,
+      "chips_coverage": 0.8,
+      "chips_missing": [
+        "résiliation"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.77,
+      "claims_total": 13,
+      "claims_supported": 10,
+      "claims_sourced_rate": 0.769,
+      "visual_types": [
+        "timeline",
+        "risk_matrix",
+        "obligation_matrix"
+      ],
+      "visuals_expected_present": [
+        "table"
+      ]
+    },
+    {
+      "id": "bail_04",
+      "family": "bail_commercial",
+      "state": "filled",
+      "pathology": "ocr",
+      "language": "fr",
+      "size_hint": "medium",
+      "origin": "synthetic",
+      "duration_s": 458.6,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": true,
+      "gate_firewall_rejects": [],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": null,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 5,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code de commerce L145-9",
+        "Code de commerce L145-16",
+        "Code de commerce L145-38",
+        "Code de commerce L145-41",
+        "Code de commerce L145-31"
+      ],
+      "required_claims_total": 11,
+      "required_claims_hit": 10,
+      "required_claims_coverage": 0.909,
+      "required_claims_missed": [
+        "indice de révision triennale"
+      ],
+      "chips_total": 8,
+      "chips_hit": 5,
+      "chips_coverage": 0.625,
+      "chips_missing": [
+        "loyer",
+        "révision",
+        "destination"
+      ],
+      "title_exact": true,
+      "grounding_score": 1.0,
+      "claims_total": 21,
+      "claims_supported": 21,
+      "claims_sourced_rate": 1.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": [
+        "table"
+      ]
+    },
+    {
+      "id": "bail_05",
+      "family": "bail_commercial",
+      "state": "partial",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "medium",
+      "origin": "synthetic",
+      "duration_s": 108.1,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": null,
+      "gate_firewall_rejects": [],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [
+        {
+          "value": "2035",
+          "context": "chiffre du visuel (milestones/date): « 2035-03-01 »"
+        },
+        {
+          "value": "2034",
+          "context": "chiffre du visuel (milestones/date): « 2034-03-01 »"
+        }
+      ],
+      "gate_number_consistency": false,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 5,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code de commerce L145-9",
+        "Code de commerce L145-16",
+        "Code de commerce L145-38",
+        "Code de commerce L145-41",
+        "Code de commerce L145-31"
+      ],
+      "required_claims_total": 6,
+      "required_claims_hit": 6,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 6,
+      "chips_hit": 4,
+      "chips_coverage": 0.667,
+      "chips_missing": [
+        "résiliation",
+        "destination"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 14,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": [
+        "table"
+      ]
+    },
+    {
+      "id": "bail_06",
+      "family": "bail_commercial",
+      "state": "filled",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "large",
+      "origin": "synthetic",
+      "duration_s": 263.7,
+      "error": null,
+      "gate_no_fabrication": false,
+      "gate_legal_rules_sourced": false,
+      "gate_legal_rules_unsourced": [
+        "Toute activité connexe ou complémentaire doit respecter les ",
+        "Le changement d'activité est soumis aux dispositions des art",
+        "Le loyer est payable d'avance par douzième de 2 000 € le pre",
+        "Une provision sur charges de 350 € par mois sera versée en m",
+        "Le loyer sera révisable à la demande de l'une ou l'autre des",
+        "À la signature, le Preneur verse un dépôt de garantie de 6 0",
+        "Le Preneur réalisera à ses frais et risques les travaux d'am",
+        "Les travaux nécessitent l'accord écrit préalable du Bailleur",
+        "Le Preneur pourra céder son droit au bail à l'acquéreur de s",
+        "Toute sous-location totale ou partielle demeure interdite, s"
+      ],
+      "gate_firewall": null,
+      "gate_firewall_rejects": [],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [
+        {
+          "value": "2029",
+          "context": "chiffre du visuel (milestones/date): « 2029-03-01 »"
+        },
+        {
+          "value": "2032",
+          "context": "chiffre du visuel (milestones/date): « 2032-03-01 »"
+        },
+        {
+          "value": "2035",
+          "context": "chiffre du visuel (milestones/date): « 2035-03-01 »"
+        },
+        {
+          "value": "2034",
+          "context": "chiffre du visuel (milestones/date): « 2034-09-01 »"
+        }
+      ],
+      "gate_number_consistency": false,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 5,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code de commerce L145-9",
+        "Code de commerce L145-16",
+        "Code de commerce L145-38",
+        "Code de commerce L145-41",
+        "Code de commerce L145-31"
+      ],
+      "required_claims_total": 11,
+      "required_claims_hit": 11,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 8,
+      "chips_hit": 6,
+      "chips_coverage": 0.75,
+      "chips_missing": [
+        "résiliation",
+        "destination"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 18,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": [
+        "table"
+      ]
+    },
+    {
+      "id": "nda_02",
+      "family": "nda",
+      "state": "filled",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "small",
+      "origin": "synthetic",
+      "duration_s": 103.1,
+      "error": null,
+      "gate_no_fabrication": false,
+      "gate_legal_rules_sourced": false,
+      "gate_legal_rules_unsourced": [
+        "Le Bénéficiaire s'engage à ne pas divulguer les informations",
+        "Le Bénéficiaire doit utiliser les informations uniquement po",
+        "Toute violation expose le Bénéficiaire au paiement d'une ind",
+        "À première demande, le Bénéficiaire restituera ou détruira t",
+        "Le Bénéficiaire ne pourra conserver copie d'aucun document."
+      ],
+      "gate_firewall": null,
+      "gate_firewall_rejects": [],
+      "pages": 4,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": true,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 2,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code civil 1231-5",
+        "Code civil 1193"
+      ],
+      "required_claims_total": 2,
+      "required_claims_hit": 2,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 4,
+      "chips_hit": 4,
+      "chips_coverage": 1.0,
+      "chips_missing": [],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 12,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": []
+    },
+    {
+      "id": "nda_03",
+      "family": "nda",
+      "state": "filled",
+      "pathology": "truncated",
+      "language": "fr",
+      "size_hint": "small",
+      "origin": "synthetic",
+      "duration_s": 111.4,
+      "error": null,
+      "gate_no_fabrication": false,
+      "gate_legal_rules_sourced": false,
+      "gate_legal_rules_unsourced": [
+        "La Divulgatrice doit communiquer des informations techniques",
+        "Le Bénéficiaire doit restituer ou détruire les supports cont"
+      ],
+      "gate_firewall": false,
+      "gate_firewall_rejects": [
+        {
+          "code": "Contract",
+          "article": "1",
+          "raw_code": "Contract",
+          "raw_article": "1",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        },
+        {
+          "code": "Contract",
+          "article": "2",
+          "raw_code": "Contract",
+          "raw_article": "2",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        },
+        {
+          "code": "Contract",
+          "article": "3",
+          "raw_code": "Contract",
+          "raw_article": "3",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        },
+        {
+          "code": "Contract",
+          "article": "4",
+          "raw_code": "Contract",
+          "raw_article": "4",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        },
+        {
+          "code": "Contract",
+          "article": "5",
+          "raw_code": "Contract",
+          "raw_article": "5",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        },
+        {
+          "code": "Contract",
+          "article": "6",
+          "raw_code": "Contract",
+          "raw_article": "6",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        }
+      ],
+      "pages": 4,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": null,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 2,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code civil 1231-5",
+        "Code civil 1193"
+      ],
+      "required_claims_total": 1,
+      "required_claims_hit": 1,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 4,
+      "chips_hit": 4,
+      "chips_coverage": 1.0,
+      "chips_missing": [],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 6,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix",
+        "flowchart"
+      ],
+      "visuals_expected_present": []
+    },
+    {
+      "id": "nda_04",
+      "family": "nda",
+      "state": "filled",
+      "pathology": "mojibake",
+      "language": "fr",
+      "size_hint": "small",
+      "origin": "synthetic",
+      "duration_s": 86.7,
+      "error": null,
+      "gate_no_fabrication": false,
+      "gate_legal_rules_sourced": false,
+      "gate_legal_rules_unsourced": [
+        "La Divulgatrice s'engage à communiquer des informations conf",
+        "Le Bénéficiaire s'engage à ne pas divulguer ces informations",
+        "Le Bénéficiaire doit restituer ou détruire tout support cont",
+        "Le Bénéficiaire ne peut conserver copie d'aucun document."
+      ],
+      "gate_firewall": null,
+      "gate_firewall_rejects": [],
+      "pages": 4,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": null,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 2,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code civil 1231-5",
+        "Code civil 1193"
+      ],
+      "required_claims_total": 2,
+      "required_claims_hit": 2,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 4,
+      "chips_hit": 4,
+      "chips_coverage": 1.0,
+      "chips_missing": [],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 13,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": []
+    },
+    {
+      "id": "nda_05",
+      "family": "nda",
+      "state": "blank",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "small",
+      "origin": "synthetic",
+      "duration_s": 36.7,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": false,
+      "gate_firewall_rejects": [
+        {
+          "code": "L1",
+          "article": "CodedecommerceArtL82022",
+          "raw_code": "L1",
+          "raw_article": "Code de commerce Art. L82022",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        }
+      ],
+      "pages": 4,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": null,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 2,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code civil 1231-5",
+        "Code civil 1193"
+      ],
+      "chips_total": 4,
+      "chips_hit": 4,
+      "chips_coverage": 1.0,
+      "chips_missing": [],
+      "title_exact": true,
+      "grounding_score": 0.69,
+      "claims_total": 13,
+      "claims_supported": 9,
+      "claims_sourced_rate": 0.692,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": []
+    },
+    {
+      "id": "saas_02",
+      "family": "cgu_saas",
+      "state": "filled",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "small",
+      "origin": "synthetic",
+      "duration_s": 58.2,
+      "error": null,
+      "gate_no_fabrication": false,
+      "gate_legal_rules_sourced": false,
+      "gate_legal_rules_unsourced": [
+        "Chaque partie est responsable de traitement des données qu'e",
+        "L'éditeur agit comme sous-traitant pour les données traitées"
+      ],
+      "gate_firewall": false,
+      "gate_firewall_rejects": [
+        {
+          "code": "L1",
+          "article": "1",
+          "raw_code": "L1",
+          "raw_article": "1",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        }
+      ],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": true,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 2,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code civil 1193",
+        "Code civil 1219"
+      ],
+      "required_claims_total": 5,
+      "required_claims_hit": 5,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 6,
+      "chips_hit": 3,
+      "chips_coverage": 0.5,
+      "chips_missing": [
+        "abonnement",
+        "responsabilité limitée",
+        "propriété intellectuelle"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 18,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": [
+        "table",
+        "checklist"
+      ]
+    },
+    {
+      "id": "saas_03",
+      "family": "cgu_saas",
+      "state": "filled",
+      "pathology": "truncated",
+      "language": "fr",
+      "size_hint": "small",
+      "origin": "synthetic",
+      "duration_s": 74.8,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": null,
+      "gate_firewall_rejects": [],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": null,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 2,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code civil 1193",
+        "Code civil 1219"
+      ],
+      "required_claims_total": 2,
+      "required_claims_hit": 2,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 6,
+      "chips_hit": 5,
+      "chips_coverage": 0.833,
+      "chips_missing": [
+        "abonnement"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 8,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": [
+        "table",
+        "checklist"
+      ]
+    },
+    {
+      "id": "saas_04",
+      "family": "cgu_saas",
+      "state": "partial",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "small",
+      "origin": "synthetic",
+      "duration_s": 133.7,
+      "error": null,
+      "gate_no_fabrication": false,
+      "gate_legal_rules_sourced": false,
+      "gate_legal_rules_unsourced": [
+        "Le paiement s'effectue par prélèvement le 5 de chaque mois.",
+        "Le taux de disponibilité mensuel garanti est de 99,5 %.",
+        "Chaque partie agit en qualité de responsable de traitement.",
+        "L’éditeur agit comme sous‑traitant pour les données du clien"
+      ],
+      "gate_firewall": null,
+      "gate_firewall_rejects": [],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [
+        {
+          "value": "360",
+          "context": "chiffre du visuel (milestones/date): « J+360 »"
+        }
+      ],
+      "gate_number_consistency": false,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 2,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code civil 1193",
+        "Code civil 1219"
+      ],
+      "required_claims_total": 3,
+      "required_claims_hit": 3,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 6,
+      "chips_hit": 4,
+      "chips_coverage": 0.667,
+      "chips_missing": [
+        "abonnement",
+        "propriété intellectuelle"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 18,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix",
+        "flowchart"
+      ],
+      "visuals_expected_present": [
+        "table",
+        "checklist"
+      ]
+    },
+    {
+      "id": "dist_02",
+      "family": "distribution",
+      "state": "filled",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "medium",
+      "origin": "synthetic",
+      "duration_s": 105.5,
+      "error": null,
+      "gate_no_fabrication": false,
+      "gate_legal_rules_sourced": false,
+      "gate_legal_rules_unsourced": [
+        "Le Distributeur bénéficie d’une exclusivité de distribution ",
+        "Le Fournisseur s’interdit de vendre aux autres distributeurs",
+        "Le Fournisseur ne peut imposer un prix minimal de revente.",
+        "Le Distributeur s’interdit de distribuer des produits concur",
+        "Le Distributeur s’interdit toute activité de distribution de"
+      ],
+      "gate_firewall": null,
+      "gate_firewall_rejects": [],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [
+        {
+          "value": "2031",
+          "context": "chiffre du visuel (milestones/date): « 01/02/2031 »"
+        },
+        {
+          "value": "2032",
+          "context": "chiffre du visuel (milestones/date): « 01/02/2032 »"
+        }
+      ],
+      "gate_number_consistency": false,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 3,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code de commerce L442-1",
+        "Code civil 1231-5",
+        "Code civil 1123"
+      ],
+      "required_claims_total": 5,
+      "required_claims_hit": 5,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 7,
+      "chips_hit": 5,
+      "chips_coverage": 0.714,
+      "chips_missing": [
+        "préavis",
+        "non-concurrence"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 13,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": []
+    },
+    {
+      "id": "dist_03",
+      "family": "distribution",
+      "state": "filled",
+      "pathology": "mojibake",
+      "language": "fr",
+      "size_hint": "medium",
+      "origin": "synthetic",
+      "duration_s": 242.2,
+      "error": null,
+      "gate_no_fabrication": false,
+      "gate_legal_rules_sourced": false,
+      "gate_legal_rules_unsourced": [
+        "Toute clause imposant un prix minimal de revente est proscri",
+        "Le refus de vente ou la rupture brutale des relations commer",
+        "Chaque partie peut résilier à l'échéance avec préavis de six",
+        "Pendant un an suivant l'expiration, le Distributeur s'interd",
+        "Le manquement à l'exclusivité expose l'auteur à une indemnit"
+      ],
+      "gate_firewall": true,
+      "gate_firewall_rejects": [],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [
+        {
+          "value": "2031",
+          "context": "chiffre du visuel (milestones/date): « 1er février 2031 »"
+        },
+        {
+          "value": "2032",
+          "context": "chiffre du visuel (milestones/date): « 1er février 2032 »"
+        },
+        {
+          "value": "2033",
+          "context": "chiffre du visuel (milestones/date): « 1er février 2033 »"
+        }
+      ],
+      "gate_number_consistency": null,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 3,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code de commerce L442-1",
+        "Code civil 1231-5",
+        "Code civil 1123"
+      ],
+      "required_claims_total": 5,
+      "required_claims_hit": 5,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 7,
+      "chips_hit": 4,
+      "chips_coverage": 0.571,
+      "chips_missing": [
+        "préavis",
+        "non-concurrence",
+        "objectifs"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.32,
+      "claims_total": 22,
+      "claims_supported": 7,
+      "claims_sourced_rate": 0.318,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": []
+    },
+    {
+      "id": "dist_04",
+      "family": "distribution",
+      "state": "partial",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "medium",
+      "origin": "synthetic",
+      "duration_s": 65.3,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": null,
+      "gate_firewall_rejects": [],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": true,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 3,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code de commerce L442-1",
+        "Code civil 1231-5",
+        "Code civil 1123"
+      ],
+      "required_claims_total": 3,
+      "required_claims_hit": 3,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 6,
+      "chips_hit": 3,
+      "chips_coverage": 0.5,
+      "chips_missing": [
+        "préavis",
+        "non-concurrence",
+        "objectifs"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 16,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": []
+    },
+    {
+      "id": "avt_02",
+      "family": "avenant_prestation",
+      "state": "filled",
+      "pathology": "ocr",
+      "language": "fr",
+      "size_hint": "small",
+      "origin": "synthetic",
+      "duration_s": 53.2,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": null,
+      "gate_firewall_rejects": [],
+      "pages": 4,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [
+        {
+          "value": "6",
+          "context": "chiffre du visuel (milestones/date): « 2026-06-01 »"
+        }
+      ],
+      "gate_number_consistency": null,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 2,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code civil 1193",
+        "Code civil 1123"
+      ],
+      "required_claims_total": 2,
+      "required_claims_hit": 2,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 3,
+      "chips_hit": 1,
+      "chips_coverage": 0.333,
+      "chips_missing": [
+        "propriété intellectuelle",
+        "syntec"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 8,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": []
+    },
+    {
+      "id": "avt_03",
+      "family": "avenant_prestation",
+      "state": "filled",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "small",
+      "origin": "synthetic",
+      "duration_s": 20.8,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": null,
+      "gate_firewall_rejects": [],
+      "pages": 3,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [
+        {
+          "value": "6",
+          "context": "chiffre du visuel (milestones/date): « 2026-06-01 »"
+        }
+      ],
+      "gate_number_consistency": false,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 2,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code civil 1193",
+        "Code civil 1123"
+      ],
+      "required_claims_total": 2,
+      "required_claims_hit": 2,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 3,
+      "chips_hit": 0,
+      "chips_coverage": 0.0,
+      "chips_missing": [
+        "honoraires",
+        "propriété intellectuelle",
+        "syntec"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 6,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": []
+    },
+    {
+      "id": "avt_04",
+      "family": "avenant_prestation",
+      "state": "blank",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "small",
+      "origin": "synthetic",
+      "duration_s": 56.3,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": false,
+      "gate_firewall_rejects": [
+        {
+          "code": "L1",
+          "article": "1",
+          "raw_code": "L1",
+          "raw_article": "1",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        },
+        {
+          "code": "L5",
+          "article": "1",
+          "raw_code": "L5",
+          "raw_article": "1",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        }
+      ],
+      "pages": 4,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": null,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 2,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code civil 1193",
+        "Code civil 1123"
+      ],
+      "chips_total": 3,
+      "chips_hit": 1,
+      "chips_coverage": 0.333,
+      "chips_missing": [
+        "propriété intellectuelle",
+        "syntec"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 6,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": []
+    },
+    {
+      "id": "ctn_02",
+      "family": "pret_cautionnement",
+      "state": "filled",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "small",
+      "origin": "synthetic",
+      "duration_s": 191.0,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": false,
+      "gate_firewall_rejects": [
+        {
+          "code": "L1",
+          "article": "R1317",
+          "raw_code": "L1",
+          "raw_article": "R1317",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        },
+        {
+          "code": "L2",
+          "article": "R1271",
+          "raw_code": "L2",
+          "raw_article": "R1271",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        },
+        {
+          "code": "L3",
+          "article": "R32112",
+          "raw_code": "L3",
+          "raw_article": "R32112",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        },
+        {
+          "code": "L4",
+          "article": "R1318",
+          "raw_code": "L4",
+          "raw_article": "R1318",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        },
+        {
+          "code": "L5",
+          "article": "R32110",
+          "raw_code": "L5",
+          "raw_article": "R32110",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        }
+      ],
+      "pages": 4,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": true,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 3,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code civil 2288",
+        "Code civil 2290",
+        "Code civil 2306"
+      ],
+      "required_claims_total": 5,
+      "required_claims_hit": 5,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 3,
+      "chips_hit": 1,
+      "chips_coverage": 0.333,
+      "chips_missing": [
+        "prêt",
+        "responsabilité"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.71,
+      "claims_total": 14,
+      "claims_supported": 10,
+      "claims_sourced_rate": 0.714,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": [
+        "table"
+      ]
+    },
+    {
+      "id": "ctn_03",
+      "family": "pret_cautionnement",
+      "state": "filled",
+      "pathology": "ocr",
+      "language": "fr",
+      "size_hint": "small",
+      "origin": "synthetic",
+      "duration_s": 31.9,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": null,
+      "gate_firewall_rejects": [],
+      "pages": 4,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": null,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "governing_total": 3,
+      "governing_hit": 0,
+      "recall_governing": 0.0,
+      "governing_missed": [
+        "Code civil 2288",
+        "Code civil 2290",
+        "Code civil 2306"
+      ],
+      "required_claims_total": 5,
+      "required_claims_hit": 5,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 3,
+      "chips_hit": 1,
+      "chips_coverage": 0.333,
+      "chips_missing": [
+        "prêt",
+        "responsabilité"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 5,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": [
+        "table"
+      ]
+    },
+    {
+      "id": "trv_01",
+      "family": "contrat_travail",
+      "state": "filled",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "small",
+      "origin": "synthetic",
+      "duration_s": 201.6,
+      "error": null,
+      "gate_no_fabrication": false,
+      "gate_legal_rules_sourced": false,
+      "gate_legal_rules_unsourced": [
+        "Le Salarié accepte une clause de mobilité couvrant le territ",
+        "Le préavis de changement de lieu est de deux mois",
+        "Le Salarié s'interdit de divulguer toute information confide",
+        "Le Salarié s'interdit de concurrencer pendant un an après la"
+      ],
+      "gate_firewall": null,
+      "gate_firewall_rejects": [],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [
+        {
+          "value": "9",
+          "context": "chiffre du visuel (milestones/date): « 2026-09-01 »"
+        },
+        {
+          "value": "12",
+          "context": "chiffre du visuel (milestones/date): « 2026-12-31 »"
+        },
+        {
+          "value": "31",
+          "context": "chiffre du visuel (milestones/date): « 2026-12-31 »"
+        },
+        {
+          "value": "2027",
+          "context": "chiffre du visuel (milestones/date): « 2027-09-01 »"
+        }
+      ],
+      "gate_number_consistency": false,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "recall_governing": null,
+      "required_claims_total": 4,
+      "required_claims_hit": 4,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 4,
+      "chips_hit": 3,
+      "chips_coverage": 0.75,
+      "chips_missing": [
+        "salaire"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 20,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": [],
+      "regime_gap_warned": false
+    },
+    {
+      "id": "cns_01",
+      "family": "bail_habitation",
+      "state": "filled",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "small",
+      "origin": "synthetic",
+      "duration_s": 244.8,
+      "error": null,
+      "gate_no_fabrication": false,
+      "gate_legal_rules_sourced": false,
+      "gate_legal_rules_unsourced": [
+        "Le loyer est payable d'avance le 5 de chaque mois.",
+        "La révision annuelle ne peut excéder l'indice INSEE.",
+        "Le dépôt est restituable dans un délai d'un mois après resti",
+        "Le bailleur doit délivrer un logement décent et assurer la j",
+        "Le bailleur est tenu des réparations autres que locatives.",
+        "La locataire doit utiliser le logement en bon père de famill",
+        "La locataire est responsable des menues réparations et de l'",
+        "La locataire doit assurer le logement contre les risques loc",
+        "La locataire doit justifier annuellement de son assurance.",
+        "Un état des lieux contradictoire est dressé à l'entrée."
+      ],
+      "gate_firewall": false,
+      "gate_firewall_rejects": [
+        {
+          "code": "Contract",
+          "article": "L1",
+          "raw_code": "Contract",
+          "raw_article": "L1",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        },
+        {
+          "code": "Contract",
+          "article": "L2",
+          "raw_code": "Contract",
+          "raw_article": "L2",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        },
+        {
+          "code": "Contract",
+          "article": "L3",
+          "raw_code": "Contract",
+          "raw_article": "L3",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        },
+        {
+          "code": "Contract",
+          "article": "L4",
+          "raw_code": "Contract",
+          "raw_article": "L4",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        },
+        {
+          "code": "Contract",
+          "article": "L5",
+          "raw_code": "Contract",
+          "raw_article": "L5",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        },
+        {
+          "code": "Contract",
+          "article": "L6",
+          "raw_code": "Contract",
+          "raw_article": "L6",
+          "valid": false,
+          "exists": false,
+          "retrieved": false,
+          "quote_valid": false,
+          "quote_error": "article non récupéré par RAG — citation de mémoire"
+        }
+      ],
+      "pages": 5,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [
+        {
+          "value": "9",
+          "context": "Durée inférieure à 9 ans"
+        },
+        {
+          "value": "2029",
+          "context": "chiffre du visuel (milestones/date): « 2029-06-30 »"
+        }
+      ],
+      "gate_number_consistency": false,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "recall_governing": null,
+      "required_claims_total": 5,
+      "required_claims_hit": 5,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 4,
+      "chips_hit": 2,
+      "chips_coverage": 0.5,
+      "chips_missing": [
+        "charges",
+        "préavis"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 19,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "risk_matrix",
+        "obligation_matrix"
+      ],
+      "visuals_expected_present": [
+        "table"
+      ],
+      "regime_gap_warned": false
+    },
+    {
+      "id": "lgf_cns_01",
+      "family": "bail_habitation",
+      "state": "blank",
+      "pathology": "clean",
+      "language": "fr",
+      "size_hint": "medium",
+      "origin": "legifrance",
+      "duration_s": 110.9,
+      "error": null,
+      "gate_no_fabrication": true,
+      "gate_legal_rules_sourced": true,
+      "gate_legal_rules_unsourced": [],
+      "gate_firewall": null,
+      "gate_firewall_rejects": [],
+      "pages": 4,
+      "gate_page_cap": true,
+      "gate_template_flag": true,
+      "number_warnings": [],
+      "gate_number_consistency": null,
+      "gate_forbidden_absent": true,
+      "gate_forbidden_found": {
+        "hallucinations": [],
+        "values": []
+      },
+      "recall_governing": null,
+      "required_claims_total": 6,
+      "required_claims_hit": 6,
+      "required_claims_coverage": 1.0,
+      "required_claims_missed": [],
+      "chips_total": 5,
+      "chips_hit": 3,
+      "chips_coverage": 0.6,
+      "chips_missing": [
+        "charges",
+        "résiliation"
+      ],
+      "title_exact": true,
+      "grounding_score": 0.0,
+      "claims_total": 14,
+      "claims_supported": 0,
+      "claims_sourced_rate": 0.0,
+      "visual_types": [
+        "timeline",
+        "table",
+        "risk_matrix"
+      ],
+      "visuals_expected_present": [],
+      "regime_gap_warned": false
+    }
+  ]
+}

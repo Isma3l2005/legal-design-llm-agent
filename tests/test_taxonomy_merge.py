@@ -28,9 +28,9 @@ def test_svg_registry_has_all_merged_types():
 
 
 def test_html_registry_has_all_merged_types():
-    from html_diagrams_2 import _REGISTRY
+    from html_diagrams import _REGISTRY
     missing = MERGED_TYPES - set(_REGISTRY)
-    assert not missing, f"html_diagrams_2 missing types: {sorted(missing)}"
+    assert not missing, f"html_diagrams missing types: {sorted(missing)}"
 
 
 def test_legal_models_accepts_all_merged_types():
@@ -108,7 +108,7 @@ def test_render_folio_renders_new_types_through_probe():
 def test_html_org_chart_flat_renders_all_parties():
     """A flat org chart (parallel parties, no parent) must render EVERY party,
     not just the first root. Regression for the _org -> _tree delegation bug."""
-    from html_diagrams_2 import _org
+    from html_diagrams import _org
     spec = {"entities": [
         {"id": "1", "name": "Buyer", "role": "buyer"},
         {"id": "2", "name": "Seller", "role": "seller"},

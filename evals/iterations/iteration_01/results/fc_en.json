@@ -1,0 +1,514 @@
+{
+ "mode": "contract",
+ "title": "BUSINESS ASSET SALE AND PURCHASE AGREEMENT",
+ "subtitle": "Analyse simplifiee — vue pour le client",
+ "summary": "Bistro Paradis sells its restaurant business to Gastroinvest for €450,000. The sale is subject to conditions precedent, a structured escrow payment, warranties, a non‑compete, liquidated damages, and French law.",
+ "sections": [
+  {
+   "title": "Article 1 — SUBJECT MATTER",
+   "text": "Seller transfers to Buyer the entire goodwill and assets of the restaurant \"Le Paradis\", including clientele, trade name, leasehold rights, equipment, and supplies worth €10,000.",
+   "key_points": [
+    "Transfer of goodwill and assets",
+    "Leasehold rights included",
+    "Supplies valued at €10,000"
+   ],
+   "claims": [
+    {
+     "text": "Seller transfers the goodwill and assets of the restaurant to Buyer.",
+     "sources": [
+      "L5"
+     ],
+     "quote": "Seller transfers the goodwill and assets of the restaurant to Buyer.",
+     "kind": "obligation",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. L52627"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Article 2 — PRICE",
+   "text": "Purchase price is €450,000, payable under the conditions set out in Article 4.",
+   "key_points": [
+    "Total price €450,000",
+    "Payment governed by escrow schedule"
+   ],
+   "claims": [
+    {
+     "text": "Purchase price is €450,000.",
+     "sources": [],
+     "quote": "",
+     "kind": "montant",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 4 — PAYMENT TERMS AND ESCROW",
+   "text": "Price paid into escrow: 50% upon satisfaction of last condition precedent; 30% on 15 June 2026; 20% on 15 December 2026.",
+   "key_points": [
+    "Escrow account used",
+    "Three payment releases",
+    "Dates specified"
+   ],
+   "claims": [
+    {
+     "text": "50% of price released upon satisfaction of last condition precedent.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "30% of price released on 15 June 2026.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "20% of price released on 15 December 2026.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 5 — CONDITIONS PRECEDENT",
+   "text": "Completion subject to landlord consent, waiver of urban pre‑emption within 2 months, and delivery of operational planning certificate.",
+   "key_points": [
+    "Landlord consent required",
+    "Urban pre‑emption waiver within 2 months",
+    "Operational planning certificate required"
+   ],
+   "claims": [
+    {
+     "text": "Completion requires landlord's written consent.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Urban pre‑emption right must be waived within 2 months of signing.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Operational planning certificate must be delivered.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 6 — ASSET AND LIABILITY WARRANTY",
+   "text": "Seller warrants accuracy of balance sheet; any shortfall or omitted liability compensated up to €60,000 per year.",
+   "key_points": [
+    "Warranty of balance sheet accuracy",
+    "Cap of €60,000 per year for compensation"
+   ],
+   "claims": [
+    {
+     "text": "Seller warrants accuracy of balance sheet and statements.",
+     "sources": [
+      "L5"
+     ],
+     "quote": "Seller warrants accuracy of balance sheet and statements.",
+     "kind": "obligation",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. L52627"
+     ]
+    },
+    {
+     "text": "Compensation capped at €60,000 per financial year.",
+     "sources": [],
+     "quote": "",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 8 — NON-COMPETE",
+   "text": "Seller shall not operate a similar restaurant within 50 km for 2 years from completion.",
+   "key_points": [
+    "Non‑compete radius 50 km",
+    "Duration 2 years"
+   ],
+   "claims": [
+    {
+     "text": "Seller shall not operate a similar restaurant within 50 km for 2 years.",
+     "sources": [
+      "L5"
+     ],
+     "quote": "Seller shall not operate a similar restaurant within 50 km for 2 years.",
+     "kind": "interdiction",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. L52627"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Article 9 — LIQUIDATED DAMAGES",
+   "text": "Seller liable for €500 per day of delay without prior judicial proceedings.",
+   "key_points": [
+    "Flat‑rate penalty €500 per day",
+    "No prior judicial proceedings required"
+   ],
+   "claims": [
+    {
+     "text": "Seller liable for €500 per day of delay.",
+     "sources": [
+      "L5"
+     ],
+     "quote": "Seller liable for €500 per day of delay.",
+     "kind": "obligation",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. L52627"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Article 14 — GOVERNING LAW AND JURISDICTION",
+   "text": "Agreement governed by French law; disputes under Lyon Commercial Court.",
+   "key_points": [
+    "French law applies",
+    "Exclusive jurisdiction Lyon Commercial Court"
+   ],
+   "claims": [
+    {
+     "text": "Agreement governed by French law.",
+     "sources": [
+      "L5"
+     ],
+     "quote": "Agreement governed by French law.",
+     "kind": "obligation",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. L52627"
+     ]
+    },
+    {
+     "text": "Disputes fall under Lyon Commercial Court jurisdiction.",
+     "sources": [
+      "L5"
+     ],
+     "quote": "Disputes fall under Lyon Commercial Court jurisdiction.",
+     "kind": "obligation",
+     "supported": false,
+     "cited": [
+      "Code de commerce · art. L52627"
+     ]
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Non-Compete",
+   "level": "high",
+   "deadline": "2 years from completion",
+   "sources": [
+    "L5"
+   ],
+   "basis": "Article 8",
+   "basis_refs": [
+    "Code de commerce · art. L52627"
+   ]
+  },
+  {
+   "label": "Liquidated Damages",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L5"
+   ],
+   "basis": "Article 9",
+   "basis_refs": [
+    "Code de commerce · art. L52627"
+   ]
+  },
+  {
+   "label": "Escrow Payment",
+   "level": "medium",
+   "deadline": "15 December 2026",
+   "sources": [
+    "L5"
+   ],
+   "basis": "Article 4",
+   "basis_refs": [
+    "Code de commerce · art. L52627"
+   ]
+  },
+  {
+   "label": "Conditions Precedent",
+   "level": "medium",
+   "deadline": "2 months after signing",
+   "sources": [
+    "L5"
+   ],
+   "basis": "Article 5",
+   "basis_refs": [
+    "Code de commerce · art. L52627"
+   ]
+  },
+  {
+   "label": "Governing Law",
+   "level": "low",
+   "deadline": null,
+   "sources": [
+    "L5"
+   ],
+   "basis": "Article 14",
+   "basis_refs": [
+    "Code de commerce · art. L52627"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Conditions Precedent",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Escrow 50% Release",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Escrow 30% Release",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Escrow 20% Release",
+    "role": "action"
+   },
+   {
+    "id": "F",
+    "label": "Completion",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "E",
+    "to": "F",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 307,
+  "_used_w": 180
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 3,
+   "priority": 1,
+   "why": "payment schedule clarity",
+   "spec": {
+    "milestones": [
+     {
+      "date": "15 June 2026",
+      "label": "30% release",
+      "status": "future"
+     },
+     {
+      "date": "15 December 2026",
+      "label": "20% release",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 6,
+   "priority": 2,
+   "why": "risk exposure assessment",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Non-Compete",
+      "level": "high",
+      "description": "Seller restricted from operating similar business within 50 km for 2 years",
+      "deadline": "2 years"
+     },
+     {
+      "concept": "Liquidated Damages",
+      "level": "high",
+      "description": "Seller liable €500 per day of delay",
+      "deadline": null
+     }
+    ]
+   }
+  },
+  {
+   "type": "decision_tree",
+   "anchor": 5,
+   "priority": 3,
+   "why": "decision points for conditions precedent",
+   "spec": {
+    "nodes": [
+     {
+      "id": "1",
+      "label": "Landlord Consent",
+      "role": "question"
+     },
+     {
+      "id": "2",
+      "label": "Urban Pre‑emption Waiver",
+      "role": "question"
+     },
+     {
+      "id": "3",
+      "label": "Planning Certificate",
+      "role": "question"
+     },
+     {
+      "id": "4",
+      "label": "All Conditions Met",
+      "role": "outcome"
+     }
+    ],
+    "edges": [
+     {
+      "from": "1",
+      "to": "2",
+      "label": "Oui"
+     },
+     {
+      "from": "1",
+      "to": "2",
+      "label": "Non"
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": "Oui"
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "label": "Non"
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": "Oui"
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "label": "Non"
+     }
+    ],
+    "_used_x0": 307,
+    "_used_w": 180
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 14,
+  "claims_supported": 0,
+  "claims_unsupported": 6,
+  "claims_unsourced": 8,
+  "score": 0.0
+ },
+ "_lang": "en",
+ "number_warnings": [],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L3214",
+   "text": "Seuls peuvent organiser et réaliser des ventes volontaires de meubles aux enchères publiques, y compris par\nvoie électronique, les personnes physiques ou morales remplissant les conditions définies au présent article.\n \nI.-S'il s'agit d'une personne physique, le commissaire-priseur doit :\n \n1° Etre français ou ressortissant d'un Etat membre de l'Union européenne ou d'un autre Etat partie à l'accord\nsur l'Espace économique européen ;\n \n2° N'avoir pas été l'auteur de faits ayant donné lieu à une condamnation pénale définitive pour des\nagissements contraires à l'honneur, à la probité ou aux bonnes mœurs ou de faits de même nature ayant\n\ndonné lieu à une sanction disciplinaire ou administrative de destitution, radiation, révocation, de retrait\nd'agrément ou d'autorisation dans la profession qu'il exerçait antérieurement ;\n \n3° Avoir la qualification requise pour diriger une vente ou être titulaire d'un titre, d'un diplôme ou d'une\nhabilitation reconnus équivalents en la matière ;\n \n4° Avoir préalablement déclaré son activité auprès du Conseil des maisons de vente institué par l'article L.\n321-18.\n \nII.-S'il s'agit d'une personne morale, la maison de vente doit :\n \n1° Etre constituée en conformité avec la législation d'un Etat membre de l'Union européenne ou d'un autre\nEtat partie à l'accord sur l'Espace économique européen et avoir son siège statutaire, son administration\ncentrale ou son principal établissement sur le territoire de l'un de ces Etats membres ou parties ;\n \n2° Disposer d'au moins un établissement en France, y compris sous forme d'agence, de succursale ou de\nfiliale ;\n \n3° Comprendre parmi ses dirigeants, associés ou salariés au moins une personne remplissant les conditions\nmentionnées aux 1° à 3° du I ;\n \n4° Justifier que ses dirigeants n'ont pas fait l'objet d'une condamnation pénale définitive pour des agissements\ncontraires à l'honneur, à la probité ou aux bonnes mœurs ou n'ont pas été les auteurs de faits de même nature\nayant donné lieu à une sanction disciplinaire ou administrative de destitution, radiation, révocation, de retrait\nd'agrément ou d'autorisation dans la profession qu'ils exerçaient antérieurement ;\n \n5° Avoir préalablement déclaré son activité auprès du Conseil des maisons de vente institué par l'article L.\n321-18.\n \nIII. - Seules les personnes physiques remplissant les conditions mentionnées aux 1° à 3° du I sont autorisées\nà porter le titre de commissaire-priseur.\n \nIV.-Les personnes mentionnées aux I et II du présent article portent à la connaissance du public, sur tous\ndocuments et publicités, la date à laquelle a été faite leur déclaration d'activité auprès du Conseil des maisons\nde vente.",
+   "chunk_text": "ution, radiation, révocation, de retrait\nd'agrément ou d'autorisation dans la profession qu'il exerçait antérieurement ;\n3° Avoir la qualification requise pour diriger une vente ou être titulaire d'un titre, d'un diplôme ou d'une\nhabilitation reconnus équivalents en la matière ;\n4° Avoir préalablement déclaré son activité auprès du Conseil des maisons de vente institué par l'article L.\n321-18.\nII.-S'il s'agit d'une personne morale, la maison de vente doit :\n1° Etre constituée en conformité avec la législation d'un Etat membre de l'Union européenne ou d'un autre\nEtat partie à l'accord sur l'Espace économique européen et avoir son siège statutaire, son administration\ncentrale ou son principal établissement sur le territoire de l'un de ces Etats membres ou parties ;\n2° Disposer d'au moins un établissement en France, y compris sous forme d'agence, de succursale ou de\nfiliale ;",
+   "chunk_idx": 1,
+   "score": 0.42093825244178623
+  },
+  {
+   "code": "Règlement (UE) 596/2014 (MAR)",
+   "article": "3",
+   "text": "Définitions\n\n1.\n\nAux fins du présent règlement, on entend par:\n\n1)\n\n«instrument financier» : un instrument financier tel qu’il est défini à l’article 4, paragraphe 1, point 15), de la directive 2014/65/UE;\n\n2)\n\n«entreprise d’investissement» : une entreprise d’investissement telle qu’elle est définie à l’article 4, paragraphe 1, point 1), de la directive 2014/65/UE;\n\n3)\n\n«établissement de crédit» : un établissement de crédit tel qu’il est défini à l’article 4, paragraphe 1, point 1), du règlement (UE) no 575/2013 du Parlement européen et du Conseil (\n1\n);\n\n4)\n\n«établissement financier» : un établissement financier tel qu’il est défini à l’article 4, paragraphe 1, point 26), du règlement (UE) no 575/2013;\n\n5)\n\n«opérateur de marché» : un opérateur de marché tel qu’il est défini à l’article 4, paragraphe 1, point 18), de la directive 2014/65/UE;\n\n6)\n\n«marché réglementé» : un marché réglementé tel qu’il est défini à l’article 4, paragraphe 1, point 21), de la directive 2014/65/UE;\n\n7)\n\n«système multilatéral de négociation» ou «MTF» : un système multilatéral tel qu’il est défini à l’article 4, paragraphe 1, point 22), de la directive 2014/65/UE;\n\n8)\n\n«système organisé de négociation» ou «OTF» : un système dans l’Union tel qu’il est défini à l’article 4, paragraphe 1, point 23), de la directive 2014/65/UE;\n\n9)\n\n«pratique de marché admise» : une pratique de marché spécifique qui est admise par une autorité compétente conformément à l’article 13;\n\n10)\n\n«plate-forme de négociation» : une plate-forme de négociation telle qu’elle est définie à l’article 4, paragraphe 1, point 24), de la directive 2014/65/UE;\n\n11)\n\n«marché de croissance des PME» : un marché de croissance des PME tel qu’il est défini à l’article 4, paragraphe 1, point 12), de la directive 2014/65/UE;\n\n12)\n\n«autorité compétente» : une autorité désignée conformément à l’article 22, sauf indication contraire dans le présent règlement;\n\n13)\n\n«personne» : toute personne physique ou morale;\n\n14)\n\n«matière première» : une matière première telle qu’elle est définie à l’article 2, point 1), du règlement (CE) no 1287/2006 de la Commission (\n2\n);\n\n15)\n\n«contrat au comptant sur matières premières» : un contrat de fourniture de matières premières négociées sur un marché au comptant qui sont livrées rapidement lorsque la transaction est réglée, et un contrat de fourniture de matières premières qui n’est pas un instrument financier, y compris un contrat à terme avec livraison physique;\n\n16)\n\n«marché au comptant» : un marché de matières premières sur lequel les matières premières sont vendues contre espèces et livrées rapidement lorsque la transaction est réglée, et d’autres marchés non financiers, comme les marchés à terme pour les matières premières;\n\n17)\n\n«programme de rachat» : une opération sur actions propres effectuée conformément aux articles 21 à 27 de la directive 2012/30/UE du Parlement européen et du Conseil (\n3\n);\n\n18)\n\n«trading algorithmique» : le trading algorithmique tel qu’il est défini à l’article 4, paragraphe 1, point 39), de la directive 2014/65/UE;\n\n19)\n\n«quota d’émission» : un quota d’émission tel que décrit à l’annexe I, section C, point 11), de la directive 2014/65/UE;\n\n20)\n\n«participant au marché des quotas d’émission» : toute personne qui effectue des transactions, y compris la passation d’ordres, sur des quotas d’émission, des produits mis aux enchères basés sur ces derniers, ou des instruments dérivés de ceux-ci et qui ne bénéficie pas d’une exemption en vertu de l’article 17, paragraphe 2, deuxième alinéa;\n\n21)\n\n«émetteur» : une entité juridique de droit public ou privé qui émet ou propose d’émettre des instruments financiers, l’émetteur étant, en cas de certificats représentatifs de certains instruments financiers, celui qui émet l’instrument financier représenté;\n\n22)\n\n«produit énergétique de gros» : un produit énergétique de gros tel qu’il est défini à l’article 2, point 4), du règlement (UE) no 1227/2011;\n\n23)\n\n«autorité de régulation nationale» : une autorité de régulation nationale telle qu’elle est définie à l’article 2, point 10), du règlement (UE) no 1227/2011;\n\n24)\n\n«instruments dérivés sur matières premières» : des instruments dérivés sur matières premières tels qu’ils sont définis à l’article 2, paragraphe 1, point 30), du règlement (UE) no 600/2014 du Parlement européen et du Conseil (\n4\n);\n\n25)\n\n«personne exerçant des responsabilités dirigeantes» :\n\nune personne au sein d’un émetteur, un participant au marché des quotas d’émission ou une autre entité visée à l’article 19, paragraphe 10, qui est:\n\na)\n\nun membre de l’organe d’administration, de gestion ou de surveillance de cette entité; ou\n\nb)\n\nun responsable de haut niveau qui, sans être membre des organes visés au point a), dispose d’un accès régulier à des informations privilégiées concernant directement ou indirectement cette entité et du pouvoir de prendre des décisions de gestion concernant l’évolution future et la stratégie d’entreprise de cette entité;\n\n26)\n\n«personne étroitement liée» :\n\na)\n\nle conjoint ou un partenaire considéré comme l’équivalent du conjoint conformément au droit national;\n\nb)\n\nl’enfant à charge conformément au droit national;\n\nc)\n\nun parent qui appartient au même ménage depuis au moins un an à la date de la transaction concernée; ou\n\nd)\n\nune personne morale, un trust ou une fiducie, ou un partenariat, dont les responsabilités dirigeantes sont exercées par une personne exerçant des responsabilités dirigeantes ou par une personne visée au point a), b) ou c), ou qui est directement ou indirectement contrôlé(e) par cette personne, ou qui a été constitué(e) au bénéfice de cette personne, ou dont les intérêts économiques sont substantiellement équivalents à ceux de cette personne;\n\n27)\n\n«enregistrements de données relatives au trafic» : les enregistrements de données relatives au trafic tels qu’ils sont définis à l’article 2, deuxième alinéa, point b), de la directive 2002/58/CE du Parlement européen et du Conseil (\n5\n);\n\n28)\n\n«personne qui organise ou exécute des transactions à titre professionnel» : une personne dont le travail consiste à recevoir et à transmettre des ordres ou à effectuer des transactions concernant des instruments financiers;\n\n29)\n\n«indice de référence» : tout taux, indice ou chiffre mis à la disposition du public ou publié, qui est déterminé périodiquement ou régulièrement par application d’une formule, ou sur la base de la valeur d’un ou de plusieurs actifs ou prix sous-jacents, y compris des estimations de prix, de taux d’intérêt ou d’autres valeurs réels ou estimés, ou des données d’enquêtes, et par référence auquel est déterminé le montant à verser au titre d’un instrument financier ou la valeur d’un instrument financier;\n\n30)\n\n«teneur de marché» : un teneur de marché tel qu’il est défini à l’article 4, paragraphe 1, point 7), de la directive 2014/65/UE;\n\n31)\n\n«ramassage en bourse» : une acquisition de titres d’une société qui n’entraîne pas d’obligation législative ou réglementaire d’annoncer le lancement d’une offre publique d’achat sur cette société;\n\n32)\n\n«participant au marché communicant» : une personne qui relève de l’une des catégories énoncées à l’article 11, paragraphe 1, points a) à d), ou à l’article 11, paragraphe 2, et qui communique des informations dans le cadre d’un sondage de marché;\n\n33)\n\n«trading à haute fréquence» : la technique de trading algorithmique à haute fréquence telle qu’elle est définie à l’article 4, paragraphe 1, point 40), de la directive 2014/65/UE;\n\n34)\n\n«informations recommandant ou suggérant une stratégie d’investissement» :\n\ndes informations:\n\ni)\n\nproduites par un analyste indépendant, une entreprise d’investissement, un établissement de crédit, toute autre personne dont l’activité principale consiste à produire des recommandations d’investissement, ou une personne physique travaillant pour leur compte dans le cadre d’un contrat de travail ou autre, qui, directement ou indirectement, formule une proposition d’investissement déterminée concernant un instrument financier ou un émetteur; ou\n\nii)\n\nproduites par d’autres personnes que celles visées au point i), qui proposent directement une décision d’investissement déterminée concernant un instrument financier;\n\n35)\n\n«recommandations d’investissement» : des informations recommandant ou suggérant une stratégie d’investissement, explicitement ou implicitement, concernant un ou plusieurs instruments financiers ou les émetteurs, y compris toute opinion émise sur le cours ou la valeur actuel(le) ou futur(e) de ces instruments, destinées aux canaux de distribution ou au public;\n\n36)\n\n«internalisateur systématique» : un internalisateur systématique au sens de l’article 4, paragraphe 1, point 20), de la directive 2014/65/UE.\n\n2.\n\nAux fins de l’article 5, on entend par:\n\na)\n\n«titres» :\n\ni)\n\nles actions et autres valeurs équivalant à des actions;\n\nii)\n\nles obligations et les autres formes de titres de créance; ou\n\niii)\n\nles titres de créance convertibles ou échangeables en actions ou dans d’autres valeurs équivalant à des actions.\n\nb)\n\n«instruments associés» :\n\nles instruments financiers suivants, y compris ceux qui ne sont pas admis à la négociation ou négociés sur une plate-forme de négociation, ou qui n’ont pas fait l’objet d’une demande d’admission à la négociation sur une plate-forme de négociation:\n\ni)\n\nles contrats ou droits de souscription, d’acquisition ou de cession de valeurs;\n\nii)\n\nles instruments financiers dérivés basés sur des valeurs;\n\niii)\n\nlorsque les valeurs sont des titres de créance convertibles ou échangeables, les valeurs dans lesquelles ces titres de créances convertibles ou échangeables peuvent être convertis ou échangés;\n\niv)\n\nles instruments qui sont émis ou garantis par l’émetteur ou le garant des valeurs et dont le prix de marché est susceptible d’influencer sensiblement le prix des valeurs, ou vice versa;\n\nv)\n\nlorsque les valeurs sont des valeurs équivalentes à des actions, les actions représentées par ces valeurs et toute autre valeur équivalant à ces actions;\n\nc)\n\n«distribution significative» : une offre initiale ou secondaire de titres qui se distingue des achats et des ventes ordinaires à la fois quant au montant des valeurs offertes et aux méthodes de vente employées;\n\nd)\n\n«stabilisation» : un achat ou une offre d’achat de valeurs, ou une transaction portant sur des instruments associés équivalents à celles-ci, réalisé par un établissement de crédit ou une entreprise d’investissement dans le cadre d’une distribution significative de telles valeurs, dans le seul but de soutenir le prix sur le marché de ces valeurs pendant une durée prédéterminée, en raison d’une pression à la vente s’exerçant sur elles.",
+   "chunk_text": " paragraphe 10, qui est:\na)\nun membre de l’organe d’administration, de gestion ou de surveillance de cette entité; ou\nb)\nun responsable de haut niveau qui, sans être membre des organes visés au point a), dispose d’un accès régulier à des informations privilégiées concernant directement ou indirectement cette entité et du pouvoir de prendre des décisions de gestion concernant l’évolution future et la stratégie d’entreprise de cette entité;\n26)\n«personne étroitement liée» :\na)\nle conjoint ou un partenaire considéré comme l’équivalent du conjoint conformément au droit national;\nb)\nl’enfant à charge conformément au droit national;\nc)\nun parent qui appartient au même ménage depuis au moins un an à la date de la transaction concernée; ou\nd)",
+   "chunk_idx": 7,
+   "score": 0.4194312172551292
+  },
+  {
+   "code": "Code de commerce",
+   "article": "D52630",
+   "text": "I.-Le cédant , le donateur ou l'apporteur publie, à sa diligence, le transfert universel du patrimoine\nprofessionnel prévu à l'article L. 526-27, sous forme d'avis au Bulletin officiel des annonces civiles et\ncommerciales ou d'annonce dans un support habilité à recevoir des annonces légales dans le département\ndans lequel est exercée l'activité professionnelle, au plus tard un mois après sa réalisation. \nCet avis ou l'annonce contient les indications suivantes : \n1° S'agissant du cédant, du donateur ou de l'apporteur : les nom de naissance, nom d'usage, prénoms, le\ncas échéant nom commercial ou professionnel, l'activité professionnelle ou les activités professionnelles\nexercées ainsi que les numéros et codes caractérisant cette activité ou ces activités visés aux 1° à 3° de\nl'article R. 123-223, l'adresse de l'établissement principal ou, à défaut d'établissement, l'adresse du local\nd'habitation où l'entreprise est fixée et le numéro unique d'identification de l'entreprise délivré conformément\nà l'article D. 123-235 ; \n2° S'agissant du cessionnaire, du donataire ou du bénéficiaire de l'apport : les nom de naissance, nom\nd'usage, prénoms, le cas échéant nom commercial ou professionnel, l'adresse de l'établissement principal\nou, à défaut d'établissement, l'adresse du local d'habitation où l'entreprise est fixée, le cas échéant, la raison\n\nsociale ou la dénomination sociale suivie du sigle, de la forme, de l'adresse du siège, du montant du capital et\ndu numéro unique d'identification de l'entreprise délivré conformément à l'article D. 123-235 ainsi que, le cas\néchéant, les numéros et codes caractérisant l'activité ou les activités professionnelles exercées visés aux 1° à\n3° de l'article R. 123-223. \nII.-L'avis ou l'annonce mentionné au I est accompagné d'un état descriptif des biens, droits, obligations\nou sûretés composant le patrimoine professionnel, tel qu'il résulte du dernier exercice comptable clos\nactualisé à la date du transfert, ou, pour les entrepreneurs individuels qui ne sont pas soumis à des obligations\ncomptables, à la date qui résulte de l'accord des parties. \nL'état descriptif est établi dans des formes prévues par arrêté du ministre chargé de l'économie.",
+   "chunk_text": "I.-Le cédant , le donateur ou l'apporteur publie, à sa diligence, le transfert universel du patrimoine\nprofessionnel prévu à l'article L. 526-27, sous forme d'avis au Bulletin officiel des annonces civiles et\ncommerciales ou d'annonce dans un support habilité à recevoir des annonces légales dans le département\ndans lequel est exercée l'activité professionnelle, au plus tard un mois après sa réalisation. \nCet avis ou l'annonce contient les indications suivantes : \n1° S'agissant du cédant, du donateur ou de l'apporteur : les nom de naissance, nom d'usage, prénoms, le\ncas échéant nom commercial ou professionnel, l'activité professionnelle ou les activités professionnelles\nexercées ainsi que les numéros et codes caractérisant cette activité ou ces activités visés aux 1° à 3° de\nl'article R. 123-223, l'adresse de l'établissement principal ou, à défaut d'établissement, l'adresse du local",
+   "chunk_idx": 0,
+   "score": 0.4175553055688027
+  },
+  {
+   "code": "Code de commerce",
+   "article": "A44493",
+   "text": "Les premières ventes à terme ou locations-ventes de locaux, appartements ou maisons mentionnés à l'article\nA. 444-92 (numéros 56 et 57 du tableau 5) donnent lieu à la perception :\n \n1° Lorsque le transfert de propriété s'opère par la constatation de l'achèvement de l'immeuble :\n \na) Sur le premier acte, d'un émolument proportionnel non dégressif égal à celui correspondant à la tranche\nsupérieure de l'émolument de vente, en tenant compte des distinctions établies à l'article A. 444-92 en\nfonction du nombre d'unités principales d'habitation concernées par le permis de construire ;\n \nb) Sur le second acte notarié constatant le transfert de propriété, d'un émolument calculé selon les modalités\nprévues à l'article A. 444-92, diminué de l'émolument perçu sur le premier acte prévu au a du présent 1° ;\n \n2° Lorsque le transfert de propriété s'opère par la constatation du paiement intégral du prix :\n \na) Sur le premier acte, d'un émolument calculé selon les modalités prévues à l'article A. 444-92 ;\n \nb) Sur le deuxième acte portant constatation du paiement intégral du prix et transfert de propriété, d'un\némolument proportionnel, selon le barème suivant :\n \n \n \n \nTranches d'assiette\n \nTaux applicable\n \nDe 0 à 6 500 €\n \n1,161 %\n \nDe 6 500 € à 17 000 €\n \n0,639 %\n \nDe 17 000 € à 30 000 €\n \n0,436 %\n \n\n \nTranches d'assiette\n \nTaux applicable\nPlus de 30 000 € 0,319 %",
+   "chunk_text": "évu au a du présent 1° ;\n2° Lorsque le transfert de propriété s'opère par la constatation du paiement intégral du prix :\na) Sur le premier acte, d'un émolument calculé selon les modalités prévues à l'article A. 444-92 ;\nb) Sur le deuxième acte portant constatation du paiement intégral du prix et transfert de propriété, d'un\némolument proportionnel, selon le barème suivant :\nTranches d'assiette\nTaux applicable\nDe 0 à 6 500 €\n1,161 %\nDe 6 500 € à 17 000 €\n0,639 %\nDe 17 000 € à 30 000 €\n0,436 %\nTranches d'assiette\nTaux applicable\nPlus de 30 000 € 0,319 %",
+   "chunk_idx": 1,
+   "score": 0.4114654790537451
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L52627",
+   "text": "L'entrepreneur individuel peut céder à titre onéreux, transmettre à titre gratuit entre vifs ou apporter en\nsociété l'intégralité de son patrimoine professionnel, sans procéder à la liquidation de celui-ci. Le transfert\nnon intégral d'éléments de ce patrimoine demeure soumis aux conditions légales applicables à la nature dudit\ntransfert et, le cas échéant, à celle du ou des éléments transférés.\n \n \nLe transfert universel du patrimoine professionnel emporte cession des droits, biens, obligations et sûretés\ndont celui-ci est constitué. Il peut être consenti à titre onéreux ou gratuit. Lorsque le bénéficiaire est une\nsociété, le transfert des droits, biens et obligations peut revêtir la forme d'un apport.\n \n \nSous réserve de la présente section, les dispositions légales relatives à la vente, à la donation ou à l'apport\nen société de biens de toute nature sont applicables, selon le cas. Il en est de même des dispositions légales\nrelatives à la cession de créances, de dettes et de contrats.\n \n \nDans le cas où le cédant s'est obligé contractuellement à ne pas céder un élément de son patrimoine\nprofessionnel ou à ne pas transférer celui-ci à titre universel, l'inexécution de cette obligation engage sa\nresponsabilité sur l'ensemble de ses biens, sans emporter la nullité du transfert.\n \n \nLe transfert de propriété ainsi opéré n'est opposable aux tiers qu'à compter de sa publicité, dans des\nconditions prévues par décret.",
+   "chunk_text": "L'entrepreneur individuel peut céder à titre onéreux, transmettre à titre gratuit entre vifs ou apporter en\nsociété l'intégralité de son patrimoine professionnel, sans procéder à la liquidation de celui-ci. Le transfert\nnon intégral d'éléments de ce patrimoine demeure soumis aux conditions légales applicables à la nature dudit\ntransfert et, le cas échéant, à celle du ou des éléments transférés.\nLe transfert universel du patrimoine professionnel emporte cession des droits, biens, obligations et sûretés\ndont celui-ci est constitué. Il peut être consenti à titre onéreux ou gratuit. Lorsque le bénéficiaire est une\nsociété, le transfert des droits, biens et obligations peut revêtir la forme d'un apport.\nSous réserve de la présente section, les dispositions légales relatives à la vente, à la donation ou à l'apport",
+   "chunk_idx": 0,
+   "score": 0.40999552425431995
+  }
+ ],
+ "_pages": 5
+}

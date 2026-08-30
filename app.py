@@ -21,10 +21,10 @@ from phase1_pipeline import (
     build_corpus, llm_generate, firewall, retrieve,
     process_large_document, chunk_document, synthesize_master_review,
     process_legal_design, legal_design_generate,
-    load_corpus, MODEL, OLLAMA_HOST,
+    load_corpus, MODEL, OLLAMA_HOST, estimate_tokens, CHUNK_TOKENS,
 )
 from svg_renderer import render_folio
-from html_renderer_2 import build_rich_html, html_download_bytes
+from html_renderer import build_rich_html, html_download_bytes
 from ollama import Client as OllamaClient
 import io
 
@@ -56,11 +56,9 @@ def sanitize_mermaid(code):
     if not code: return "flowchart TD\n  A[Erreur]"
     code = re.sub(r'(?<=[\[\(])"([^"]*)"(?=[\]\)])', r"'\1'", code)
     code = code.replace("\\", "")
-    # Defense-in-depth: strip any <script>...</script> blocks that could be
-    # injected via LLM output and executed by the Mermaid renderer inside the
-    # Streamlit iframe. Mermaid's own securityLevel:'strict' (set below) also
-    # disables HTML in labels, but this belt-and-suspenders guard prevents the
-    # raw script tag from ever reaching the DOM.
+    # Strip <script>...</script> blocks: Mermaid runs inside the Streamlit
+    # iframe, so LLM output could otherwise inject markup into the DOM.
+    # Mermaid's securityLevel:'strict' (set below) also disables HTML labels.
     code = re.sub(r'<script[^>]*>.*?</script>', '', code, flags=re.IGNORECASE | re.DOTALL)
     return code
 
@@ -509,19 +507,21 @@ with st.sidebar:
 # ── Mode selection — pill tabs, no label line ───────────────────────────
 mode = st.pills(
     "",
-    ["Contrat", "Concept", "Audit"],
+    ["Contrat", "Concept", "Procédure", "Audit"],
     default="Contrat",
     label_visibility="collapsed",
-    help="Contrat: livrable ≤ 5 pages. Concept: fiche 1 page. Audit: vérification citations.",
+    help="Contrat: livrable ≤ 5 pages. Concept: fiche 1 page. Procédure: arbre décisionnel. Audit: vérification citations.",
 )
 is_audit = "Audit" in mode
 is_concept = "Concept" in mode
+is_procedure = "Procédure" in mode
 
 # ── Mode description (plain-language guidance) ─────────────────────────
 _mode_desc = {
     "Audit": "Vérifie les citations d'un texte contre le corpus et signale les incohérences.",
     "Concept": "Explique une notion juridique en langage clair, sur une page.",
     "Contrat": "Génère un livrable illustré (≤ 5 pages) à partir d'un contrat.",
+    "Procédure": "Répond à une question de conformité par un arbre décisionnel, fondé sur les textes cités.",
 }[mode]
 st.markdown(
     f'<div style="font-size:13px;color:#5A6472;margin:-4px 0 14px 0;">{_mode_desc}</div>',
@@ -557,6 +557,8 @@ if is_audit:
     placeholder = "Texte à auditer : article, clause, affirmation juridique…"
 elif is_concept:
     placeholder = "Notion ou article à expliquer : « Le louage des choses… »"
+elif is_procedure:
+    placeholder = "Question de conformité : « Dois-je publier immédiatement cette information privilégiée ? »"
 else:
     placeholder = "Collez le contrat complet (cession, bail, CGU, NDA…). Document long supporté (map-reduce)."
 
@@ -596,8 +598,8 @@ if not is_audit:
     )
     codes_filter = selected_codes if selected_codes else None
 
-LARGE_THRESHOLD = 5000
-is_large = len(user_text) > LARGE_THRESHOLD
+LARGE_THRESHOLD_TOKENS = CHUNK_TOKENS
+is_large = estimate_tokens(user_text) > LARGE_THRESHOLD_TOKENS
 
 st.markdown("<div style='height:6px'></div>", unsafe_allow_html=True)
 
@@ -609,7 +611,7 @@ with col_meta:
     if user_text:
         silence = f"{len(user_text):,} caractères"
         if is_large:
-            chunks_n = max(1, len(user_text) // 3500 + 1)
+            chunks_n = max(1, estimate_tokens(user_text) // CHUNK_TOKENS + 1)
             silence += f" · {chunks_n} fragments (parallèle)"
         st.markdown(f'<div style="font-size:12px;color:#5A6472;padding-top:10px;">{silence}</div>',
                     unsafe_allow_html=True)
@@ -649,14 +651,15 @@ if run and user_text:
             except Exception as e:
                 st.error(f"Erreur: {_safe_error(e)}")
     else:
-        submode = "concept" if is_concept else "contract"
-        spinner = "Explication en cours…" if is_concept else "Génération du livrable…"
+        submode = "procedure" if is_procedure else ("concept" if is_concept else "contract")
+        spinner = {"procedure": "Construction de l'arbre décisionnel…",
+                   "concept": "Explication en cours…"}.get(submode, "Génération du livrable…")
         with st.spinner(spinner):
             try:
                 from phase1_pipeline import process_legal_design_async, chunk_document
 
                 if submode == "contract" and is_large:
-                    chunks = chunk_document(user_text, max_chars=3500)
+                    chunks = chunk_document(user_text, max_tokens=CHUNK_TOKENS)
                     progress_bar = st.progress(0, text=f"Traitement parallèle de {len(chunks)} fragments…")
 
                     async def run_async():
@@ -674,6 +677,35 @@ if run and user_text:
                                                   filter_codes=codes_filter, lawyer_focus=lawyer_focus)
 
                 st.session_state.result = result
+
+                # Procedure mode: the tree's value is its legal basis, so the
+                # firewall runs on the outcome citations and the verdict lands
+                # on the page. Refusal pages (grounded False) carry no chip.
+                if submode == "procedure" and result.get("grounded", True):
+                    proc_cites = [
+                        c for node in result.get("nodes", [])
+                        for c in node.get("citations", [])
+                    ]
+                    fw_valid, fw_details = firewall(
+                        qd, proc_cites,
+                        retrieved_articles=result.get("retrieved_articles", []),
+                    )
+                    result["firewall_valid"] = fw_valid
+                    st.session_state.details = fw_details
+
+                # Contract mode (P0): the deliverable now carries citations
+                # derived from its verified claims — the same 3-check firewall
+                # runs over them and the verdict lands on the folio footnote.
+                if submode == "contract" and result.get("grounded", True):
+                    contract_cites = result.get("citations", []) or []
+                    if contract_cites:
+                        fw_valid, fw_details = firewall(
+                            qd, contract_cites,
+                            retrieved_articles=result.get("retrieved_articles", []),
+                        )
+                        result["firewall_valid"] = fw_valid
+                        st.session_state.details = fw_details
+
                 pages, dropped, mermaid_failed = render_folio(result)
                 st.session_state.folio = pages
                 st.session_state.folio_dropped = dropped
@@ -783,6 +815,44 @@ if not is_audit and "folio" in st.session_state:
     dropped = st.session_state.folio_dropped
     dropped_sections = st.session_state.get("dropped_sections", [])
     mermaid_failed = st.session_state.mermaid_failed
+
+    # P0/P1 verdict banner: the same headline audit mode shows, driven by the
+    # claim-derived firewall run, plus the deterministic number/date flags.
+    fw = result.get("firewall_valid")
+    if fw is not None:
+        _ok = bool(fw)
+        _color = "#1F3A5F" if _ok else "#9B1C1C"
+        _icon = "✓" if _ok else "⚠"
+        _label = "Citations validées" if _ok else "Citations invalides — vérifiez"
+        _g = result.get("grounding") or {}
+        if _g.get("claims_total"):
+            _label += f" · {_g.get('claims_supported', 0)}/{_g['claims_total']} affirmations sourcées"
+        st.markdown(
+            f'<div style="padding:14px 18px; border-left:3px solid {_color}; background:{"#F0F4F8" if _ok else "#FBF1F1"};'
+            f'border-radius:4px; margin-bottom:12px;">'
+            f'<span style="font-size:16px;font-weight:600;color:{_color}">{_icon} {_label}</span></div>',
+            unsafe_allow_html=True
+        )
+    # Template-state honesty (2026-08-30): an unfilled template must be
+    # flagged before anything else — it qualifies the whole deliverable.
+    if _tpl := result.get("template_placeholders"):
+        st.warning(
+            f"**Modèle non rempli** : {_tpl} champs à compléter "
+            f"([MONTANT], [DATE], [CIBLE]…) — le document analysé est un "
+            f"modèle, pas un contrat signé. À ne pas signer en l'état."
+        )
+    if _rg := result.get("regime_gap"):
+        st.warning(
+            f"**Régime non couvert** : le document relève de « {_rg.get('regime')} », "
+            f"absent du corpus chargé. L'analyse est restreinte au droit commun "
+            f"(Code civil) — les règles spécifiques à ce régime NE sont PAS citées."
+        )
+    # Deterministic number/date flags (flag, don't block).
+    for _w in (result.get("number_warnings") or [])[:6]:
+        st.warning(
+            f"Chiffre à vérifier : **{_w.get('value')}** — absent du contrat source. "
+            f"(« {_w.get('context', '')} »)"
+        )
 
     st.subheader(f"Livrable A4 - {len(pages)} page(s)")
 

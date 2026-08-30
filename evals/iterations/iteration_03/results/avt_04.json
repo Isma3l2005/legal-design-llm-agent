@@ -1,0 +1,336 @@
+{
+ "mode": "contract",
+ "title": "AVENANT N°2 AU CONTRAT DE PRESTATION DE SERVICES",
+ "subtitle": "Analyse simplifiee — vue pour le client",
+ "summary": "Cet avenant prolonge le contrat initial et fixe un nouveau tarif journalier indexé. Il précise la date d’entrée en vigueur et la durée de la prolongation. Les modalités de signature restent inchangées.",
+ "sections": [
+  {
+   "title": "Article 1 — TARIFS",
+   "text": "À compter du 1er juin 2026, le tarif journalier des prestations est porté à [TARIF JOURNALIER] euros hors taxes, puis indexé annuellement sur l'indice Syntec publié par l'INSEE.",
+   "key_points": [
+    "Tarif journalier à partir du 1er juin 2026",
+    "Indexation annuelle sur l'indice Syntec"
+   ],
+   "claims": [
+    {
+     "text": "Le tarif journalier est [TARIF JOURNALIER] euros hors taxes à partir du 1er juin 2026.",
+     "sources": [],
+     "quote": "À compter du 1er juin 2026, le tarif journalier des prestations est porté à [TARIF JOURNALIER] euros hors taxes, puis indexé annuellement sur l'indice Syntec publié par l'INSEE.",
+     "kind": "montant",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Le tarif est indexé annuellement sur l'indice Syntec.",
+     "sources": [],
+     "quote": "À compter du 1er juin 2026, le tarif journalier des prestations est porté à [TARIF JOURNALIER] euros hors taxes, puis indexé annuellement sur l'indice Syntec publié par l'INSEE.",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 2 — DURÉE",
+   "text": "La durée du contrat est prolongée de [PROLONGATION] à compter de l'échéance initiale, soit jusqu'au 12 janvier 2027. Les autres stipulations du contrat initial demeurent inchangées, notamment les clauses de propriété intellectuelle et de confidentialité.",
+   "key_points": [
+    "Durée prolongée jusqu'au 12 janvier 2027",
+    "Prolongation de [PROLONGATION]"
+   ],
+   "claims": [
+    {
+     "text": "La durée du contrat est prolongée jusqu'au 12 janvier 2027.",
+     "sources": [],
+     "quote": "La durée du contrat est prolongée de [PROLONGATION] à compter de l'échéance initiale, soit jusqu'au 12 janvier 2027.",
+     "kind": "duree",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Les autres stipulations du contrat initial demeurent inchangées.",
+     "sources": [],
+     "quote": "Les autres stipulations du contrat initial demeurent inchangées, notamment les clauses de propriété intellectuelle et de confidentialité.",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Article 3 — MODALITÉS",
+   "text": "Le présent avenant entre en vigueur le 1er juin 2026 ; il sera établi en deux (2) exemplaires originaux.",
+   "key_points": [
+    "Avenant entre en vigueur le 1er juin 2026",
+    "Deux exemplaires originaux"
+   ],
+   "claims": [
+    {
+     "text": "L'avenant entre en vigueur le 1er juin 2026.",
+     "sources": [],
+     "quote": "Le présent avenant entre en vigueur le 1er juin 2026 ; il sera établi en deux (2) exemplaires originaux.",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    },
+    {
+     "text": "Il sera établi en deux exemplaires originaux.",
+     "sources": [],
+     "quote": "Le présent avenant entre en vigueur le 1er juin 2026 ; il sera établi en deux (2) exemplaires originaux.",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Tarif indexé",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "L4"
+   ],
+   "basis": "clause 1",
+   "basis_refs": [
+    "Code de commerce · art. R. 444-5"
+   ]
+  },
+  {
+   "label": "Durée prolongée",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "L2"
+   ],
+   "basis": "clause 2",
+   "basis_refs": [
+    "Code civil · art. 1212"
+   ]
+  },
+  {
+   "label": "Signature en double exemplaire",
+   "level": "low",
+   "deadline": null,
+   "sources": [
+    "L5"
+   ],
+   "basis": "clause 3",
+   "basis_refs": [
+    "Code de commerce · art. L. 441-31"
+   ]
+  },
+  {
+   "label": "Modalités de signature",
+   "level": "low",
+   "deadline": null,
+   "sources": [
+    "L5"
+   ],
+   "basis": "clause 3",
+   "basis_refs": [
+    "Code de commerce · art. L. 441-31"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Effective date",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Prolongation",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Tarif indexation",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "End date",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "E",
+    "to": "D",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 202,
+  "_used_w": 390
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 2,
+   "priority": 1,
+   "why": "Durees des obligations post-cloture",
+   "spec": {
+    "milestones": [
+     {
+      "date": "2026-06-01",
+      "label": "Effective date",
+      "status": "future"
+     },
+     {
+      "date": "2027-01-12",
+      "label": "End of extension",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 1,
+   "priority": 2,
+   "why": "Identification des risques clés",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Tarif indexé",
+      "level": "high",
+      "description": "Le tarif peut augmenter chaque année selon l'indice Syntec",
+      "deadline": null
+     },
+     {
+      "concept": "Durée prolongée",
+      "level": "medium",
+      "description": "Le contrat est prolongé jusqu'au 12 janvier 2027",
+      "deadline": null
+     },
+     {
+      "concept": "Signature en double exemplaire",
+      "level": "low",
+      "description": "Deux exemplaires originaux exigés",
+      "deadline": null
+     },
+     {
+      "concept": "Modalités de signature",
+      "level": "low",
+      "description": "Modalités de signature définies",
+      "deadline": null
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 6,
+  "claims_supported": 0,
+  "claims_unsupported": 0,
+  "claims_unsourced": 6,
+  "score": 0.0
+ },
+ "_lang": "fr",
+ "number_warnings": [],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L3412",
+   "text": "I.-Toute clause ayant pour effet, après l'échéance ou la résiliation d'un des contrats mentionnés à l'article\nL. 341-1, de restreindre la liberté d'exercice de l'activité commerciale de l'exploitant qui a précédemment\nsouscrit ce contrat est réputée non écrite. \nII.-Ne sont pas soumises au I du présent article les clauses dont la personne qui s'en prévaut démontre\nqu'elles remplissent les conditions cumulatives suivantes : \n1° Elles concernent des biens et services en concurrence avec ceux qui font l'objet du contrat mentionné au\nI ; \n2° Elles sont limitées aux terrains et locaux à partir desquels l'exploitant exerce son activité pendant la durée\ndu contrat mentionné au I ; \n3° Elles sont indispensables à la protection du savoir-faire substantiel, spécifique et secret transmis dans le\ncadre du contrat mentionné au I ; \n4° Leur durée n'excède pas un an après l'échéance ou la résiliation d'un des contrats mentionnés à l'article L.\n341-1.\n\nTITRE Ier : Dispositions générales.",
+   "chunk_text": "es à la protection du savoir-faire substantiel, spécifique et secret transmis dans le\ncadre du contrat mentionné au I ; \n4° Leur durée n'excède pas un an après l'échéance ou la résiliation d'un des contrats mentionnés à l'article L.\n341-1.\nTITRE Ier : Dispositions générales.",
+   "chunk_idx": 1,
+   "score": 0.6132361523494674
+  },
+  {
+   "code": "Code civil",
+   "article": "1212",
+   "text": "Lorsque le contrat est conclu pour une durée déterminée, chaque partie doit l'exécuter jusqu'à son terme.\n \n \nNul ne peut exiger le renouvellement du contrat.",
+   "chunk_text": "Lorsque le contrat est conclu pour une durée déterminée, chaque partie doit l'exécuter jusqu'à son terme.\n \n \nNul ne peut exiger le renouvellement du contrat.",
+   "chunk_idx": 0,
+   "score": 0.5921268636266154
+  },
+  {
+   "code": "Code civil",
+   "article": "1213",
+   "text": "Le contrat peut être prorogé si les contractants en manifestent la volonté avant son expiration. La prorogation\nne peut porter atteinte aux droits des tiers.",
+   "chunk_text": "Le contrat peut être prorogé si les contractants en manifestent la volonté avant son expiration. La prorogation\nne peut porter atteinte aux droits des tiers.",
+   "chunk_idx": 0,
+   "score": 0.5902252868331024
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R4445",
+   "text": "Les tarifs régis par le présent titre prennent en compte les coûts pertinents du service rendu et une\nrémunération raisonnable. ls sont fixés selon les modalités prévues aux articles R. 444-6 et R. 444-7, sur la\nbase des données communiquées par les instances professionnelles nationales en application des articles R.\n444-18 à R. 444-21.\n \nIls assurent une péréquation pour l'ensemble des prestations servies, en vue de favoriser l'accès aux\nprestations, l'installation des professionnels sur l'ensemble du territoire et l'orientation de l'activité\néconomique.\n \nAux fins de la péréquation, des émoluments fixes ou proportionnels peuvent être prévus.",
+   "chunk_text": "Les tarifs régis par le présent titre prennent en compte les coûts pertinents du service rendu et une\nrémunération raisonnable. ls sont fixés selon les modalités prévues aux articles R. 444-6 et R. 444-7, sur la\nbase des données communiquées par les instances professionnelles nationales en application des articles R.\n444-18 à R. 444-21.\n \nIls assurent une péréquation pour l'ensemble des prestations servies, en vue de favoriser l'accès aux\nprestations, l'installation des professionnels sur l'ensemble du territoire et l'orientation de l'activité\néconomique.\n \nAux fins de la péréquation, des émoluments fixes ou proportionnels peuvent être prévus.",
+   "chunk_idx": 0,
+   "score": 0.5010354573067701
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L44131",
+   "text": "I.-La convention écrite conclue soit entre le fournisseur et le grossiste, défini au I de l'article L. 441-1-2,\nsoit entre le grossiste et le distributeur ou le prestataire de services mentionne les obligations réciproques\nauxquelles se sont engagées les parties à l'issue de la négociation commerciale, dans le respect des articles\nL. 442-1 à L. 442-3. Cette convention est établie soit dans un document unique, soit dans un ensemble formé\npar un contrat-cadre et des contrats d'application.\n \nII.-Sans préjudice des articles L. 442-1 à L. 442-3, tout avenant à la convention mentionnée au I du présent\narticle fait l'objet d'un écrit qui mentionne l'élément nouveau le justifiant.\n \nIII.-La convention mentionnée au I fixe, aux fins de concourir à la détermination du prix convenu, les\nobligations suivantes :\n \n1° Les conditions de l'opération de vente des produits ou des prestations de services, y compris les réductions\nde prix et, le cas échéant, les types de situation et les modalités selon lesquelles des conditions dérogatoires\nde l'opération de vente sont susceptibles d'être appliquées ;\n \n2° Les services de coopération commerciale, propres à favoriser la commercialisation des produits ou\ndes services du fournisseur, que le grossiste lui rend, ou des produits ou des services du grossiste, que le\ndistributeur ou le prestataire de services lui rend, ne relevant pas des obligations d'achat et de vente, en\nprécisant l'objet, la date prévue, les modalités d'exécution et la rémunération de ces services ainsi que les\nproduits ou les services auxquels ils se rapportent et la rémunération globale afférente à l'ensemble de ces\nobligations ;\n \n3° Les autres obligations destinées à favoriser la relation commerciale, soit entre le fournisseur et le\ngrossiste, soit entre le grossiste et le distributeur ou le prestataire de services, en précisant pour chacune\nl'objet, la date prévue et les modalités d'exécution, ainsi que la rémunération ou la réduction de prix globale\nafférente à l'ensemble de ces obligations ;\n \n\n4° L'objet, la date, les modalités d'exécution, la rémunération et les produits auxquels se rapporte tout service\nou toute obligation relevant d'un accord conclu avec une entité juridique située en dehors du territoire\nfrançais, avec laquelle le distributeur est directement ou indirectement lié.\n \nIV.-La convention mentionnée au I est conclue pour une durée d'un an, de deux ans ou de trois ans, au plus\ntard le 1er mars de l'année pendant laquelle elle prend effet ou dans les deux mois suivant le point de départ\nde la période de commercialisation des produits ou des services soumis à un cycle de commercialisation\nparticulier. Lorsqu'elle est conclue pour une durée de deux ou de trois ans, elle fixe les modalités selon\nlesquelles le prix convenu est révisé. Ces modalités peuvent prévoir la prise en compte d'un ou de plusieurs\nindicateurs disponibles reflétant l'évolution du prix des facteurs de production.\n \nV.-Le fournisseur, dans sa relation avec le grossiste, et le grossiste, dans sa relation avec le distributeur ou\nle prestataire de services, communiquent leurs conditions générales de vente définies à l'article L. 441-1-2,\ndans un délai raisonnable avant le 1er mars ou, pour les produits ou les services soumis à un cycle de\ncommercialisation particulier, avant le point de départ de la période de commercialisation.\n \nVI.-Les articles L. 441-4 et L. 443-8 ne sont pas applicables aux grossistes tant dans leurs relations avec les\nfournisseurs que dans leurs relations avec les distributeurs ou les prestataires de services.",
+   "chunk_text": "I.-La convention écrite conclue soit entre le fournisseur et le grossiste, défini au I de l'article L. 441-1-2,\nsoit entre le grossiste et le distributeur ou le prestataire de services mentionne les obligations réciproques\nauxquelles se sont engagées les parties à l'issue de la négociation commerciale, dans le respect des articles\nL. 442-1 à L. 442-3. Cette convention est établie soit dans un document unique, soit dans un ensemble formé\npar un contrat-cadre et des contrats d'application.\nII.-Sans préjudice des articles L. 442-1 à L. 442-3, tout avenant à la convention mentionnée au I du présent\narticle fait l'objet d'un écrit qui mentionne l'élément nouveau le justifiant.\nIII.-La convention mentionnée au I fixe, aux fins de concourir à la détermination du prix convenu, les\nobligations suivantes :",
+   "chunk_idx": 0,
+   "score": 0.49718068978879815
+  },
+  {
+   "code": "Code civil",
+   "article": "11271",
+   "text": "Quiconque propose à titre professionnel, par voie électronique, la fourniture de biens ou la prestation\nde services, met à disposition les stipulations contractuelles applicables d'une manière qui permette leur\nconservation et leur reproduction.\n \nL'auteur d'une offre reste engagé par elle tant qu'elle est accessible par voie électronique de son fait.\n \nL'offre énonce en outre :\n \n1° Les différentes étapes à suivre pour conclure le contrat par voie électronique ;\n \n\n2° Les moyens techniques permettant au destinataire de l'offre, avant la conclusion du contrat, d'identifier\nd'éventuelles erreurs commises dans la saisie des données et de les corriger ;\n \n3° Les langues proposées pour la conclusion du contrat au nombre desquelles doit figurer la langue\nfrançaise ;\n \n4° Le cas échéant, les modalités d'archivage du contrat par l'auteur de l'offre et les conditions d'accès au\ncontrat archivé ;\n \n5° Les moyens de consulter par voie électronique les règles professionnelles et commerciales auxquelles\nl'auteur de l'offre entend, le cas échéant, se soumettre.",
+   "chunk_text": "Quiconque propose à titre professionnel, par voie électronique, la fourniture de biens ou la prestation\nde services, met à disposition les stipulations contractuelles applicables d'une manière qui permette leur\nconservation et leur reproduction.\nL'auteur d'une offre reste engagé par elle tant qu'elle est accessible par voie électronique de son fait.\nL'offre énonce en outre :\n1° Les différentes étapes à suivre pour conclure le contrat par voie électronique ;\n2° Les moyens techniques permettant au destinataire de l'offre, avant la conclusion du contrat, d'identifier\nd'éventuelles erreurs commises dans la saisie des données et de les corriger ;\n3° Les langues proposées pour la conclusion du contrat au nombre desquelles doit figurer la langue\nfrançaise ;\n4° Le cas échéant, les modalités d'archivage du contrat par l'auteur de l'offre et les conditions d'accès au\ncontrat archivé ;",
+   "chunk_idx": 0,
+   "score": 0.4810329175128346
+  },
+  {
+   "code": "Code de commerce",
+   "article": "A1237",
+   "text": "Il est institué auprès du ministre chargé de l'économie un collège stratégique chargé du pilotage du suivi\ndu traitement des formalités des entreprises, des autorisations d'accès à leurs activités ou d'exercice de ces\nactivités et des reconnaissances de qualifications professionnelles, par l'organisme unique, les organismes\ndestinataires et les autorités habilitées. \nOutre le pilotage de l'organisme unique et le suivi de ses échanges avec les organismes destinataires et les\nautorités habilitées, le collège stratégique de pilotage : \n1° Veille au bon fonctionnement du recueil et du traitement des déclarations des entreprises, de la délivrance\ndes autorisations d'accès à leurs activités ou d'exercice de ces activités, ainsi que des reconnaissances des\nqualifications professionnelles ; \n2° S'assure de la correcte orientation des déclarations des entreprises au regard des compétences des\norganismes destinataires et garantit la fluidité du parcours des déclarants en adaptant, en tant que de besoin,\nla priorisation des travaux menés par l'organisme unique pour intégrer l'ensemble des déclarations qu'il\nreçoit ; \n\n3° Est informé, par ses membres, par toute administration intéressée ainsi que par l'organisme unique : \na) des projets d'évolutions législative ou réglementaire relatifs aux formalités d'entreprises, demandes\nd'autorisation, reconnaissance de qualification professionnelle ou tout autre sujet ayant un impact sur la\nréalisation des procédures précitées ; \nb) de toute difficulté technique ou de tout nouveau dispositif mis en œuvre par l'administration susceptible\nd'avoir un impact sur le fonctionnement du dispositif mis en œuvre par l'organisme unique ; \n4° S'assure du partage de l'information entre les membres du collège stratégique de pilotage et veille à la\ntransmission de toute information utile aux organismes destinataires par leur ministère de tutelle ainsi qu'à\ntoute administration ou personne intéressée ; \n5° Au regard notamment des informations mentionnées au 3°, décide des évolutions techniques à mettre\nen œuvre par l'organisme unique, fixe, après concertation avec l'organisme unique, les délais dans lesquels\nces évolutions doivent être réalisées, et veille à leur achèvement, en coordination avec les organismes\ndestinataires ; \n6° Fixe, après concertation avec les organismes destinataires, leurs délais de réalisation des évolutions\ntechniques rendues nécessaires par celles mentionnées au 3° et veille à leur achèvement, en coordination\navec l'organisme unique ; \n7° Coordonne les modalités d'assistance entre les différents organismes compétents, notamment en ce qui\nconcerne leur périmètre d'intervention ou leurs relations ; \n8° S'assure de la coordination de l'ensemble du dispositif et des travaux réalisés par l'organisme unique avec\nles autres démarches de modernisation de l'action publique et de numérisation de l'Etat ; \n9° Installe, en tant que de besoin, des groupes de travail techniques aux fins : \na) de lui communiquer un avis technique sur un sujet donné ; \nb) de mettre techniquement en œuvre certaines orientations qu'il a décidées ; \n10° Fixe les objectifs de l'organisme unique et détermine les indicateurs utiles et leur périodicité pour évaluer\nle fonctionnement de l'ensemble du dispositif ; \n11° Veille à harmoniser le traitement des déclarations et demandes d'autorisation sur l'ensemble du\nterritoire ; \n12° Décide de la mise en œuvre de la procédure prévue à l'article R. 123-15, selon les modalités fixées par\nl'arrêté mentionné au même article.",
+   "chunk_text": "ces évolutions doivent être réalisées, et veille à leur achèvement, en coordination avec les organismes\ndestinataires ; \n6° Fixe, après concertation avec les organismes destinataires, leurs délais de réalisation des évolutions\ntechniques rendues nécessaires par celles mentionnées au 3° et veille à leur achèvement, en coordination\navec l'organisme unique ; \n7° Coordonne les modalités d'assistance entre les différents organismes compétents, notamment en ce qui\nconcerne leur périmètre d'intervention ou leurs relations ; \n8° S'assure de la coordination de l'ensemble du dispositif et des travaux réalisés par l'organisme unique avec\nles autres démarches de modernisation de l'action publique et de numérisation de l'Etat ; \n9° Installe, en tant que de besoin, des groupes de travail techniques aux fins : \na) de lui communiquer un avis technique sur un sujet donné ; ",
+   "chunk_idx": 3,
+   "score": 0.4609603258979811
+  },
+  {
+   "code": "Code de commerce",
+   "article": "A44458",
+   "text": "Les émoluments prévus par la présente section sont : \n1° S'agissant des émoluments, sont affectés d'un coefficient respectivement égal à 1 ou à 5/ 7e, selon qu'ils\ns'appliquent à un acte reçu en minute ou un acte reçu en brevet ; \n2° S'agissant des émoluments proportionnels, applicables aux prestations relatives à des biens ou droits d'une\nvaleur supérieure ou égale à 500 €, sauf dans les cas où un seuil plus élevé est précisé à la sous-section 1 de\nla présente section. \nPour les biens ou droits dont la valeur est inférieure au seuil de 500 € mentionné au 2° de l'alinéa précédent,\nla prestation donne lieu à la perception d'un émolument fixe, dont le montant en euros est égal au produit de\nce seuil et du taux applicable à la première tranche d'assiette du barème correspondant.\nSous-\n\nPartie Arrêtés\n\nTITRE IV BIS : De certains tarifs réglementés\nChapitre Ier : Fixation des tarifs\n\nSous-\nParagraphe 1 : Actes relatifs principalement à la famille\nSous-Paragraphe 1 : Actes concernant la transmission du patrimoine\npar succession ou donation",
+   "chunk_text": "Les émoluments prévus par la présente section sont : \n1° S'agissant des émoluments, sont affectés d'un coefficient respectivement égal à 1 ou à 5/ 7e, selon qu'ils\ns'appliquent à un acte reçu en minute ou un acte reçu en brevet ; \n2° S'agissant des émoluments proportionnels, applicables aux prestations relatives à des biens ou droits d'une\nvaleur supérieure ou égale à 500 €, sauf dans les cas où un seuil plus élevé est précisé à la sous-section 1 de\nla présente section. \nPour les biens ou droits dont la valeur est inférieure au seuil de 500 € mentionné au 2° de l'alinéa précédent,\nla prestation donne lieu à la perception d'un émolument fixe, dont le montant en euros est égal au produit de\nce seuil et du taux applicable à la première tranche d'assiette du barème correspondant.\nSous-\nPartie Arrêtés\nTITRE IV BIS : De certains tarifs réglementés\nChapitre Ier : Fixation des tarifs\nSous-",
+   "chunk_idx": 0,
+   "score": 0.44725370930285124
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R4442",
+   "text": "Pour l'application du présent titre, sont retenues les définitions suivantes :\n \n1° “ Tarif ” : ensemble des éléments permettant la détermination du montant des émoluments et des\nremboursements forfaitaires dus aux professionnels mentionnés au premier alinéa de l'article L. 444-1 au\ntitre de leurs prestations soumises à une régulation ;\n \n2° “ Emolument ” : somme perçue par l'un de ces professionnels en contrepartie des prestations dont les\ntarifs sont régis par le titre IV bis de la \n \n3° “ Emolument fixe ” : émolument exprimé en euros, éventuellement intégré dans un barème, progressif ou\ndégressif, établi par tranches d'assiettes ;\n \n4° “ Emolument proportionnel ” : émolument résultant soit de l'application d'un taux à une valeur d'assiette,\nsoit de l'application d'un barème de taux, progressifs ou dégressifs, à différentes tranches d'assiettes ;\n \n5° “ Honoraire ” : somme perçue par l'un de ces professionnels en contrepartie d'une prestation dont le\nmontant n'est pas régi par le titre mentionné au 2° ;\n \n6° “ Frais ” : dépense engagée par le professionnel pour la réalisation d'une prestation ;\n \n7° “ Débours ” : somme avancée pour le compte du client ou du débiteur par le professionnel pour la\nréalisation d'une prestation ;\n \n8° “ Période de référence ” : période de vingt-quatre mois séparant deux révisions du tarif applicable à une\nprofession ;\n \n9° “ Prestation ” : travaux ou diligences afférents à un acte, une formalité, ou un service, réalisés par un\nprofessionnel, au bénéfice d'un client ou dans le cadre d'une procédure judiciaire, incluant les conseils\ndispensés en lien avec cet acte, formalité ou service ;\n\n \n10° “ Formalité ” : opération de toute nature préalable ou postérieure à un acte, liée à son accomplissement et\nrendue nécessaire par la loi ou les règlements ;\n \n11° “ Professionnel ” : personne physique titulaire d'un office, d'une étude ou d'un cabinet ou ayant qualité\nd'associée d'une personne morale titulaire d'un office ou d'une étude et exerçant une des professions\nmentionnées au premier alinéa de l'article L. 444-1 au sein de cet office ou étude ;\n \n12° “ Office ”, “ étude ” ou “ cabinet ” : entreprise individuelle immatriculée au nom d'un professionnel ou\npersonne morale au sein de laquelle exercent un ou plusieurs professionnels ;\n \n13° “ Résultat ” : différence entre les produits et les charges de l'exercice fiscal, correspondant\nrespectivement, selon le régime de déclaration de l'office ou l'étude, au :\n \na) Bénéfice ou déficit du compte de résultat en cas de déclaration de bénéfices non commerciaux selon le\nrégime de la déclaration contrôlée et selon qu'il s'agit d'une personne physique ou d'une personne morale\n \nb) Résultat d'exploitation et résultat financier du compte de résultat simplifié en cas de déclaration d'impôt\nsur les sociétés selon le régime simplifié ;\n \nc) Résultat courant avant impôts en cas de déclaration d'impôt sur les sociétés selon le régime normal.\n \n14° “ Résultat de la profession ” : somme des résultats des professionnels d'une profession, au titre d'un\nexercice fiscal ;\n \n15° “Chiffre d'affaires de la profession” : somme cumulée des émoluments et des honoraires perçus par les\nprofessionnels d'une profession, au titre d'un exercice fiscal ; \n16° “Taux de résultat de la profession” : rapport entre le résultat et le chiffre d'affaires de la profession\nrespectivement mentionnés aux 14° et 15° ; \n17° “Activité régulée” : part de l'activité des professionnels d'une profession rémunérée par des émoluments ; \n18° “Chiffre d'affaires régulé de la profession” : somme cumulée des émoluments perçus par les\nprofessionnels d'une profession au titre d'un exercice fiscal ; \n19° “Résultat régulé de la profession” : différence entre le chiffre d'affaires régulé de la profession\nmentionné au 18° et les coûts pertinents évalués dans les conditions prévues à l'article R. 444-6 ; \n20° “Taux de résultat régulé de la profession” : rapport entre le résultat régulé et le chiffre d'affaires régulé\nde la profession respectivement mentionnés aux 19° et 18°.",
+   "chunk_text": "Pour l'application du présent titre, sont retenues les définitions suivantes :\n1° “ Tarif ” : ensemble des éléments permettant la détermination du montant des émoluments et des\nremboursements forfaitaires dus aux professionnels mentionnés au premier alinéa de l'article L. 444-1 au\ntitre de leurs prestations soumises à une régulation ;\n2° “ Emolument ” : somme perçue par l'un de ces professionnels en contrepartie des prestations dont les\ntarifs sont régis par le titre IV bis de la \n3° “ Emolument fixe ” : émolument exprimé en euros, éventuellement intégré dans un barème, progressif ou\ndégressif, établi par tranches d'assiettes ;\n4° “ Emolument proportionnel ” : émolument résultant soit de l'application d'un taux à une valeur d'assiette,\nsoit de l'application d'un barème de taux, progressifs ou dégressifs, à différentes tranches d'assiettes ;",
+   "chunk_idx": 0,
+   "score": 0.43978940820637796
+  }
+ ],
+ "_pages": 4
+}

@@ -1,0 +1,700 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE CESSION DE FONDS DE COMMERCE",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Le contrat porte sur la cession d’un fonds de commerce de restauration exploité sous l’enseigne « Le Paradis ». Il fixe un prix de 450 000 €, un complément variable de 10 % du chiffre d’affaires sur 24 mois, et un plan de paiement réparti sur un compte séquestre. La cession est subordonnée à trois conditions suspensives, à la réalisation d’une garantie d’actif et de passif, à une garantie d’évasion, à une clause de non‑concurrence, à une clause pénale, ainsi qu’à des obligations de conservation et de transfert du personnel. En cas d’inexécution grave, la cession peut être résolue de plein droit ou judiciairement, avec reprise des éléments du fonds. Le contrat est régi par le droit français et soumis à la compétence exclusive du tribunal de commerce de Lyon.",
+ "sections": [
+  {
+   "title": "Objet",
+   "text": "Le Cédant cède l’universalité du fonds de commerce de restauration exploité sous l’enseigne « Le Paradis », comprenant clientèle, nom commercial, droit au bail, matériel, installations et stocks d’une valeur de 10 000 €.",
+   "key_points": [
+    "Cession de l’universalité du fonds",
+    "Valeur des éléments inclus",
+    "Enseigne « Le Paradis »"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant cède l’universalité du fonds de commerce de restauration exploité sous l’enseigne « Le Paradis ».",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le Cédant cède l’universalité du fonds de commerce de restauration exploité sous l’enseigne « Le Paradis »",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Prix et modalités",
+   "text": "Le prix de la cession est fixé à 450 000 €, payé sans privilège ni hypothèque, sous réserve des prélèvements fiscaux. Un complément variable de 10 % du chiffre d’affaires hors taxes sur 24 mois suivant la prise de possession, constaté par avenant avant le 30 avril. Le prix est versé sur un compte séquestre : 50 % à la réalisation de la dernière condition suspensive, 30 % le 15 juin 2026, 20 % le 15 décembre 2026.",
+   "key_points": [
+    "Prix fixe de 450 000 €",
+    "Complement variable de 10 % CA",
+    "Paiement en trois tranches via séquestre"
+   ],
+   "claims": [
+    {
+     "text": "Le prix de la cession est fixé à 450 000 €.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Le prix de la cession est fixé à 450 000 €",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — PRIX"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Un complément variable de 10 % du chiffre d’affaires hors taxes sur 24 mois suivant la prise de possession.",
+     "sources": [],
+     "quote": "Un complément variable de 10 % du chiffre d’affaires hors taxes sur 24 mois suivant la prise de possession",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": {
+      "action": "downgrade",
+      "failed_sources": [
+       "C3"
+      ],
+      "failed_kind": "condition"
+     }
+    },
+    {
+     "text": "Le prix est versé sur un compte séquestre : 50 % à la réalisation de la dernière condition suspensive, 30 % le 15 juin 2026, 20 % le 15 décembre 2026.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Le prix est versé sur un compte séquestre : 50 % à la réalisation de la dernière condition suspensive, 30 % le 15 juin 2026, 20 % le 15 décembre 2026",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — MODALITÉS DE PAIEMENT ET SÉQUESTRE"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Conditions suspensives",
+   "text": "La cession dépend de trois conditions à réaliser sous deux mois : accord du bailleur, purge du droit de préemption urbain, et certificat d’urbanisme opérationnel.",
+   "key_points": [
+    "Trois conditions à réaliser",
+    "Délai de deux mois",
+    "Conditions liées à l’urbanisme et au bail"
+   ],
+   "claims": [
+    {
+     "text": "La cession dépend de trois conditions à réaliser sous deux mois : accord du bailleur, purge du droit de préemption urbain, et certificat d’urbanisme opérationnel.",
+     "sources": [],
+     "quote": "La cession dépend de trois conditions à réaliser sous deux mois : accord du bailleur, purge du droit de préemption urbain, et certificat d’urbanisme opérationnel",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": {
+      "action": "downgrade",
+      "failed_sources": [
+       "C5"
+      ],
+      "failed_kind": "condition"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Garanties et obligations",
+   "text": "Le Cédant garantit l’exactitude du bilan et des énonciations, avec un plafond de 60 000 € par année. Il garantit contre toute éviction, y compris celles résultant d’un fait personnel, et le Cessionnaire peut suspendre le paiement en cas de trouble ou de menace d’action en revendication. Le Cédant s’interdit d’exploiter une activité de restauration similaire dans un rayon de 50 km pendant deux ans après la prise de possession. En cas d’inexécution, une indemnité forfaitaire de 500 € par jour de retard est due, sans procédure judiciaire préalable, en plus des dommages et intérêts. Le Cédant doit conserver le fonds avec soin, poursuivre l’exploitation et ne pas modifier l’état sans accord écrit.",
+   "key_points": [
+    "Garantie d’actif et de passif",
+    "Garantie d’évasion",
+    "Clause de non‑concurrence",
+    "Clause pénale",
+    "Obligations de conservation"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant garantit l’exactitude du bilan et des énonciations, avec un plafond de 60 000 € par année.",
+     "sources": [],
+     "quote": "Le Cédant garantit l’exactitude du bilan et des énonciations, avec un plafond de 60 000 € par année",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": {
+      "action": "downgrade",
+      "failed_sources": [
+       "C6"
+      ],
+      "failed_kind": "condition"
+     }
+    },
+    {
+     "text": "Le Cédant garantit contre toute éviction, y compris celles résultant d’un fait personnel, et le Cessionnaire peut suspendre le paiement en cas de trouble ou de menace d’action en revendication.",
+     "sources": [],
+     "quote": "Le Cédant garantit contre toute éviction, y compris celles résultant d’un fait personnel, et le Cessionnaire peut suspendre le paiement en cas de trouble ou de menace d’action en revendication",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": {
+      "action": "downgrade",
+      "failed_sources": [
+       "C7"
+      ],
+      "failed_kind": "condition"
+     }
+    },
+    {
+     "text": "Le Cédant s’interdit d’exploiter une activité de restauration similaire dans un rayon de 50 km pendant deux ans après la prise de possession.",
+     "sources": [],
+     "quote": "Le Cédant s’interdit d’exploiter une activité de restauration similaire dans un rayon de 50 km pendant deux ans après la prise de possession",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": {
+      "action": "downgrade",
+      "failed_sources": [
+       "C8"
+      ],
+      "failed_kind": "condition"
+     }
+    },
+    {
+     "text": "En cas d’inexécution, une indemnité forfaitaire de 500 € par jour de retard est due, sans procédure judiciaire préalable, en plus des dommages et intérêts.",
+     "sources": [],
+     "quote": "En cas d’inexécution, une indemnité forfaitaire de 500 € par jour de retard est due, sans procédure judiciaire préalable, en plus des dommages et intérêts",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": {
+      "action": "downgrade",
+      "failed_sources": [
+       "C9"
+      ],
+      "failed_kind": "condition"
+     }
+    },
+    {
+     "text": "Le Cédant doit conserver le fonds avec soin, poursuivre l’exploitation et ne pas modifier l’état sans accord écrit.",
+     "sources": [],
+     "quote": "Le Cédant doit conserver le fonds avec soin, poursuivre l’exploitation et ne pas modifier l’état sans accord écrit",
+     "kind": null,
+     "supported": false,
+     "cited": [],
+     "repair": {
+      "action": "downgrade",
+      "failed_sources": [
+       "C10"
+      ],
+      "failed_kind": "obligation"
+     }
+    },
+    {
+     "text": "Le vendeur est tenu de garantir l'acquéreur de l'éviction qu'il souffre dans la totalité ou partie de l'objet vendu.",
+     "sources": [
+      "L4"
+     ],
+     "quote": "Quoique lors de la vente il n'ait été fait aucune stipulation sur la garantie, le vendeur est obligé de droit à garantir l'acquéreur de l'éviction qu'il souffre dans la totalité ou partie de l'objet vendu",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code civil · art. 1626"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Résolution et compétence",
+   "text": "En cas d’inexécution grave, la cession peut être résolue de plein droit ou judiciairement, avec reprise des éléments du fonds conformément aux articles L. 141‑7, L. 141‑8 et 1224. Le contrat est régi par le droit français et tout litige sera soumis à la compétence exclusive du tribunal de commerce de Lyon.",
+   "key_points": [
+    "Clause résolutoire",
+    "Reprise des éléments du fonds",
+    "Compétence exclusive du tribunal de commerce de Lyon"
+   ],
+   "claims": [
+    {
+     "text": "En cas d’inexécution grave, la cession peut être résolue de plein droit ou judiciairement, avec reprise des éléments du fonds conformément aux articles L. 141‑7, L. 141‑8 et 1224.",
+     "sources": [],
+     "quote": "En cas d’inexécution grave, la cession peut être résolue de plein droit ou judiciairement, avec reprise des éléments du fonds conformément aux articles L. 141‑7, L. 141‑8 et 1224",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": {
+      "action": "downgrade",
+      "failed_sources": [
+       "C13"
+      ],
+      "failed_kind": "condition"
+     }
+    },
+    {
+     "text": "Le vendeur qui exerce l'action résolutoire doit la notifier aux créanciers inscrits sur le fonds.",
+     "sources": [
+      "L9"
+     ],
+     "quote": "Le vendeur qui exerce l'action résolutoire doit la notifier aux créanciers inscrits sur le fonds au domicile par eux déclaré dans leurs inscriptions",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. L. 141-8"
+     ],
+     "repair": null
+    },
+    {
+     "text": "En cas de résolution judiciaire ou amiable de la vente, le vendeur est tenu de reprendre tous les éléments du fonds qui ont fait partie de la vente.",
+     "sources": [
+      "L8"
+     ],
+     "quote": "En cas de résolution judiciaire ou amiable de la vente, le vendeur est tenu de reprendre tous les éléments du fonds qui ont fait partie de la vente",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code de commerce · art. L. 141-7"
+     ],
+     "repair": null
+    },
+    {
+     "text": "La résolution résulte soit de l'application d'une clause résolutoire soit, en cas d'inexécution suffisamment grave, d'une notification du créancier au débiteur ou d'une décision de justice.",
+     "sources": [
+      "L10"
+     ],
+     "quote": "La résolution résulte soit de l'application d'une clause résolutoire soit, en cas d'inexécution suffisamment grave, d'une notification du créancier au débiteur ou d'une décision de justice",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code civil · art. 1224"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le contrat est régi par le droit français et tout litige sera soumis à la compétence exclusive du tribunal de commerce de Lyon.",
+     "sources": [],
+     "quote": "Le contrat est régi par le droit français et tout litige sera soumis à la compétence exclusive du tribunal de commerce de Lyon",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": {
+      "action": "downgrade",
+      "failed_sources": [
+       "C14"
+      ],
+      "failed_kind": "condition"
+     }
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Non-concurrence",
+   "level": "high",
+   "deadline": "2 ans après prise de possession",
+   "sources": [
+    "C8"
+   ],
+   "basis": "Article 8",
+   "basis_refs": [
+    "Contrat · art. Clause 8 — NON-CONCURRENCE"
+   ]
+  },
+  {
+   "label": "Clause pénale",
+   "level": "high",
+   "deadline": "Chaque jour de retard",
+   "sources": [
+    "C9"
+   ],
+   "basis": "Article 9",
+   "basis_refs": [
+    "Contrat · art. Clause 9 — CLAUSE PÉNALE"
+   ]
+  },
+  {
+   "label": "Garantie d'actif",
+   "level": "high",
+   "deadline": "Annuel",
+   "sources": [
+    "C6"
+   ],
+   "basis": "Article 6",
+   "basis_refs": [
+    "Contrat · art. Clause 6 — GARANTIE D'ACTIF ET DE PASSIF"
+   ]
+  },
+  {
+   "label": "Garantie d'évasion",
+   "level": "high",
+   "deadline": "En cas de trouble",
+   "sources": [
+    "C7"
+   ],
+   "basis": "Article 7",
+   "basis_refs": [
+    "Contrat · art. Clause 7 — GARANTIE D'ÉVICTION"
+   ]
+  },
+  {
+   "label": "Conditions suspensives",
+   "level": "medium",
+   "deadline": "2 mois après signature",
+   "sources": [
+    "C5"
+   ],
+   "basis": "Article 5",
+   "basis_refs": [
+    "Contrat · art. Clause 5 — CONDITIONS SUSPENSIVES"
+   ]
+  },
+  {
+   "label": "Résolution",
+   "level": "high",
+   "deadline": "En cas d'inexécution grave",
+   "sources": [
+    "C13"
+   ],
+   "basis": "Article 13",
+   "basis_refs": [
+    "Contrat · art. Clause 13 — RÉSOLUTION"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Conditions suspensives",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Clôture (prise de possession)",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Paiement 50%",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Paiement 30%",
+    "role": "action"
+   },
+   {
+    "id": "F",
+    "label": "Paiement 20%",
+    "role": "action"
+   },
+   {
+    "id": "G",
+    "label": "Escrow",
+    "role": "action"
+   },
+   {
+    "id": "H",
+    "label": "Earn‑out",
+    "role": "action"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "G",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "H",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "E",
+    "to": "F",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 97,
+  "_used_w": 600
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 2,
+   "priority": 1,
+   "why": "Montre la séquence et les dates clés des versements",
+   "spec": {
+    "milestones": [
+     {
+      "date": "Condition suspensive réalisée",
+      "label": "50 % paiement",
+      "status": "future"
+     },
+     {
+      "date": "15/06/2026",
+      "label": "30 % paiement",
+      "status": "future"
+     },
+     {
+      "date": "15/12/2026",
+      "label": "20 % paiement",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "waterfall",
+   "anchor": 2,
+   "priority": 2,
+   "why": "Illustrates base price, earn‑out, and escrow distribution",
+   "spec": {
+    "bars": [
+     {
+      "label": "Prix de base",
+      "value": 450000,
+      "type": "base"
+     },
+     {
+      "label": "Earn‑out variable",
+      "value": "variable",
+      "type": "positive"
+     },
+     {
+      "label": "Total",
+      "value": "variable",
+      "type": "total"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 4,
+   "priority": 3,
+   "why": "Visualise les plafonds et les obligations de garantie",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Non-concurrence",
+      "level": "high",
+      "description": "Interdiction d’exploiter une activité similaire dans 50 km pendant 2 ans",
+      "deadline": "2 ans après prise de possession"
+     },
+     {
+      "concept": "Clause pénale",
+      "level": "high",
+      "description": "Indemnité forfaitaire de 500 € par jour de retard",
+      "deadline": "Chaque jour de retard"
+     },
+     {
+      "concept": "Garantie d'actif",
+      "level": "high",
+      "description": "Plafond de 60 000 € par année",
+      "deadline": "Annuel"
+     },
+     {
+      "concept": "Garantie d'évasion",
+      "level": "high",
+      "description": "Suspension du paiement en cas de trouble",
+      "deadline": "En cas de trouble"
+     },
+     {
+      "concept": "Conditions suspensives",
+      "level": "medium",
+      "description": "Trois conditions à réaliser sous 2 mois",
+      "deadline": "2 mois après signature"
+     },
+     {
+      "concept": "Résolution",
+      "level": "high",
+      "description": "Résolution de plein droit ou judiciaire en cas d'inexécution grave",
+      "deadline": "En cas d'inexécution grave"
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [
+  {
+   "code": "Code civil",
+   "article": "1626",
+   "exact_quote_from_context": "Quoique lors de la vente il n'ait été fait aucune stipulation sur la garantie, le vendeur est obligé de droit à garantir l'acquéreur de l'éviction qu'il souffre dans la totalité ou partie de l'objet vendu"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1418",
+   "exact_quote_from_context": "Le vendeur qui exerce l'action résolutoire doit la notifier aux créanciers inscrits sur le fonds au domicile par eux déclaré dans leurs inscriptions"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1417",
+   "exact_quote_from_context": "En cas de résolution judiciaire ou amiable de la vente, le vendeur est tenu de reprendre tous les éléments du fonds qui ont fait partie de la vente"
+  },
+  {
+   "code": "Code civil",
+   "article": "1224",
+   "exact_quote_from_context": "La résolution résulte soit de l'application d'une clause résolutoire soit, en cas d'inexécution suffisamment grave, d'une notification du créancier au débiteur ou d'une décision de justice"
+  }
+ ],
+ "grounding": {
+  "claims_total": 16,
+  "claims_supported": 7,
+  "claims_unsupported": 0,
+  "claims_unsourced": 9,
+  "claims_rebound_clause": 0,
+  "claims_rebound_law": 0,
+  "claims_downgraded": 9,
+  "score": 0.44
+ },
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L1414",
+   "text": "L'action résultant de l'article L. 141-3 doit être intentée par l'acquéreur dans le délai d'une année, à compter\nde la date de sa prise de possession.\n \n \n\nLIVRE Ier : Du commerce en général.\n\nChapitre Ier : De la vente du fonds de commerce.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1641",
+   "text": "Le vendeur est tenu de la garantie à raison des défauts cachés de la chose vendue qui la rendent impropre à\nl'usage auquel on la destine, ou qui diminuent tellement cet usage que l'acheteur ne l'aurait pas acquise, ou\nn'en aurait donné qu'un moindre prix, s'il les avait connus.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1644",
+   "text": "Dans le cas des articles 1641 et 1643, l'acheteur a le choix de rendre la chose et de se faire restituer le prix,\nou de garder la chose et de se faire rendre une partie du prix.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1626",
+   "text": "Quoique lors de la vente il n'ait été fait aucune stipulation sur la garantie, le vendeur est obligé de droit\nà garantir l'acquéreur de l'éviction qu'il souffre dans la totalité ou partie de l'objet vendu, ou des charges\nprétendues sur cet objet, et non déclarées lors de la vente.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1628",
+   "text": "Quoiqu'il soit dit que le vendeur ne sera soumis à aucune garantie, il demeure cependant tenu de celle qui\nrésulte d'un fait qui lui est personnel : toute convention contraire est nulle.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1653",
+   "text": "Si l'acheteur est troublé ou a juste sujet de craindre d'être troublé par une action, soit hypothécaire, soit en\nrevendication, il peut suspendre le paiement du prix jusqu'à ce que le vendeur ait fait cesser le trouble, si\nmieux n'aime celui-ci donner caution, ou à moins qu'il n'ait été stipulé que, nonobstant le trouble, l'acheteur\npaiera.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "12312",
+   "text": "Les dommages et intérêts dus au créancier sont, en général, de la perte qu'il a faite et du gain dont il a été\nprivé, sauf les exceptions et modifications ci-après.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1417",
+   "text": "En cas de résolution judiciaire ou amiable de la vente, le vendeur est tenu de reprendre tous les éléments du\nfonds qui ont fait partie de la vente, même ceux pour lesquels son privilège et l'action résolutoire sont éteints.\nIl est comptable du prix des marchandises et du matériel existant au moment de sa reprise de possession\nd'après l'estimation qui en est faite par expertise contradictoire, amiable ou judiciaire, sous la déduction de ce\nqui peut lui rester dû par privilège sur les prix respectifs des marchandises et du matériel, le surplus, s'il y en\na, devant rester le gage des créanciers inscrits et, à défaut, des créanciers chirographaires.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1418",
+   "text": "Le vendeur qui exerce l'action résolutoire doit la notifier aux créanciers inscrits sur le fonds au domicile\npar eux déclaré dans leurs inscriptions. Le jugement ne peut intervenir qu'après un mois écoulé depuis la\nnotification.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1224",
+   "text": "La résolution résulte soit de l'application d'une clause résolutoire soit, en cas d'inexécution suffisamment\ngrave, d'une notification du créancier au débiteur ou d'une décision de justice.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1412",
+   "text": "Au jour de la cession, le vendeur et l'acquéreur visent un document présentant les chiffres d'affaires mensuels\nréalisés entre la clôture du dernier exercice comptable et le mois précédant celui de la vente. \nPendant une durée de trois ans à compter de l'entrée de l'acquéreur en jouissance du fonds, le vendeur\nmet à sa disposition, à sa demande, tous les livres de comptabilité qu'il a tenus durant les trois exercices\ncomptables précédant celui de la vente.\n \n \nToute clause contraire est réputée non écrite.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L14112",
+   "text": "Sous réserve des dispositions relatives à l'apport en société des fonds de commerce prévues aux articles L.\n141-21 et L. 141-22, toute vente ou cession de fonds de commerce, consentie même sous condition ou sous\nla forme d'un autre contrat, ainsi que toute attribution de fonds de commerce par partage ou licitation, est,\nsauf si elle intervient en application de l'article L. 642-5, dans la quinzaine de sa date, publiée à la diligence\nde l'acquéreur sur un support habilité à recevoir des annonces légales dans le département dans lequel le\nfonds est exploité et sous forme d'extrait ou d'avis au Bulletin officiel des annonces civiles et commerciales.\n\nEn ce qui concerne les fonds forains, le lieu d'exploitation est celui où le vendeur est inscrit au registre du\ncommerce et des sociétés.",
+   "chunk_text": "Sous réserve des dispositions relatives à l'apport en société des fonds de commerce prévues aux articles L.\n141-21 et L. 141-22, toute vente ou cession de fonds de commerce, consentie même sous condition ou sous\nla forme d'un autre contrat, ainsi que toute attribution de fonds de commerce par partage ou licitation, est,\nsauf si elle intervient en application de l'article L. 642-5, dans la quinzaine de sa date, publiée à la diligence\nde l'acquéreur sur un support habilité à recevoir des annonces légales dans le département dans lequel le\nfonds est exploité et sous forme d'extrait ou d'avis au Bulletin officiel des annonces civiles et commerciales.\n\nEn ce qui concerne les fonds forains, le lieu d'exploitation est celui où le vendeur est inscrit au registre du\ncommerce et des sociétés.",
+   "chunk_idx": 0,
+   "score": 0.6424149414630568
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1433",
+   "text": "I.-Le créancier qui engage une procédure de saisie-vente ou le débiteur contre lequel elle est engagée peut\ndemander, devant le tribunal de commerce dans le ressort duquel s'exploite le fonds, la vente du fonds de\ncommerce du saisi avec le matériel et les marchandises qui en dépendent. \nII.-Lorsque l'instance est introduite par le créancier, celui-ci renonce définitivement au bénéfice de la\nprocédure de saisie-vente. Le tribunal de commerce ordonne alors qu'à défaut de paiement dans le délai\nimparti au débiteur, la vente du fonds a lieu à la requête de ce créancier, après l'accomplissement des\nformalités prévues à l'article L. 143-6. \nIII.-Lorsque l'instance est introduite par le débiteur, le jugement qui ordonne la vente du fonds de commerce\nsuspend la procédure de saisie-vente. Si le créancier demande à poursuivre la vente du fonds, le tribunal de\ncommerce ordonne qu'à défaut de paiement dans le délai imparti au débiteur, la vente du fonds a lieu à la\nrequête de ce créancier, après l'accomplissement des formalités prévues à l'article L. 143-6. En revanche,\nsi le créancier ne le demande pas, le tribunal de commerce fixe le délai dans lequel la vente du fonds doit\navoir lieu à la requête du débiteur, suivant les formalités prévues à l'article L. 143-6. Si le débiteur ne fait pas\nprocéder à la vente dans ce délai, la procédure de saisie-vente reprend de plein droit ses effets.",
+   "chunk_text": "I.-Le créancier qui engage une procédure de saisie-vente ou le débiteur contre lequel elle est engagée peut\ndemander, devant le tribunal de commerce dans le ressort duquel s'exploite le fonds, la vente du fonds de\ncommerce du saisi avec le matériel et les marchandises qui en dépendent. \nII.-Lorsque l'instance est introduite par le créancier, celui-ci renonce définitivement au bénéfice de la\nprocédure de saisie-vente. Le tribunal de commerce ordonne alors qu'à défaut de paiement dans le délai\nimparti au débiteur, la vente du fonds a lieu à la requête de ce créancier, après l'accomplissement des\nformalités prévues à l'article L. 143-6. \nIII.-Lorsque l'instance est introduite par le débiteur, le jugement qui ordonne la vente du fonds de commerce\nsuspend la procédure de saisie-vente. Si le créancier demande à poursuivre la vente du fonds, le tribunal de",
+   "chunk_idx": 0,
+   "score": 0.6249595645851835
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L52617",
+   "text": "I. # L'entrepreneur individuel à responsabilité limitée peut céder à titre onéreux, transmettre à titre gratuit\nentre vifs ou apporter en société l'intégralité de son patrimoine affecté et en transférer la propriété dans les\nconditions prévues aux II et III du présent article sans procéder à sa liquidation.\n \nII. # La cession à titre onéreux ou la transmission à titre gratuit entre vifs du patrimoine affecté à une\npersonne physique entraîne sa reprise avec maintien de l'affectation dans le patrimoine du cessionnaire ou du\ndonataire. Elle donne lieu au dépôt par le cédant ou le donateur d'une déclaration de transfert au registre dont\nrelève l'entrepreneur individuel à responsabilité limitée en application de l'article L. 526-7 et fait l'objet d'une\npublicité. La reprise n'est opposable aux tiers qu'après l'accomplissement de ces formalités.\n \nLa cession du patrimoine affecté à un entrepreneur individuel ou à une personne morale ou son apport en\nsociété entraîne transfert de propriété dans le patrimoine du cessionnaire ou de la société, sans maintien\nde l'affectation. Elle donne lieu à publication d'un avis. Le transfert de propriété n'est opposable aux tiers\nqu'après l'accomplissement de cette formalité.\n \nIII. # La déclaration ou l'avis mentionnés au II sont accompagnés d'un état descriptif des biens, droits,\nobligations ou sûretés composant le patrimoine affecté.\n \nLes articles L. 141-2 à L. 141-22 ne sont pas applicables à la cession ou à l'apport en société d'un fonds de\ncommerce intervenant par suite de la cession ou de l'apport en société d'un patrimoine affecté.\n \nLe cessionnaire, le donataire ou le bénéficiaire de l'apport est débiteur des créanciers de l'entrepreneur\nindividuel à responsabilité limitée mentionnés au 1° du I de l'article L. 526-12 en lieu et place de celui-ci,\nsans que cette substitution emporte novation à leur égard.\n \nLes créanciers de l'entrepreneur individuel à responsabilité limitée mentionnés au 1° du I de l'article L.\n526-12 dont la créance est antérieure à la date de la publicité mentionnée au II du présent article, ainsi\nque les créanciers auxquels la déclaration n'est pas opposable et dont les droits sont nés antérieurement\nà la déclaration mentionnée à l'article L. 526-7 lorsque le patrimoine affecté fait l'objet d'une donation\nentre vifs, peuvent former opposition à la transmission du patrimoine affecté dans un délai fixé par voie\nréglementaire. Une décision de justice rejette l'opposition ou ordonne soit le remboursement des créances,\nsoit la constitution de garanties, si le cessionnaire ou le donataire en offre et si elles sont jugées suffisantes.\n \nA défaut de remboursement des créances ou de constitution des garanties ordonnées, la transmission du\npatrimoine affecté est inopposable aux créanciers dont l'opposition a été admise.\n \nL'opposition formée par un créancier n'a pas pour effet d'interdire la transmission du patrimoine affecté.",
+   "chunk_text": "26-7 et fait l'objet d'une\npublicité. La reprise n'est opposable aux tiers qu'après l'accomplissement de ces formalités.\nLa cession du patrimoine affecté à un entrepreneur individuel ou à une personne morale ou son apport en\nsociété entraîne transfert de propriété dans le patrimoine du cessionnaire ou de la société, sans maintien\nde l'affectation. Elle donne lieu à publication d'un avis. Le transfert de propriété n'est opposable aux tiers\nqu'après l'accomplissement de cette formalité.\nIII. # La déclaration ou l'avis mentionnés au II sont accompagnés d'un état descriptif des biens, droits,\nobligations ou sûretés composant le patrimoine affecté.\nLes articles L. 141-2 à L. 141-22 ne sont pas applicables à la cession ou à l'apport en société d'un fonds de\ncommerce intervenant par suite de la cession ou de l'apport en société d'un patrimoine affecté.",
+   "chunk_idx": 1,
+   "score": 0.6212866423584886
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R74344",
+   "text": "Toute convention par laquelle l'un des associés cède la totalité ou une fraction de ses titres de capital ou parts\nsociales à un tiers, en vue de l'exercice par celui-ci de la profession de greffier de tribunal de commerce,\nest passée sous la condition suspensive de l'acceptation du cessionnaire par les associés, et, s'il y a lieu, de\nl'approbation du retrait du cédant.\n \nLorsqu'il sélectionne un lauréat du concours prévu à l'article R. 742-6-1, le cédant désigne, parmi les\ncandidats issus d'une même promotion, le candidat le mieux classé, sous réserve que celui-ci s'engage à\ns'acquitter du prix demandé, et qu'il recueille le consentement de la société. En cas de refus de la société\nde consentir à la cession au profit du candidat désigné, le cédant peut désigner, sous les mêmes réserves,\nle candidat de la même promotion classé immédiatement après, ou le candidat le mieux classé d'une autre\npromotion, ou un candidat précédemment nommé greffier.\n \nLorsque le consentement de la société est acquis dans les conditions prévues par les articles R. 743-99 et\nR. 743-125, le cessionnaire adresse au garde des sceaux, ministre de la justice, une requête tendant à sa\nnomination en qualité de greffier de tribunal de commerce associé exerçant au sein de la société.\n \nCette requête est transmise par téléprocédure sur le site internet du ministère de la justice.\n \nElle est accompagnée de l'expédition de l'acte de cession des titres de capital ou des parts sociales, si celui-\nci a été établi dans la forme authentique, ou de l'un des originaux de cet acte dans le cas contraire, ainsi que\nde toutes pièces justificatives, notamment de celles établissant le consentement exprès ou tacite donné par la\nsociété à la cession, et de celles exigées de tout candidat aux fonctions de greffier de tribunal de commerce.\nLorsque le futur associé doit contracter un emprunt, la requête est accompagnée des éléments permettant\nd'apprécier ses possibilités financières au regard des engagements contractés.\n \nLe prix de cession et ses modalités de paiement sont fixés par les parties.\n \nLe conseil national des greffiers des tribunaux de commerce communique au garde des sceaux, ministre de\nla justice, dans les vingt jours suivant sa demande toute information dont il dispose permettant à celui-ci\nd'apprécier les capacités professionnelles et l'honorabilité du cessionnaire",
+   "chunk_text": " celui-\nci a été établi dans la forme authentique, ou de l'un des originaux de cet acte dans le cas contraire, ainsi que\nde toutes pièces justificatives, notamment de celles établissant le consentement exprès ou tacite donné par la\nsociété à la cession, et de celles exigées de tout candidat aux fonctions de greffier de tribunal de commerce.\nLorsque le futur associé doit contracter un emprunt, la requête est accompagnée des éléments permettant\nd'apprécier ses possibilités financières au regard des engagements contractés.\nLe prix de cession et ses modalités de paiement sont fixés par les parties.\nLe conseil national des greffiers des tribunaux de commerce communique au garde des sceaux, ministre de\nla justice, dans les vingt jours suivant sa demande toute information dont il dispose permettant à celui-ci\nd'apprécier les capacités professionnelles et l'honorabilité du cessionnaire",
+   "chunk_idx": 2,
+   "score": 0.6113495047088904
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L631192",
+   "text": "Lorsque la cessation d'activité d'une entreprise d'au moins cent cinquante salariés ou constituant, au sens\nde l'article L. 2331-1 du code du travail, une entreprise dominante d'une ou de plusieurs entreprises dont\nl'effectif total est d'au moins cent cinquante salariés est de nature à causer un trouble grave à l'économie\nnationale ou régionale et au bassin d'emploi et si la modification du capital apparaît comme la seule solution\nsérieuse permettant d'éviter ce trouble et de permettre la poursuite de l'activité, après examen des possibilités\nde cession totale ou partielle de l'entreprise, le tribunal peut, à la demande de l'administrateur judiciaire ou\ndu ministère public et à l'issue d'un délai de trois mois après le jugement d'ouverture, en cas de refus par les\nassemblées mentionnées au I de l'article L. 631-19 d'adopter la modification du capital prévue par le projet\nde plan de redressement en faveur d'une ou de plusieurs personnes qui se sont engagées à exécuter celui-ci :\n \n1° Désigner un mandataire chargé de convoquer l'assemblée compétente et de voter l'augmentation de capital\nen lieu et place des associés ou actionnaires ayant refusé la modification de capital, à hauteur du montant\nprévu par le plan.\n \nL'augmentation de capital doit être réalisée dans le délai maximal de trente jours à compter de la\ndélibération. Elle peut être libérée par les personnes qui se sont engagées à exécuter le plan de redressement,\npar compensation à raison du montant des créances sur la société qui ont été admises et dans la limite de la\nréduction dont elles sont l'objet dans le plan.\n \nSi l'augmentation de capital est souscrite par apports en numéraire, les actions émises sont offertes par\npréférence aux actionnaires, proportionnellement à la partie du capital représentée par leurs actions ;\n \n2° Ou ordonner, au profit des personnes qui se sont engagées à exécuter le projet de plan, la cession de\ntout ou partie de la participation détenue dans le capital par les associés ou actionnaires ayant refusé la\nmodification de capital et qui détiennent, directement ou indirectement, une fraction du capital leur conférant\nune majorité des droits de vote ou une minorité de blocage dans les assemblées générales de cette société ou\nqui disposent seuls de la majorité des droits de vote dans cette société en application d'un accord conclu avec\nd'autres associés ou actionnaires, non contraire à l'intérêt de la société. Toute clause d'agrément est réputée\nnon écrite.\n \n\nLes associés ou actionnaires autres que ceux mentionnés au 2° disposent du droit de se retirer de la société et\nde demander simultanément le rachat de leurs droits sociaux par les cessionnaires.\n \nLorsque le tribunal est saisi de la demande de cession, en l'absence d'accord entre les intéressés sur la\nvaleur des droits des associés ou actionnaires cédants et de ceux qui ont fait valoir leur volonté de se retirer\nde la société, cette valeur est déterminée à la date la plus proche de la cession par un expert désigné, à la\ndemande de la partie la plus diligente, de l'administrateur ou du ministère public, par le président du tribunal\nstatuant selon la procédure accélérée au fond. Le jugement désignant l'expert n'est pas susceptible de recours.\nL'expert est tenu de respecter le principe du contradictoire.\n \nLorsque le tribunal statue sur la demande prévue aux 1° ou 2°, les débats ont lieu en présence du ministère\npublic. Le tribunal entend les associés ou actionnaires concernés, les associés ou actionnaires dirigeants, les\ncréanciers ou tiers qui se sont engagés à exécuter le plan et la ou les personnes désignées par le comité social\net économique. A défaut de comité social et économique, le tribunal entend le représentant des salariés élu\nmentionné à l'article L. 621-4.\n \nLe tribunal ne peut statuer sur la demande tendant à la cession qu'après avoir consulté l'Autorité des marchés\nfinanciers si les titres concernés sont cotés sur un marché réglementé ou sur un système multilatéral de\nnégociation soumis aux dispositions du II de l'article L. 433-3 du code monétaire et financier. Il est fait\napplication, pour les actionnaires, des articles L. 433-1 et suivants du même code.\n \nLe tribunal statue par un seul et même jugement sur la cession et sur la valeur des droits sociaux cédés. Il\ndésigne, dans ce jugement, un mandataire de justice chargé de passer les actes nécessaires à la réalisation de\nla cession ordonnée et d'en verser le prix aux associés ou actionnaires cédants.\n \nLe tribunal subordonne l'adoption du plan à l'engagement du souscripteur ou du cessionnaire des parts\nsociales, titres de capital ou valeurs mobilières donnant accès au capital de conserver ses droits pendant une\ndurée qui ne peut excéder celle du plan.\n \nLe tribunal peut subordonner l'adoption du plan à la présentation, par les associés ou actionnaires\nsouscripteurs ou cessionnaires, d'une garantie par un organisme de crédit, d'un montant égal à leurs\nengagements, figurant dans le plan de redressement. Il peut également subordonner cette conversion de\ncréances en parts sociales, titres de capital ou valeurs mobilières donnant accès au capital de l'entreprise.\n \nLe plan est arrêté sous la condition du paiement comptant du prix par les associés ou actionnaires\nsouscripteurs ou cessionnaires. A défaut, le tribunal prononce, à la demande d'un associé cédant, du débiteur,\ndu commissaire à l'exécution du plan, du mandataire de justice ou du ministère public, la résolution de la\nsouscription ou de la cession des parts sociales, titres de capital ou valeurs mobilières donnant accès au\ncapital.\n \nLe commissaire à l'exécution du plan vérifie que les associés ou actionnaires souscripteurs ou cessionnaires\nrespectent leurs obligations. Il a qualité pour agir à l'encontre des souscripteurs ou cessionnaires pour obtenir\nl'exécution de leurs engagements financiers. Il informe le comité social et économique de l'exécution du plan\nde redressement, ainsi que du respect de leurs engagements par les associés souscripteurs ou cessionnaires.\n \nLe tribunal peut modifier le plan en application de l'article L. 626-26.\n \nEn cas de défaillance d'un associé ou actionnaire souscripteur ou cessionnaire, le tribunal, saisi par le\ncommissaire à l'exécution du plan ou par le ministère public, par le comité social et économique ou, dans les\nentreprises de moins de cinquante salariés, des membres de sa délégation du personnel, peut prononcer la\nrésolution du plan de redressement, sans préjudice de la réparation du préjudice subi. Il statue en présence du\nministère public. Le prix payé par le souscripteur ou le cessionnaire reste acquis.\n \n\nLe présent article n'est pas applicable lorsque le débiteur exerce une activité professionnelle libérale soumise\nà un statut législatif ou réglementaire.",
+   "chunk_text": "L. 621-4.\nLe tribunal ne peut statuer sur la demande tendant à la cession qu'après avoir consulté l'Autorité des marchés\nfinanciers si les titres concernés sont cotés sur un marché réglementé ou sur un système multilatéral de\nnégociation soumis aux dispositions du II de l'article L. 433-3 du code monétaire et financier. Il est fait\napplication, pour les actionnaires, des articles L. 433-1 et suivants du même code.\nLe tribunal statue par un seul et même jugement sur la cession et sur la valeur des droits sociaux cédés. Il\ndésigne, dans ce jugement, un mandataire de justice chargé de passer les actes nécessaires à la réalisation de\nla cession ordonnée et d'en verser le prix aux associés ou actionnaires cédants.\nLe tribunal subordonne l'adoption du plan à l'engagement du souscripteur ou du cessionnaire des parts",
+   "chunk_idx": 5,
+   "score": 0.6055885575732232
+  }
+ ],
+ "number_warnings": [],
+ "_pages": 5
+}

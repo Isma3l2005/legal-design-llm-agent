@@ -1,0 +1,646 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE CESSION DE FONDS DE COMMERCE",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Le Cédant vend son fonds de commerce à GASTROINVEST pour 450 000 € avec un complément de 10 % du chiffre d’affaires. Le paiement se fait en trois tranches via un compte séquestre, sous réserve de conditions suspensives liées au bail, à la préemption et à l’urbanisme. Des garanties d’actif, d’évacuation et de non-concurrence s’appliquent, ainsi qu’une clause pénale en cas d’inexécution.",
+ "sections": [
+  {
+   "title": "1. Objet",
+   "text": "Le Cédant cède et le Cessionnaire accepte l’universalité du fonds de commerce.",
+   "key_points": [
+    "Cession du fonds complet",
+    "Acceptation par le Cessionnaire"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant s’engage à céder le fonds de commerce.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le Cédant cède et transporte au Cessionnaire, qui accepte, l'universalité du fonds de commerce",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Cessionnaire s’engage à accepter le fonds de commerce.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le Cédant cède et transporte au Cessionnaire, qui accepte, l'universalité du fonds de commerce",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "2. Prix et modalités de paiement",
+   "text": "Le prix total est de 450 000 €, complété par 10 % du chiffre d’affaires. Le paiement se fait en trois tranches via un compte séquestre.",
+   "key_points": [
+    "Prix fixe de 450 000 €",
+    "Complément de 10 % du chiffre d’affaires",
+    "Paiement en trois tranches"
+   ],
+   "claims": [
+    {
+     "text": "Le prix de la cession est fixé à 450 000 €.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Le prix de la cession est fixé à 450 000 euros",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — PRIX"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Un complément de prix variable égal à 10 % du chiffre d’affaires est convenu.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "Il est convenu entre les parties un complément de prix variable égal à 10 % du chiffre d'aff",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — COMPLÉMENT DE PRIX"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le paiement se fait en trois tranches : 50 % à la réalisation de la dernière condition suspensive, 30 % le 15 juin 2026, 20 % le 15 décembre 2026.",
+     "sources": [],
+     "quote": "Le prix sera versé sur le compte séquestre ouvert à la SCP BERTHIER & ASSOCIÉS, notaires ass - 50 % du prix, soit 225 000 euros, libérés à la réalisation de la dernière condition suspensives - 30 % du prix, soit 135 000 euros, libérés au 15 juin 2026, à titre de première tranche de - 20 % du prix, soit 90 000 euros, libérés au 15 décembre 2026, à titre de seconde tranche d",
+     "kind": "condition",
+     "supported": false,
+     "cited": [],
+     "repair": {
+      "action": "downgrade",
+      "failed_sources": [
+       "C4"
+      ],
+      "failed_kind": "condition"
+     }
+    }
+   ]
+  },
+  {
+   "title": "3. Conditions suspensives",
+   "text": "La cession est subordonnée à l’accord du bailleur, à la purge du droit de préemption urbain et à la remise d’un certificat d’urbanisme.",
+   "key_points": [
+    "Accord écrit du bailleur requis",
+    "Purge du droit de préemption urbain",
+    "Certificat d’urbanisme opérationnel"
+   ],
+   "claims": [
+    {
+     "text": "La réalisation de la cession est subordonnée aux conditions suspensives.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "La réalisation de la présente cession est subordonnée aux conditions suspensives suivantes",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — CONDITIONS SUSPENSIVES"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Les conditions suspensives comprennent l’accord écrit du bailleur, la purge du droit de préemption urbain et la remise d’un certificat d’urbanisme.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "5.1 L'accord écrit et préalable du bailleur des locaux d'exploitation au transfert du bail c 5.2 La purge du droit de préemption urbain prévu par l'article L. 214-2 du code de l'urbanis 5.3 La remise au Cessionnaire d'un certificat d'urbanisme opérationnel pour les locaux.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — CONDITIONS SUSPENSIVES"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "4. Garanties et obligations du Cédant",
+   "text": "Le Cédant garantit l’exactitude du bilan, l’absence d’évacuation, s’interdit de concurrencer pendant deux ans, et s’engage à respecter les obligations contractuelles.",
+   "key_points": [
+    "Garantie d’actif et de passif",
+    "Garantie d’évacuation",
+    "Non-concurrence de 2 ans",
+    "Clause pénale en cas d’inexécution"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant garantit l’exactitude du bilan à compter de la prise de possession.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "Le Cédant garantit au Cessionnaire, à compter de la prise de possession, l'exactitude du bil",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — GARANTIE D'ACTIF ET DE PASSIF"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Cédant garantit le Cessionnaire contre toute éviction.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "Le Cédant garantit le Cessionnaire contre toute éviction, y compris celle résultant d'un fai",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — GARANTIE D'ÉVICTION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Cédant s’interdit de concurrencer pendant deux ans à compter de la prise de possession.",
+     "sources": [
+      "C8"
+     ],
+     "quote": "Le Cédant s'interdit, pendant deux (2) ans à compter de la prise de possession, et dans un r",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — NON-CONCURRENCE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "En cas d’inexécution, une clause pénale s’applique.",
+     "sources": [
+      "C9"
+     ],
+     "quote": "En cas d'inexécution de l'une quelconque des obligations du Cédant, et notamment de l'articl",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 9 — CLAUSE PÉNALE"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "5. Obligations supplémentaires et résolution",
+   "text": "Le Cédant doit conserver le fonds, transférer le personnel, publier la cession et peut être résilié en cas d’inexécution grave.",
+   "key_points": [
+    "Conservation du fonds",
+    "Transfert du personnel",
+    "Publication légale",
+    "Résolution en cas de grave inexécution"
+   ],
+   "claims": [
+    {
+     "text": "Le Cédant s’oblige à conserver le fonds avec tous les soins d’une personne raisonnable.",
+     "sources": [
+      "C10"
+     ],
+     "quote": "Le Cédant s'oblige à conserver le fonds avec tous les soins d'une personne raisonnable jusqu",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 10 — OBLIGATIONS DU CÉDANT"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Les salariés attachés au fonds seront transférés au Cessionnaire.",
+     "sources": [
+      "C11"
+     ],
+     "quote": "Les salariés attachés au fonds seront transférés au Cessionnaire conformément à l'article L.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 11 — TRANSFERT DU PERSONNEL"
+     ],
+     "repair": null
+    },
+    {
+     "text": "La cession sera publiée dans un support d'annonces légales.",
+     "sources": [
+      "C12"
+     ],
+     "quote": "La présente cession sera publiée dans un support d'annonces légales. Le privilège du vendeur",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 12 — PUBLICITÉ — PRIVILÈGE DU VENDEUR"
+     ],
+     "repair": null
+    },
+    {
+     "text": "En cas d'inexécution grave, la cession peut être résiliée.",
+     "sources": [
+      "C13"
+     ],
+     "quote": "En cas d'inexécution grave de ses obligations par l'une des parties, la présente cession pou",
+     "kind": "interdiction",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 13 — RÉSOLUTION"
+     ],
+     "repair": null
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Conditions suspensives",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "C5"
+   ],
+   "basis": "Clause 5",
+   "basis_refs": [
+    "Contrat · art. Clause 5 — CONDITIONS SUSPENSIVES"
+   ]
+  },
+  {
+   "label": "Clause pénale",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "C9"
+   ],
+   "basis": "Clause 9",
+   "basis_refs": [
+    "Contrat · art. Clause 9 — CLAUSE PÉNALE"
+   ]
+  },
+  {
+   "label": "Non-concurrence",
+   "level": "medium",
+   "deadline": "2 ans",
+   "sources": [
+    "C8"
+   ],
+   "basis": "Clause 8",
+   "basis_refs": [
+    "Contrat · art. Clause 8 — NON-CONCURRENCE"
+   ]
+  },
+  {
+   "label": "Garantie d'actif/passif",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C6"
+   ],
+   "basis": "Clause 6",
+   "basis_refs": [
+    "Contrat · art. Clause 6 — GARANTIE D'ACTIF ET DE PASSIF"
+   ]
+  },
+  {
+   "label": "Garantie d'éviction",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C7"
+   ],
+   "basis": "Clause 7",
+   "basis_refs": [
+    "Contrat · art. Clause 7 — GARANTIE D'ÉVICTION"
+   ]
+  },
+  {
+   "label": "Paiement séquestre",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C4"
+   ],
+   "basis": "Clause 4",
+   "basis_refs": [
+    "Contrat · art. Clause 4 — MODALITÉS DE PAIEMENT ET SÉQUESTRE"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Conditions suspensives",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Clôture",
+    "role": "outcome"
+   },
+   {
+    "id": "D",
+    "label": "Paiement",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Résolution",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "E",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 307,
+  "_used_w": 180
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 2,
+   "priority": 1,
+   "why": "Durees des paiements et des tranches",
+   "spec": {
+    "milestones": [
+     {
+      "date": "J0",
+      "label": "Signature",
+      "status": "past"
+     },
+     {
+      "date": "J+60",
+      "label": "Conditions suspensives réalisées",
+      "status": "past"
+     },
+     {
+      "date": "J+180",
+      "label": "Paiement 50 % libéré",
+      "status": "past"
+     },
+     {
+      "date": "15 juin 2026",
+      "label": "Paiement 30 % libéré",
+      "status": "future"
+     },
+     {
+      "date": "15 décembre 2026",
+      "label": "Paiement 20 % libéré",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 4,
+   "priority": 2,
+   "why": "Exposition aux risques contractuels",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Conditions suspensives",
+      "level": "high",
+      "description": "Dépendance à l’accord du bailleur et à la préemption",
+      "deadline": null
+     },
+     {
+      "concept": "Clause pénale",
+      "level": "high",
+      "description": "Sanctions financières en cas d’inexécution",
+      "deadline": null
+     },
+     {
+      "concept": "Non-concurrence",
+      "level": "medium",
+      "description": "Interdiction de concurrencer pendant 2 ans",
+      "deadline": "2 ans"
+     },
+     {
+      "concept": "Garantie d'actif/passif",
+      "level": "medium",
+      "description": "Responsabilité du vendeur sur le bilan",
+      "deadline": null
+     },
+     {
+      "concept": "Garantie d'éviction",
+      "level": "medium",
+      "description": "Protection contre l’évacuation",
+      "deadline": null
+     },
+     {
+      "concept": "Paiement séquestre",
+      "level": "medium",
+      "description": "Libération conditionnée aux tranches",
+      "deadline": null
+     }
+    ]
+   }
+  },
+  {
+   "type": "decision_tree",
+   "anchor": 3,
+   "priority": 3,
+   "why": "Évaluation des conditions suspensives",
+   "spec": {
+    "nodes": [
+     {
+      "id": "N1",
+      "label": "Accord bailleur",
+      "role": "question"
+     },
+     {
+      "id": "N2",
+      "label": "Purge préemption",
+      "role": "question"
+     },
+     {
+      "id": "N3",
+      "label": "Certificat urbanisme",
+      "role": "question"
+     },
+     {
+      "id": "N4",
+      "label": "Conditions satisfaites",
+      "role": "outcome"
+     },
+     {
+      "id": "N5",
+      "label": "Conditions non satisfaites",
+      "role": "outcome"
+     }
+    ],
+    "edges": [
+     {
+      "from": "N1",
+      "to": "N2",
+      "label": "Oui"
+     },
+     {
+      "from": "N1",
+      "to": "N5",
+      "label": "Non"
+     },
+     {
+      "from": "N2",
+      "to": "N3",
+      "label": "Oui"
+     },
+     {
+      "from": "N2",
+      "to": "N5",
+      "label": "Non"
+     },
+     {
+      "from": "N3",
+      "to": "N4",
+      "label": "Oui"
+     },
+     {
+      "from": "N3",
+      "to": "N5",
+      "label": "Non"
+     }
+    ],
+    "_used_x0": 202,
+    "_used_w": 390
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 15,
+  "claims_supported": 14,
+  "claims_unsupported": 0,
+  "claims_unsourced": 1,
+  "claims_rebound_clause": 0,
+  "claims_rebound_law": 0,
+  "claims_downgraded": 1,
+  "score": 0.93
+ },
+ "_lang": "fr",
+ "number_warnings": [
+  {
+   "value": "60",
+   "context": "chiffre du visuel (milestones/date): « J+60 »"
+  },
+  {
+   "value": "180",
+   "context": "chiffre du visuel (milestones/date): « J+180 »"
+  }
+ ],
+ "retrieved_articles": [
+  {
+   "code": "Code civil",
+   "article": "1625",
+   "text": "La garantie que le vendeur doit à l'acquéreur a deux objets : le premier est la possession paisible de la chose\nvendue ; le second, les défauts cachés de cette chose ou les vices rédhibitoires.\n \n \nParagraphe 1 : De la garantie en cas d'éviction.",
+   "chunk_text": "La garantie que le vendeur doit à l'acquéreur a deux objets : le premier est la possession paisible de la chose\nvendue ; le second, les défauts cachés de cette chose ou les vices rédhibitoires.\n \n \nParagraphe 1 : De la garantie en cas d'éviction.",
+   "chunk_idx": 0,
+   "score": 0.6749263026410208
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L23114",
+   "text": "Après la cession, le montant en résultant est versé, dans un délai d'un mois à compter de la date de la cession\nou, le cas échéant, à compter de la date de perception d'un complément de prix afférent à cette cession, par\nle ou les détenteurs de titres cédants à la société dont les titres ont été cédés. Ce montant est insaisissable et\nincessible. \nLa société ayant reçu les sommes conformément au premier alinéa du présent article les répartit entre les\nsalariés concernés conformément au contrat et les verse sur le plan d'épargne entreprise des bénéficiaires\ndans les conditions prévues à l'article L. 3332-11 du code du travail. Elle prélève sur ce montant les sommes\nnécessaires à l'acquittement des charges fiscales et sociales induites. \nConformément au deuxième alinéa du présent article, la répartition et l'attribution aux bénéficiaires doivent\navoir lieu dans les quatre-vingt-dix jours de la réception du versement. Le cas échéant, le dépassement de\nce délai est sanctionné par la majoration des versements dus à chaque bénéficiaire au taux d'intérêt légal à\ncompter de la date de ce dépassement ; cette majoration reste à la charge de la société.\n\néconomique.\n\ncommerciales.\n\ncommerciales",
+   "chunk_text": "Après la cession, le montant en résultant est versé, dans un délai d'un mois à compter de la date de la cession\nou, le cas échéant, à compter de la date de perception d'un complément de prix afférent à cette cession, par\nle ou les détenteurs de titres cédants à la société dont les titres ont été cédés. Ce montant est insaisissable et\nincessible. \nLa société ayant reçu les sommes conformément au premier alinéa du présent article les répartit entre les\nsalariés concernés conformément au contrat et les verse sur le plan d'épargne entreprise des bénéficiaires\ndans les conditions prévues à l'article L. 3332-11 du code du travail. Elle prélève sur ce montant les sommes\nnécessaires à l'acquittement des charges fiscales et sociales induites. \nConformément au deuxième alinéa du présent article, la répartition et l'attribution aux bénéficiaires doivent",
+   "chunk_idx": 0,
+   "score": 0.6294779232382177
+  },
+  {
+   "code": "Code de commerce",
+   "article": "A444106",
+   "text": "Les cessions de bail (numéros 80 à 82 du tableau 5) donnent lieu à la perception :\n \n1° S'il s'agit d'une cession de bail à construction, d'un émolument composé :\n \na) D'une composante égale à l'émolument prévu à l'article A. 444-104 en matière de bail à construction,\ncalculé sur les versements restant à effectuer et les valeurs des constructions et droits sociaux restant à\nremettre au bailleur, les périodes définies commençant à courir du jour de la cession ;\n \nb) D'une composante égale à l'émolument proportionnel au prix prévu aux articles A. 444-90 à A. 444-100\nen matière de vente d'immeubles, en tenant le cas échéant compte des règles applicables aux ventes de\nlocaux d'habitation neufs ;\n \n2° S'il s'agit d'une cession de bail autre qu'à construction ou d'une cession de concession immobilière :\n \na) Pure et simple, d'un émolument proportionnel au loyer des années restant à courir, selon le barème\nsuivant :\n \n \nTranches d'assiette\n \nTaux applicable\n \nDe 0 à 6 500 €\n \n1,645 %\n \nDe 6 500 € à 17 000 €\n \n0,905 %\n \nDe 17 000 € à 30 000 €\n \n0,617 %\n \nPlus de 30 000 €\n \n0,452 %\n \nb) Avec stipulation de prix, d'un émolument proportionnel au prix de cession payé au cédant seulement dans\nle cas où cet émolument serait supérieur à celui prévu au a, selon le barème suivant :\n \n \nTranches d'assiette \nTaux applicable\n \nDe 0 à 6 500 €\n \n3,870 %\n \n\nTranches d'assiette \nTaux applicable\nDe 6 500 € à 17 000 € 1,596 %\n \nDe 17 000 € à 60 000 €\n \n1,064 %\n \nPlus de 60 000 €\n \n0,798 %",
+   "chunk_text": "Les cessions de bail (numéros 80 à 82 du tableau 5) donnent lieu à la perception :\n1° S'il s'agit d'une cession de bail à construction, d'un émolument composé :\na) D'une composante égale à l'émolument prévu à l'article A. 444-104 en matière de bail à construction,\ncalculé sur les versements restant à effectuer et les valeurs des constructions et droits sociaux restant à\nremettre au bailleur, les périodes définies commençant à courir du jour de la cession ;\nb) D'une composante égale à l'émolument proportionnel au prix prévu aux articles A. 444-90 à A. 444-100\nen matière de vente d'immeubles, en tenant le cas échéant compte des règles applicables aux ventes de\nlocaux d'habitation neufs ;\n2° S'il s'agit d'une cession de bail autre qu'à construction ou d'une cession de concession immobilière :",
+   "chunk_idx": 0,
+   "score": 0.614966544805782
+  },
+  {
+   "code": "Code civil",
+   "article": "1640",
+   "text": "La garantie pour cause d'éviction cesse lorsque l'acquéreur s'est laissé condamner par un jugement en dernier\nressort, ou dont l'appel n'est plus recevable, sans appeler son vendeur, si celui-ci prouve qu'il existait des\nmoyens suffisants pour faire rejeter la demande.\n \n \nParagraphe 2 : De la garantie des défauts de la chose vendue.",
+   "chunk_text": "La garantie pour cause d'éviction cesse lorsque l'acquéreur s'est laissé condamner par un jugement en dernier\nressort, ou dont l'appel n'est plus recevable, sans appeler son vendeur, si celui-ci prouve qu'il existait des\nmoyens suffisants pour faire rejeter la demande.\n \n \nParagraphe 2 : De la garantie des défauts de la chose vendue.",
+   "chunk_idx": 0,
+   "score": 0.6087308337821471
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L145461",
+   "text": "Lorsque le propriétaire d'un local à usage commercial ou artisanal envisage de vendre celui-ci, il en informe\nle locataire par lettre recommandée avec demande d'avis de réception, ou remise en main propre contre\nrécépissé ou émargement. Cette notification doit, à peine de nullité, indiquer le prix et les conditions de la\nvente envisagée. Elle vaut offre de vente au profit du locataire. Ce dernier dispose d'un délai d'un mois à\ncompter de la réception de cette offre pour se prononcer. En cas d'acceptation, le locataire dispose, à compter\nde la date d'envoi de sa réponse au bailleur, d'un délai de deux mois pour la réalisation de la vente. Si, dans\nsa réponse, il notifie son intention de recourir à un prêt, l'acceptation par le locataire de l'offre de vente est\nsubordonnée à l'obtention du prêt et le délai de réalisation de la vente est porté à quatre mois.\n \nSi, à l'expiration de ce délai, la vente n'a pas été réalisée, l'acceptation de l'offre de vente est sans effet.\n \nDans le cas où le propriétaire décide de vendre à des conditions ou à un prix plus avantageux pour\nl'acquéreur, le notaire doit, lorsque le bailleur n'y a pas préalablement procédé, notifier au locataire dans les\nformes prévues au premier alinéa, à peine de nullité de la vente, ces conditions et ce prix. Cette notification\n\nvaut offre de vente au profit du locataire. Cette offre de vente est valable pendant une durée d'un mois à\ncompter de sa réception. L'offre qui n'a pas été acceptée dans ce délai est caduque.\n \nLe locataire qui accepte l'offre ainsi notifiée dispose, à compter de la date d'envoi de sa réponse au bailleur\nou au notaire, d'un délai de deux mois pour la réalisation de l'acte de vente. Si, dans sa réponse, il notifie son\nintention de recourir à un prêt, l'acceptation par le locataire de l'offre de vente est subordonnée à l'obtention\ndu prêt et le délai de réalisation de la vente est porté à quatre mois. Si, à l'expiration de ce délai, la vente n'a\npas été réalisée, l'acceptation de l'offre de vente est sans effet.\n \nLes dispositions des quatre premiers alinéas du présent article sont reproduites, à peine de nullité, dans\nchaque notification.\n \nLe local à usage commercial, au sens du premier alinéa, s'entend de tout local destiné à l'exercice, à\ntitre principal, d'une activité de commerce de détail ou de gros ou de prestations de service à caractère\ncommercial, y compris les réserves et les emplacements attenants affectés à ces activités ou ces prestations,\nà l'exclusion des locaux à usage exclusif de bureau et des entrepôts. Le local à usage artisanal, au sens\ndu même premier alinéa, s'entend de tout local destiné à l'exercice, à titre principal, d'une activité\nprofessionnelle indépendante de production, de transformation, de réparation ou de prestation de services\nfigurant sur une liste établie par décret en Conseil d'Etat, y compris les réserves et les emplacements\nattenants affectés à cette activité, à l'exclusion des entrepôts.\n \nLe présent article n'est pas applicable en cas de cession unique de plusieurs locaux d'un ensemble\ncommercial, de cession unique de locaux commerciaux distincts ou de cession d'un local commercial au\ncopropriétaire d'un ensemble commercial. Il n'est pas non plus applicable à la cession globale d'un immeuble\ncomprenant des locaux commerciaux ou à la cession d'un local au conjoint du bailleur, ou à un ascendant\nou un descendant du bailleur ou de son conjoint. Il n'est pas non plus applicable lorsqu'il est fait application\ndu droit de préemption institué aux chapitres Ier et II du titre Ier du livre II du code de l'urbanisme ou à\nl'occasion de l'aliénation d'un bien sur le fondement de l'article L. 213-11 du même code.\n\nLIVRE Ier : Du commerce en général.",
+   "chunk_text": "lusion des entrepôts.\nLe présent article n'est pas applicable en cas de cession unique de plusieurs locaux d'un ensemble\ncommercial, de cession unique de locaux commerciaux distincts ou de cession d'un local commercial au\ncopropriétaire d'un ensemble commercial. Il n'est pas non plus applicable à la cession globale d'un immeuble\ncomprenant des locaux commerciaux ou à la cession d'un local au conjoint du bailleur, ou à un ascendant\nou un descendant du bailleur ou de son conjoint. Il n'est pas non plus applicable lorsqu'il est fait application\ndu droit de préemption institué aux chapitres Ier et II du titre Ier du livre II du code de l'urbanisme ou à\nl'occasion de l'aliénation d'un bien sur le fondement de l'article L. 213-11 du même code.\nLIVRE Ier : Du commerce en général.",
+   "chunk_idx": 4,
+   "score": 0.6066436087117884
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L6261",
+   "text": "Lorsqu'il existe une possibilité sérieuse pour l'entreprise d'être sauvegardée, le tribunal arrête dans ce but un\nplan qui met fin à la période d'observation.\n \nLe plan de sauvegarde comporte, s'il y a lieu, l'arrêt, l'adjonction ou la cession d'une ou de plusieurs activités. \nLes cessions faites en application du présent article sont soumises aux dispositions de la section 1 du chapitre\nII du titre IV et à celles de l'article L. 642-22. Toutefois, le mandataire judiciaire exerce les missions confiées\nau liquidateur. En outre, le tribunal peut, par un jugement spécialement motivé, après avoir recueilli l'avis\ndu ministère public et demandé celui des contrôleurs, déroger aux interdictions prévues au premier alinéa\nde l'article L. 642-3 et autoriser la cession à l'une des personnes mentionnées à cet alinéa, à l'exception des\ncontrôleurs et du débiteur au titre de l'un quelconque de ses patrimoines. \nLorsqu'un plan de sauvegarde de l'emploi doit être élaboré, il est fait application des dispositions du III de\nl'article L. 1233-58 du code du travail.\n \nLes droits de préemption institués par le code rural et de la pêche maritime ou le code de l'urbanisme ne\npeuvent s'exercer sur un bien compris dans une cession d'une ou de plusieurs activités décidée en application\ndu présent article.",
+   "chunk_text": "r alinéa\nde l'article L. 642-3 et autoriser la cession à l'une des personnes mentionnées à cet alinéa, à l'exception des\ncontrôleurs et du débiteur au titre de l'un quelconque de ses patrimoines. \nLorsqu'un plan de sauvegarde de l'emploi doit être élaboré, il est fait application des dispositions du III de\nl'article L. 1233-58 du code du travail.\nLes droits de préemption institués par le code rural et de la pêche maritime ou le code de l'urbanisme ne\npeuvent s'exercer sur un bien compris dans une cession d'une ou de plusieurs activités décidée en application\ndu présent article.",
+   "chunk_idx": 1,
+   "score": 0.600062725003087
+  },
+  {
+   "code": "Code civil",
+   "article": "884",
+   "text": "Les cohéritiers demeurent respectivement garants, les uns envers les autres, des troubles et évictions\nseulement qui procèdent d'une cause antérieure au partage. Ils sont également garants de l'insolvabilité du\ndébiteur d'une dette mise dans le lot d'un copartageant, révélée avant le partage.\n \n \nLa garantie n'a pas lieu si l'espèce d'éviction soufferte a été exceptée par une clause particulière et expresse\nde l'acte de partage ; elle cesse si c'est par sa faute que le cohéritier souffre l'éviction.",
+   "chunk_text": "Les cohéritiers demeurent respectivement garants, les uns envers les autres, des troubles et évictions\nseulement qui procèdent d'une cause antérieure au partage. Ils sont également garants de l'insolvabilité du\ndébiteur d'une dette mise dans le lot d'un copartageant, révélée avant le partage.\n \n \nLa garantie n'a pas lieu si l'espèce d'éviction soufferte a été exceptée par une clause particulière et expresse\nde l'acte de partage ; elle cesse si c'est par sa faute que le cohéritier souffre l'éviction.",
+   "chunk_idx": 0,
+   "score": 0.5998866680693787
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R64210",
+   "text": "Le prix de cession de l'entreprise est réparti par le liquidateur conformément aux dispositions de la première\nsection du chapitre III du présent titre.\n \n \nLorsque la cession porte sur un fonds de commerce, le cessionnaire peut, après avoir payé le prix, saisir le\njuge-commissaire pour faire prononcer la radiation des inscriptions grevant le fonds ; les dispositions de\nl'article R. 642-38 sont applicables. Toutefois aucune justification de la purge n'est nécessaire.",
+   "chunk_text": "Le prix de cession de l'entreprise est réparti par le liquidateur conformément aux dispositions de la première\nsection du chapitre III du présent titre.\n \n \nLorsque la cession porte sur un fonds de commerce, le cessionnaire peut, après avoir payé le prix, saisir le\njuge-commissaire pour faire prononcer la radiation des inscriptions grevant le fonds ; les dispositions de\nl'article R. 642-38 sont applicables. Toutefois aucune justification de la purge n'est nécessaire.",
+   "chunk_idx": 0,
+   "score": 0.5903614418772505
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1416",
+   "text": "Le privilège du vendeur est opposable aux tiers par la publicité qui en est faite par inscription dans un\nregistre tenu au greffe du tribunal de commerce compétent, selon des modalités déterminées par décret en\nConseil d'Etat. Lorsque cette inscription est prise dans les trente jours suivant la date de l'acte de vente, elle\nprime toute inscription prise dans le même délai du chef de l'acquéreur ; elle est opposable aux créanciers de\nl'acquéreur en sauvegarde, en redressement ou en liquidation judiciaire, ainsi qu'à sa succession acceptée à\nconcurrence de l'actif net dans le même délai.\n \nL'action résolutoire, établie par l'article 1654 du code civil, doit, pour produire effet, être mentionnée et\nréservée expressément dans l'inscription. Elle ne peut être exercée au préjudice des tiers après l'extinction du\nprivilège. Elle est limitée, comme le privilège, aux seuls éléments qui ont fait partie de la vente.",
+   "chunk_text": "nnée et\nréservée expressément dans l'inscription. Elle ne peut être exercée au préjudice des tiers après l'extinction du\nprivilège. Elle est limitée, comme le privilège, aux seuls éléments qui ont fait partie de la vente.",
+   "chunk_idx": 1,
+   "score": 0.5871637920441448
+  },
+  {
+   "code": "Code de commerce",
+   "article": "D4414",
+   "text": "I.-Le compte rendu écrit de la renégociation menée en application de la clause prévue à l'article L. 441-8\ncontient notamment : \n1° Une partie 1 justifiant la mise en œuvre de la clause et le chiffrage de la demande de variation du prix en\nrésultant ; \n2° Une partie 2 présentant la réponse à cette demande ; \n3° Une partie 3 présentant les modalités et le résultat de la renégociation. \nII.-La partie 1 est remplie librement par le contractant qui a demandé la mise en œuvre de la clause. Elle\ncontient : \n1° La démonstration que les conditions de déclenchement de la renégociation, telles que définies par les\nparties dans la clause prévue à l'article L. 441-8, sont réunies ; \n2° Le chiffrage, circonstancié et argumenté, de la demande de variation du prix précédemment convenu entre\nles parties, en vigueur au moment du déclenchement de la renégociation ; \n3° La date d'envoi de la demande de mise en œuvre de la clause. \n\nIII.-La partie 2 est remplie librement par le contractant qui n'est pas à l'origine de la demande de\nrenégociation. Sauf dans le cas où il accepte sans réserve la demande de renégociation, et l'indique\nexpressément, elle contient : \n1° Soit la démonstration que les conditions de déclenchement de la renégociation, telles que définies par les\nparties dans la clause prévue à l'article L. 441-8, ne sont pas réunies ; \n2° Soit, le cas échéant, le chiffrage, circonstancié et argumenté, de la variation du prix précédemment\nconvenu entre les parties dans la convention, tel qu'il devrait, selon lui, être fixé, ou les raisons pour\nlesquelles il refuse toute variation ; \n3° La date de réception de la demande de mise en œuvre de la clause. \nIV.-La partie 3 est établie conjointement par les deux contractants. \nLorsque la mise en œuvre de la clause aboutit à un accord des parties sur une variation du prix\nprécédemment convenu entre elles, en vigueur au moment du déclenchement de la renégociation, cette partie\n3 indique : \n1° Le chiffrage de la variation telle que décidée par les parties à l'issue de la renégociation ; \n2° La date d'entrée en vigueur du nouveau prix convenu. \nDans le cas contraire, cette partie 3 dresse le constat de désaccord. \nV.-Le compte rendu est daté et signé par chacune des parties au contrat à l'issue de la renégociation, que\ncelle-ci aboutisse ou non à un accord des parties sur une variation du prix précédemment convenu entre elles\nen vigueur au moment du déclenchement de la renégociation. \nLa signature du compte rendu atteste de l'effectivité de la renégociation et ne vaut pas accord de la partie\ndemandant la renégociation sur la partie 2 ni accord de son cocontractant sur la partie 1.\n\nPartie réglementaire\n\nconcurrence et d'autres pratiques prohibées.\nChapitre Ier : De la transparence dans la relation commerciale.",
+   "chunk_text": "dans la convention, tel qu'il devrait, selon lui, être fixé, ou les raisons pour\nlesquelles il refuse toute variation ; \n3° La date de réception de la demande de mise en œuvre de la clause. \nIV.-La partie 3 est établie conjointement par les deux contractants. \nLorsque la mise en œuvre de la clause aboutit à un accord des parties sur une variation du prix\nprécédemment convenu entre elles, en vigueur au moment du déclenchement de la renégociation, cette partie\n3 indique : \n1° Le chiffrage de la variation telle que décidée par les parties à l'issue de la renégociation ; \n2° La date d'entrée en vigueur du nouveau prix convenu. \nDans le cas contraire, cette partie 3 dresse le constat de désaccord. \nV.-Le compte rendu est daté et signé par chacune des parties au contrat à l'issue de la renégociation, que",
+   "chunk_idx": 2,
+   "score": 0.5861215045707662
+  }
+ ],
+ "_pages": 4
+}

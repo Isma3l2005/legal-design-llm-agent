@@ -138,9 +138,12 @@ def test_risk_matrix_high_column_has_both_high_risks():
         {"concept": "Earn-out", "level": "high"},
     ]}
     h, svg = _dg_risk(spec)
-    # Both high risks should be in the high column (x >= 450 region)
+    # Only the high bucket exists: one full-width column, count in the header,
+    # both risks land in it.
+    assert "Élevé (2)" in svg, "header must carry the risk count"
     high_xs = [float(m) for m in re.findall(r'<circle cx="([\d.]+)"', svg)]
-    assert all(x >= 450 for x in high_xs), "high risks must be in the high (right) column"
+    assert len(high_xs) == 2 and all(x < 200 for x in high_xs), \
+        "with a single bucket, both high risks must sit in the first column"
 
 
 # ──────────────────────────────────────────────────────────────────────
@@ -309,10 +312,24 @@ def test_diverging_edge_labels_at_distinct_x():
         {"from": "S", "to": "C", "label": "Conditionnel"},
     ]}
     h, svg = _dg_flowchart(spec)
-    labels = re.findall(r'<text x="(\d+)" y="\d+"[^>]*>([^<]*)</text>', svg)
-    edge_labels = [(int(x), t) for x, t in labels if t in ("Immediat", "Parallele", "Conditionnel")]
-    xs = [x for x, _ in edge_labels]
-    assert len(set(xs)) == 3, f"3 diverging labels must be at 3 distinct x, got {xs}"
+    labels = re.findall(r'<text x="(\d+)" y="(\d+)"[^>]*'
+                        r'text-anchor="(\w+)"[^>]*>([^<]*)</text>', svg)
+    edge_labels = [(int(x), int(y), a, t) for x, y, a, t in labels
+                   if t in ("Immediat", "Parallele", "Conditionnel")]
+    assert len(edge_labels) == 3, "all three fan-out labels must render"
+
+    def _rect(x, y, anchor, t):
+        w = 6 * len(t) + 8
+        x0 = {"start": x, "end": x - w, "middle": x - w / 2}[anchor]
+        return (x0, y - 12, x0 + w, y + 2)
+
+    rects = [(t, _rect(x, y, a, t)) for x, y, a, t in edge_labels]
+    # no two label texts may overlap — stacked forks must be staggered clear
+    for i, (t1, r1) in enumerate(rects):
+        for t2, r2 in rects[i + 1:]:
+            overlap = not (r1[2] <= r2[0] or r2[2] <= r1[0]
+                           or r1[3] <= r2[1] or r2[3] <= r1[1])
+            assert not overlap, f"labels {t1!r} and {t2!r} overlap"
 
 
 def test_converging_edge_labels_at_distinct_x():
@@ -390,28 +407,43 @@ def test_footnote_wraps_and_does_not_clip():
 
 
 # ──────────────────────────────────────────────────────────────────────
-# Polish #5: empty risk column renders muted header (new minimalist palette)
+# Empty buckets are not drawn at all: no dead column, no placeholder header
 # ──────────────────────────────────────────────────────────────────────
-def test_empty_risk_column_muted_header():
+def test_empty_risk_column_is_not_drawn():
     spec = {"risks": [
         {"concept": "Garantie passif", "level": "high", "description": "plafond", "deadline": "24 mois"},
         {"concept": "Earn-out", "level": "high", "description": "complement", "deadline": "3 ans"},
     ]}
     h, svg = _dg_risk(spec)
-    # The "Faible" (low) column is empty -> header uses P["rule"] fill (new palette: #E6E7EB)
-    # and NOT the navy P["law"] (#1F3A5F)
-    assert P["rule"] in svg, "empty column header should use muted rule fill"
-    # High-risk column should still carry the deep navy tone
-    assert P["law"] in svg or P["bad"] in svg, "high-risk column must carry an accent tone"
+    assert "Faible" not in svg, "empty low bucket must not render a header"
+    assert "Modéré" not in svg, "empty medium bucket must not render a header"
+    assert "Élevé (2)" in svg, "populated bucket renders with its count"
+
+
+def test_risk_matrix_deadline_not_duplicated_when_in_description():
+    spec = {"risks": [
+        {"concept": "Conditions suspensives", "level": "medium",
+         "description": "Réalisation sous 180 jours", "deadline": "180 jours"},
+    ]}
+    h, svg = _dg_risk(spec)
+    # Deadline already stated in the description must not repeat as a stray line
+    assert svg.count("180 jours") == 1, f"deadline rendered twice: {svg.count('180 jours')}"
 
 
 # ──────────────────────────────────────────────────────────────────────
-# Fix #1: review_pages cap matches the total-page governor (2 review + 1 overview + 2 visuals = 5 max)
+# Fix #1: the page budget must always fit the total-page governor.
+# 2026-08-30: budget re-split to review(3) + overview(1) + visuals(1) = 5 —
+# content outranks decoration (a 7-section folio dropped 4 sections while
+# diagrams kept 2 pages). The invariant under test: the split still fits.
 # ──────────────────────────────────────────────────────────────────────
-def test_review_pages_cap_is_2():
-    assert CAPS["review_pages"] == 2, "review_pages cap must be 2 so total pages fit in max_total_pages=5"
-    assert CAPS["visual_pages"] == 2
+def test_page_budget_fits_total_governor():
+    assert CAPS["review_pages"] == 3, "review_pages cap must be 3 (content first)"
+    assert CAPS["visual_pages"] == 1
     assert CAPS["max_total_pages"] == 5
+    # The renderer's live budget computation must respect the governor in
+    # BOTH overview configurations.
+    assert CAPS["review_pages"] + 1 + CAPS["visual_pages"] <= CAPS["max_total_pages"]
+    assert CAPS["review_pages"] + 0 + 2 <= CAPS["max_total_pages"]  # no-overview case gets the freed page
 
 
 # ──────────────────────────────────────────────────────────────────────
@@ -537,3 +569,450 @@ def test_obligation_matrix_renders_through_render_folio():
     vis = [p for p in pages if "ANNEXES" in p or "VISUAL" in p]
     assert vis, "obligation matrix should appear on a visuals page"
     assert "Duty 1" in vis[0], "obligation duty must render on the visuals page"
+
+
+# ──────────────────────────────────────────────────────────────────────
+# New renderer behaviour: slack distribution, chip meta, legal basis strip
+# ──────────────────────────────────────────────────────────────────────
+def test_risk_chips_show_level_and_deadline():
+    from svg_renderer import _draw_risk_chips
+    h, els = _draw_risk_chips(
+        [{"label": "Clause pénale", "level": "high", "deadline": "3 ans"}],
+        0, lang="fr")
+    svg = "".join(els)
+    assert "Élevé · 3 ans" in svg, "chip meta tag must carry level + deadline"
+
+
+def test_reference_articles_strip_rendered_and_deduped():
+    from svg_renderer import _draw_reference_articles
+    arts = [
+        {"code": "Code civil", "article": "1709", "text": "Le louage des choses est un contrat."},
+        {"code": "Code civil", "article": "1709", "text": "dup"},
+    ]
+    h, svg = _draw_reference_articles(arts, lang="fr")
+    assert h > 0
+    assert svg.count("art. 1709") == 1, "duplicates must be deduped"
+    assert "Fondements juridiques" in svg
+
+
+def test_render_folio_surfaces_reference_articles():
+    import svg_renderer
+    result = {
+        "mode": "contract", "title": "Contrat", "subtitle": "s",
+        "summary": "Résumé.",
+        "sections": [{"title": "Objet", "text": "x", "key_points": []}],
+        "overview_flowchart": None, "visuals": [],
+        "retrieved_articles": [
+            {"code": "Code civil", "article": "1240",
+             "text": "Tout fait quelconque de l'homme..."},
+        ],
+    }
+    pages, _, _ = svg_renderer.render_folio(result)
+    joined = "".join(pages)
+    assert "Fondements juridiques" in joined
+    assert "art. 1240" in joined
+
+
+def test_sparse_page_distributes_space():
+    import svg_renderer
+    result = {
+        "mode": "contract", "title": "Contrat", "subtitle": "s",
+        "summary": "Résumé court.",
+        "sections": [{"title": "Objet", "text": "x", "key_points": []}],
+        "overview_flowchart": None, "visuals": [],
+    }
+    pages, _, _ = svg_renderer.render_folio(result)
+    ys = [float(y) for y in re.findall(r'transform="translate\(0,(\d+)\)"', pages[0])]
+    assert ys and min(ys) > svg_renderer.USABLE_Y_TOP + 30, \
+        "an underfilled page must spread its blocks, not leave a void at the bottom"
+
+
+def test_overview_scales_up_small_graph():
+    import svg_renderer
+    result = {
+        "mode": "contract", "title": "Contrat", "subtitle": "s",
+        "summary": "Résumé.",
+        "sections": [{"title": "Objet", "text": "x", "key_points": []}],
+        "overview_flowchart": {
+            "nodes": [{"id": "A", "label": "Signature", "role": "action"},
+                      {"id": "B", "label": "Clôture", "role": "action"}],
+            "edges": [{"from": "A", "to": "B"}],
+        },
+        "visuals": [],
+    }
+    pages, _, _ = svg_renderer.render_folio(result)
+    ov = next(pg for pg in pages if "ENSEMBLE" in pg)  # apostrophe is entity-escaped
+    scales = [float(s) for s in re.findall(r'scale\(([\d.]+)\)', ov)]
+    assert scales and max(scales) > 1.0, "small overview graph must be scaled up to fill the page"
+
+
+# ──────────────────────────────────────────────────────────────────────
+# Code #2: titles truncated mid-word ("…COMMERCIAL…") and kept dangling
+# stopwords ("…DU CONTRAT POUR …") — cut at a word boundary instead
+# ──────────────────────────────────────────────────────────────────────
+def test_truncate_breaks_at_word_boundary():
+    from svg_renderer import _truncate
+    out = _truncate("Rupture brutale d'une relation commerciale établie", 30)
+    assert out.endswith("…"), out
+    kept = out.rstrip("…").lower().split()
+    assert kept, out
+    stopwords = {"de", "du", "des", "la", "le", "les", "et", "ou", "pour",
+                 "d", "l", "au", "aux"}
+    assert kept[-1] not in stopwords, f"dangling stopword kept: {out!r}"
+    # no word is sliced in half: every kept token exists in the source
+    src = {"rupture", "brutale", "d'une", "relation"}
+    assert set(kept) <= src, f"mid-word cut: {out!r}"
+
+
+def test_truncate_keeps_single_long_word_and_short_strings():
+    from svg_renderer import _truncate
+    # a single overlong word still gets the hard cut (no space to break on)
+    assert _truncate("Supercalifragilisticexpialidocious", 12) == "Supercalifr…"
+    # under the cap: untouched
+    assert _truncate("De la", 40) == "De la"
+
+
+def test_title_wrap_overflow_strips_dangling_stopword():
+    """The wrap-overflow path (second title line dropped) must not leave a
+    dangling preposition: 'RÉSOLUTION … DU CONTRAT POUR …' reads broken."""
+    result = {
+        "mode": "procedure",
+        "title": "Résolution unilatérale du contrat pour inexécution suffisamment grave",
+        "question": "Une question ?",
+        "nodes": [
+            {"id": "Q1", "label": "Clause expresse ?", "kind": "question"},
+            {"id": "O1", "label": "Droit de résoudre", "kind": "outcome", "outcome": "right"},
+        ],
+        "edges": [{"from": "Q1", "to": "O1", "label": "Oui"}],
+    }
+    pages, _, _ = render_folio(result)
+    titles = [t for _, _, t in _texts(pages[0])
+              if t.startswith("RÉSOLUTION")]
+    assert titles, "title must render"
+    assert not titles[0].rstrip("… ").endswith("POUR"), \
+        f"dangling stopword on wrapped title: {titles[0]!r}"
+
+
+def test_long_procedure_title_wraps_to_two_full_lines():
+    """A deliverable title that cannot fit one line must wrap to TWO full
+    lines — truncating the subject of a legal page ('PUBLICATION D'UNE
+    INFORMATION …') reads as a rendering bug to the lawyer."""
+    result = {
+        "mode": "procedure",
+        "title": "Publication d'une information privilégiée relative à des discussions de fusion",
+        "question": "Une question ?",
+        "nodes": [
+            {"id": "Q1", "label": "Clause expresse ?", "kind": "question"},
+            {"id": "O1", "label": "Droit de différer", "kind": "outcome", "outcome": "right"},
+        ],
+        "edges": [{"from": "Q1", "to": "O1", "label": "Oui"}],
+    }
+    pages, _, _ = render_folio(result)
+    texts = [t for _, _, t in _texts(pages[0])]
+    titles = [t for t in texts
+              if t.startswith("PUBLICATION") or t.endswith("FUSION")]
+    assert len(titles) == 2, \
+        f"long title must render as two full lines, got {titles}"
+    joined = " ".join(titles)
+    assert "FUSION" in joined, f"second title line lost: {titles}"
+    assert "…" not in joined, f"title still truncated: {titles}"
+
+
+# ──────────────────────────────────────────────────────────────────────
+# Code #3: slate gray ("pas d'obligation") read as the navy of obligations
+# at border weight 2 — no_obligation borders must be dashed (nodes AND
+# legend swatch) so the legal effect is readable at a glance
+# ──────────────────────────────────────────────────────────────────────
+def test_procedure_no_obligation_dashed_obligation_solid():
+    result = {
+        "mode": "procedure", "title": "Test procedure",
+        "question": "Une question de responsabilité ?",
+        "nodes": [
+            {"id": "Q1", "label": "La relation est-elle établie ?", "kind": "question"},
+            {"id": "O1", "label": "Responsabilité engagée", "kind": "outcome", "outcome": "obligation"},
+            {"id": "O2", "label": "Pas de responsabilité", "kind": "outcome", "outcome": "no_obligation"},
+        ],
+        "edges": [
+            {"from": "Q1", "to": "O1", "label": "Oui"},
+            {"from": "Q1", "to": "O2", "label": "Non"},
+        ],
+    }
+    pages, _, _ = render_folio(result)
+    page = pages[0]
+    dashed = re.findall(r'<rect[^>]*stroke="#5A6472"[^>]*/>', page)
+    assert len(dashed) >= 2, "no_obligation node + legend swatch must render"
+    assert all('stroke-dasharray="6 4"' in r for r in dashed), \
+        "every no_obligation rect (node + legend) must be dashed"
+    solid_navy = [r for r in re.findall(r'<rect[^>]*stroke="#1F3A5F" stroke-width="2"[^>]*/>', page)
+                  if "stroke-dasharray" not in r]
+    assert solid_navy, "obligation node must stay solid navy"
+
+
+# ──────────────────────────────────────────────────────────────────────
+# Code #4: leaf outcomes got barycenter 0 in the up-sweep, so they floated
+# left of their layer and CROSSED real edges — on the résolution tree the
+# Q3--Non edge visually pointed at Q5's prohibition box and vice versa
+# ──────────────────────────────────────────────────────────────────────
+def test_decision_tree_sibling_edges_do_not_cross():
+    spec = {
+        "nodes": [
+            {"id": "Q1", "label": "Clause expresse ?", "role": "question"},
+            {"id": "Q2", "label": "Clause précise ?", "role": "question"},
+            {"id": "Q3", "label": "Dispense de mise en demeure ?", "role": "question"},
+            {"id": "Q5", "label": "Inexécution grave ?", "role": "question"},
+            {"id": "Q4", "label": "Mise en demeure faite ?", "role": "question"},
+            {"id": "Q6", "label": "Urgence ?", "role": "question"},
+            {"id": "O1", "label": "Droit de résoudre sans mise en demeure", "role": "outcome"},
+            {"id": "O4", "label": "Pas de droit de résoudre (pas grave)", "role": "outcome"},
+            {"id": "O2", "label": "Droit après mise en demeure", "role": "outcome"},
+            {"id": "O3", "label": "Pas de droit (mise en demeure requise)", "role": "outcome"},
+            {"id": "O5", "label": "Droit par notification", "role": "outcome"},
+        ],
+        "edges": [
+            {"from": "Q1", "to": "Q2"}, {"from": "Q1", "to": "Q5"},
+            {"from": "Q2", "to": "Q3"}, {"from": "Q2", "to": "Q5"},
+            {"from": "Q3", "to": "O1"}, {"from": "Q3", "to": "Q4"},
+            {"from": "Q4", "to": "O2"}, {"from": "Q4", "to": "O3"},
+            {"from": "Q5", "to": "Q6"}, {"from": "Q5", "to": "O4"},
+            {"from": "Q6", "to": "O5"},
+        ],
+        "_auto_height": True,
+    }
+    _, svg = _dg_flowchart(spec)
+    # x position of each box, keyed by the first line of its label
+    xs = {}
+    for m in re.finditer(
+            r'<text x="([\d.]+)" y="[\d.]+"[^>]*>'
+            r'([^<]*)</text>', svg):
+        x, t = float(m.group(1)), m.group(2)
+        xs.setdefault(t, x)
+    assert xs, "tree labels must render"
+    # Q3 (left parent) feeds Q4; Q5 (right parent) feeds O4. No crossing:
+    # Q4 must sit LEFT of O4. (The bug rendered O4 left of Q4.) Labels are
+    # wrapped, so key on the first line of each.
+    assert xs["Mise en demeure"] < xs["Pas de droit de"], \
+        "sibling edges cross: children order must follow parent order"
+
+
+# ──────────────────────────────────────────────────────────────────────
+# Code #5, revised: two edges converging into the same target with the same
+# label ("Non" from two parents). The old rule — draw the label once, at the
+# FIRST fork — left the second fork's branch completely unlabeled: a lawyer
+# reading Q2's fork saw a bare line and had to guess it was the Non. The
+# contract is now: EVERY branch carries its own label at its own fork, and
+# the two labels sit apart (each on its own branch's exclusive segment).
+# ──────────────────────────────────────────────────────────────────────
+def test_converging_same_label_edges_label_every_fork():
+    spec = {
+        "nodes": [
+            {"id": "Q1", "label": "Clause expresse ?", "role": "question"},
+            {"id": "Q2", "label": "Clause précise ?", "role": "question"},
+            {"id": "Q5", "label": "Inexécution grave ?", "role": "question"},
+            {"id": "O1", "label": "Droit de résoudre", "role": "outcome"},
+        ],
+        "edges": [
+            {"from": "Q1", "to": "Q2", "label": "Oui"},
+            {"from": "Q1", "to": "Q5", "label": "Non"},
+            {"from": "Q2", "to": "Q5", "label": "Non"},
+            {"from": "Q2", "to": "O1", "label": "Oui"},
+        ],
+    }
+    _, svg = _dg_flowchart(spec)
+    labels = [(float(x), float(y)) for x, y, t in _texts(svg) if t == "Non"]
+    assert len(labels) == 2, \
+        f"every fork's branch must carry its own label, got {len(labels)} 'Non'"
+    (x1, y1), (x2, y2) = labels
+    assert (x1, y1) != (x2, y2), "the two forks' labels must not stack"
+
+
+def test_fork_labels_are_separated_in_x_or_y():
+    """At a two-branch fork the Oui and Non labels must not sit side by side
+    within a few px of the same vertex — the cross-read failure this file
+    exists to prevent. Each label must sit on its own branch: a diverging
+    branch's label is centered over its own horizontal run, a straight
+    drop's label is beside its own vertical."""
+    spec = {
+        "nodes": [
+            {"id": "Q1", "label": "Clause expresse ?", "role": "question"},
+            {"id": "Q2", "label": "Clause précise ?", "role": "question"},
+            {"id": "Q3", "label": "Dispense de mise en demeure ?", "role": "question"},
+            {"id": "O1", "label": "Droit de résoudre sans mise en demeure", "role": "outcome"},
+            {"id": "Q4", "label": "Mise en demeure faite ?", "role": "question"},
+            {"id": "O2", "label": "Droit après mise en demeure", "role": "outcome"},
+            {"id": "O3", "label": "Pas de droit (mise en demeure requise)", "role": "outcome"},
+        ],
+        "edges": [
+            {"from": "Q1", "to": "Q2", "label": "Oui"},
+            {"from": "Q2", "to": "Q3", "label": "Oui"},
+            {"from": "Q2", "to": "Q4", "label": "Non"},
+            {"from": "Q3", "to": "O1", "label": "Oui"},
+            {"from": "Q4", "to": "O2", "label": "Oui"},
+            {"from": "Q4", "to": "O3", "label": "Non"},
+        ],
+        "_auto_height": True,
+    }
+    _, svg = _dg_flowchart(spec)
+    labels = [(float(x), float(y), t) for x, y, t in _texts(svg)
+              if t in ("Oui", "Non")]
+    # every edge labeled: 6 edges -> 6 labels (no silent drops)
+    assert len(labels) == 6, f"6 edges must yield 6 labels, got {len(labels)}"
+    for i, (x1, y1, t1) in enumerate(labels):
+        for x2, y2, t2 in labels[i + 1:]:
+            apart = abs(x1 - x2) >= 40 or abs(y1 - y2) >= 12
+            assert apart, \
+                f"fork labels {t1!r} ({x1:.0f},{y1:.0f}) and {t2!r} ({x2:.0f},{y2:.0f}) cluster at one vertex"
+
+
+def test_straight_drop_label_sits_opposite_the_diverging_sibling():
+    """A fork with one straight drop and one diverging branch must place the
+    straight drop's label in the open half-plane: if the sibling diverges
+    right, the straight label goes LEFT of the vertical (and vice versa)."""
+    spec = {
+        "nodes": [
+            {"id": "Q", "label": "Question racine ?", "role": "question"},
+            {"id": "S", "label": "Suite droite", "role": "question"},
+            {"id": "R", "label": "Branche de droite", "role": "outcome"},
+        ],
+        "edges": [
+            {"from": "Q", "to": "S", "label": "Oui"},   # straight drop
+            {"from": "Q", "to": "R", "label": "Non"},   # diverges right
+        ],
+        "_auto_height": True,
+    }
+    _, svg = _dg_flowchart(spec)
+    oui = [(float(x), float(y)) for x, y, t in _texts(svg) if t == "Oui"]
+    non = [(float(x), float(y)) for x, y, t in _texts(svg) if t == "Non"]
+    assert len(oui) == 1 and len(non) == 1
+    # the Non branch leaves to the right, so its label must be RIGHT of the
+    # Oui label (which hugs the straight drop on the left side)
+    assert non[0][0] > oui[0][0], \
+        f"straight-drop label ({oui[0][0]:.0f}) must sit left of the right-diverging label ({non[0][0]:.0f})"
+
+
+def test_shared_bus_labels_sit_at_their_own_drops():
+    """Two edges whose horizontal runs overlap at the same gap level draw one
+    shared line (a bus with two drops). On the résolution tree both 'Non'
+    labels centered on their runs floated over the SAME drop and cross-read.
+    Each conflicted edge must label its own final drop instead."""
+    spec = {
+        "nodes": [
+            {"id": "Q4", "label": "Mise en demeure faite ?", "role": "question"},
+            {"id": "Q6", "label": "Urgence ?", "role": "question"},
+            {"id": "Q7", "label": "Mention de résolution faite ?", "role": "question"},
+            {"id": "O3", "label": "Pas de droit (mise en demeure requise)", "role": "outcome"},
+            {"id": "O5", "label": "Droit par notification", "role": "outcome"},
+        ],
+        "edges": [
+            # Q4's Non run [Q4.x -> O3.x] overlaps Q6's Non run [Q7.x -> Q6.x]
+            {"from": "Q4", "to": "O3", "label": "Non"},
+            {"from": "Q6", "to": "O5", "label": "Oui"},
+            {"from": "Q6", "to": "Q7", "label": "Non"},
+        ],
+        "_auto_height": True,
+    }
+    _, svg = _dg_flowchart(spec)
+    labels = [(float(x), float(y), t) for x, y, t in _texts(svg)
+              if t in ("Oui", "Non")]
+    assert len(labels) == 3, f"3 edges must yield 3 labels, got {len(labels)}"
+    nons = [(x, y) for x, y, t in labels if t == "Non"]
+    assert len(nons) == 2
+    # the two Non labels must sit apart in x (each above its own drop), not
+    # stacked over the same column
+    assert abs(nons[0][0] - nons[1][0]) >= 40, \
+        f"bus labels must sit at their own drops, got x={nons}"
+
+
+def test_edge_labels_never_overlap_a_node_box():
+    spec = {
+        "nodes": [
+            {"id": "Q1", "label": "Racine ?", "role": "question"},
+            {"id": "A", "label": "Branche longue a", "role": "outcome"},
+            {"id": "B", "label": "Branche longue b", "role": "outcome"},
+        ],
+        "edges": [
+            {"from": "Q1", "to": "A", "label": "Oui"},
+            {"from": "Q1", "to": "B", "label": "Non"},
+        ],
+        "_auto_height": True,
+    }
+    _, svg = _dg_flowchart(spec)
+    labels = [(float(x), float(y), t) for x, y, t in
+              re.findall(r'<text x="([\d.]+)" y="([\d.]+)"[^>]*>'
+                         r'(Oui|Non)</text>', svg)]
+    assert len(labels) == 2, "both branch labels must render"
+    boxes = [(float(x), float(y), float(w), float(h)) for x, y, w, h in
+             re.findall(r'<rect x="([\d.]+)" y="([\d.]+)" '
+                        r'width="([\d.]+)" height="([\d.]+)"', svg)]
+    for lx, ly, t in labels:
+        # the label's own box (baseline-centered, ~14px tall)
+        lr = (lx - 20, ly - 12, lx + 20, ly + 2)
+        for bx, by, bw, bh in boxes:
+            assert not (lr[0] < bx + bw and bx < lr[2]
+                        and lr[1] < by + bh and by < lr[3]), \
+                f"edge label {t!r} overlaps a node box"
+
+
+# ──────────────────────────────────────────────────────────────────────
+# Code #6: procedure trees were sliced to visual_items (12) — a 14-node
+# tree lost its last outcomes AND every edge into them. The visuals cap
+# must not apply to decision trees.
+# ──────────────────────────────────────────────────────────────────────
+def test_procedure_tree_14_nodes_all_render():
+    nodes = [{"id": "Q0", "label": "racine ?", "role": "question"}]
+    nodes += [{"id": f"Q{i}", "label": f"question {i} ?", "role": "question"}
+              for i in range(1, 7)]
+    nodes += [{"id": f"O{i}", "label": f"issue {i}", "role": "outcome"}
+              for i in range(1, 8)]
+    edges = [{"from": f"Q{i - 1}", "to": f"Q{i}", "label": "Oui"}
+             for i in range(1, 7)]
+    edges += [{"from": "Q6", "to": f"O{i}", "label": "Non"} for i in range(1, 8)]
+    result = {
+        "mode": "procedure", "title": "Arbre quatorze noeuds",
+        "question": "Une question ?",
+        "nodes": [{"id": n["id"], "label": n["label"],
+                   "kind": "question" if n["role"] == "question" else "outcome",
+                   "outcome": "right" if n["role"] == "outcome" else None}
+                  for n in nodes],
+        "edges": edges,
+    }
+    pages, _, _ = render_folio(result)
+    for i in range(1, 8):
+        assert f"issue {i}" in pages[0], f"outcome O{i} was dropped by the visuals cap"
+
+
+# ──────────────────────────────────────────────────────────────────────
+# Code #7: a skip-level edge (Q1 --Non--> grandchild) routed straight down
+# THROUGH the intermediate node in the same column — the line cut the box
+# in half and its label sat on the box border. Edge paths must avoid every
+# intermediate node box.
+# ──────────────────────────────────────────────────────────────────────
+def test_edge_paths_never_cross_intermediate_nodes():
+    spec = {
+        "nodes": [
+            {"id": "Q1", "label": "Clause expresse ?", "role": "question"},
+            {"id": "Q2", "label": "Clause précise ?", "role": "question"},
+            {"id": "Q5", "label": "Inexécution grave ?", "role": "question"},
+            {"id": "O1", "label": "Droit de résoudre", "role": "outcome"},
+    ],
+        "edges": [
+            {"from": "Q1", "to": "Q2", "label": "Oui"},
+            {"from": "Q1", "to": "Q5", "label": "Non"},
+            {"from": "Q2", "to": "O1", "label": "Oui"},
+        ],
+    }
+    _, svg = _dg_flowchart(spec)
+    boxes = [(float(x), float(y), float(w), float(h)) for x, y, w, h in
+             re.findall(r'<rect x="([\d.]+)" y="([\d.]+)" '
+                        r'width="([\d.]+)" height="([\d.]+)" rx="10"', svg)]
+    assert len(boxes) == 4, "all four nodes must render"
+    q2 = boxes[1]  # the intermediate node, directly below Q1
+    paths = re.findall(r'<path d="M ([^"]+)" fill="none"', svg)
+    assert paths, "edge paths must render"
+    for d in paths:
+        pts = [tuple(float(v) for v in pair.split()) for pair in d.split(" L ")]
+        for i in range(len(pts) - 1):
+            (ax, ay), (bx, by) = pts[i], pts[i + 1]
+            if ax == bx:  # vertical segment
+                assert not (q2[0] < ax < q2[0] + q2[2]
+                            and max(ay, by) > q2[1] and min(ay, by) < q2[1] + q2[3]), \
+                    "edge path crosses the intermediate node box"

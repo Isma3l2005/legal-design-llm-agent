@@ -1,0 +1,467 @@
+{
+ "mode": "contract",
+ "title": "ACCORD DE CONFIDENTIALITÉ",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Ce contrat de confidentialité engage NUTRIVAL à partager des informations techniques, commerciales et financières avec ORGANIQ LABS pour un partenariat industriel, sous réserve d'exceptions, pour une durée de trois ans, avec clause pénale, restitution obligatoire et droit français.",
+ "sections": [
+  {
+   "title": "Parties et Objet",
+   "text": "La Divulgatrice, NUTRIVAL, s'engage à communiquer au Bénéficiaire, ORGANIQ LABS, des informations techniques, commerciales et financières dans le cadre d'un éventuel partenariat industriel.",
+   "key_points": [
+    "Divulgation d'informations techniques, commerciales et financières",
+    "Partenariat industriel éventuel"
+   ],
+   "claims": [
+    {
+     "text": "La Divulgatrice doit communiquer des informations techniques, commerciales et financières au Bénéficiaire.",
+     "sources": [
+      "CONTRACT-1"
+     ],
+     "quote": "La Divulgatrice communiquera au Bénéficiaire des informations techniques, commerciales et fi",
+     "kind": "obligation",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Exceptions",
+   "text": "Les obligations de confidentialité ne couvrent pas les informations tombées dans le domaine public ou déjà connues du Bénéficiaire.",
+   "key_points": [
+    "Exceptions à la confidentialité"
+   ],
+   "claims": [
+    {
+     "text": "Les obligations de confidentialité ne couvrent pas les informations publiques ou déjà connues.",
+     "sources": [],
+     "quote": "Les obligations de confidentialité ne couvrent pas les informations tombées dans le domaine",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Durée",
+   "text": "Le présent accord est conclu pour une durée de trois (3) ans à compter de sa signature.",
+   "key_points": [
+    "Durée de 3 ans"
+   ],
+   "claims": [
+    {
+     "text": "Durée de 3 ans.",
+     "sources": [],
+     "quote": "Le présent accord est conclu pour une durée de trois (3) ans à compter de sa signature",
+     "kind": "duree",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Clause pénale",
+   "text": "Toute violation des obligations ci-dessus exposera le Bénéficiaire au paiement d'une indemnité.",
+   "key_points": [
+    "Clause pénale"
+   ],
+   "claims": [
+    {
+     "text": "En cas de violation, le Bénéficiaire doit payer une indemnité.",
+     "sources": [],
+     "quote": "Toute violation des obligations ci-dessus exposera le Bénéficiaire au paiement d'une indemni",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Restitution",
+   "text": "À première demande, le Bénéficiaire restituera ou détruira tout support contenant les informations.",
+   "key_points": [
+    "Restitution ou destruction des supports"
+   ],
+   "claims": [
+    {
+     "text": "Le Bénéficiaire doit restituer ou détruire les supports contenant les informations.",
+     "sources": [
+      "CONTRACT-5"
+     ],
+     "quote": "À première demande, le Bénéficiaire restituera ou détruira tout support contenant les inform",
+     "kind": "obligation",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  },
+  {
+   "title": "Droit applicable",
+   "text": "Le présent accord est régi par le droit français. Tout litige relève de la compétence exclusive.",
+   "key_points": [
+    "Droit français, compétence exclusive"
+   ],
+   "claims": [
+    {
+     "text": "Le droit applicable est le droit français.",
+     "sources": [],
+     "quote": "Le présent accord est régi par le droit français. Tout litige relève de la compétence exclus",
+     "kind": "condition",
+     "supported": false,
+     "cited": []
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Confidentialité",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "Contract-1"
+   ],
+   "basis": "Article 1",
+   "basis_refs": []
+  },
+  {
+   "label": "Exceptions",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "Contract-2"
+   ],
+   "basis": "Article 2",
+   "basis_refs": []
+  },
+  {
+   "label": "Clause pénale",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "Contract-4"
+   ],
+   "basis": "Article 4",
+   "basis_refs": []
+  },
+  {
+   "label": "Restitution",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "Contract-5"
+   ],
+   "basis": "Article 5",
+   "basis_refs": []
+  },
+  {
+   "label": "Durée",
+   "level": "low",
+   "deadline": null,
+   "sources": [
+    "Contract-3"
+   ],
+   "basis": "Article 3",
+   "basis_refs": []
+  },
+  {
+   "label": "Droit applicable",
+   "level": "low",
+   "deadline": null,
+   "sources": [
+    "Contract-6"
+   ],
+   "basis": "Article 6",
+   "basis_refs": []
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Obligations",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Durée",
+    "role": "outcome"
+   },
+   {
+    "id": "D",
+    "label": "Clause pénale",
+    "role": "outcome"
+   },
+   {
+    "id": "E",
+    "label": "Restitution",
+    "role": "outcome"
+   },
+   {
+    "id": "F",
+    "label": "Droit applicable",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "F",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "F",
+    "label": ""
+   },
+   {
+    "from": "E",
+    "to": "F",
+    "label": ""
+   }
+  ],
+  "_auto_height": true,
+  "_used_x0": 97,
+  "_used_w": 600
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 3,
+   "priority": 1,
+   "why": "Durée de l'accord et jalons clés",
+   "spec": {
+    "milestones": [
+     {
+      "date": "J0",
+      "label": "Signature",
+      "status": "past"
+     },
+     {
+      "date": "J+3 ans",
+      "label": "Fin de la durée",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 4,
+   "priority": 2,
+   "why": "Évaluation des principaux risques contractuels",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Confidentialité",
+      "level": "high",
+      "description": "Obligation de garder les informations secrètes",
+      "deadline": null
+     },
+     {
+      "concept": "Clause pénale",
+      "level": "high",
+      "description": "Indemnité en cas de violation",
+      "deadline": null
+     },
+     {
+      "concept": "Restitution",
+      "level": "medium",
+      "description": "Restitution ou destruction des supports",
+      "deadline": null
+     },
+     {
+      "concept": "Durée",
+      "level": "low",
+      "description": "Durée de 3 ans",
+      "deadline": null
+     },
+     {
+      "concept": "Droit applicable",
+      "level": "low",
+      "description": "Droit français, compétence exclusive",
+      "deadline": null
+     }
+    ]
+   }
+  },
+  {
+   "type": "flowchart",
+   "anchor": 1,
+   "priority": 3,
+   "why": "Processus de mise en œuvre des obligations",
+   "spec": {
+    "nodes": [
+     {
+      "id": "S",
+      "label": "Signature",
+      "role": "action"
+     },
+     {
+      "id": "O",
+      "label": "Obligations",
+      "role": "action"
+     },
+     {
+      "id": "D",
+      "label": "Durée",
+      "role": "outcome"
+     },
+     {
+      "id": "P",
+      "label": "Clause pénale",
+      "role": "outcome"
+     },
+     {
+      "id": "R",
+      "label": "Restitution",
+      "role": "outcome"
+     },
+     {
+      "id": "L",
+      "label": "Droit applicable",
+      "role": "outcome"
+     }
+    ],
+    "edges": [
+     {
+      "from": "S",
+      "to": "O"
+     },
+     {
+      "from": "O",
+      "to": "D"
+     },
+     {
+      "from": "O",
+      "to": "P"
+     },
+     {
+      "from": "O",
+      "to": "R"
+     },
+     {
+      "from": "D",
+      "to": "L"
+     },
+     {
+      "from": "P",
+      "to": "L"
+     },
+     {
+      "from": "R",
+      "to": "L"
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [
+  {
+   "code": "Contract",
+   "article": "1",
+   "exact_quote_from_context": "La Divulgatrice communiquera au Bénéficiaire des informations techniques, commerciales et fi"
+  },
+  {
+   "code": "Contract",
+   "article": "2",
+   "exact_quote_from_context": "Les obligations de confidentialité ne couvrent pas les informations tombées dans le domaine"
+  },
+  {
+   "code": "Contract",
+   "article": "3",
+   "exact_quote_from_context": "Le présent accord est conclu pour une durée de trois (3) ans à compter de sa signature"
+  },
+  {
+   "code": "Contract",
+   "article": "4",
+   "exact_quote_from_context": "Toute violation des obligations ci-dessus exposera le Bénéficiaire au paiement d'une indemni"
+  },
+  {
+   "code": "Contract",
+   "article": "5",
+   "exact_quote_from_context": "À première demande, le Bénéficiaire restituera ou détruira tout support contenant les inform"
+  },
+  {
+   "code": "Contract",
+   "article": "6",
+   "exact_quote_from_context": "Le présent accord est régi par le droit français. Tout litige relève de la compétence exclus"
+  }
+ ],
+ "grounding": {
+  "claims_total": 6,
+  "claims_supported": 0,
+  "claims_unsupported": 2,
+  "claims_unsourced": 4,
+  "score": 0.0
+ },
+ "_lang": "fr",
+ "number_warnings": [],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L82022",
+   "text": "La Haute autorité peut communiquer des informations confidentielles à l'Autorité des marchés financiers, à\nl'Autorité de contrôle prudentiel et de résolution, à l'Autorité de la concurrence, à la Banque de France, au\nSystème européen de banques centrales, à la Banque centrale européenne et au Comité européen du risque\nsystémique, lorsque ces informations sont destinées à l'exécution de leurs tâches au titre du règlement (UE)\ndu 16 avril 2014.\n \nElle peut demander à ces mêmes autorités de lui communiquer toute information nécessaire à\nl'accomplissement de ses missions.\n \nLes informations transmises sont couvertes par le secret professionnel dans les conditions applicables à\nl'autorité qui les a communiquées et à l'autorité destinataire.\n \nCes renseignements ne peuvent être utilisés par l'autorité destinataire que pour l'accomplissement de ses\nmissions. Lorsque l'autorité destinataire communique, dans le cadre de ses missions, les renseignements\nainsi obtenus à des tiers, elle tient compte de l'intérêt légitime des entreprises à la protection de leurs secrets\nd'affaires, sans préjudice de l'article L. 463-4 du code de commerce.\n \nUne convention établie entre la Haute autorité et le comité français d'accréditation détermine les\nconditions et les modalités selon lesquelles ils peuvent se communiquer des informations, le cas échéant\n\nconfidentielles, nécessaires à l'accomplissement de leurs missions. Ces informations sont couvertes par le\nsecret professionnel mentionné à l'article L. 820-8.\n\nindépendants et des auditeurs des informations en matière de\ndurabilité.\nChapitre préliminaire : De la Haute autorité de l'audit.",
+   "chunk_text": " destinataire.\nCes renseignements ne peuvent être utilisés par l'autorité destinataire que pour l'accomplissement de ses\nmissions. Lorsque l'autorité destinataire communique, dans le cadre de ses missions, les renseignements\nainsi obtenus à des tiers, elle tient compte de l'intérêt légitime des entreprises à la protection de leurs secrets\nd'affaires, sans préjudice de l'article L. 463-4 du code de commerce.\nUne convention établie entre la Haute autorité et le comité français d'accréditation détermine les\nconditions et les modalités selon lesquelles ils peuvent se communiquer des informations, le cas échéant\nconfidentielles, nécessaires à l'accomplissement de leurs missions. Ces informations sont couvertes par le\nsecret professionnel mentionné à l'article L. 820-8.\nindépendants et des auditeurs des informations en matière de\ndurabilité.",
+   "chunk_idx": 1,
+   "score": 0.5180723118739248
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L46210",
+   "text": "I.-Doit être communiqué à l'Autorité de la concurrence, à titre d'information, au moins quatre mois avant\nsa mise en œuvre, tout accord entre des entreprises ou des groupes de personnes physiques ou morales\nexploitant, directement ou indirectement, un ou plusieurs magasins de commerce de détail de produits de\ngrande consommation, ou intervenant dans le secteur de la distribution comme centrale de référencement ou\nd'achat d'entreprises de commerce de détail, visant à négocier de manière groupée l'achat ou le référencement\nde produits ou la vente de services aux fournisseurs.\n \nLe premier alinéa du présent I s'applique lorsque le chiffre d'affaires total mondial hors taxes de l'ensemble\ndes entreprises ou des groupes de personnes physiques ou morales parties à l'accord et le chiffre d'affaires\ntotal hors taxes réalisé à l'achat en France dans le cadre de l'accord par l'ensemble des parties à l'accord\nexcèdent des seuils fixés par décret en Conseil d'Etat.\n \nL'Autorité de la concurrence transmet au ministre chargé de l'économie, à sa demande, les accords\nmentionnés au premier alinéa du présent I. \nII.-Un bilan concurrentiel de la mise en œuvre d'un accord défini au premier alinéa du I est effectué par\nl'Autorité de la concurrence, de sa propre initiative ou à la demande du ministre chargé de l'économie. A\ncet effet, l'Autorité de la concurrence peut demander aux parties à l'accord de lui transmettre un rapport\nprésentant l'effet sur la concurrence de cet accord. \nL'engagement de la procédure de bilan concurrentiel est rendu public par l'Autorité de la concurrence, afin\nde permettre aux tiers intéressés de lui adresser leurs observations. La procédure applicable est celle prévue\nau deuxième alinéa de l'article L. 463-2 et aux articles L. 463-4, L. 463-6 et L. 463-7. Avant de statuer,\nl'Autorité de la concurrence peut entendre des tiers en l'absence des parties à l'accord en cause. \nAfin de réaliser le bilan concurrentiel, l'Autorité de la concurrence examine si cet accord, tel qu'il a été mis\nen œuvre, est de nature à porter une atteinte sensible à la concurrence au sens des articles L. 420-1 et L.\n420-2. A cette occasion, elle apprécie si l'accord apporte au progrès économique une contribution suffisante\npour compenser d'éventuelles atteintes à la concurrence, en prenant en compte son impact tant pour les\nproducteurs, les transformateurs et les distributeurs que pour les consommateurs. \nSi des atteintes à la concurrence telles que mentionnées au troisième alinéa du présent II ou des effets\nanticoncurrentiels ont été identifiés, les parties à l'accord s'engagent à prendre des mesures visant à y\nremédier dans un délai fixé par l'Autorité de la concurrence. L'Autorité de la concurrence peut également se\nsaisir d'office en application du III de l'article L. 462-5 ou être saisie par le ministre chargé de l'économie en\napplication du I du même article L. 462-5. \nIII.-L'Autorité de la concurrence peut prendre des mesures conservatoires selon les modalités et dans les\nconditions prévues au dernier alinéa de l'article L. 464-1 pour tout accord mentionné au I du présent article\n\ndès lors que l'une des atteintes à la concurrence mentionnées au II, que cet accord entraîne ou est susceptible\nd'entraîner immédiatement après son entrée en vigueur, présente un caractère suffisant de gravité. \nElles peuvent comporter une injonction aux parties de revenir à l'état antérieur ou demander une\nmodification dudit accord. \nIV.-Un arrêté du ministre chargé de l'économie, pris après avis de l'Autorité de la concurrence, fixe le\ncontenu du dossier d'information communiqué à cette autorité en application du premier alinéa du I ainsi que\nles éléments d'information et les documents devant figurer dans le rapport prévu au premier alinéa du II.",
+   "chunk_text": "I.-Doit être communiqué à l'Autorité de la concurrence, à titre d'information, au moins quatre mois avant\nsa mise en œuvre, tout accord entre des entreprises ou des groupes de personnes physiques ou morales\nexploitant, directement ou indirectement, un ou plusieurs magasins de commerce de détail de produits de\ngrande consommation, ou intervenant dans le secteur de la distribution comme centrale de référencement ou\nd'achat d'entreprises de commerce de détail, visant à négocier de manière groupée l'achat ou le référencement\nde produits ou la vente de services aux fournisseurs.\nLe premier alinéa du présent I s'applique lorsque le chiffre d'affaires total mondial hors taxes de l'ensemble\ndes entreprises ou des groupes de personnes physiques ou morales parties à l'accord et le chiffre d'affaires",
+   "chunk_idx": 0,
+   "score": 0.46644148382399925
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R221019",
+   "text": "La publication mentionnée à l'article L. 22-10-30 contient les informations suivantes : le nom ou la\ndénomination sociale de la personne directement ou indirectement intéressée, la nature de sa relation avec la\nsociété, la date et les conditions financières de la convention. \nElle contient également toute autre information nécessaire pour évaluer l'intérêt de la convention pour la\nsociété et les actionnaires, y compris minoritaires, qui n'y sont pas directement ou indirectement intéressés.\nCes informations comportent notamment l'objet de la convention et l'indication du rapport entre son prix\npour la société et le dernier bénéfice annuel de celle-ci.",
+   "chunk_text": "La publication mentionnée à l'article L. 22-10-30 contient les informations suivantes : le nom ou la\ndénomination sociale de la personne directement ou indirectement intéressée, la nature de sa relation avec la\nsociété, la date et les conditions financières de la convention. \nElle contient également toute autre information nécessaire pour évaluer l'intérêt de la convention pour la\nsociété et les actionnaires, y compris minoritaires, qui n'y sont pas directement ou indirectement intéressés.\nCes informations comportent notamment l'objet de la convention et l'indication du rapport entre son prix\npour la société et le dernier bénéfice annuel de celle-ci.",
+   "chunk_idx": 0,
+   "score": 0.46097916242652
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R221017",
+   "text": "La publication mentionnée à l'article L. 22-10-13 contient les informations suivantes : le nom ou la\ndénomination sociale de la personne directement ou indirectement intéressée, la nature de sa relation avec la\nsociété, la date et les conditions financières de la convention. \nElle contient également toute autre information nécessaire pour évaluer l'intérêt de la convention pour la\nsociété et les actionnaires, y compris minoritaires, qui n'y sont pas directement ou indirectement intéressés.\nCes informations comportent notamment l'objet de la convention et l'indication du rapport entre son prix\npour la société et le dernier bénéfice annuel de celle-ci.",
+   "chunk_text": "La publication mentionnée à l'article L. 22-10-13 contient les informations suivantes : le nom ou la\ndénomination sociale de la personne directement ou indirectement intéressée, la nature de sa relation avec la\nsociété, la date et les conditions financières de la convention. \nElle contient également toute autre information nécessaire pour évaluer l'intérêt de la convention pour la\nsociété et les actionnaires, y compris minoritaires, qui n'y sont pas directement ou indirectement intéressés.\nCes informations comportent notamment l'objet de la convention et l'indication du rapport entre son prix\npour la société et le dernier bénéfice annuel de celle-ci.",
+   "chunk_idx": 0,
+   "score": 0.4598954355952266
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1532",
+   "text": "Toute personne ayant accès à une pièce ou au contenu d'une pièce considérée par le juge comme étant\ncouverte ou susceptible d'être couverte par le secret des affaires est tenue à une obligation de confidentialité\nlui interdisant toute utilisation ou divulgation des informations qu'elle contient. \nDans le cas d'une personne morale, l'obligation prévue au premier alinéa du présent article s'applique à ses\nreprésentants légaux ou statutaires et aux personnes qui la représentent devant la juridiction. \nLes personnes ayant accès à la pièce ou à son contenu ne sont liées par cette obligation ni dans leurs rapports\nentre elles ni à l'égard des représentants légaux ou statutaires de la personne morale partie à la procédure. \nLes personnes habilitées à assister ou représenter les parties ne sont pas liées par cette obligation de\nconfidentialité à l'égard de celles-ci, sauf dans le cas prévu au 1° de l'article L. 153-1. \nL'obligation de confidentialité perdure à l'issue de la procédure. Toutefois, elle prend fin si une juridiction\ndécide, par une décision non susceptible de recours, qu'il n'existe pas de secret des affaires ou si les\ninformations en cause ont entre-temps cessé de constituer un secret des affaires ou sont devenues aisément\naccessibles.\n\nLIVRE Ier : Du commerce en général.",
+   "chunk_text": "Toute personne ayant accès à une pièce ou au contenu d'une pièce considérée par le juge comme étant\ncouverte ou susceptible d'être couverte par le secret des affaires est tenue à une obligation de confidentialité\nlui interdisant toute utilisation ou divulgation des informations qu'elle contient. \nDans le cas d'une personne morale, l'obligation prévue au premier alinéa du présent article s'applique à ses\nreprésentants légaux ou statutaires et aux personnes qui la représentent devant la juridiction. \nLes personnes ayant accès à la pièce ou à son contenu ne sont liées par cette obligation ni dans leurs rapports\nentre elles ni à l'égard des représentants légaux ou statutaires de la personne morale partie à la procédure. \nLes personnes habilitées à assister ou représenter les parties ne sont pas liées par cette obligation de",
+   "chunk_idx": 0,
+   "score": 0.4570890339263708
+  }
+ ],
+ "_pages": 4
+}
