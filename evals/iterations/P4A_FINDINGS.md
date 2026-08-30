@@ -413,3 +413,43 @@ pré-existant.)
 5. **Extension de corpus via MCP OpenLegi** (travail, conso, loi 1989) — les
    avertissements de régime désignent exactement quels codes tirer.
 6. **Vision QA** à rejouer sur les folios de l'itération 04.
+
+---
+
+## 11. Ronde P4b — qualité « un avocat le voit » (vision QA n° 3, glm-5.3-flash)
+
+Après P3, re-rendu des 3 folios phare de l'itération 04 (bail_02, fc_02,
+lgf_cns_01) puis double contrôle : vision LLM + relecture directe des PNG.
+
+**Défauts trouvés → corrigés (chacun = test de régression, suite 203 verts)** :
+- **Inversion chronologique de la timeline** (bail p5) : « Notice de congé
+  (J+9 ans − 6 mois) » rendue APRÈS « Fin du bail (J+9 ans) » — le parseur
+  J+n'acceptait que les offsets simples. Parsing des offsets COMPOSÉS
+  (somme signée de termes : 9×365 − 6×30). *Le seul défaut capable de faire
+  perdre un délai au client.*
+- **Double alerte** « Affirmations non vérifiées » par section (titre +
+  corps) : une seule, à droite du titre ; le slot de fondement ne réserve
+  plus de hauteur fantôme.
+- **Pages à moitié vides** : le cap d'espacement 64px abandonnait ~400px en
+  pied — composition aérée jusqu'à 130px/gap ; page « Fondements juridiques »
+  dédiée = vraie bibliographie (référence en gras, extrait sous la référence,
+  8 articles max) et sous-titre non dupliqué.
+- **Citations coupées milieu de phrase** : extraits aux frontières de phrase,
+  repli aux frontières de proposition, marque « […] » explicite.
+- **Footnote orpheline** (« · 3 » en début de ligne, lgf p5) : retour à la
+  ligne PAR SEGMENT (les items « · » ne se coupent plus), 3 lignes dispo.
+- **Table de lignes identiques** (10 × « 2 000 € / 350 € ») : les runs ≥ 3 se
+  replient en « … (N lignes identiques) » — l'espace gagné a fait rentrer 5
+  sections en page 2 (éliminant la page 3 à moitié vide de bail_02).
+- **Délais orphelins dans la risk matrix** (un délai pouvait se lire comme
+  celui de la clause SUIVANTE) : le délai colle à son item.
+- **Jalon extrême hors marge** (fc_02 p5) : les labels des bornes sont
+  clampés à l'intérieur.
+- **Tableau de placeholders** « X € / [montant] » sur modèle vierge :
+  valeur-colonne ≥ 60 % placeholders → visuel omis, signalé en footnote.
+
+**Restes honnêtes (prochaine ronde)** : labels EN dans des visuels FR
+(« Complement », « Resolution » — dérive modèle, levier prompt), cohérence
+sémantique du flowchart (Clôture → Renouvellement), légende du code couleur
+de risque, et le recul `gate_number_consistency` (10/18) dont les causes sont
+cataloguées au §10 (fenêtre de dérivation J+N, formats EN).

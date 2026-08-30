@@ -1,0 +1,550 @@
+{
+  "case": "lgf_cns_01",
+  "pages": [
+    {
+      "page": 1,
+      "zones": [
+        {
+          "zone": "En-tête « REVUE · PAGE 1 »",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Titre principal « CONTRAT TYPE DE LOCATION OU DE COLOCATION DE LOGEMENT NU »",
+          "lisibilite": 10
+        },
+        {
+          "zone": "Sous-titre « Analyse simplifiée — vue pour le client »",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Encadré RÉSUMÉ",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Section POINTS DE VIGILANCE (liste de risques avec pastilles et niveaux)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Section 01 — Parties et désignation",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Footnote Fondement section 01",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Section 02 — Objet, durée et renouvellement",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Footnote Fondement section 02",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Pied de page (Confidentiel / 1 / 5)",
+          "lisibilite": 8
+        }
+      ],
+      "texte_tronque": [],
+      "diagrammes": [],
+      "chiffres_visibles": [
+        "1er janvier 2025 (entrée en vigueur, encadré Résumé)",
+        "3 ou 6 ans (durée minimale, section 02)",
+        "Clause I (section 01)",
+        "Clause III (section 02)",
+        "Code civil · art. 1105 (deux footnotes Fondement)",
+        "PAGE 1 (en-tête)",
+        "1 / 5 (pagination)"
+      ],
+      "charges_cognitives": "En 10 secondes, le client non-juriste retient : il s'agit de l'analyse d'un contrat type de location/colocation de logement nu, effective au 1er janvier 2025, avec deux points de vigilance à risque Élevé (clause résolutoire, conditions financières) signalés en rouge, et une durée minimale de 3 ou 6 ans. La hiérarchie titre > résumé > risques > sections rend cette lecture immédiate.",
+      "defauts": [
+        "Les niveaux de risque « Élevé » / « Modéré » sont de petite taille et en texte simple sans pastille de fond ; le code couleur repose uniquement sur de petits points colorés (rouge/bleu foncé) peu différenciables en impression noir et blanc ou pour un daltonien",
+        "Les lignes « Fondement » sont en corps de police nettement plus petit que le texte courant, lisibles mais denses (concaténation Contrat · Clause · Code civil · article)",
+        "Fort espace blanc entre l'encadré Résumé et POINTS DE VIGILANCE, puis entre les sections 01 et 02 : rythme vertical un peu irrégulier, sans impact de lisibilité",
+        "L'en-tête « REVUE · PAGE 1 » en gris clair très petit est le seul élément à contraste limite"
+      ],
+      "verdict_page": "ok — Page propre et hiérarchisée : aucun texte tronqué, chevauché ou débordant, tous les chiffres clés (1er janvier 2025, 3 ou 6 ans) sont lisibles, seuls les marqueurs de risque de petite taille mériteraient un renforcement visuel."
+    },
+    {
+      "page": 2,
+      "zones": [
+        {
+          "zone": "En-tête « REVUE · PAGE 2 »",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Titre principal « CONTRAT TYPE DE LOCATION OU DE COLOCATION DE LOGEMENT NU »",
+          "lisibilite": 10
+        },
+        {
+          "zone": "Sous-titre « Analyse simplifiée — vue pour le client »",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Section 03 — Conditions financières et garanties (paragraphe + puces)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Footnote Fondement section 03",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Section 04 — Travaux, solidarités et clauses résolutoires (paragraphe + puces)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Footnote Fondement section 04",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Section 05 — Honoraires, annexes et signature (paragraphe + puces)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Footnote Fondement section 05",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Section 06 — Entrée en vigueur (paragraphe + puce)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Chip de risque « Affirmations non vérifiées » (rouge, x2)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Pied de page « Confidentiel — Analyse générée… » et folio « 2 / 5 »",
+          "lisibilite": 9
+        }
+      ],
+      "texte_tronque": [],
+      "diagrammes": [],
+      "chiffres_visibles": [
+        "Dépôt de garantie limité à un mois de loyer hors charges",
+        "Décret n° 2023-796",
+        "18 août 2023",
+        "1er janvier 2025 (entrée en vigueur, cité deux fois)",
+        "Code civil · art. 1105 (cité trois fois)",
+        "Folio 2 / 5"
+      ],
+      "charges_cognitives": "En 10 secondes, le client retient : quatre blocs thématiques (conditions financières, travaux/solidarités/résiliation, honoraires/annexes/signature, entrée en vigueur), le point clé « dépôt de garantie limité à un mois de loyer hors charges », la date d'entrée en vigueur au 1er janvier 2025, et un signal d'alerte rouge « Affirmations non vérifiées » sur la section 06. Aucun visuel ni chiffre-choc ne structure la mémorisation : la page est purement textuelle.",
+      "defauts": [
+        "Redondance du signal d'alerte : « Affirmations non vérifiées ⚠ » apparaît deux fois (aligné à droite du titre de la section 06, puis en rouge sous la puce) — doublon non justifié visuellement",
+        "Le chip rouge aligné à droite au niveau du titre de section 06 semble « flottant », détaché du contenu qu'il qualifie",
+        "Aucune hiérarchie visuelle différenciée entre les sections 03, 04, 05 et 06 (même gabarit répété), ce qui rend la page monotone et dense",
+        "Lignes « Fondement » en corps réduit et gris clair : contraste faible, lecture inconfortable bien que déchiffrable",
+        "Page sans aucun élément graphique (pas de chips de risque par section, pas de schéma) : forte densité textuelle pour un client non-juriste",
+        "Grand espace blanc entre le dernier avertissement et le pied de page, déséquilibrant légèrement la composition"
+      ],
+      "verdict_page": "ok — Aucun texte tronqué, chevauché ou illisible et la structure est claire ; seuls des défauts mineurs de redondance du signal d'alerte et de densité textuelle justifient une amélioration non bloquante."
+    },
+    {
+      "page": 3,
+      "zones": [
+        {
+          "zone": "En-tête « OVERVIEW »",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Titre « VUE D'ENSEMBLE »",
+          "lisibilite": 10
+        },
+        {
+          "zone": "Sous-titre « Architecture du contrat — schéma global »",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Diagramme de flux (schéma global)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Pied de page (mention de confidentialité + pagination 3 / 5)",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Chips de risque",
+          "lisibilite": null,
+          "note": "absentes de la page"
+        },
+        {
+          "zone": "Résumé",
+          "lisibilite": null,
+          "note": "absent de la page"
+        },
+        {
+          "zone": "Footnote « Fondements »",
+          "lisibilite": null,
+          "note": "absente de la page"
+        }
+      ],
+      "texte_tronque": [],
+      "diagrammes": [
+        {
+          "type": "Diagramme de flux vertical (cycle de vie du contrat)",
+          "lisibilite": 9,
+          "coherence": "Libellés clairs et flèches lisibles (Signature → Conditions suspensives → Clôture → Paiement / Annexes / Garanties / Clause résolutoire → Entrée en vigueur → Fin), mais cohérence discutable : le nœud « Entrée en vigueur » ne reçoit qu'une seule flèche venant d'« Annexes », les trois autres branches (Paiement, Garanties, Clause résolutoire) n'aboutissent nulle part ; le nœud « Conditions suspensives » est mis en évidence par une bordure foncée sans légende l'expliquant ; aucune échelle ni chiffre, ce qui est normal pour ce type de schéma."
+        }
+      ],
+      "chiffres_visibles": [
+        "3 / 5 (pagination, seul chiffre lisible)",
+        "Aucun montant, durée ou date sur cette page"
+      ],
+      "charges_cognitives": "En 10 secondes, le client retient qu'un contrat suit un parcours simple : Signature → Conditions suspensives → Clôture, puis quatre blocs (Paiement, Annexes, Garanties, Clause résolutoire), avant Entrée en vigueur et Fin. Message clair, mais il peut croire que seules les Annexes conditionnent l'entrée en vigueur.",
+      "defauts": [
+        "Déséquilibre vertical marqué : tiers supérieur vide entre le sous-titre et le schéma, et grand espace vide sous le diagramme avant le pied de page",
+        "Nœud « Conditions suspensives » souligné par une bordure foncée sans légende ni explication de la mise en évidence",
+        "Connecteur unique « Annexes » → « Entrée en vigueur » ambigu : les branches Paiement, Garanties et Clause résolutoire sont des impasses visuelles",
+        "En-tête « OVERVIEW » en anglais dans un document otherwise francophone (incohérence de langue)",
+        "Absence de titre/numéro au schéma (ex. « Figure 1 ») et absence de chips de risque ou de chiffres clés attendus sur une page d'analyse",
+        "Contraste faible de l'en-tête « OVERVIEW » (gris clair, petites capitales espacées)"
+      ],
+      "verdict_page": "a_corriger",
+      "verdict_justification": "La page est propre et parfaitement lisible, mais la logique du schéma est trompeuse pour un non-juriste (seule la branche « Annexes » mène à « Entrée en vigueur »), le nœud mis en évidence n'a pas de légende, et la mise en page laisse de grands vides verticaux."
+    },
+    {
+      "page": 4,
+      "zones": [
+        {
+          "zone": "En-tête « VISUELS · PAGE 4 »",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Titre « ANNEXES VISUELLES » + sous-titre",
+          "lisibilite": 10
+        },
+        {
+          "zone": "Section « DIAGRAMME · TIMELINE » (titre + sous-titre)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Frise chronologique J0 → J+365",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Section « DIAGRAMME · TABLE » (titre + sous-titre)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Tableau « Conditions financières détaillées »",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Section « DIAGRAMME · RISK MATRIX » (titre + sous-titre)",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Chips de risque « Modéré (2) » / « Élevé (1) » avec puces",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Pied de page « Confidentiel — Analyse générée… » + « 4 / 5 »",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Footnote « Fondements »",
+          "lisibilite": 0,
+          "note": "absente de la page"
+        }
+      ],
+      "texte_tronque": [],
+      "diagrammes": [
+        {
+          "type": "Timeline horizontale (frise à 4 jalons)",
+          "lisibilite": 9,
+          "coherence": "4 jalons lisibles J0 (Signature), J+60 (Conditions suspensives), J+180 (Clôture), J+365 (Entrée en vigueur) ; dernier jalon en cercle vide signalant une étape future ; espacement régulier non proportionnel aux durées réelles (60/120/185 jours), acceptable schématiquement mais pas à l'échelle."
+        },
+        {
+          "type": "Tableau 3 colonnes (Élément / Montant / Modalités) × 3 lignes",
+          "lisibilite": 9,
+          "coherence": "En-tête sombre contrasté, lignes zébrées, alignements corrects ; défaut majeur : montants non renseignés, « X € » et « Y € » laissés en placeholders au lieu des valeurs réelles du contrat."
+        },
+        {
+          "type": "Matrice de risque simplifiée (2 chips colorées + puces)",
+          "lisibilite": 9,
+          "coherence": "Comptage cohérent : 2 risques listés sous « Modéré (2) » (Garanties, Honoraires) et 1 sous « Élevé (1) » (Clause résolutoire) ; code couleur gris/rouge clair ; pas d'axes probabilité/impact, matrice très simplifiée mais autoportante."
+        }
+      ],
+      "chiffres_visibles": [
+        "J0",
+        "J+60",
+        "J+180",
+        "J+365",
+        "X € (placeholder, loyer mensuel)",
+        "Y € (placeholder, charges récupérables)",
+        "1 mois de loyer (dépôt de garantie)",
+        "Modéré (2)",
+        "Élevé (1)",
+        "4 / 5 (pagination)"
+      ],
+      "charges_cognitives": "En 10 secondes, le client retient : le bail se déroule sur un an (signature à J0, entrée en vigueur à J+365) avec conditions suspensives à J+60 et clôture à J+180 ; un tableau financier attend les montants (X €, Y €) mais précise un dépôt de garantie d'1 mois hors charges ; et il y a 1 risque élevé — la clause résolutoire (résiliation de plein droit pour défaut de paiement) — contre 2 risques modérés (garanties, honoraires).",
+      "defauts": [
+        "Placeholders non remplacés « X € » et « Y € » dans la colonne Montant du tableau financier : rédhibitoire pour un livrable client",
+        "Faute de concordance dans le sous-titre de la risk matrix : « clauses résolutoire » au lieu de « clauses résolutoires »",
+        "Grands vides verticaux entre les trois sections (respiration excessive, page basse dense en blanc)",
+        "Échelle de la timeline non proportionnelle aux durées réelles entre jalons",
+        "Absence de la footnote « Fondements » attendue sur la page",
+        "Pied de page en petit corps et gris clair, contraste limite"
+      ],
+      "verdict_page": "a_corriger",
+      "justification": "La mise en page est propre, lisible et sans chevauchement, mais le tableau financier affiche encore les placeholders « X € » et « Y € » au lieu des montants réels, ce qui rend la page inexploitable pour le client en l'état."
+    },
+    {
+      "page": 5,
+      "zones": [
+        {
+          "zone": "En-tête « REVUE · PAGE 5 »",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Titre principal « CONTRAT TYPE DE LOCATION OU DE COLOCATION DE LOGEMENT NU »",
+          "lisibilite": 9
+        },
+        {
+          "zone": "Sous-titre « Fondements juridiques : articles du corpus mobilisés pour cette analyse » (sous le titre)",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Label de section « Fondements juridiques... » (doublon au-dessus de la liste)",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Liste des 6 articles du Code civil (fondements)",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Footnote « Régime applicable non couvert par le corpus... »",
+          "lisibilite": 6
+        },
+        {
+          "zone": "Pied de page « Confidentiel — Analyse générée... » + pagination 5/5",
+          "lisibilite": 8
+        },
+        {
+          "zone": "Chips de risque",
+          "lisibilite": 0,
+          "note": "absentes de la page"
+        },
+        {
+          "zone": "Résumé / sections d'analyse",
+          "lisibilite": 0,
+          "note": "absentes : la page ne contient que les fondements"
+        }
+      ],
+      "texte_tronque": [
+        "« ...la fourniture de biens ou la prestation… » (art. 1127-1 coupé par une ellipse)",
+        "« ...une personne dite \" promoteur… » (art. 1831-1 coupé, guillemet orphelin)",
+        "« ...sont soumis à des règles générales, qui sont… » (art. 1105 coupé)",
+        "« ...1° D'user de la chose louée raisonnablement… » (art. 1728 coupé)",
+        "« ...et par le défaut respectif du bailleur… » (art. 1741 coupé)",
+        "« ...ou des obligations imposées par la loi… » (art. 639 coupé)",
+        "« document non signable en l'état · 3 » — le « 3 » final est orphelin, la phrase de la footnote semble coupée (probablement « 3 risques » ou « 3 anomalies »)"
+      ],
+      "diagrammes": [],
+      "chiffres_visibles": [
+        "art. 1127-1",
+        "art. 1831-1",
+        "art. 1105",
+        "art. 1728",
+        "art. 1741",
+        "art. 639",
+        "loi n° 89-462 du 6 juillet 1989",
+        "36 champs à compléter",
+        "« · 3 » (orphelin en fin de footnote)",
+        "5 / 5"
+      ],
+      "charges_cognitives": "En 10 secondes, un client non-juriste retient uniquement : (1) cette page liste des articles du Code civil censés fonder l'analyse, sans expliquer leur lien avec son contrat ; (2) l'avertissement que le bail d'habitation (loi de 1989) n'est pas couvert par le corpus et que le modèle est non rempli (36 champs), donc non signable. Aucune conclusion, aucun risque, aucun chiffre du contrat : la page est une annexe de références, pas une analyse lisible.",
+      "defauts": [
+        "Sous-titre « Fondements juridiques : articles du corpus mobilisés pour cette analyse » dupliqué deux fois (sous le titre ET au-dessus de la liste) : redondance flagrante",
+        "Environ 60-65 % de la page est vide (grand blanc entre le titre et la liste, puis entre la liste et la footnote) : composition déséquilibrée, contenu flottant au centre",
+        "Les 6 extraits d'articles sont tronqués par des ellipses en plein milieu de phrase : contenu inexploitable pour un non-juriste",
+        "Footnote terminée par un « · 3 » orphelin : texte coupé en fin de ligne",
+        "Guillemet double non fermé dans l'extrait art. 1831-1 (« personne dite \" promoteur… »)",
+        "Aucun visuel, aucune chip de risque, aucune mise en évidence : page 5/5 sans valeur ajoutée graphique",
+        "Footnote en corps très petit et gris clair : contraste faible pour l'avertissement le plus important de la page (non-signabilité)",
+        "Écart vertical anormal entre le bloc titre et le bloc liste laissant un vide non justifié"
+      ],
+      "verdict_page": "a_corriger — page structurellement incomplète : sous-titre dupliqué, ~60 % de blanc, les six fondements tronqués par des ellipses, footnote coupée (« · 3 » orphelin) et l'avertissement critique (document non signable) noyé dans un petit texte à faible contraste."
+    }
+  ],
+  "synthesis": {
+    "verdict_folio": "a_corriger",
+    "defauts_majeurs": [
+      {
+        "rang": 1,
+        "pages": [
+          4
+        ],
+        "defaut": "Placeholders « X € » et « Y € » laissés dans la colonne Montant du tableau « Conditions financières détaillées »",
+        "impact": "Données financières centrales absentes : livrable client inexploitable en l'état, rédhibitoire"
+      },
+      {
+        "rang": 2,
+        "pages": [
+          3
+        ],
+        "defaut": "Diagramme de flux trompeur : seule la branche « Annexes » mène à « Entrée en vigueur », les branches Paiement, Garanties et Clause résolutoire sont des impasses visuelles ; nœud « Conditions suspensives » mis en évidence sans légende",
+        "impact": "Le non-juriste retient une logique contractuelle fausse (seules les annexes conditionneraient l'entrée en vigueur)"
+      },
+      {
+        "rang": 3,
+        "pages": [
+          5
+        ],
+        "defaut": "Les 6 extraits d'articles du Code civil tronqués par des ellipses en pleine phrase + footnote coupée (« · 3 » orphelin) + guillemet non fermé (art. 1831-1)",
+        "impact": "Contenu juridique inexploitable, crédibilité de l'analyse entamée"
+      },
+      {
+        "rang": 4,
+        "pages": [
+          5
+        ],
+        "defaut": "Avertissement critique « document non signable, 36 champs à compléter » noyé dans un corps très petit, gris clair, à faible contraste",
+        "impact": "L'information la plus importante pour le client risque de ne pas être lue"
+      },
+      {
+        "rang": 5,
+        "pages": [
+          1,
+          4
+        ],
+        "defaut": "Incohérence de comptage et de sévérité des risques : page 1 signale 2 risques Élevé (clause résolutoire, conditions financières), page 4 n'en affiche qu'1 Élevé (clause résolutoire) et rétrograde garanties/honoraires en Modéré ; le « · 3 » orphelin de la page 5 (probablement « 3 risques ») n'est confirmé nulle part",
+        "impact": "Le client ne peut pas savoir combien de risques élevés pèsent réellement sur son contrat"
+      },
+      {
+        "rang": 6,
+        "pages": [
+          3,
+          4,
+          5
+        ],
+        "defaut": "Grands vides verticaux non justifiés (jusqu'à ~60 % de blanc page 5, tiers supérieur vide page 3), rythme vertical irrégulier aussi pages 1-2",
+        "impact": "Composition déséquilibrée, contenu flottant, impression de document inachevé"
+      },
+      {
+        "rang": 7,
+        "pages": [
+          2,
+          5
+        ],
+        "defaut": "Redondances non justifiées : alerte « Affirmations non vérifiées » doublée page 2 (chip flottante + rappel rouge), sous-titre « Fondements juridiques… » dupliqué page 5",
+        "impact": "Bruit visuel, dilution du signal d'alerte"
+      },
+      {
+        "rang": 8,
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "defaut": "Défauts transversaux de forme : « OVERVIEW » en anglais (p.3), accord fautif « clauses résolutoire » (p.4), marqueurs de risque minuscules différenciés uniquement par la couleur (illisibles en N&B ou pour un daltonien), footnotes/en-têtes gris clair à contraste limite, timeline non proportionnelle aux durées réelles (p.4)",
+        "impact": "Accessibilité et professionnalisme du livrable dégradés"
+      }
+    ],
+    "chiffres_verifies": {
+      "coherents": [
+        {
+          "chiffre": "1er janvier 2025 (entrée en vigueur)",
+          "pages": [
+            1,
+            2
+          ],
+          "coherence": "Cité 3 fois, identique partout"
+        },
+        {
+          "chiffre": "3 ou 6 ans (durée minimale du bail)",
+          "pages": [
+            1
+          ],
+          "coherence": "Unique, non contredit ailleurs"
+        },
+        {
+          "chiffre": "Dépôt de garantie = 1 mois de loyer hors charges",
+          "pages": [
+            2,
+            4
+          ],
+          "coherence": "Cohérent entre le texte (p.2) et le tableau (p.4)"
+        },
+        {
+          "chiffre": "Décret n° 2023-796 du 18 août 2023",
+          "pages": [
+            2
+          ],
+          "coherence": "Unique, non contredit"
+        },
+        {
+          "chiffre": "Code civil art. 1105",
+          "pages": [
+            1,
+            2,
+            5
+          ],
+          "coherence": "Cité comme fondement aux pages 1-2 et listé page 5"
+        },
+        {
+          "chiffre": "Séquence J0 → J+60 → J+180 → J+365",
+          "pages": [
+            3,
+            4
+          ],
+          "coherence": "Ordre des jalons cohérent avec le diagramme de flux (Signature → Conditions suspensives → Clôture → Entrée en vigueur), mais échelle non proportionnelle et non rattachée au 1er janvier 2025"
+        },
+        {
+          "chiffre": "36 champs à compléter / non signable",
+          "pages": [
+            5
+          ],
+          "coherence": "Unique, cohérent en interne avec l'avertissement"
+        },
+        {
+          "chiffre": "Pagination 1/5 → 5/5",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "coherence": "Séquence complète et continue"
+        }
+      ],
+      "incoherents_ou_manquants": [
+        {
+          "chiffre": "Comptage des risques",
+          "pages": [
+            1,
+            4,
+            5
+          ],
+          "probleme": "2 Élevé (p.1) vs 1 Élevé + 2 Modéré (p.4) ; « · 3 » orphelin (p.5) non corroboré"
+        },
+        {
+          "chiffre": "X € (loyer mensuel) et Y € (charges récupérables)",
+          "pages": [
+            4
+          ],
+          "probleme": "Placeholders jamais remplacés : les montants du contrat sont absents de tout le folio"
+        },
+        {
+          "chiffre": "Extraits des art. 1127-1, 1831-1, 1728, 1741, 639",
+          "pages": [
+            5
+          ],
+          "probleme": "Tronqués par des ellipses : vérification impossible"
+        }
+      ]
+    },
+    "ce_que_le_client_retient": [
+      "Il s'agit de l'analyse d'un contrat type de location/colocation de logement nu, en vigueur au 1er janvier 2025, pour une durée minimale de 3 ou 6 ans.",
+      "Le risque n°1 est la clause résolutoire (résiliation de plein droit en cas d'impayé), signalée en rouge ; le dépôt de garantie est plafonné à 1 mois de loyer hors charges.",
+      "Le contrat suit un cycle d'environ un an (signature → conditions suspensives → clôture → entrée en vigueur à J+365) et c'est un modèle non rempli (36 champs), donc non signable en l'état."
+    ],
+    "action_unique": "Page 4 : remplacer les placeholders « X € » et « Y € » du tableau « Conditions financières détaillées » par les montants réels du contrat (en cohérence avec le dépôt de garantie déjà chiffré page 2 : 1 mois de loyer hors charges) — sans ces montants, le livrable client est inexploitable."
+  },
+  "render": {
+    "pages": 5,
+    "dropped_sections": []
+  }
+}

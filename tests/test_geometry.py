@@ -1016,3 +1016,22 @@ def test_edge_paths_never_cross_intermediate_nodes():
                 assert not (q2[0] < ax < q2[0] + q2[2]
                             and max(ay, by) > q2[1] and min(ay, by) < q2[1] + q2[3]), \
                     "edge path crosses the intermediate node box"
+
+
+def test_timeline_compound_offset_sorts_before_round_date():
+    """Iteration_04 vision QA (bail_02 p5): "J+9 ans − 6 mois" (congé donné
+    6 mois AVANT l'échéance) was rendered AFTER "J+9 ans" because the J-regex
+    only accepted single terms — a chronology inversion on a legal deadline
+    is the one visual defect that can cost a right. Compound signed offsets
+    now parse and sum."""
+    from svg_renderer import _dg_timeline
+    spec = {"type": "timeline", "milestones": [
+        {"date": "J0", "label": "Signature"},
+        {"date": "J+9 ans", "label": "Fin du bail"},
+        {"date": "J+9 ans − 6 mois", "label": "Notice de congé"},
+    ]}
+    _h, svg = _dg_timeline(spec)
+    order = [svg.index("Signature"), svg.index("Notice de con"),
+             svg.index("Fin du bail")]
+    assert order == sorted(order), \
+        "notice de congé (J+9 ans − 6 mois) must render BEFORE fin du bail (J+9 ans)"
