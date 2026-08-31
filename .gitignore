@@ -59,3 +59,7 @@ temp_upload.pdf
 # OS metadata
 .DS_Store
 Thumbs.db
+
+# Private AI-session dumps (kept locally, never publish)
+continuing-legal-design-project-session.json
+critical-project-review-for-production-readiness.json
