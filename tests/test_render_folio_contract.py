@@ -237,18 +237,48 @@ def test_section_unverified_mark_renders_once():
     right-aligned on the title AND under the bullets — reading as a rendering
     bug. The verdict is drawn once per section."""
     from svg_renderer import render_folio
+    # a DOWNGRADED RULE (P3 repair): sources stripped, kind declassified —
+    # the red alarm stays (a legal effect that could not be verified)
     res = {"mode": "contract", "title": "T", "summary": "",
            "sections": [{"title": "Garanties",
                          "text": "Le vendeur garantit la chose.",
                          "key_points": ["Point un"],
                          "claims": [{"text": "Garantie X.", "sources": [],
                                      "quote": "", "kind": None,
+                                     "repair": {"action": "downgrade",
+                                                "failed_sources": ["L1"],
+                                                "failed_kind": "obligation"},
                                      "supported": False, "cited": []}]}],
            "risk_chips": [], "overview_flowchart": None, "visuals": [],
            "citations": [], "retrieved_articles": []}
     pages, _, _ = render_folio(res)
     n_marks = pages[0].count("Affirmations non vérifiées")
     assert n_marks == 1, f"expected 1 unverified mark, found {n_marks}"
+
+
+def test_unsourced_facts_get_quiet_note_not_red_alarm():
+    """P5: a section of plain unsourced FACT claims (18/25 on the real SPA)
+    rendered the same red alarm as a failed legal verification — alarm
+    fatigue buried the real signal. Facts get a quiet gray note; the red
+    'Affirmations non vérifiées' tag is reserved for failed verification."""
+    from svg_renderer import render_folio
+    res = {"mode": "contract", "title": "T", "summary": "",
+           "sections": [{"title": "Parties",
+                         "text": "Les parties sont identifiées.",
+                         "key_points": [],
+                         "claims": [{"text": "Les parties sont identifiées "
+                                          "comme le Cédant et le Cessionnaire.",
+                                     "sources": [], "quote": "",
+                                     "kind": "condition", "supported": False,
+                                     "cited": []}]}],
+           "risk_chips": [], "overview_flowchart": None, "visuals": [],
+           "citations": [], "retrieved_articles": []}
+    pages, _, _ = render_folio(res)
+    p1 = pages[0]
+    assert "Affirmations non vérifiées" not in p1, \
+        "unsourced facts must not raise the red alarm"
+    assert "Faits du contrat énoncés sans référence de clause" in p1, \
+        "the quiet gray note must explain the state"
 
 
 def test_section_title_double_numbering_stripped():

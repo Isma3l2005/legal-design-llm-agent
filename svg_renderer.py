@@ -122,6 +122,7 @@ L10N = {
         "cites_failed": "CITATIONS NON VÉRIFIÉES — ne pas diffuser",
         "basis_label": "Fondement",
         "claim_unverified": "Affirmations non vérifiées",
+        "facts_unsourced": "Faits du contrat énoncés sans référence de clause",
         "tag_partial": "Partiellement vérifié",
         "numbers_flagged": "{n} chiffre(s)/délai(s) à vérifier — voir la vue interactive",
         "template_warning": "MODÈLE NON REMPLI — {n} champs à compléter : document non signable en l'état",
@@ -173,6 +174,7 @@ L10N = {
         "cites_failed": "CITATIONS NOT VERIFIED — do not distribute",
         "basis_label": "Legal basis",
         "claim_unverified": "Claims not verified",
+        "facts_unsourced": "Contract facts stated without a clause reference",
         "tag_partial": "Partially verified",
         "numbers_flagged": "{n} figure(s)/deadline(s) to verify — see the interactive view",
         "template_warning": "UNFILLED TEMPLATE — {n} fields to complete: not signable as is",
@@ -675,19 +677,37 @@ def _draw_section(n, sec, y_start, lang="fr"):
             if ref and ref not in cited_refs:
                 cited_refs.append(ref)
     sourced_claims = [c for c in claims if c.get("sources")]
+    # A downgraded RULE (P3 repair) is a legal effect whose verification
+    # FAILED — it must keep the red alarm even though its sources were
+    # stripped; a plain unsourced FACT is a restatement without a pinpoint —
+    # a quiet gray note, never the alarm (alarm fatigue buries the signal).
+    _failed = any(
+        (c.get("repair") or {}).get("action") == "downgrade" for c in claims)
     if sourced_claims and all(c.get("supported") for c in sourced_claims):
-        mark, mark_color = None, None
+        mark, mark_color = (None, None)
     elif sourced_claims and any(c.get("supported") for c in sourced_claims):
-        mark, mark_color = _l10n(lang, "tag_partial"), "#8A5A00"
+        mark, mark_color = (_l10n(lang, "tag_partial"), "#8A5A00")
+    elif sourced_claims or _failed:
+        mark, mark_color = (_l10n(lang, "claim_unverified"), P["bad"])
     elif claims:
-        mark, mark_color = _l10n(lang, "claim_unverified"), P["bad"]
+        mark, mark_color = ("facts_quiet", P["mute"])
     else:
-        mark, mark_color = None, None
+        mark, mark_color = (None, None)
 
     # Vision QA (iteration 03): legal references must never be cut by an
     # ellipsis — wrap the basis to two lines instead (height follows).
     basis_lines = _wrap(f"{' · '.join(cited_refs[:4])}", 10, CW)[:2] if cited_refs else []
-    basis_h = (14 + 14 * len(basis_lines)) if basis_lines else 0
+    # quiet gray note: the section's claims are contract facts stated
+    # WITHOUT a clause reference — information, not alarm (P5: the red flood
+    # on unsourced facts buried the genuinely unverifiable rules)
+    _quiet_facts = (mark == "facts_quiet")
+    if _quiet_facts and not basis_lines:
+        basis_lines = [_l10n(lang, "facts_unsourced")]
+        basis_h = 14
+    elif basis_lines:
+        basis_h = 14 + 14 * len(basis_lines)
+    else:
+        basis_h = 0
     title_h = 28
     h = title_h + 16 * 1 + 18 * len(pl) + 6 + sum(len(l) for l in bl) * 20 + basis_h + 14
     # The folio numbers sections itself ("04 — …") — strip the model's own
@@ -709,7 +729,7 @@ def _draw_section(n, sec, y_start, lang="fr"):
         # Hairline under the section title
         _line(MG, y_start + 20, MG + CW, y_start + 20, stroke=P["rule"], sw=0.75),
     ]
-    if mark:
+    if mark and mark != "facts_quiet":
         # Unverified / partial tag, right-aligned on the title line — drawn
         # warning triangle (the ⚠ codepoint was tofu in cairo).
         els.append(_t(MG + CW - 13, y_start + 11, _truncate(mark, 40), 10, mark_color,
@@ -731,7 +751,10 @@ def _draw_section(n, sec, y_start, lang="fr"):
     # Per-section legal basis: the articles the section's claims actually cite
     # (resolved from verified span ids) — real grounding, not pass-through.
     if basis_h:
-        if basis_lines:
+        if _quiet_facts and not cited_refs:
+            els.append(_t(MG + 2, yy + 12, basis_lines[0], 9.5, P["mute"],
+                          italic=True))
+        elif basis_lines:
             # wrapped, full references — no ellipsis on a legal citation
             els.append(_t(MG + 2, yy + 12, f"{_l10n(lang, 'basis_label')} — {basis_lines[0]}",
                           10, P["law"], SERIF, italic=True))

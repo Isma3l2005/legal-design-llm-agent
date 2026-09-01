@@ -994,9 +994,12 @@ REGLES METIER
      DES CLAUSES est absent du contexte, laisse "sources": []. Jamais un
      identifiant absent du contexte;
    - "quote": UNE phrase copiee MOT POUR MOT depuis l'un des articles cites
-     (pas une paraphrase). Si aucune phrase du contexte n'appuie
-     l'affirmation, laisse "sources": [] et "quote": "" — l'affirmation sera
-     marquee "non verifiee" plutot qu'inventee;
+     (pas une paraphrase);
+   - OBLIGATOIRE pour un FAIT (duree|montant|condition): la claim cite la
+     clause du contrat d'ou elle vient — "sources": ["Cx"] + "quote" copiee
+     MOT POUR MOT de CETTE CLAUSE (l'index des clauses est fourni: sers-t'en
+     systématiquement). Ne laisse "sources": [] QUE pour une claim "risque"
+     (jugement) qui ne reprend aucune donnee du contrat;
    - "kind": obligation | interdiction | duree | montant | condition | risque.
      Une claim "duree"/"montant" qui reprend une donnee DU CONTRAT (duree du
      contrat, plafond contractuel) cite sa clause [Cx]; un article du corpus
@@ -1099,9 +1102,12 @@ REGLES
      MOT. Si l'INDEX DES CLAUSES est absent, laisse "sources": []. Jamais un
      identifiant absent de l'index;
    - "quote": UNE phrase copiee MOT POUR MOT depuis l'article ou la clause
-     cité(e) (pas une paraphrase). Si aucune phrase de l'index n'appuie
-     l'affirmation, laisse "sources": [] et "quote": "" — l'affirmation sera
-     marquee "non verifiee" plutot qu'inventee;
+     cité(e) (pas une paraphrase);
+   - OBLIGATOIRE pour un FAIT (duree|montant|condition): la claim cite la
+     clause dont elle vient — "sources": ["Cx"] + "quote" copiée MOT POUR
+     MOT de CETTE CLAUSE (l'index des clauses est fourni, sers-t'en
+     systématiquement). Ne laisse "sources": [] QUE pour une claim "risque"
+     (jugement) qui ne reprend aucune donnée du contrat;
    - "kind": obligation | interdiction | duree | montant | condition | risque.
      Une claim "duree"/"montant" qui reprend une donnee DU CONTRAT cite sa
      clause [Cx]; un article du corpus ([Lx]) n'est requis que pour une REGLE

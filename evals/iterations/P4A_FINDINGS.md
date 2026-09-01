@@ -516,3 +516,24 @@ bizarre.
 - Tests recalés sur la nouvelle métrique de wrap (clés de première ligne
   par préfixe, fixture du cascade-test durcie 24+16 lignes). 205 verts ;
   2 tests Qdrant toujours verrouillés par le process tiers (PID 5175).
+
+## 14. P5-ter — hiérarchie d'alerte (le « trop d'Affirmations non vérifiées »)
+
+Question utilisateur : pourquoi tant de rouge sur la SPA réelle ? Diagnostic
+sur les 25 claims : 18 faits émis SANS source ni quote (le schéma autorise),
+7 sourcées — toutes vérifiées. Zéro déclassement, zéro citation échouée.
+Le folio peignait donc des sections bénignes en rouge alarme : alarm
+fatigue — le vrai signal (une règle invérifiable) se noyait.
+
+- **Hiérarchie d'alerte** : rouge « Affirmations non vérifiées » réservé aux
+  VRAIS échecs (claims sourcées non vérifiées + règles déclassées P3,
+  détectées via `repair.action == "downgrade"`) ; note grise discrète
+  « Faits du contrat énoncés sans référence de clause » pour les faits sans
+  pinpoint. Sur la SPA : 0 rouge, 3 grises.
+- **Contenu (levier prompt)** : l'échappatoire « si aucune phrase ne
+  soutient l'affirmation, laisse sources vide » a été prise 18 fois —
+  remplacée par : un FAIT (duree|montant|condition) cite TOUJOURS sa clause
+  [Cx] avec quote mot pour mot (l'index des clauses est fourni) ;
+  `sources: []` ne vaut que pour un « risque » (jugement). À mesurer à la
+  prochaine itération (le grounding de la SPA devrait quitter 7/25).
+- Verrou Qdrant libéré (kill -9 du process tiers) : **208/208 tests verts**.
