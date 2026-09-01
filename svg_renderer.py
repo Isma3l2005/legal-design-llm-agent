@@ -98,7 +98,7 @@ L10N = {
         "en_clair": "EN CLAIR",
         "points_cles": "POINTS CLÉS",
         "fondements": "FONDEMENTS",
-        "overview_legend": "Le badge bleu de chaque case renvoie à la section correspondante du folio — liens actifs dans la version interactive.",
+        "overview_legend": "renvoie à la section correspondante du folio — liens actifs dans la version interactive.",
         "lvl_low": "Faible",
         "lvl_medium": "Modéré",
         "lvl_high": "Élevé",
@@ -150,7 +150,7 @@ L10N = {
         "en_clair": "IN PLAIN WORDS",
         "points_cles": "KEY POINTS",
         "fondements": "LEGAL BASIS",
-        "overview_legend": "The blue badge on each box links to the matching folio section — links active in the interactive view.",
+        "overview_legend": "links to the matching folio section — active in the interactive view.",
         "lvl_low": "Low",
         "lvl_medium": "Moderate",
         "lvl_high": "High",
@@ -2283,11 +2283,20 @@ def _build_overview_page(overview_spec, page, total, footnote_text=None, node_li
                 f'<g transform="translate({tx:.1f},{ty:.1f}) scale({scale:.3f})">{rendered}</g>'
             )
             diagram_bottom = ty + h * scale
-            # Overview legend (P5 v2): the §badges only help if the reader
-            # knows what they are — one quiet caption under the diagram.
+            # Overview legend (P5 v2): the badges only help if the reader
+            # sees one — the caption is LED BY the badge itself, drawn with
+            # an "X" placeholder: the legend IS the key (user request).
             if node_links and any(isinstance(v, dict) and v.get("sec")
                                   for v in node_links.values()):
-                els.append(_t(MG, diagram_bottom + 26,
+                _ly = diagram_bottom + 26
+                _bw, _bh = 30, 13
+                els.append(_rect(MG, _ly - 9.5, _bw, _bh, rx=4, fill=P["law"]))
+                els.append(f'<path d="M {MG + 5.5:.1f} {_ly - 6:.1f} '
+                           f'l 3.2 3 l -3.2 3" fill="none" '
+                           f'stroke="#FFF8F2" stroke-width="1.1"/>')
+                els.append(_t(MG + 19, _ly, "X", 8, "#FFF8F2",
+                              anchor="middle", bold=True))
+                els.append(_t(MG + _bw + 10, _ly,
                               _l10n(lang, "overview_legend"), 10, P["mute"],
                               italic=True))
                 diagram_bottom += 22

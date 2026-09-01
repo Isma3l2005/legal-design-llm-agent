@@ -474,3 +474,5 @@ def test_overview_nodes_carry_section_badge_and_detail():
     assert "450 000" in ov, "overview node must carry the section's key fact"
     assert "renvoie à la section correspondante" in ov, \
         "legend must explain the badges"
+    assert ">X</text>" in ov, \
+        "the legend must show the badge itself as the key (badge with X)"
