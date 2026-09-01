@@ -345,16 +345,24 @@ def test_placeholder_only_tables_are_dropped():
 def test_justify_words_stretches_to_full_measure():
     """The boxed RÉSUMÉ read as 'generated' with a ragged right edge; a legal
     document is justified. Non-final lines stretch to the full measure."""
-    from svg_renderer import _justify_words
-    # a line as _wrap actually produces it: a few chars short of the measure
-    line = "Le contrat prévoit la cession d'actions et le paiement"
-    assert len(line) < int(455 / (13 * 0.55))
+    from svg_renderer import _justify_words, _text_w, _wrap
+    # a line exactly as _wrap produces it from a real paragraph
+    para = ("Le contrat prévoit la cession d'actions d'une société, définit "
+            "le prix principal, les garanties, l'earn-out et le compte "
+            "d'escrow, impose des conditions suspensives, des obligations "
+            "post-clôture, une clause pénale et un cadre de responsabilité.")
+    line = _wrap(para, 13, 455)[0]
     xs = _justify_words(line, 13, 455)
     assert xs is not None and len(xs) > 2
-    char_w = 13 * 0.55
-    last_end = xs[-1][1] + len(xs[-1][0]) * char_w
-    assert abs(last_end - 455) <= char_w, f"line must fill the measure: {last_end}"
-    # gaps must be non-decreasing spacing, words in order
+    space_w = 0.30 * 13
+    gaps = len(xs) - 1
+    natural = sum(_text_w(w, 13) for w, _ in xs) + space_w * gaps
+    per_gap = (455 - natural) / gaps
+    assert 0 < per_gap <= 1.6 * space_w, \
+        f"stretch must stay fine and even: {per_gap:.2f}px per gap"
+    # words fill the measure exactly under the width-class model
+    last_end = xs[-1][1] + _text_w(xs[-1][0], 13)
+    assert abs(last_end - 455) <= 1.0, f"line must fill the measure: {last_end}"
     assert [w for w, _ in xs] == line.split()
 
 
@@ -431,6 +439,8 @@ def test_overview_nodes_carry_section_badge_and_detail():
                "edges": []}}
     pages, _, _ = render_folio(res)
     ov = pages[1] if len(pages) > 1 else pages[0]
-    assert "§01" in ov, "overview node must carry its section badge"
+    assert "§" not in ov, "no exotic section glyph — drawn badge only"
+    assert ">01</text>" in ov, "overview node must carry its section number badge"
     assert "450 000" in ov, "overview node must carry the section's key fact"
-    assert "renvoie à sa section" in ov, "legend must explain the badges"
+    assert "renvoie à la section correspondante" in ov, \
+        "legend must explain the badges"

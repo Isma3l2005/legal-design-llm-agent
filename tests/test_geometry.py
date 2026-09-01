@@ -797,7 +797,10 @@ def test_decision_tree_sibling_edges_do_not_cross():
     # Q3 (left parent) feeds Q4; Q5 (right parent) feeds O4. No crossing:
     # Q4 must sit LEFT of O4. (The bug rendered O4 left of Q4.) Labels are
     # wrapped, so key on the first line of each.
-    assert xs["Mise en demeure"] < xs["Pas de droit de"], \
+    # wrap-model dependent first lines: key by prefix, not by exact line
+    o4_x = next(x for k, x in xs.items() if k.startswith("Pas de droit de"))
+    q4_x = next(x for k, x in xs.items() if k.startswith("Mise en demeure"))
+    assert q4_x < o4_x, \
         "sibling edges cross: children order must follow parent order"
 
 

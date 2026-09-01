@@ -493,3 +493,26 @@ revu par l'utilisateur. Verdict : « pas fini ». Tout est corrigé, chaque fix
 Restes : deux tests Qdrant verrouillés par un process tiers (verrou
 `qdrant_data/.lock`, PID externe — environnemental, repassent verts dès que
 le verrou est libre).
+
+## 13. P5-suite — justification mesurée + badge sans glyphe (même journée)
+
+Retour utilisateur sur la première passe P5 : espacement inter-mots
+« weird » (le modèle de justification comptait des caractères uniformes —
+les lignes à lettres étroites recevaient un étirement énorme) et badge « § »
+bizarre.
+
+- **Justification mesurée** : classes de largeur par caractère (i/l/t
+  étroits 0.335, m/w larges 0.92, capitales 0.73, espace 0.30 — calibré sur
+  un rendu Helvetica mesuré), étirement = petit reliquat par gap, garde-fou
+  1.6 espace/gap (une ligne trop courte reste en naturel — jamais de
+  « gappy »). Le wrapper lui-même est recalibré (0.55 → 0.50 px/char, mesuré
+  0.47 réel) : c'est LUI qui laissait chaque ligne s'arrêter visiblement
+  avant la marge droite — la plainte initiale « ne s'étend pas jusqu'à la
+  limite droite » avait cette racine.
+- **Badge sans glyphe exotique** : « §03 » → badge navy « 03 › » avec
+  chevron DESSIN (leçon tofu : pas de glyphe hors ASCII+latin1), légende
+  réécrite (« Le badge bleu de chaque case renvoie à la section
+  correspondante »).
+- Tests recalés sur la nouvelle métrique de wrap (clés de première ligne
+  par préfixe, fixture du cascade-test durcie 24+16 lignes). 205 verts ;
+  2 tests Qdrant toujours verrouillés par le process tiers (PID 5175).

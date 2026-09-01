@@ -98,7 +98,7 @@ L10N = {
         "en_clair": "EN CLAIR",
         "points_cles": "POINTS CLÉS",
         "fondements": "FONDEMENTS",
-        "overview_legend": "Chaque case renvoie à sa section du folio (§NN) — liens actifs dans la version interactive.",
+        "overview_legend": "Le badge bleu de chaque case renvoie à la section correspondante du folio — liens actifs dans la version interactive.",
         "lvl_low": "Faible",
         "lvl_medium": "Modéré",
         "lvl_high": "Élevé",
@@ -149,7 +149,7 @@ L10N = {
         "en_clair": "IN PLAIN WORDS",
         "points_cles": "KEY POINTS",
         "fondements": "LEGAL BASIS",
-        "overview_legend": "Each box links to its folio section (§NN) — links active in the interactive view.",
+        "overview_legend": "The blue badge on each box links to the matching folio section — links active in the interactive view.",
         "lvl_low": "Low",
         "lvl_medium": "Moderate",
         "lvl_high": "High",
@@ -382,27 +382,56 @@ def _fleuron(x, y):
             f'{r[:-2]} transform="rotate(90)"/>'
             f'{r[:-2]} transform="rotate(135)"/></g>')
 
+# Width classes for the justification model (P5 fix: a uniform char count
+# made narrow-char lines stretch with huge word gaps — "weird spacing").
+# Approximate Helvetica metrics; the stretch is the small REMAINDER left
+# after a measured line width, so gaps stay fine and even.
+_CHAR_NARROW = set("iljtI.,;:'!|()[]f")
+_CHAR_WIDE = set("mwMW@")
+
+
+def _text_w(text, fs, fam=SANS):
+    """Estimated rendered width of a string (px)."""
+    narrow, wide = ("Georgia" in fam), False
+    w = 0.0
+    for c in str(text):
+        if c == " ":
+            w += 0.30 * fs
+        elif c in _CHAR_NARROW:
+            w += (0.36 if narrow else 0.335) * fs
+        elif c in _CHAR_WIDE:
+            w += 0.92 * fs
+        elif c.isupper():
+            w += (0.69 if narrow else 0.73) * fs
+        else:
+            w += (0.59 if narrow else 0.54) * fs
+    return w
+
+
 def _justify_words(line, fs, max_w, fam=SANS):
     """Word x-offsets (px) that stretch a line to the full measure — justified
-    text, the typographic norm for an acte (the client reads a ragged-right
-    boxed paragraph as generated, not typeset). Returns None when the line
-    must stay ragged: single word, already-full line, or the paragraph's last
-    line (caller's responsibility). Same char-width model as _wrap, so the
-    stretch stays consistent with the wrap points."""
+    text, the typographic norm for an acte. The stretch is computed on
+    MEASURED word widths (width classes), not char counts: the extra space
+    per gap stays small and even. Returns None when the line must stay
+    ragged: single word, line already at/over the measure, or a stretch that
+    would exceed ~1.6 space widths per gap (a too-short line looks gappy —
+    the user's "weird spacing")."""
     words = str(line).split()
     if len(words) < 2:
         return None
-    char_w = fs * (0.60 if "Georgia" in fam else 0.55)
-    mc = max(8, int(max_w / char_w))
-    slack = mc - len(line)
-    if slack <= 0:
-        return None
+    space_w = 0.30 * fs
     gaps = len(words) - 1
-    extra = slack / gaps
+    natural = sum(_text_w(w, fs, fam) for w in words) + space_w * gaps
+    stretch = max_w - natural
+    if stretch <= 0:
+        return None
+    per_gap = stretch / gaps
+    if per_gap > 1.6 * space_w:
+        return None
     out, cur = [], 0.0
     for w in words:
-        out.append((w, cur * char_w))
-        cur += len(w) + 1 + extra
+        out.append((w, cur))
+        cur += _text_w(w, fs, fam) + space_w + per_gap
     return out
 
 
@@ -441,7 +470,12 @@ def _wrap_footnote(text, fs, max_w):
 
 
 def _wrap(text, fs, max_w, fam=SANS):
-    char_w = fs * 0.60 if "Georgia" in fam else fs * 0.55
+    # Calibrated against rendered Helvetica (measured 2026-09-01: a 31-char
+    # string at 14px spans 205px = 0.47px/char real). The old 0.55 left every
+    # line visibly short of the right margin ("ne s'étend pas jusqu'à la
+    # limite droite"). 0.50 stays a hair conservative: lines fill the
+    # measure without ever overflowing it.
+    char_w = fs * 0.55 if "Georgia" in fam else fs * 0.50
     mc = max(8, int(max_w / char_w))
 
     words = []
@@ -981,10 +1015,16 @@ def _dg_flowchart(spec, node_links=None):
                               start_y + len(lines) * 14 + 2 + di * 11,
                               dl, 8.5, P["mute"], anchor="middle", italic=True))
             if _sec_no:
-                bw_badge, bh_badge = 26, 13
-                els.append(_rect(x + 6, y + 5, bw_badge, bh_badge, rx=4,
+                # number badge with a DRAWN chevron — no exotic glyph (the
+                # tofu lesson): "03 ›" reads as "go to section 03"
+                bw_badge, bh_badge = 30, 13
+                bx, by = x + 6, y + 5
+                els.append(_rect(bx, by, bw_badge, bh_badge, rx=4,
                                  fill=P["law"]))
-                els.append(_t(x + 6 + bw_badge // 2, y + 5 + 9.5, f"§{_sec_no:02d}",
+                els.append(f'<path d="M {bx + 5.5:.1f} {by + 3.5:.1f} '
+                           f'l 3.2 3 l -3.2 3" fill="none" '
+                           f'stroke="#FFF8F2" stroke-width="1.1"/>')
+                els.append(_t(bx + 19, by + 9.5, f"{_sec_no:02d}",
                               8, "#FFF8F2", anchor="middle", bold=True))
         else:
             label = _label_clean(node_map[nid].get("label", ""), 48)

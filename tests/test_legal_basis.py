@@ -146,11 +146,11 @@ def test_legal_basis_present_and_page_governor_respected():
 
 # ── 5. trimming: strip still appears, popped visual is dropped ──────────
 def test_strip_trims_last_visual_page_and_reports_drop():
-    # A = block 498 (10 tall rows), B = block 338 (6 tall rows); packed
-    # together they sum to 836 <= USABLE(862), but with the strip (rh=76)
-    # they would reach 912 > 862 — so the cascade must pop the lower-priority B.
-    visual_a = _table_visual(10, 3, "cell " * 20, priority=1)
-    visual_b = _table_visual(6, 3, "cell " * 20, priority=2)
+    # A and B must TOGETHER overflow the visuals budget so the cascade pops
+    # the lower-priority B (P5: denser wrap shrank table rows — 24+16 rows
+    # guarantee the overflow at any wrap density).
+    visual_a = _table_visual(24, 3, "cell " * 20, priority=1)
+    visual_b = _table_visual(16, 3, "cell " * 20, priority=2)
     result = {
         "mode": "contract",
         "title": "Contrat de prestation de services",
@@ -159,7 +159,7 @@ def test_strip_trims_last_visual_page_and_reports_drop():
         # fills review => strip cannot sit there (P4b note: the compacted
         # basis slot — B2 — made sections shorter; 8 sections now needed to
         # truly fill the review pages)
-        "sections": _full_review_sections() + _full_review_sections()[:3],
+        "sections": _full_review_sections() * 2,
         "overview_flowchart": None,
         "visuals": [visual_a, visual_b],
         "retrieved_articles": _articles(),
@@ -170,7 +170,7 @@ def test_strip_trims_last_visual_page_and_reports_drop():
     assert "Fondements juridiques" in joined
     # The lower-priority visual B (6 rows) was popped and reported
     assert any(_as_dict(d).get("spec", {}).get("rows") is not None
-               and len(_as_dict(d)["spec"]["rows"]) == 6 for d in dropped), \
+               and len(_as_dict(d)["spec"]["rows"]) == 16 for d in dropped), \
         "the trimmed visual must appear in the returned dropped list"
     assert len(pages) <= S.CAPS["max_total_pages"], \
         f"governor cap violated: {len(pages)} > {S.CAPS['max_total_pages']}"
