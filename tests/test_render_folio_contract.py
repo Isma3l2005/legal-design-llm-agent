@@ -337,3 +337,100 @@ def test_placeholder_only_tables_are_dropped():
     pages, dropped = pack_visuals([good, ph])
     assert len(pages) == 1 and len(pages[0]) == 1
     assert dropped == [ph]
+
+
+# ── P5: mise en page naturelle — justification, overview v2, guard-linked  ──
+#    visual omission (user review of review_cession_01, 2026-09-01)
+
+def test_justify_words_stretches_to_full_measure():
+    """The boxed RÉSUMÉ read as 'generated' with a ragged right edge; a legal
+    document is justified. Non-final lines stretch to the full measure."""
+    from svg_renderer import _justify_words
+    # a line as _wrap actually produces it: a few chars short of the measure
+    line = "Le contrat prévoit la cession d'actions et le paiement"
+    assert len(line) < int(455 / (13 * 0.55))
+    xs = _justify_words(line, 13, 455)
+    assert xs is not None and len(xs) > 2
+    char_w = 13 * 0.55
+    last_end = xs[-1][1] + len(xs[-1][0]) * char_w
+    assert abs(last_end - 455) <= char_w, f"line must fill the measure: {last_end}"
+    # gaps must be non-decreasing spacing, words in order
+    assert [w for w, _ in xs] == line.split()
+
+
+def test_summary_and_section_text_are_justified():
+    from svg_renderer import render_folio
+    res = {"mode": "contract", "title": "T", "summary":
+           "Le contrat prévoit la cession d'actions d'une société, définit "
+           "le prix principal, les garanties, l'earn-out et le compte "
+           "d'escrow, impose des conditions suspensives et une clause "
+           "pénale forfaitaire en cas d'infraction aux obligations.",
+           "sections": [{"title": "Objet", "text":
+                         "Le Cédant cède la pleine propriété des Actions "
+                         "libres de tout droit, charge ou sûreté, et "
+                         "garantit l'absence d'éviction au profit du "
+                         "bénéficiaire de la cession.", "key_points": [],
+                         "claims": []}],
+           "risk_chips": [], "overview_flowchart": None, "visuals": [],
+           "citations": [], "retrieved_articles": []}
+    pages, _, _ = render_folio(res)
+    # justified = several word-level <text> on the same y (x varies, y repeats)
+    p1 = pages[0]
+    same_y = [m for m in re.findall(r'<text x="([\d.]+)" y="([\d.]+)"', p1)]
+    from collections import Counter
+    ys = Counter(round(float(y)) for _, y in same_y)
+    assert ys.most_common(1)[0][1] >= 2, \
+        "at least one line must be drawn word-by-word (justified)"
+
+
+def test_warning_matched_visual_is_omitted_and_footnote_recomputed():
+    """The waterfall on a ZERO-amount template carried invented figures
+    (1 000 000 €…) — caught by the number guard but previously only WARNED.
+    With compact annexes it would come back: a visual whose figures the
+    guard flagged as absent from the source is OMITTED, and the footnote's
+    flagged-figures count is recomputed on shipped content."""
+    from svg_renderer import render_folio
+    res = {"mode": "contract", "title": "T", "summary": "S.",
+           "sections": [{"title": "Prix", "text": "Le prix est fixé.",
+                         "key_points": [], "claims": []}],
+           "risk_chips": [], "overview_flowchart": None,
+           "visuals": [{"type": "table", "priority": 1,
+                        "spec": {"headers": ["Poste", "Montant"],
+                                 "rows": [["Prix principal", "1 000 000 €"],
+                                          ["Ajustement", "200 000 €"]]}}],
+           "number_warnings": [{"value": "1000000",
+                                "context": "chiffre du visuel (bars/value): 1000000"},
+                               {"value": "200000",
+                                "context": "chiffre du visuel (bars/value): 200000"}],
+           "citations": [], "retrieved_articles": []}
+    pages, dropped, _ = render_folio(res)
+    joined = "".join(pages)
+    assert "1000000" not in joined and "1 000 000" not in joined, \
+        "guard-flagged figures must never print"
+    assert any(d.get("type") == "table" for d in dropped)
+    assert "0 chiffre" not in joined  # recomputed, not stale
+
+
+def test_overview_nodes_carry_section_badge_and_detail():
+    """P5 overview v2: each mapped box shows a §NN badge linking to its
+    section and a detail line with the section's key fact — the overview
+    summarizes, it doesn't just name."""
+    from svg_renderer import render_folio
+    res = {"mode": "contract", "title": "T", "summary": "S.",
+           "sections": [{"title": "Prix et paiement",
+                         "text": "Le prix est de 450 000 euros.",
+                         "key_points": ["Prix 450 000 €"],
+                         "claims": [{"text": "Prix principal 450 000 €",
+                                     "kind": "montant", "sources": [],
+                                     "quote": "", "supported": False,
+                                     "cited": []}]}],
+           "risk_chips": [], "citations": [], "retrieved_articles": [],
+           "visuals": [],
+           "overview_flowchart": {
+               "nodes": [{"id": "A", "label": "Prix", "role": "action"}],
+               "edges": []}}
+    pages, _, _ = render_folio(res)
+    ov = pages[1] if len(pages) > 1 else pages[0]
+    assert "§01" in ov, "overview node must carry its section badge"
+    assert "450 000" in ov, "overview node must carry the section's key fact"
+    assert "renvoie à sa section" in ov, "legend must explain the badges"

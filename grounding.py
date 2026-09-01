@@ -344,7 +344,7 @@ def display_article(code: str, article: str) -> str:
       - everything else passes through ('1709', '17').
     """
     a = str(article or "").strip()
-    m = re.fullmatch(r"([LRA])(\d{3})(\d{1,3})", a)
+    m = re.fullmatch(r"([LRA])(\d{3})(\d{1,4})", a)
     if m:
         return f"{m.group(1)}. {m.group(2)}-{m.group(3)}"
     if re.fullmatch(r"\d{5,}", a):

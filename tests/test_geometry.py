@@ -613,7 +613,11 @@ def test_render_folio_surfaces_reference_articles():
     assert "art. 1240" in joined
 
 
-def test_sparse_page_distributes_space():
+def test_natural_flow_layout_no_stretch():
+    """P5, user verdict on the stretched-gap composition ("que les
+    paragraphes soient les uns après les autres, selon leur nombre et leur
+    taille, SANS override"): blocks flow top-aligned with a FIXED gap —
+    leftover space stays at the bottom like a typesetter would leave it."""
     import svg_renderer
     result = {
         "mode": "contract", "title": "Contrat", "subtitle": "s",
@@ -623,8 +627,11 @@ def test_sparse_page_distributes_space():
     }
     pages, _, _ = svg_renderer.render_folio(result)
     ys = [float(y) for y in re.findall(r'transform="translate\(0,(\d+)\)"', pages[0])]
-    assert ys and min(ys) > svg_renderer.USABLE_Y_TOP + 30, \
-        "an underfilled page must spread its blocks, not leave a void at the bottom"
+    assert ys and ys[0] == svg_renderer.USABLE_Y_TOP, \
+        "first block sits at the top of the content zone (no top gap)"
+    # second block: exactly first height + BLOCK_GAP — no stretch
+    assert abs(ys[1] - (ys[0] + 90 + svg_renderer.BLOCK_GAP)) <= 1, \
+        f"natural flow violated: {ys}"
 
 
 def test_overview_scales_up_small_graph():

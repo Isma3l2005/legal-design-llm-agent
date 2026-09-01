@@ -453,3 +453,43 @@ lgf_cns_01) puis double contrôle : vision LLM + relecture directe des PNG.
 sémantique du flowchart (Clôture → Renouvellement), légende du code couleur
 de risque, et le recul `gate_number_consistency` (10/18) dont les causes sont
 cataloguées au §10 (fenêtre de dérivation J+N, formats EN).
+
+---
+
+## 12. Ronde P5 — « mise en page naturelle » (retour utilisateur sur review_cession_01)
+
+Le folio sur une vraie SPA 7 pages (modèle vierge, 76 placeholders) a été
+revu par l'utilisateur. Verdict : « pas fini ». Tout est corrigé, chaque fix
+= test (suite : 205 verts) :
+
+- **Texte justifié** (le RÉSUMÉ en boîte + le corps des sections) — un ragged
+  right dans une boîte pleine largeur « sent le généré » ; `_justify_words`
+  étire chaque ligne pleine à la mesure (modèle de largeur identique à
+  `_wrap`), dernière ligne de paragraphe en naturel.
+- **Flux naturel, SANS override** — la « composition aérée » P4b (gaps
+  étalés jusqu'à 130px) est révoquée : `BLOCK_GAP = 28` fixe, blocs collés
+  l'un sous l'autre selon leur taille, blanc résiduel EN BAS (comme un
+  clerc le laisserait). La page 3 du folio cession est passée de 3 vides de
+  130-150px à un flux continu.
+- **Vue d'ensemble v2** — chaque boîte mappée porte : badge `§NN` (lien vers
+  l'ancre de section, actif en vue interactive), la ligne-fait la plus
+  TÉLÉGRAPHIQUE de la section (claim montant/duree/condition la plus courte,
+  sinon key point — plus de coupures « pendant 3 » en milieu de pensée),
+  et une légende sous le schéma. Le nœud grandit avec son contenu
+  (estimation ET rendu synchronisés — les deux passes se sont vues réserver
+  les lignes de détail).
+- **Omission garde-liée des visuels** — le waterfall de la SPA vierge
+  portait 1 000 000 € / 200 000 €… inventés (4 warnings). Auparavant omis
+  par BUDGET de page ; avec les gaps compacts il serait revenu. Désormais :
+  un visuel dont les chiffres sont flaggés absents du contrat est omis
+  DÉFINITIVEMENT, signalé en footnote, et le compte « chiffres à vérifier »
+  est recalculé sur le contenu SHIPPING (les 4 warnings du waterfall ne
+  qualifient plus un folio qui ne l'imprime pas). La ligne « Citations
+  vérifiées » (déplacée par le `insert(0)` du template warning) est préservée.
+- **Détails d'affichage** : « art. R. 225-1604 » (tirets réinsérés pour le
+  motif R.), extraits de citations — un chiffre romain « I. » n'est plus une
+  fin de phrase (« · I.[…] »).
+
+Restes : deux tests Qdrant verrouillés par un process tiers (verrou
+`qdrant_data/.lock`, PID externe — environnemental, repassent verts dès que
+le verrou est libre).

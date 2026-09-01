@@ -98,6 +98,7 @@ L10N = {
         "en_clair": "EN CLAIR",
         "points_cles": "POINTS CLÉS",
         "fondements": "FONDEMENTS",
+        "overview_legend": "Chaque case renvoie à sa section du folio (§NN) — liens actifs dans la version interactive.",
         "lvl_low": "Faible",
         "lvl_medium": "Modéré",
         "lvl_high": "Élevé",
@@ -148,6 +149,7 @@ L10N = {
         "en_clair": "IN PLAIN WORDS",
         "points_cles": "KEY POINTS",
         "fondements": "LEGAL BASIS",
+        "overview_legend": "Each box links to its folio section (§NN) — links active in the interactive view.",
         "lvl_low": "Low",
         "lvl_medium": "Moderate",
         "lvl_high": "High",
@@ -241,6 +243,18 @@ def _sentence_excerpt(s, max_chars):
     if len(s) <= max_chars:
         return s
     parts = re.split(r"(?<=[.;:!?])\s+", s)
+    # "I." / "II." enumeration headers ended the kept excerpt at the numeral
+    # ("art. L. 221-048 · I. […]" — a broken-looking citation). A bare roman
+    # numeral is a heading, not a sentence: glue it to what follows.
+    merged, k = [], 0
+    while k < len(parts):
+        if re.fullmatch(r"[IVX]{1,4}\.", parts[k]) and k + 1 < len(parts):
+            merged.append(parts[k] + " " + parts[k + 1])
+            k += 2
+        else:
+            merged.append(parts[k])
+            k += 1
+    parts = merged
     kept = ""
     for part in parts:
         cand = (kept + " " + part).strip()
@@ -367,6 +381,41 @@ def _fleuron(x, y):
             f'{r[:-2]} transform="rotate(45)"/>'
             f'{r[:-2]} transform="rotate(90)"/>'
             f'{r[:-2]} transform="rotate(135)"/></g>')
+
+def _justify_words(line, fs, max_w, fam=SANS):
+    """Word x-offsets (px) that stretch a line to the full measure — justified
+    text, the typographic norm for an acte (the client reads a ragged-right
+    boxed paragraph as generated, not typeset). Returns None when the line
+    must stay ragged: single word, already-full line, or the paragraph's last
+    line (caller's responsibility). Same char-width model as _wrap, so the
+    stretch stays consistent with the wrap points."""
+    words = str(line).split()
+    if len(words) < 2:
+        return None
+    char_w = fs * (0.60 if "Georgia" in fam else 0.55)
+    mc = max(8, int(max_w / char_w))
+    slack = mc - len(line)
+    if slack <= 0:
+        return None
+    gaps = len(words) - 1
+    extra = slack / gaps
+    out, cur = [], 0.0
+    for w in words:
+        out.append((w, cur * char_w))
+        cur += len(w) + 1 + extra
+    return out
+
+
+def _draw_justified(els, x0, y, line, fs, max_w, fill, fam=SANS, justify=True):
+    """Draw one line, justified when possible (all but the last paragraph
+    line — the caller passes justify=False there)."""
+    xs = _justify_words(line, fs, max_w, fam) if justify else None
+    if xs:
+        for w, dx in xs:
+            els.append(_t(x0 + dx, y, w, fs, fill))
+    else:
+        els.append(_t(x0, y, line, fs, fill))
+
 
 def _wrap_footnote(text, fs, max_w):
     """Segment-aware wrap for the honesty footnote: its items are joined by
@@ -633,8 +682,9 @@ def _draw_section(n, sec, y_start, lang="fr"):
                       bold=True, anchor="end"))
         els.append(_warn_icon(MG + CW - 6, y_start + 7, mark_color, r=5))
     yy = y_start + 36
-    for ln in pl:
-        els.append(_t(MG, yy, ln, 13, P["body"]))
+    for i, ln in enumerate(pl):
+        _draw_justified(els, MG, yy, ln, 13, CW - 20, P["body"],
+                        justify=(i < len(pl) - 1))
         yy += 18
     yy += 4
     for kp_lines in bl:
@@ -835,7 +885,11 @@ def _dg_flowchart(spec, node_links=None):
             if not lines:
                 lines = [""]
             node_lines[nid] = lines
-            node_h[nid] = max(BH, 20 + len(lines) * 14 + 8)
+            # the estimate must reserve the detail line too, or the layer
+            # height undershoots and tall boxes overlap their neighbours
+            _nl_est = node_links.get(nid)
+            _has_detail = isinstance(_nl_est, dict) and _nl_est.get("detail")
+            node_h[nid] = max(BH, 20 + (len(lines) + (2 if _has_detail else 0)) * 14 + 8)
     # Cumulative y-offset so heterogeneous layer heights never overlap.
     layer_y = {}
     cursor = 0
@@ -860,7 +914,9 @@ def _dg_flowchart(spec, node_links=None):
                 if not lines:
                     lines = [""]
                 node_lines[nid] = lines
-                node_h[nid] = max(BH, 20 + len(lines) * 14 + 8)
+                _nl = node_links.get(nid)
+                _has_detail = isinstance(_nl, dict) and _nl.get("detail")
+                node_h[nid] = max(BH, 20 + (len(lines) + (2 if _has_detail else 0)) * 14 + 8)
         for i, nid in enumerate(ns):
             positions[nid] = (start_x + i * (bw + GX), layer_y[lv], bw, lv_h)
 
@@ -880,7 +936,10 @@ def _dg_flowchart(spec, node_links=None):
             continue
         x, y, w, n_h = positions[nid]
         role = node_map[nid].get("role", "action")
-        href = node_links.get(nid)
+        _nl = node_links.get(nid)
+        href = _nl.get("href") if isinstance(_nl, dict) else _nl
+        detail = _nl.get("detail", "") if isinstance(_nl, dict) else ""
+        _sec_no = _nl.get("sec") if isinstance(_nl, dict) else None
         if href:
             # Clickable node: wrap the whole node in an SVG <a> targeting the
             # section anchor (#sec-NN) in the interactive web view.
@@ -905,11 +964,28 @@ def _dg_flowchart(spec, node_links=None):
                     dash = "6 4"
             els.append(_rect(x, y, w, n_h, rx=10, fill=fill, stroke=stroke, sw=sw, dash=dash))
         if auto_height and nid in node_lines:
-            # Full, non-truncated label, centered vertically.
+            # Full, non-truncated label, centered vertically; the §badge pins
+            # the node to its folio section, the detail line carries the
+            # section's key fact — the overview summarizes, it doesn't just
+            # name (P5 overview v2).
             lines = node_lines[nid]
-            start_y = y + (n_h - len(lines) * 14) // 2 + 12
+            _d_lines = _wrap(detail, 8, w - 24)[:2] if detail else []
+            if _d_lines and detail and len(_wrap(detail, 8, w - 24)) > 2:
+                _d_lines[-1] = _d_lines[-1].rstrip() + " …"
+            _total = len(lines) + len(_d_lines)
+            start_y = y + (n_h - (len(lines) + 2) * 14) // 2 + 12
             for i, ln in enumerate(lines):
                 els.append(_t(x + w // 2, start_y + i * 14, ln, 11, P["ink"], anchor="middle"))
+            for di, dl in enumerate(_d_lines):
+                els.append(_t(x + w // 2,
+                              start_y + len(lines) * 14 + 2 + di * 11,
+                              dl, 8.5, P["mute"], anchor="middle", italic=True))
+            if _sec_no:
+                bw_badge, bh_badge = 26, 13
+                els.append(_rect(x + 6, y + 5, bw_badge, bh_badge, rx=4,
+                                 fill=P["law"]))
+                els.append(_t(x + 6 + bw_badge // 2, y + 5 + 9.5, f"§{_sec_no:02d}",
+                              8, "#FFF8F2", anchor="middle", bold=True))
         else:
             label = _label_clean(node_map[nid].get("label", ""), 48)
             lines = _wrap(label, 12, w - 20)[:2]
@@ -1849,6 +1925,55 @@ _PLACEHOLDER_CELL = re.compile(
     r"(?:€|%|EUR|ans?|mois|jours?)?\s*$", re.IGNORECASE)
 
 
+def _spec_numbers(node, acc=None):
+    """Collect amount-like numbers (≥ 100) from a visual spec — the same
+    class check_numbers flags — so a visual can be matched against the
+    pipeline's number warnings."""
+    if acc is None:
+        acc = []
+    if isinstance(node, dict):
+        for k, v in node.items():
+            if k in ("anchor", "priority"):   # structural keys
+                continue
+            _spec_numbers(v, acc)
+    elif isinstance(node, (list, tuple)):
+        for v in node:
+            _spec_numbers(v, acc)
+    elif isinstance(node, (int, float)) and not isinstance(node, bool):
+        if abs(node) >= 100:
+            acc.append(int(abs(node)))
+    elif isinstance(node, str):
+        for m in re.findall(r"\d[\d\s]{2,}", node):
+            n = int(re.sub(r"\D", "", m) or 0)
+            if n >= 100:
+                acc.append(n)
+    return acc
+
+
+# values the number guard flagged AND the owning visual — paired up in
+# render_folio so a guard-caught visual is OMITTED, never printed
+def _warning_matched_visuals(visuals, number_warnings):
+    """Return {index_in_visuals: set(matched warning values)} for visuals
+    whose spec carries figures the guard flagged as absent from the source
+    (review_cession_01: a waterfall of 1 000 000 € on a ZERO-amount blank
+    template — printing it would be the worst thing shown to the client)."""
+    wanted = set()
+    for w in number_warnings or []:
+        try:
+            wanted.add(int(re.sub(r"\D", "", str(w.get("value", ""))) or 0))
+        except (ValueError, TypeError):
+            continue
+    if not wanted:
+        return {}
+    matched = {}
+    for i, v in enumerate(visuals or []):
+        nums = set(_spec_numbers(_as_dict(v).get("spec")))
+        hit = nums & wanted
+        if hit:
+            matched[i] = hit
+    return matched
+
+
 def _placeholder_only_table(v):
     """True when a value column of a table visual is ≥ 60% placeholders —
     the table then pretends a precision the (blank) source does not have,
@@ -1915,30 +2040,25 @@ def pack_visuals(visuals, max_pages=None):
     return pages, dropped
 
 # ── Plate builders (single-pass, no double-rebuild) ────────────────────
+# Fixed inter-block gap (P5 "mise en page naturelle"): blocks follow one
+# another like typeset paragraphs — sized by their content, never spread to
+# fill the page. The user's verdict on the stretched-gap composition was
+# final: "que les paragraphes soient les uns après les autres, selon leur
+# nombre et leur taille, sans override". Leftover space stays at the bottom,
+# where a typesetter would leave it.
+BLOCK_GAP = 28
+
+
 def _layout_blocks(blocks):
-    """Position (height, els-at-y0) blocks in the usable zone. When a page is
-    clearly underfilled, the leftover space is spread between the blocks (a
-    lone block is fully centered) so the page reads as composed, not
-    abandoned. When full, gaps collapse and the layout matches a dense page."""
-    n = len(blocks)
-    if not n:
+    """Position (height, els-at-y0) blocks in the usable zone: natural flow —
+    top-aligned, fixed BLOCK_GAP between blocks, no stretch distribution."""
+    if not blocks:
         return []
-    total = sum(h for h, _ in blocks)
-    slack = USABLE - total
-    if slack <= 110:
-        per_gap = 0
-    elif n == 1:
-        per_gap = min(slack / 2, 300)
-    else:
-        # Vision QA (iteration_04): a 64px cap left ~400px of dead space at
-        # the bottom of light pages ("page inachevée"). Let the composition
-        # breathe up to 130px per gap before accepting a bottom void.
-        per_gap = min(slack / (n + 1), 130)
-    y = USABLE_Y_TOP + per_gap
+    y = USABLE_Y_TOP
     els = []
     for h, sub in blocks:
         els.append(f'<g transform="translate(0,{y:.0f})">{sub}</g>')
-        y += h + per_gap
+        y += h + BLOCK_GAP
     return els
 
 
@@ -2025,7 +2145,10 @@ def _build_review_pages(result, total_pages, footnote_text=None, lang="fr", foot
         sub = [_rect(MG, 0, CW, h, rx=12, fill=P["card"], stroke=P["edge"]),
                _t(MG + 20, 24, _l10n(lang, "summary"), 12, P["law"], bold=True)]
         for i, ln in enumerate(lines):
-            sub.append(_t(MG + 20, 44 + 18 * i, ln, 13, P["body"]))
+            # justified: the boxed paragraph sets like a typeset acte (the
+            # ragged right edge inside a full-width box read as a defect)
+            _draw_justified(sub, MG + 20, 44 + 18 * i, ln, 13, CW - 40,
+                            P["body"], justify=(i < len(lines) - 1))
         cur_blocks.append((h + 26, "".join(sub)))
         cur_h += h + 26
 
@@ -2097,6 +2220,14 @@ def _build_overview_page(overview_spec, page, total, footnote_text=None, node_li
                 f'<g transform="translate({tx:.1f},{ty:.1f}) scale({scale:.3f})">{rendered}</g>'
             )
             diagram_bottom = ty + h * scale
+            # Overview legend (P5 v2): the §badges only help if the reader
+            # knows what they are — one quiet caption under the diagram.
+            if node_links and any(isinstance(v, dict) and v.get("sec")
+                                  for v in node_links.values()):
+                els.append(_t(MG, diagram_bottom + 26,
+                              _l10n(lang, "overview_legend"), 10, P["mute"],
+                              italic=True))
+                diagram_bottom += 22
         else:
             els.append(_t(MG, 400, _l10n(lang, "spec_vide"), 13, P["mute"], italic=True))
     else:
@@ -2178,7 +2309,29 @@ def _node_to_section_links(nodes, sections):
                 best_score = shared
                 best = idx
         if best is not None and best_score >= 1:
-            links[nid] = f"#sec-{best + 1:02d}"
+            sec = _as_dict(sections[best])
+            # Depth, not just navigation (P5 overview v2): each box carries
+            # the section's most fact-bearing line — a figure-bearing claim
+            # first (montant/duree), else the first key point — so the
+            # overview reads as a summary map, not eight empty boxes.
+            detail = ""
+            claims = [c for c in (sec.get("claims") or []) if isinstance(c, dict)]
+            # the most TELEGRAPHIC fact wins: a detail line is a caption, not
+            # a sentence — the shortest figure-bearing claim, else the
+            # shortest key point (a long first claim truncated mid-thought
+            # read worse than no detail at all)
+            facts = [str(c.get("text", "")).strip() for c in claims
+                     if c.get("kind") in ("montant", "duree", "condition")
+                     and c.get("text")]
+            facts += [str(kp).strip() for kp in (sec.get("key_points") or [])
+                      if kp and str(kp).strip()]
+            if facts:
+                detail = min(facts, key=len)[:64]
+            if not detail:
+                detail = _truncate(re.sub(r"\s+", " ",
+                                          str(sec.get("text", ""))), 52)
+            links[nid] = {"href": f"#sec-{best + 1:02d}", "sec": best + 1,
+                          "detail": detail}
     return links
 
 
@@ -2226,6 +2379,18 @@ def render_folio(result):
     visuals = [v for v in result.get("visuals", []) if not _dup_of_overview(v, overview_spec)]
     has_overview = bool(overview_spec and overview_spec.get("nodes"))
 
+    # Guard-linked visual omission (P5): a visual carrying figures the
+    # number-guard flagged as ABSENT FROM THE SOURCE must not print — ever.
+    # With compact annexes it would otherwise come back (it was previously
+    # hidden by the page budget alone). The matched warnings are also
+    # subtracted from the footnote count: an omitted visual's figures are no
+    # longer shipped content.
+    _warn_matched = _warning_matched_visuals(visuals, result.get("number_warnings"))
+    _guard_dropped = []
+    if _warn_matched:
+        _guard_dropped = [v for i, v in enumerate(visuals) if i in _warn_matched]
+        visuals = [v for i, v in enumerate(visuals) if i not in _warn_matched]
+
     # Budget: review(3) + overview(0|1) + visuals(<=1) <= max_total_pages(5).
     # Content outranks decoration — see CAPS.
     max_visual_pages = max(
@@ -2266,17 +2431,25 @@ def render_folio(result):
             part += f" · {grounding.get('claims_supported', 0)}/{grounding['claims_total']} " + (
                 "affirmations sourcées" if lang == "fr" else "claims sourced")
         footnote_parts.insert(0, part)
-    if n_warnings := len(result.get("number_warnings") or []):
+    # figures flagged on SHIPPED content only: warnings whose figures
+    # belonged to a guard-omitted visual no longer qualify the folio
+    _dropped_vals = {str(v) for hits in _warn_matched.values() for v in hits}
+    n_warnings = len([w for w in (result.get("number_warnings") or [])
+                      if str(w.get("value", "")) not in _dropped_vals]) \
+        if _warn_matched else len(result.get("number_warnings") or [])
+    if n_warnings:
         footnote_parts.append(_l10n(lang, "numbers_flagged", n=n_warnings))
     # Template-state honesty (2026-08-30): leads the footnote — an unfilled
     # template qualifies the ENTIRE deliverable, so it outranks the verdict.
     if (tpl_n := result.get("template_placeholders")):
         footnote_parts.insert(0, _l10n(lang, "template_warning", n=tpl_n))
         footnote_state = "warn"
-    if dropped_visuals:
+    _all_dropped_visuals = list(dropped_visuals) + list(_guard_dropped)
+    if _all_dropped_visuals:
         footnote_parts.append(
-            _l10n(lang, "visuels_omis", items=", ".join(_as_dict(v).get("type", "?") for v in dropped_visuals[:5]))
+            _l10n(lang, "visuels_omis", items=", ".join(_as_dict(v).get("type", "?") for v in _all_dropped_visuals[:5]))
         )
+
     # We pre-build with estimate; actual page count may be less if review is short.
     # Compute total_pages conservatively (cap at estimate).
     total_pages = total_pages_estimate
@@ -2423,7 +2596,9 @@ def render_folio(result):
         # Truncate visuals from the end (review + overview are required)
         pages = pages[:CAPS["max_total_pages"]]
 
-    return pages, dropped_visuals, False
+    # guard-dropped visuals are reported alongside budget-dropped ones —
+    # the caller (app, eval runner) must see WHY content is missing
+    return pages, list(dropped_visuals) + list(_guard_dropped), False
 
 
 
