@@ -13,11 +13,20 @@ Real pipeline run on `tests/fixtures/mock_contrat_cession.pdf` (a 7-page
 share-purchase agreement, blank template with 76 placeholders, printed
 mojibake) — full artifacts in `docs/examples/review_cession_01/`:
 
-| | |
-|---|---|
-| ![folio p1 — résumé, vigilance chips, sections](docs/examples/review_cession_01/page_1.png) | ![folio p2 — sections](docs/examples/review_cession_01/page_2.png) |
-| ![folio p3 — sections](docs/examples/review_cession_01/page_3.png) | ![folio p4 — clickable overview map](docs/examples/review_cession_01/page_4.png) |
-| ![folio p5 — annexes visuelles](docs/examples/review_cession_01/page_5.png) | [📄 folio_cession_titres.pdf](docs/examples/review_cession_01/folio_cession_titres.pdf) |
+<p align="center">
+  <a href="docs/examples/review_cession_01/page_1.png"><img src="docs/examples/review_cession_01/page_1.png" width="58%" alt="folio p1 — résumé, vigilance chips, sections"></a>
+</p>
+<p align="center">
+  <a href="docs/examples/review_cession_01/page_2.png"><img src="docs/examples/review_cession_01/page_2.png" width="48%" alt="folio p2 — sections"></a>
+  <a href="docs/examples/review_cession_01/page_3.png"><img src="docs/examples/review_cession_01/page_3.png" width="48%" alt="folio p3 — sections"></a>
+</p>
+<p align="center">
+  <a href="docs/examples/review_cession_01/page_4.png"><img src="docs/examples/review_cession_01/page_4.png" width="48%" alt="folio p4 — clickable overview map"></a>
+  <a href="docs/examples/review_cession_01/page_5.png"><img src="docs/examples/review_cession_01/page_5.png" width="48%" alt="folio p5 — annexes visuelles"></a>
+</p>
+<p align="center">
+  📄 <a href="docs/examples/review_cession_01/folio_cession_titres.pdf">folio_cession_titres.pdf</a> — les 5 pages A4 en vectoriel
+</p>
 
 What the folio guarantees, by construction: every citation quote is verified
 verbatim against the retrieved article (entailment gate — a claim whose
