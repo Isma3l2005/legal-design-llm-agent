@@ -7,6 +7,28 @@ document (SVG for PDF export, HTML for the browser). The corpus is French
 law from Légifrance (Code civil, Code de commerce) plus the EU Market Abuse
 Regulation and its implementing acts, pulled from EUR-Lex.
 
+## Example output — a 7-page SPA, rendered
+
+Real pipeline run on `tests/fixtures/mock_contrat_cession.pdf` (a 7-page
+share-purchase agreement, blank template with 76 placeholders, printed
+mojibake) — full artifacts in `docs/examples/review_cession_01/`:
+
+| | |
+|---|---|
+| ![folio p1 — résumé, vigilance chips, sections](docs/examples/review_cession_01/page_1.png) | ![folio p2 — sections](docs/examples/review_cession_01/page_2.png) |
+| ![folio p3 — sections](docs/examples/review_cession_01/page_3.png) | ![folio p4 — clickable overview map](docs/examples/review_cession_01/page_4.png) |
+| ![folio p5 — annexes visuelles](docs/examples/review_cession_01/page_5.png) | [📄 folio_cession_titres.pdf](docs/examples/review_cession_01/folio_cession_titres.pdf) |
+
+What the folio guarantees, by construction: every citation quote is verified
+verbatim against the retrieved article (entailment gate — a claim whose
+quote fails is rebound to the span that actually verifies, or declassified
+to an honest "non vérifié"), figures absent from the source contract are
+flagged (the fabricated waterfall was omitted), and the client-facing pages
+carry justified, naturally-flowed typography with a clickable overview map
+(each box links to its folio section). On this blank template the folio
+leads with the honesty warning: *MODÈLE NON REMPLI — 76 champs à compléter,
+document non signable en l'état*.
+
 ## Quickstart
 
 ```bash
