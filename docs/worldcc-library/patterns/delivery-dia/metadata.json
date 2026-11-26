@@ -1,0 +1,68 @@
+{
+  "kind": "patterns",
+  "slug": "delivery-dia",
+  "title": "Delivery diagram",
+  "url": "https://contract-design.worldcc.foundation/delivery-dia?",
+  "families": [
+    "explainers",
+    "summarizing",
+    "visuals"
+  ],
+  "images": [
+    {
+      "file": "01-20221026121115-blobid1666786271653.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026121115-blobid1666786271653.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20190220104312-delivery-simple.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190220104312-delivery_simple.png",
+      "alt": "",
+      "example": "2",
+      "title": "Multiple delivery diagrams for different methods of delivery",
+      "description": "In this example, Shell used multiple delivery diagrams to explain how risk and title pass to the customer in different scenarios. Shell Marine Lubricants Terms & Conditions Design: Rob Waller",
+      "source": "Shell",
+      "rights": "© 2018 Royal Dutch Shell plc. Used with permission."
+    },
+    {
+      "file": "03-20190226203917-delivery-diagram.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190226203917-delivery_diagram.png",
+      "alt": "",
+      "example": "3",
+      "title": "Using delivery diagrams to explain delivery terms under CISG",
+      "description": "Example from the Visual CISG booklet produced at the Legal Design Jam held during the 2013 Information Design Summer School in Syros, Greece Legal Design Jam",
+      "source": "Legal",
+      "rights": "© 2013 CISG Legal Design Jam Group @ Syros 2013"
+    },
+    {
+      "file": "04-20190220105447-passera-visualcisg-delivery.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190220105447-Passera_visualCISG_delivery.png",
+      "alt": "",
+      "example": "4",
+      "title": "Using delivery diagrams across a suite of service-specific terms",
+      "description": "Valmet uses delivery diagrams to clearly illustrate the concepts of transfer of title and risk. Such delivery diagrams are used consistently in several service-specific terms, creating a consistent and immediately recognizable format for the reader. Design: Stefania Passera, Paula Doyle, and Peter Hornsby",
+      "source": "",
+      "rights": "© 2023 Valnet. Used with permission."
+    },
+    {
+      "file": "05-20240815113525-blobid1723721713095.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20240815113525-blobid1723721713095.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library",
+    "https://www.shell.com/business-customers/marine/contact-shell-marine/lubricants/_jcr_content/par/toptasks.stream/1537866042257/c7bee825d39c4d348e74c9dfa91efb4f0664e5747d10f15c6960e1d83bba6b1c/new-shell-marine-gtc-english-law-2.pdf",
+    "https://www.simplificationcentre.org.uk/events/summer-school"
+  ]
+}

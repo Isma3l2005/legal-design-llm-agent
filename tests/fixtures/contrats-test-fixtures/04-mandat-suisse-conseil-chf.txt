@@ -1,0 +1,23 @@
+CONTRAT DE MANDAT DE CONSEIL ET DE DÉPLOIEMENT NUMÉRIQUE (DROIT SUISSE)
+Contrat fictif pour démonstration — toutes les parties et données sont inventées.
+
+Entre Léman Biotech SA, sise à Lausanne, ci-après « le Mandant »,
+et Helvetia Conseil Numérique Sàrl, sise à Genève, ci-après « le Mandataire ».
+
+Art. 1 — Objet et droit applicable
+Le Mandant confie au Mandataire la conception et la sécurisation de son portail de gouvernance documentaire. Le présent contrat est régi par le droit matériel suisse, en particulier les art. 394 à 406 CO relatifs au mandat et la loi fédérale sur la protection des données (LPD). Le for exclusif est à Lausanne.
+
+Art. 2 — Honoraires et facturation
+Les honoraires forfaitaires s'élèvent à CHF 85'000.- hors TVA. Un acompte de 30 % (CHF 25'500.- hors TVA) est versé à la signature ; un second versement de 40 % intervient à la livraison du prototype ; le solde de 30 % est payable dans les 30 jours calendaires suivant l'acceptation écrite finale. Tout travail hors périmètre exige un avenant écrit signé par les deux parties.
+
+Art. 3 — Délais, diligence et réserves
+Le Mandataire exécute le mandat avec diligence et fidélité conformément à l'art. 398 CO. Il remet le prototype dans les 20 jours ouvrables suivant la remise des accès par le Mandant. Le Mandant dispose de 10 jours ouvrables pour communiquer ses réserves écrites ; son silence ne vaut pas acceptation. En cas de retard imputable au Mandataire dépassant 15 jours ouvrables, une peine conventionnelle de 5 % des honoraires hors TVA s'applique, sous réserve de l'art. 163 CO.
+
+Art. 4 — Protection des données et sous-traitance
+Les données hébergées restent exclusivement en Suisse. Le Mandataire agit comme sous-traitant au sens de l'art. 9 LPD et applique des mesures techniques et organisationnelles conformes à l'art. 8 LPD (chiffrement des sauvegardes, journalisation des accès, gestion nominative des habilitations). Toute violation de la sécurité des données est annoncée au Mandant dans les 24 heures suivant sa constatation afin de permettre l'annonce au PFPDT (art. 24 LPD).
+
+Art. 5 — Confidentialité et responsabilité
+Chaque partie garde strictement confidentielles les informations non publiques reçues de l'autre pendant toute la durée du mandat et pendant 3 ans après sa fin. La responsabilité contractuelle du Mandataire (art. 97 CO) est plafonnée au montant total des honoraires perçus, soit CHF 85'000.- hors TVA, sauf dol ou faute grave conformément à l'art. 100 al. 1 CO.
+
+Art. 6 — Révocation et fin du mandat
+Conformément à l'art. 404 CO, chacune des parties peut révoquer ou répudier le mandat en tout temps par écrit. Toutefois, la résiliation en temps inopportun oblige la partie qui résilie à indemniser l'autre du dommage causé. Dans les 15 jours ouvrables suivant la fin du mandat, le Mandataire restitue ou détruit l'ensemble des données du Mandant selon ses instructions écrites et remet une attestation écrite.

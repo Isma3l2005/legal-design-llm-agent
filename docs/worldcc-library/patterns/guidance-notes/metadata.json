@@ -1,0 +1,38 @@
+{
+  "kind": "patterns",
+  "slug": "guidance-notes",
+  "title": "Guidance notes",
+  "url": "https://contract-design.worldcc.foundation/guidance-notes?",
+  "families": [
+    "explainers",
+    "layering",
+    "layout",
+    "organizing",
+    "tone-of-voice"
+  ],
+  "images": [
+    {
+      "file": "01-20221026131403-blobid1666790039528.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026131403-blobid1666790039528.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20200303134326-fmb-notes-page-03.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20200303134326-FMB_notes_Page_03.png",
+      "alt": "",
+      "example": "2",
+      "title": "Guiding the reader through different contract documents",
+      "description": "Valmet uses “info boxes” to point the readers to other contractual documents that may contain additional provisions about a specifc topic. The highlighted notes help the reader not to miss important details captured in service-specific terms or in technical specifications. . Used with permission. Design: Stefania Passera, Paula Doyle, and Peter Hornsby",
+      "source": "",
+      "rights": "© 2023 Valmet . Used with permission."
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library"
+  ]
+}

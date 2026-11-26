@@ -1,0 +1,13 @@
+{
+  "kind": "guide",
+  "slug": "using-the-patterns",
+  "title": "Using the patterns",
+  "url": "https://contract-design.worldcc.foundation/using-the-patterns",
+  "families": [],
+  "images": [],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/design-patterns",
+    "https://contract-design.worldcc.foundation/commenting",
+    "https://damiancurran.com/2019/02/21/an-exercise-in-contract-visualisation-using-as4000/"
+  ]
+}

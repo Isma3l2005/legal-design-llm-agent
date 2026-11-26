@@ -1,0 +1,627 @@
+{
+  "source": "https://contract-design.worldcc.foundation/library",
+  "fetched": "2026-11-15",
+  "families": {
+    "emphasis": [
+      "checkboxes",
+      "companion-icons",
+      "exemplar",
+      "highlights",
+      "icon-system",
+      "prominent-section-start",
+      "split-declaration",
+      "user-guide-format"
+    ],
+    "explainers": [
+      "chronological-order",
+      "clause-summaries",
+      "comic-contracts",
+      "delivery-dia",
+      "exemplar",
+      "flowchart",
+      "guidance-notes",
+      "swimlanes",
+      "table",
+      "time-series-graph",
+      "timeline",
+      "user-guide-format"
+    ],
+    "layering": [
+      "accordion",
+      "clause-summaries",
+      "exemplar",
+      "guidance-notes",
+      "skimmable-headings",
+      "swimlanes",
+      "termsheet",
+      "user-guide-format"
+    ],
+    "layout": [
+      "accordion",
+      "checkboxes",
+      "clause-summaries",
+      "guidance-notes",
+      "prominent-section-start",
+      "skimmable-headings",
+      "split-declaration",
+      "table"
+    ],
+    "navigation": [
+      "accordion",
+      "business-first",
+      "chronological-order",
+      "companion-icons",
+      "contract-doc-map",
+      "highlights",
+      "icon-system",
+      "prominent-section-start",
+      "skimmable-headings",
+      "toc",
+      "user-guide-format"
+    ],
+    "organizing": [
+      "accordion",
+      "business-first",
+      "chronological-order",
+      "contract-doc-map",
+      "guidance-notes",
+      "icon-system",
+      "prominent-section-start",
+      "skimmable-headings",
+      "table",
+      "termsheet",
+      "toc",
+      "user-guide-format"
+    ],
+    "reviewing": [
+      "chronological-order",
+      "prominent-section-start",
+      "skimmable-headings",
+      "swimlanes",
+      "termsheet",
+      "timeline",
+      "toc"
+    ],
+    "summarizing": [
+      "clause-summaries",
+      "delivery-dia",
+      "flowchart",
+      "skimmable-headings",
+      "table",
+      "termsheet",
+      "toc"
+    ],
+    "tone-of-voice": [
+      "FAQ-headings",
+      "business-first",
+      "comic-contracts",
+      "companion-icons",
+      "conversational-style",
+      "guidance-notes",
+      "levity",
+      "user-guide-format"
+    ],
+    "visuals": [
+      "checkboxes",
+      "comic-contracts",
+      "companion-icons",
+      "contract-doc-map",
+      "delivery-dia",
+      "exemplar",
+      "flowchart",
+      "highlights",
+      "icon-system",
+      "swimlanes",
+      "table",
+      "time-series-graph",
+      "timeline"
+    ]
+  },
+  "pages": [
+    {
+      "kind": "guide",
+      "slug": "library",
+      "title": "Explore the Library",
+      "families": [],
+      "images": 0,
+      "examples": 0
+    },
+    {
+      "kind": "guide",
+      "slug": "intro",
+      "title": "Introduction",
+      "families": [],
+      "images": 0,
+      "examples": 0
+    },
+    {
+      "kind": "guide",
+      "slug": "usability",
+      "title": "Why use this Library?",
+      "families": [],
+      "images": 0,
+      "examples": 0
+    },
+    {
+      "kind": "guide",
+      "slug": "design-patterns",
+      "title": "A design pattern approach",
+      "families": [],
+      "images": 0,
+      "examples": 0
+    },
+    {
+      "kind": "guide",
+      "slug": "how-to",
+      "title": "Get started",
+      "families": [],
+      "images": 0,
+      "examples": 0
+    },
+    {
+      "kind": "guide",
+      "slug": "browsing",
+      "title": "Browsing the Library",
+      "families": [],
+      "images": 3,
+      "examples": 0
+    },
+    {
+      "kind": "guide",
+      "slug": "start-from-users",
+      "title": "Start from the contract users",
+      "families": [],
+      "images": 0,
+      "examples": 0
+    },
+    {
+      "kind": "guide",
+      "slug": "using-the-patterns",
+      "title": "Using the patterns",
+      "families": [],
+      "images": 0,
+      "examples": 0
+    },
+    {
+      "kind": "guide",
+      "slug": "families-overview",
+      "title": "Pattern families in brief",
+      "families": [],
+      "images": 1,
+      "examples": 0
+    },
+    {
+      "kind": "guide",
+      "slug": "for-whom",
+      "title": "Who is this Library for?",
+      "families": [],
+      "images": 0,
+      "examples": 0
+    },
+    {
+      "kind": "guide",
+      "slug": "faq",
+      "title": "FAQ",
+      "families": [],
+      "images": 0,
+      "examples": 0
+    },
+    {
+      "kind": "families",
+      "slug": "emphasis",
+      "title": "Emphasis",
+      "families": [],
+      "images": 0,
+      "examples": 0
+    },
+    {
+      "kind": "families",
+      "slug": "explainers",
+      "title": "Explainers",
+      "families": [],
+      "images": 0,
+      "examples": 0
+    },
+    {
+      "kind": "families",
+      "slug": "layering",
+      "title": "Layering",
+      "families": [],
+      "images": 0,
+      "examples": 0
+    },
+    {
+      "kind": "families",
+      "slug": "layout",
+      "title": "Layout",
+      "families": [],
+      "images": 0,
+      "examples": 0
+    },
+    {
+      "kind": "families",
+      "slug": "navigation",
+      "title": "Navigation",
+      "families": [],
+      "images": 0,
+      "examples": 0
+    },
+    {
+      "kind": "families",
+      "slug": "organizing",
+      "title": "Organizing",
+      "families": [],
+      "images": 0,
+      "examples": 0
+    },
+    {
+      "kind": "families",
+      "slug": "reviewing",
+      "title": "Reviewing",
+      "families": [],
+      "images": 0,
+      "examples": 0
+    },
+    {
+      "kind": "families",
+      "slug": "summarizing",
+      "title": "Summarizing",
+      "families": [],
+      "images": 0,
+      "examples": 0
+    },
+    {
+      "kind": "families",
+      "slug": "tone-of-voice",
+      "title": "Tone of voice",
+      "families": [],
+      "images": 0,
+      "examples": 0
+    },
+    {
+      "kind": "families",
+      "slug": "visuals",
+      "title": "Visuals",
+      "families": [],
+      "images": 0,
+      "examples": 0
+    },
+    {
+      "kind": "patterns",
+      "slug": "FAQ-headings",
+      "title": "FAQ-style headings",
+      "families": [
+        "tone-of-voice"
+      ],
+      "images": 2,
+      "examples": 1
+    },
+    {
+      "kind": "patterns",
+      "slug": "accordion",
+      "title": "Accordion",
+      "families": [
+        "layering",
+        "layout",
+        "navigation",
+        "organizing"
+      ],
+      "images": 3,
+      "examples": 2
+    },
+    {
+      "kind": "patterns",
+      "slug": "business-first",
+      "title": "Business terms first",
+      "families": [
+        "navigation",
+        "organizing",
+        "tone-of-voice"
+      ],
+      "images": 2,
+      "examples": 1
+    },
+    {
+      "kind": "patterns",
+      "slug": "checkboxes",
+      "title": "Checkboxes",
+      "families": [
+        "emphasis",
+        "layout",
+        "visuals"
+      ],
+      "images": 2,
+      "examples": 1
+    },
+    {
+      "kind": "patterns",
+      "slug": "chronological-order",
+      "title": "Chronological order",
+      "families": [
+        "explainers",
+        "navigation",
+        "organizing",
+        "reviewing"
+      ],
+      "images": 1,
+      "examples": 0
+    },
+    {
+      "kind": "patterns",
+      "slug": "clause-summaries",
+      "title": "Clause summaries",
+      "families": [
+        "explainers",
+        "layering",
+        "layout",
+        "summarizing"
+      ],
+      "images": 2,
+      "examples": 1
+    },
+    {
+      "kind": "patterns",
+      "slug": "comic-contracts",
+      "title": "Comic contracts",
+      "families": [
+        "explainers",
+        "tone-of-voice",
+        "visuals"
+      ],
+      "images": 5,
+      "examples": 4
+    },
+    {
+      "kind": "patterns",
+      "slug": "companion-icons",
+      "title": "Companion icons",
+      "families": [
+        "emphasis",
+        "navigation",
+        "tone-of-voice",
+        "visuals"
+      ],
+      "images": 3,
+      "examples": 2
+    },
+    {
+      "kind": "patterns",
+      "slug": "contract-doc-map",
+      "title": "Contract document map",
+      "families": [
+        "navigation",
+        "organizing",
+        "visuals"
+      ],
+      "images": 5,
+      "examples": 4
+    },
+    {
+      "kind": "patterns",
+      "slug": "conversational-style",
+      "title": "Conversational style",
+      "families": [
+        "tone-of-voice"
+      ],
+      "images": 4,
+      "examples": 3
+    },
+    {
+      "kind": "patterns",
+      "slug": "delivery-dia",
+      "title": "Delivery diagram",
+      "families": [
+        "explainers",
+        "summarizing",
+        "visuals"
+      ],
+      "images": 5,
+      "examples": 3
+    },
+    {
+      "kind": "patterns",
+      "slug": "exemplar",
+      "title": "Exemplar",
+      "families": [
+        "emphasis",
+        "explainers",
+        "layering",
+        "visuals"
+      ],
+      "images": 3,
+      "examples": 2
+    },
+    {
+      "kind": "patterns",
+      "slug": "flowchart",
+      "title": "Flowchart",
+      "families": [
+        "explainers",
+        "summarizing",
+        "visuals"
+      ],
+      "images": 3,
+      "examples": 2
+    },
+    {
+      "kind": "patterns",
+      "slug": "guidance-notes",
+      "title": "Guidance notes",
+      "families": [
+        "explainers",
+        "layering",
+        "layout",
+        "organizing",
+        "tone-of-voice"
+      ],
+      "images": 2,
+      "examples": 1
+    },
+    {
+      "kind": "patterns",
+      "slug": "highlights",
+      "title": "Highlights",
+      "families": [
+        "emphasis",
+        "navigation",
+        "visuals"
+      ],
+      "images": 2,
+      "examples": 1
+    },
+    {
+      "kind": "patterns",
+      "slug": "icon-system",
+      "title": "Icon system",
+      "families": [
+        "emphasis",
+        "navigation",
+        "organizing",
+        "visuals"
+      ],
+      "images": 1,
+      "examples": 0
+    },
+    {
+      "kind": "patterns",
+      "slug": "levity",
+      "title": "Levity",
+      "families": [
+        "tone-of-voice"
+      ],
+      "images": 3,
+      "examples": 2
+    },
+    {
+      "kind": "patterns",
+      "slug": "prominent-section-start",
+      "title": "Prominent section start",
+      "families": [
+        "emphasis",
+        "layout",
+        "navigation",
+        "organizing",
+        "reviewing"
+      ],
+      "images": 1,
+      "examples": 0
+    },
+    {
+      "kind": "patterns",
+      "slug": "skimmable-headings",
+      "title": "Skimmable headings",
+      "families": [
+        "layering",
+        "layout",
+        "navigation",
+        "organizing",
+        "reviewing",
+        "summarizing"
+      ],
+      "images": 1,
+      "examples": 0
+    },
+    {
+      "kind": "patterns",
+      "slug": "split-declaration",
+      "title": "Split declaration",
+      "families": [
+        "emphasis",
+        "layout"
+      ],
+      "images": 1,
+      "examples": 0
+    },
+    {
+      "kind": "patterns",
+      "slug": "swimlanes",
+      "title": "Swimlanes",
+      "families": [
+        "explainers",
+        "layering",
+        "reviewing",
+        "visuals"
+      ],
+      "images": 4,
+      "examples": 3
+    },
+    {
+      "kind": "patterns",
+      "slug": "table",
+      "title": "Table",
+      "families": [
+        "explainers",
+        "layout",
+        "organizing",
+        "summarizing",
+        "visuals"
+      ],
+      "images": 2,
+      "examples": 1
+    },
+    {
+      "kind": "patterns",
+      "slug": "termsheet",
+      "title": "Term sheet",
+      "families": [
+        "layering",
+        "organizing",
+        "reviewing",
+        "summarizing"
+      ],
+      "images": 4,
+      "examples": 3
+    },
+    {
+      "kind": "patterns",
+      "slug": "time-series-graph",
+      "title": "Time-series graph",
+      "families": [
+        "explainers",
+        "visuals"
+      ],
+      "images": 2,
+      "examples": 1
+    },
+    {
+      "kind": "patterns",
+      "slug": "timeline",
+      "title": "Timeline",
+      "families": [
+        "explainers",
+        "reviewing",
+        "visuals"
+      ],
+      "images": 9,
+      "examples": 8
+    },
+    {
+      "kind": "patterns",
+      "slug": "toc",
+      "title": "Table of contents",
+      "families": [
+        "navigation",
+        "organizing",
+        "reviewing",
+        "summarizing"
+      ],
+      "images": 3,
+      "examples": 2
+    },
+    {
+      "kind": "patterns",
+      "slug": "user-guide-format",
+      "title": "User guide format",
+      "families": [
+        "emphasis",
+        "explainers",
+        "layering",
+        "navigation",
+        "organizing",
+        "tone-of-voice"
+      ],
+      "images": 2,
+      "examples": 1
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+title,slug,families,reader_question,latex_mechanism,print_status,priority,images,examples
+Clause summaries,clause-summaries,Explainers; Layering; Layout; Summarizing,What does this clause mean in plain language?,sidenotes/marginnote or tcolorbox summary,native,P0,2,1
+Contract document map,contract-doc-map,Navigation; Organizing; Visuals,Where am I in the document?,TikZ matrix + hyperref anchors,native,P0,5,4
+Highlights,highlights,Emphasis; Navigation; Visuals,What must I not miss?,one accent rule or tinted key box,native,P0,2,1
+Prominent section start,prominent-section-start,Emphasis; Layout; Navigation; Organizing; Reviewing,Where does a major part begin?,titlesec opener with number and rule,native,P0,1,0
+Skimmable headings,skimmable-headings,Layering; Layout; Navigation; Organizing; Reviewing; Summarizing,Can I scan to the right section?,descriptive headings + PDF bookmarks,native,P0,1,0
+Table,table,Explainers; Layout; Organizing; Summarizing; Visuals,How do these items compare?,booktabs + tabularx + siunitx,native,P0,2,1
+Table of contents,toc,Navigation; Organizing; Reviewing; Summarizing,What is in the document?,titletoc/tocloft + hyperref,native,P0,3,2
+Timeline,timeline,Explainers; Reviewing; Visuals,When is each event or deadline?,TikZ timeline at fixed scale,native,P0,9,8
+Business terms first,business-first,Navigation; Organizing; Tone of voice,What did we agree commercially?,fixed section order in the content model,native,P1,2,1
+Checkboxes,checkboxes,Emphasis; Layout; Visuals,Which options are chosen?,enumitem square labels + amssymb,native,P1,2,1
+Chronological order,chronological-order,Explainers; Navigation; Organizing; Reviewing,"What happened, and in what order?",dated list or longtable,native,P1,1,0
+Companion icons,companion-icons,Emphasis; Navigation; Tone of voice; Visuals,Where is the clause I need?,fixed SVG/PDF icon set,native,P1,3,2
+Exemplar,exemplar,Emphasis; Explainers; Layering; Visuals,What does a completed answer look like?,tcolorbox worked example,native,P1,3,2
+FAQ-style headings,FAQ-headings,Tone of voice,Does this answer my question?,titlesec question headings + bookmarks,native,P1,2,1
+Flowchart,flowchart,Explainers; Summarizing; Visuals,Which path applies here?,"TikZ decision nodes, one trigger per edge",native,P1,3,2
+Guidance notes,guidance-notes,Explainers; Layering; Layout; Organizing; Tone of voice,What should I do next?,marginnote or callout with source,native,P1,2,1
+Icon system,icon-system,Emphasis; Navigation; Organizing; Visuals,Can I recognize concepts consistently?,"one icon family, fixed stroke",native,P1,1,0
+Split declaration,split-declaration,Emphasis; Layout,Who declares what?,paracol or minipage columns,conditional,P1,1,0
+Swimlanes,swimlanes,Explainers; Layering; Reviewing; Visuals,Who is responsible for each step?,TikZ lanes with fixed widths,conditional,P1,4,3
+Term sheet,termsheet,Layering; Organizing; Reviewing; Summarizing,What are the key terms in one place?,longtable key-terms sheet,native,P1,4,3
+Accordion,accordion,Layering; Layout; Navigation; Organizing,What details are behind this clause?,ocgx2 optional layers; print summary + appendix fallback,conditional,P2,3,2
+Comic contracts,comic-contracts,Explainers; Tone of voice; Visuals,"Who does what, in pictures?",commissioned vector art + alt text,conditional,P2,5,4
+Conversational style,conversational-style,Tone of voice,Who is speaking to me?,style guide and controlled voice,native,P2,4,3
+Delivery diagram,delivery-dia,Explainers; Summarizing; Visuals,Who hands what to whom?,TikZ chain with fixed nodes,native,P2,5,3
+Levity,levity,Tone of voice,Is this document human?,"tone only, optional illustration",native,P2,3,2
+Time-series graph,time-series-graph,Explainers; Visuals,How does the value change over time?,pgfplots from fixed CSV,conditional,P2,2,1
+User guide format,user-guide-format,Emphasis; Explainers; Layering; Navigation; Organizing; Tone of voice,How do I use this contract end to end?,scrreprt/memoir guide class,native,P2,2,1

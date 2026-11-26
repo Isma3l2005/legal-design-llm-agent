@@ -33,9 +33,12 @@ env/
 
 # Qdrant local data (DO NOT COMMIT VECTOR DBs)
 qdrant_data/
+qdrant_data_ch/
+qdrant_data_all/
 
-# Raw source PDFs (large, external originals)
+# Raw source PDFs / XML (large, external originals)
 data/raw_pdfs/
+data/raw_swiss_xml/
 
 # Legacy / archived files we do not ship
 archive/
@@ -60,6 +63,22 @@ temp_upload.pdf
 .DS_Store
 Thumbs.db
 
-# Private AI-session dumps (kept locally, never publish)
-continuing-legal-design-project-session.json
-critical-project-review-for-production-readiness.json
+# Generated artifacts
+outputs/
+build/
+.pytest_cache/
+data/processed_corpus/embed_cache.jsonl
+data/processed_corpus/swiss_embed_cache.jsonl
+qdrant_data_old/
+
+.ruff_cache/
+
+data/openlegi_cache/
+data/processed_corpus/swiss_vectors.npz
+v2/samples/runs/
+v2/samples/_tmp/
+v2/samples/live_*/
+v2/samples/preview_check/
+v2/samples/*_edited.json
+*.sqlite-shm
+*.sqlite-wal

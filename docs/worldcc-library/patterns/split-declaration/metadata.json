@@ -1,0 +1,25 @@
+{
+  "kind": "patterns",
+  "slug": "split-declaration",
+  "title": "Split declaration",
+  "url": "https://contract-design.worldcc.foundation/split-declaration?",
+  "families": [
+    "emphasis",
+    "layout"
+  ],
+  "images": [
+    {
+      "file": "01-20221026132624-blobid1666790781011.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026132624-blobid1666790781011.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library"
+  ]
+}

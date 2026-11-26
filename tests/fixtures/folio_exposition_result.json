@@ -1,0 +1,669 @@
+{
+ "mode": "contract",
+ "title": "CONVENTION DE DÉPÔT ET DE VENTE — COLLECTION ESTUAIRE",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Le dépôt de pièces en céramique est confié à une galerie pour exposition et vente, tout en conservant la propriété jusqu’à la vente. La galerie encaisse les ventes, perçoit une commission de 25 % et doit respecter des délais stricts de relevé et de reversement. Des règles précises encadrent les remises, la casse, les remboursements et la clôture de l’exposition.",
+ "sections": [
+  {
+   "title": "1. Parties et objet",
+   "text": "Le Déposant conserve la propriété des pièces jusqu’à la vente au visiteur. La Galerie ne peut ni donner une pièce en garantie ni la prêter pour une seconde exposition sans autorisation écrite du Déposant.",
+   "key_points": [
+    "Propriété conservée par le Déposant jusqu’à la vente.",
+    "Interdiction de garantie ou prêt sans autorisation écrite."
+   ],
+   "claims": [
+    {
+     "text": "Le Déposant conserve la propriété des pièces jusqu’à la vente au visiteur.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le Déposant conserve la propriété des pièces jusqu’à la vente au visiteur.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — Parties et objet"
+     ],
+     "repair": null
+    },
+    {
+     "text": "La Galerie ne peut ni donner une pièce en garantie ni la prêter pour une seconde exposition sans autorisation écrite du Déposant.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "La Galerie ne peut ni donner une pièce en garantie ni la prêter pour une seconde exposition sans autorisation écrite du Déposant.",
+     "kind": "interdiction",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — Parties et objet"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "2. Inventaire, exposition et réservation",
+   "text": "À la livraison, les parties photographient chaque pièce et signent une fiche indiquant sa référence, son état et son prix de catalogue hors taxes. Les pièces refusées pour défaut apparent sont isolées et reprises par le Déposant à ses frais. La Galerie expose les pièces du 1er avril au 30 juin 2027 inclus et peut réserver une pièce pendant 48 heures à la demande d’un visiteur, sans frais ni vente. Passé ce délai, la pièce redevient disponible à défaut de confirmation écrite de l’achat.",
+   "key_points": [
+    "Inventaire contradictoire à la livraison.",
+    "Exposition du 1er avril au 30 juin 2027.",
+    "Réservation gratuite de 48 h sans prolongation de l’exposition."
+   ],
+   "claims": [
+    {
+     "text": "À la livraison, les parties photographient chaque pièce et signent une fiche indiquant sa référence, son état et son prix de catalogue hors taxes.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "À la livraison, les parties photographient chaque pièce et signent une fiche indiquant sa référence, son état et son prix de catalogue hors taxes.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — Inventaire contradictoire"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Les pièces refusées pour défaut apparent sont isolées et reprises par le Déposant à ses frais.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Les pièces refusées pour défaut apparent sont isolées et reprises par le Déposant à ses frais.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — Inventaire contradictoire"
+     ],
+     "repair": null
+    },
+    {
+     "text": "La Galerie expose les pièces du 1er avril au 30 juin 2027 inclus.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "La Galerie expose les pièces du 1er avril au 30 juin 2027 inclus.",
+     "kind": "duree",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — Exposition et réservation"
+     ],
+     "repair": null
+    },
+    {
+     "text": "La Galerie peut réserver une pièce pendant quarante-huit heures à la demande d’un visiteur.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "La Galerie peut réserver une pièce pendant quarante-huit heures à la demande d’un visiteur.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — Exposition et réservation"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Cette réservation est gratuite et n’emporte aucune vente.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "Cette réservation est gratuite et n’emporte aucune vente.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — Exposition et réservation"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Passé ce délai, la pièce redevient disponible à défaut de confirmation écrite de l’achat.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "Passé ce délai, la pièce redevient disponible à défaut de confirmation écrite de l’achat.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — Exposition et réservation"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "3. Remise, encaissements et relevé",
+   "text": "La Galerie peut accorder une remise jusqu’à 10 % du prix de catalogue inclus, mais toute remise supérieure ou sur une pièce « série unique » nécessite l’autorisation écrite du Déposant. Le silence du Déposant laisse le prix de catalogue applicable. La Galerie encaisse le prix pour le compte du Déposant, perçoit une commission de 25 % des sommes hors taxes encaissées après remise, excluant les frais de livraison. En cas de paiement fractionné, chaque encaissement ouvre droit à sa propre commission. La confirmation de l’achat n’ouvre aucun droit sur la fraction encore impayée. Le relevé mensuel est envoyé au plus tard le cinquième jour du mois suivant, et le reversement du montant encaissé, après déduction de la commission, doit intervenir dans les huit jours calendaires suivant l’envoi du relevé. Une contestation précise de référence suspend uniquement le reversement de la ligne contestée.",
+   "key_points": [
+    "Remise maximale de 10 % sans autorisation écrite.",
+    "Commission de 25 % sur les ventes encaissées.",
+    "Relevé mensuel et reversement dans les 8 jours."
+   ],
+   "claims": [
+    {
+     "text": "La Galerie peut accorder une remise allant jusqu’à 10 % du prix de catalogue inclus.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "La Galerie peut accorder une remise allant jusqu’à 10 % du prix de catalogue inclus.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — Remise commerciale"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Au-delà, elle obtient l’autorisation écrite du Déposant avant de confirmer le prix au visiteur.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Au-delà, elle obtient l’autorisation écrite du Déposant avant de confirmer le prix au visiteur.",
+     "kind": "interdiction",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — Remise commerciale"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Pour les pièces dont la fiche porte la mention « série unique », toute remise, quel qu’en soit le montant, exige cette autorisation.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Pour les pièces dont la fiche porte la mention « série unique », toute remise, quel qu’en soit le montant, exige cette autorisation.",
+     "kind": "interdiction",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — Remise commerciale"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le silence du Déposant laisse le prix de catalogue applicable.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Le silence du Déposant laisse le prix de catalogue applicable.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — Remise commerciale"
+     ],
+     "repair": null
+    },
+    {
+     "text": "La Galerie encaisse le prix pour le compte du Déposant.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "La Galerie encaisse le prix pour le compte du Déposant.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — Encaissements et commission"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Sa commission est de 25 % des sommes hors taxes effectivement encaissées au titre des pièces, après remise.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "Sa commission est de 25 % des sommes hors taxes effectivement encaissées au titre des pièces, après remise.",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — Encaissements et commission"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "4. Remboursement, casse et fin d’exposition",
+   "text": "Un remboursement écrit au visiteur entraîne une écriture inverse sur le relevé et la restitution proportionnelle de la commission déjà retenue. Aucun ajustement n’est pratiqué sans accord écrit. La Galerie conserve les pièces dans les vitrines fermées hors heures d’ouverture et, en cas de casse, avertit le Déposant dans les 24 heures, conserve les fragments et établit un constat. Le signalement ne vaut ni achat ni indemnisation. Après clôture, les parties dressent la liste des invendus dans les six jours, le Déposant enlève les invendus à ses frais, et les versements restants sont traités conformément aux articles 5 à 7, sans devenir immédiatement exigibles.",
+   "key_points": [
+    "Remboursement écrit entraîne écriture inverse et restitution de commission.",
+    "Notification de casse dans les 24 h.",
+    "Liste des invendus dans les 6 jours après clôture."
+   ],
+   "claims": [
+    {
+     "text": "Lorsque les parties conviennent par écrit d’un remboursement au visiteur, la Galerie inscrit au relevé du mois du remboursement une écriture inverse pour la somme hors taxes remboursée sur la pièce.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "Lorsque les parties conviennent par écrit d’un remboursement au visiteur, la Galerie inscrit au relevé du mois du remboursement une écriture inverse pour la somme hors taxes remboursée sur la pièce.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — Remboursement après clôture"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Elle restitue à proportion la commission déjà retenue sur cette somme.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "Elle restitue à proportion la commission déjà retenue sur cette somme.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — Remboursement après clôture"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Aucun ajustement n’est pratiqué pour une simple demande du visiteur tant que le remboursement n’a pas eu lieu.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "Aucun ajustement n’est pratiqué pour une simple demande du visiteur tant que le remboursement n’a pas eu lieu.",
+     "kind": "interdiction",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — Remboursement après clôture"
+     ],
+     "repair": null
+    },
+    {
+     "text": "La Galerie conserve les pièces dans les vitrines fermées en dehors des heures d’ouverture.",
+     "sources": [
+      "C8"
+     ],
+     "quote": "La Galerie conserve les pièces dans les vitrines fermées en dehors des heures d’ouverture.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — Casse et conservation"
+     ],
+     "repair": null
+    },
+    {
+     "text": "En cas de casse, elle avertit le Déposant dans les vingt-quatre heures suivant sa découverte et conserve les fragments pour examen.",
+     "sources": [
+      "C8"
+     ],
+     "quote": "En cas de casse, elle avertit le Déposant dans les vingt-quatre heures suivant sa découverte et conserve les fragments pour examen.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — Casse et conservation"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le signalement ne vaut ni achat de la pièce ni reconnaissance d’un montant d’indemnisation.",
+     "sources": [
+      "C8"
+     ],
+     "quote": "Le signalement ne vaut ni achat de la pièce ni reconnaissance d’un montant d’indemnisation.",
+     "kind": "interdiction",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — Casse et conservation"
+     ],
+     "repair": null
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Remise commerciale",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "C4"
+   ],
+   "basis": "Clause 4",
+   "basis_refs": [
+    "Contrat · art. Clause 4 — Remise commerciale"
+   ]
+  },
+  {
+   "label": "Commission",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "C5"
+   ],
+   "basis": "Clause 5",
+   "basis_refs": [
+    "Contrat · art. Clause 5 — Encaissements et commission"
+   ]
+  },
+  {
+   "label": "Casse",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C8"
+   ],
+   "basis": "Clause 8",
+   "basis_refs": [
+    "Contrat · art. Clause 8 — Casse et conservation"
+   ]
+  },
+  {
+   "label": "Fin d'exposition",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C9"
+   ],
+   "basis": "Clause 9",
+   "basis_refs": [
+    "Contrat · art. Clause 9 — Fin d’exposition"
+   ]
+  },
+  {
+   "label": "Reversement",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C6"
+   ],
+   "basis": "Clause 6",
+   "basis_refs": [
+    "Contrat · art. Clause 6 — Relevé et reversement"
+   ]
+  },
+  {
+   "label": "Remboursement",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C7"
+   ],
+   "basis": "Clause 7",
+   "basis_refs": [
+    "Contrat · art. Clause 7 — Remboursement après clôture"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Inventaire",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Exposition",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Vente?",
+    "role": "question"
+   },
+   {
+    "id": "E",
+    "label": "Remise",
+    "role": "action"
+   },
+   {
+    "id": "F",
+    "label": "Encaissement",
+    "role": "action"
+   },
+   {
+    "id": "G",
+    "label": "Relevé",
+    "role": "action"
+   },
+   {
+    "id": "H",
+    "label": "Casse",
+    "role": "action"
+   },
+   {
+    "id": "I",
+    "label": "Fin d'exposition",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "E",
+    "label": "Oui"
+   },
+   {
+    "from": "D",
+    "to": "F",
+    "label": "Oui"
+   },
+   {
+    "from": "E",
+    "to": "F",
+    "label": ""
+   },
+   {
+    "from": "F",
+    "to": "G",
+    "label": ""
+   },
+   {
+    "from": "G",
+    "to": "H",
+    "label": ""
+   },
+   {
+    "from": "H",
+    "to": "I",
+    "label": ""
+   }
+  ]
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 2,
+   "priority": 1,
+   "why": "Durees des obligations post-cloture",
+   "spec": {
+    "milestones": [
+     {
+      "date": "2027-04-01",
+      "label": "Début exposition",
+      "status": "past"
+     },
+     {
+      "date": "2027-06-30",
+      "label": "Fin exposition",
+      "status": "past"
+     },
+     {
+      "date": "2027-07-06",
+      "label": "Fin d'exposition + 6 jours",
+      "status": "past"
+     },
+     {
+      "date": "2027-07-05",
+      "label": "Relevé mensuel",
+      "status": "past"
+     },
+     {
+      "date": "2027-07-13",
+      "label": "Reversement",
+      "status": "past"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 3,
+   "priority": 2,
+   "why": "Exposition des risques financiers et opérationnels",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Remise",
+      "level": "high",
+      "description": "Remise >10 % sans autorisation écrite",
+      "deadline": null
+     },
+     {
+      "concept": "Commission",
+      "level": "high",
+      "description": "Commission de 25 % sur ventes encaissées",
+      "deadline": null
+     },
+     {
+      "concept": "Casse",
+      "level": "medium",
+      "description": "Notification de casse dans 24 h",
+      "deadline": null
+     },
+     {
+      "concept": "Fin d'exposition",
+      "level": "medium",
+      "description": "Versements restants non exigibles immédiatement",
+      "deadline": null
+     },
+     {
+      "concept": "Reversement",
+      "level": "medium",
+      "description": "Reversement dans 8 jours après relevé",
+      "deadline": null
+     },
+     {
+      "concept": "Remboursement",
+      "level": "medium",
+      "description": "Aucun ajustement sans accord écrit",
+      "deadline": null
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 20,
+  "claims_supported": 20,
+  "claims_unsupported": 0,
+  "claims_unsourced": 0,
+  "claims_rebound_clause": 0,
+  "claims_rebound_law": 0,
+  "claims_downgraded": 0,
+  "score": 1.0
+ },
+ "_contract_text": "CONVENTION DE DÉPÔT ET DE VENTE — COLLECTION ESTUAIRE\n\nArticle 1 — Parties et objet\nL’atelier Verrière Basse, désigné comme le Déposant, confie à la galerie Ligne Claire, désignée comme la Galerie, une collection de pièces en céramique pour exposition et vente. Le Déposant conserve la propriété des pièces jusqu’à la vente au visiteur. La Galerie ne peut ni donner une pièce en garantie ni la prêter pour une seconde exposition sans autorisation écrite du Déposant.\n\nArticle 2 — Inventaire contradictoire\nÀ la livraison, les parties photographient chaque pièce et signent une fiche indiquant sa référence, son état et son prix de catalogue hors taxes. Une mention sur la liste de transport ne suffit pas à constater la prise en charge. Les pièces refusées pour défaut apparent sont isolées et reprises par le Déposant à ses frais. Elles restent hors du stock disponible à la vente.\n\nArticle 3 — Exposition et réservation\nLa Galerie expose les pièces du 1er avril au 30 juin 2027 inclus. Elle peut réserver une pièce pendant quarante-huit heures à la demande d’un visiteur. Cette réservation est gratuite et n’emporte aucune vente. Passé ce délai, la pièce redevient disponible à défaut de confirmation écrite de l’achat. La réservation ne prolonge pas la durée de l’exposition.\n\nArticle 4 — Remise commerciale\nLa Galerie peut accorder une remise allant jusqu’à 10 % du prix de catalogue inclus. Au-delà, elle obtient l’autorisation écrite du Déposant avant de confirmer le prix au visiteur. Pour les pièces dont la fiche porte la mention « série unique », toute remise, quel qu’en soit le montant, exige cette autorisation. Le silence du Déposant laisse le prix de catalogue applicable.\n\nArticle 5 — Encaissements et commission\nLa Galerie encaisse le prix pour le compte du Déposant. Sa commission est de 25 % des sommes hors taxes effectivement encaissées au titre des pièces, après remise. Les frais de livraison facturés au visiteur sont exclus de cette base. En cas de paiement fractionné, chaque encaissement ouvre droit à sa propre commission. La confirmation de l’achat n’ouvre aucun droit sur la fraction encore impayée.\n\nArticle 6 — Relevé et reversement\nLa Galerie adresse le relevé du mois au Déposant au plus tard le cinquième jour calendaire du mois suivant. Il indique pour chaque pièce le prix convenu, les encaissements, les frais de livraison et la commission retenue. Elle reverse le montant encaissé pour les pièces, déduction faite de sa commission, dans les huit jours calendaires suivant l’envoi du relevé. Une contestation précise de référence suspend uniquement le reversement de la ligne contestée.\n\nArticle 7 — Remboursement après clôture\nLorsque les parties conviennent par écrit d’un remboursement au visiteur, la Galerie inscrit au relevé du mois du remboursement une écriture inverse pour la somme hors taxes remboursée sur la pièce. Elle restitue à proportion la commission déjà retenue sur cette somme. Aucun ajustement n’est pratiqué pour une simple demande du visiteur tant que le remboursement n’a pas eu lieu.\n\nArticle 8 — Casse et conservation\nLa Galerie conserve les pièces dans les vitrines fermées en dehors des heures d’ouverture. En cas de casse, elle avertit le Déposant dans les vingt-quatre heures suivant sa découverte et conserve les fragments pour examen. Le signalement ne vaut ni achat de la pièce ni reconnaissance d’un montant d’indemnisation. Les parties établissent ensemble un constat et consignent séparément leur accord éventuel sur la réparation.\n\nArticle 9 — Fin d’exposition\nDans les six jours calendaires suivant la clôture, les parties dressent la liste des invendus. Le Déposant organise ensuite leur enlèvement à ses frais. Les versements restant à recevoir au titre des ventes confirmées pendant l’exposition continuent d’être traités conformément aux articles 5 à 7. La clôture de l’exposition ne rend pas ces sommes immédiatement exigibles auprès de la Galerie.\n",
+ "_lang": "fr",
+ "number_warnings": [
+  {
+   "value": "48",
+   "context": "ut réserver une pièce pendant 48 heures à la demande d’un v"
+  },
+  {
+   "value": "24",
+   "context": "avertit le Déposant dans les 24 heures, conserve les fragm"
+  }
+ ],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "R1343",
+   "text": "Le mandant remet à l'agent commercial un relevé des commissions dues, au plus tard le dernier jour du mois\nsuivant le trimestre au cours duquel elles sont acquises. Ce relevé mentionne tous les éléments sur la base\ndesquels le montant des commissions a été calculé.\n \n \nL'agent commercial a le droit d'exiger de son mandant qu'il lui fournisse toutes les informations, en\nparticulier un extrait des documents comptables nécessaires pour vérifier le montant des commissions qui lui\nsont dues.",
+   "chunk_text": "Le mandant remet à l'agent commercial un relevé des commissions dues, au plus tard le dernier jour du mois\nsuivant le trimestre au cours duquel elles sont acquises. Ce relevé mentionne tous les éléments sur la base\ndesquels le montant des commissions a été calculé.\n \n \nL'agent commercial a le droit d'exiger de son mandant qu'il lui fournisse toutes les informations, en\nparticulier un extrait des documents comptables nécessaires pour vérifier le montant des commissions qui lui\nsont dues.",
+   "chunk_idx": 0,
+   "score": 0.5547294868380857
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L4433",
+   "text": "A l'exception des produits destinés à être vendus en ferme sur un marché physique de gros par le producteur\nou l'organisation de producteurs, les fruits et légumes frais destinés à la vente ou à la revente à un\nprofessionnel établi en France doivent, lors de leur transport sur le territoire national, y compris dans\nl'enceinte des marchés d'intérêt national, être accompagnés d'un bon de commande établi par l'acheteur\n\nou d'un contrat passé avec le commissionnaire ou le mandataire. Le bon de commande mentionne le nom\ndes parties, leur adresse, la date de la commande, la quantité, les modalités de détermination du prix et la\ndénomination précise des produits. Le contrat mentionne le nom des parties, leur adresse, sa date, son objet\nainsi que les conditions de fixation du prix payé au fournisseur et de rémunération du commissionnaire ou du\nmandataire.\n \nDans le cas où les documents mentionnés au premier alinéa n'ont pu être présentés aux agents habilités\nlors du transport, il appartient à l'acheteur de leur transmettre, dans un délai de quarante-huit heures, ces\ndocuments ou, à défaut, un message, écrit ou par voie électronique, certifiant qu'il a bien commandé les\nproduits concernés et précisant le ou les prix convenus avec son fournisseur pour l'achat de ces produits.\n \nLorsque l'acheteur réalise lui-même le transport des produits qu'il a achetés directement dans les locaux de\nses fournisseurs, il atteste, lors du contrôle, qu'il est propriétaire des produits.\n \nTout manquement aux obligations résultant du présent article par l'acheteur, le commissionnaire, le\nmandataire ou le fournisseur est passible d'une amende administrative dont le montant ne peut excéder 15\n000 € pour une personne physique et 75 000 € pour une personne morale.\n \nLe maximum de l'amende encourue est porté à 30 000 € pour une personne physique et 150 000 € pour\nune personne morale en cas de réitération du manquement dans un délai de deux ans à compter de la date à\nlaquelle la première décision de sanction est devenue définitive.",
+   "chunk_text": "ainsi que les conditions de fixation du prix payé au fournisseur et de rémunération du commissionnaire ou du\nmandataire.\nDans le cas où les documents mentionnés au premier alinéa n'ont pu être présentés aux agents habilités\nlors du transport, il appartient à l'acheteur de leur transmettre, dans un délai de quarante-huit heures, ces\ndocuments ou, à défaut, un message, écrit ou par voie électronique, certifiant qu'il a bien commandé les\nproduits concernés et précisant le ou les prix convenus avec son fournisseur pour l'achat de ces produits.\nLorsque l'acheteur réalise lui-même le transport des produits qu'il a achetés directement dans les locaux de\nses fournisseurs, il atteste, lors du contrôle, qu'il est propriétaire des produits.\nTout manquement aux obligations résultant du présent article par l'acheteur, le commissionnaire, le",
+   "chunk_idx": 1,
+   "score": 0.5545761850255325
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1334",
+   "text": "En cas de refus des objets transportés ou présentés pour être transportés, ou de contestation de quelque nature\nqu'elle soit, sur la formation ou l'exécution du contrat de transport, ou à raison d'un incident survenu au\n\ncours même et à l'occasion du transport, l'état des objets transportés ou présentés pour être transportés et,\nen tant que de besoin, leur conditionnement, leur poids, leur nature, etc., sont vérifiés et constatés par un ou\nplusieurs experts nommés par le président du tribunal de commerce ou, à défaut, par le président du tribunal\njudiciaire et par ordonnance rendue sur requête.\n \n \nLe requérant est tenu, sous sa responsabilité, d'appeler à cette expertise, même par simple lettre\nrecommandée ou par télégramme, toutes parties susceptibles d'être mises en cause, notamment l'expéditeur,\nle destinataire, le voiturier et le commissionnaire, et les experts doivent prêter serment, sans formalité\nd'audience, devant le juge qui les a commis ou devant le juge du tribunal judiciaire où ils procèdent.\nToutefois, en cas d'urgence, le juge saisi de la requête peut dispenser de l'accomplissement de tout ou partie\ndes formalités prévues au présent alinéa. Mention est faite de cette dispense dans l'ordonnance.\n \n \nLe dépôt ou séquestre des objets en litige, et ensuite leur transport dans un dépôt public, peut être ordonné.\n \n \nLa vente peut en être ordonnée jusqu'à concurrence des frais de voiture ou autres déjà faits. Le juge attribue\nle produit de la vente à celle des parties qui a fait l'avance desdits frais.",
+   "chunk_text": "En cas de refus des objets transportés ou présentés pour être transportés, ou de contestation de quelque nature\nqu'elle soit, sur la formation ou l'exécution du contrat de transport, ou à raison d'un incident survenu au\ncours même et à l'occasion du transport, l'état des objets transportés ou présentés pour être transportés et,\nen tant que de besoin, leur conditionnement, leur poids, leur nature, etc., sont vérifiés et constatés par un ou\nplusieurs experts nommés par le président du tribunal de commerce ou, à défaut, par le président du tribunal\njudiciaire et par ordonnance rendue sur requête.\nLe requérant est tenu, sous sa responsabilité, d'appeler à cette expertise, même par simple lettre\nrecommandée ou par télégramme, toutes parties susceptibles d'être mises en cause, notamment l'expéditeur,",
+   "chunk_idx": 0,
+   "score": 0.5448186875129764
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1322",
+   "text": "Le commissionnaire a privilège sur la valeur des marchandises faisant l'objet de son obligation et sur les\ndocuments qui s'y rapportent pour toutes ses créances de commission sur son commettant, même nées à\nl'occasion d'opérations antérieures.\n \n \nDans la créance privilégiée du commissionnaire sont compris, avec le principal, les intérêts, commissions et\nfrais accessoires.\n \n\nLIVRE Ier : Du commerce en général.\n\ndes agents commerciaux et des vendeurs à domicile indépendants.",
+   "chunk_text": "Le commissionnaire a privilège sur la valeur des marchandises faisant l'objet de son obligation et sur les\ndocuments qui s'y rapportent pour toutes ses créances de commission sur son commettant, même nées à\nl'occasion d'opérations antérieures.\n \n \nDans la créance privilégiée du commissionnaire sont compris, avec le principal, les intérêts, commissions et\nfrais accessoires.\n \n\nLIVRE Ier : Du commerce en général.\n\ndes agents commerciaux et des vendeurs à domicile indépendants.",
+   "chunk_idx": 0,
+   "score": 0.5362221614756806
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L4419",
+   "text": "I.-Tout achat de produits ou toute prestation de service pour une activité professionnelle fait l'objet d'une\nfacturation.\n \nLe vendeur est tenu de délivrer la facture dès la réalisation de la livraison ou de la prestation de services au\nsens du 3 du I de l'article 289 du code général des impôts. L'acheteur est tenu de la réclamer.\n \nLe vendeur et l'acheteur conservent chacun un exemplaire de toute facture émise dans la limite de durée\nprévue par les dispositions applicables du code général des impôts. La facture émise sous forme papier est\nrédigée en double exemplaire.\n \nSous réserve du c du II de l'article 242 nonies A de l'annexe II au code général des impôts, dans sa version\nen vigueur au 26 avril 2013, la facture mentionne le nom des parties ainsi que leur adresse et leur adresse de\nfacturation si elle est différente, la date de la vente ou de la prestation de service, la quantité, la dénomination\nprécise, et le prix unitaire hors TVA des produits vendus et des services rendus ainsi que toute réduction de\nprix acquise à la date de la vente ou de la prestation de services et directement liée à cette opération de vente\nou de prestation de services, à l'exclusion des escomptes non prévus sur la facture.\n \nLa facture mentionne la date à laquelle le règlement doit intervenir. Elle précise les conditions d'escompte\napplicables en cas de paiement à une date antérieure à celle résultant de l'application des conditions générales\nde vente, le taux des pénalités exigibles le jour suivant la date de règlement inscrite sur la facture ainsi\nque le montant de l'indemnité forfaitaire pour frais de recouvrement due au créancier en cas de retard de\npaiement. Le règlement est réputé réalisé à la date à laquelle les fonds sont mis, par le client, à la disposition\ndu bénéficiaire ou de son subrogé.\n \nLa facture mentionne le numéro du bon de commande lorsqu'il a été préalablement établi par l'acheteur.\n \nII.-Tout manquement au I est passible d'une amende administrative dont le montant ne peut excéder 75 000 €\npour une personne physique et 375 000 € pour une personne morale.\n \n\nLe maximum de l'amende encourue est porté à 150 000 € pour une personne physique et 750 000 € pour\nune personne morale en cas de réitération du manquement dans un délai de deux ans à compter de la date à\nlaquelle la première décision de sanction est devenue définitive.\n\nconcurrence et d'autres pratiques prohibées.\nChapitre Ier : De la transparence dans la relation commerciale\n\nSous-",
+   "chunk_text": "I.-Tout achat de produits ou toute prestation de service pour une activité professionnelle fait l'objet d'une\nfacturation.\nLe vendeur est tenu de délivrer la facture dès la réalisation de la livraison ou de la prestation de services au\nsens du 3 du I de l'article 289 du code général des impôts. L'acheteur est tenu de la réclamer.\nLe vendeur et l'acheteur conservent chacun un exemplaire de toute facture émise dans la limite de durée\nprévue par les dispositions applicables du code général des impôts. La facture émise sous forme papier est\nrédigée en double exemplaire.\nSous réserve du c du II de l'article 242 nonies A de l'annexe II au code général des impôts, dans sa version\nen vigueur au 26 avril 2013, la facture mentionne le nom des parties ainsi que leur adresse et leur adresse de",
+   "chunk_idx": 0,
+   "score": 0.5345521370854722
+  },
+  {
+   "code": "Code civil",
+   "article": "13023",
+   "text": "La restitution est soumise aux règles fixées aux articles 1352 à 1352-9.\n \nElle peut être réduite si le paiement procède d'une faute.",
+   "chunk_text": "La restitution est soumise aux règles fixées aux articles 1352 à 1352-9.\n \nElle peut être réduite si le paiement procède d'une faute.",
+   "chunk_idx": 0,
+   "score": 0.5328917031021743
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1349",
+   "text": "La commission est acquise dès que le mandant a exécuté l'opération ou devrait l'avoir exécutée en vertu de\nl'accord conclu avec le tiers ou bien encore dès que le tiers a exécuté l'opération.\n \n \nLa commission est acquise au plus tard lorsque le tiers a exécuté sa part de l'opération ou devrait l'avoir\nexécutée si le mandant avait exécuté sa propre part. Elle est payée au plus tard le dernier jour du mois qui\nsuit le trimestre au cours duquel elle était acquise.",
+   "chunk_text": "La commission est acquise dès que le mandant a exécuté l'opération ou devrait l'avoir exécutée en vertu de\nl'accord conclu avec le tiers ou bien encore dès que le tiers a exécuté l'opération.\n \n \nLa commission est acquise au plus tard lorsque le tiers a exécuté sa part de l'opération ou devrait l'avoir\nexécutée si le mandant avait exécuté sa propre part. Elle est payée au plus tard le dernier jour du mois qui\nsuit le trimestre au cours duquel elle était acquise.",
+   "chunk_idx": 0,
+   "score": 0.5263814708658121
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R6437",
+   "text": "S'il ne s'élève aucune contestation, le liquidateur est tenu dans les quinze jours qui suivent l'expiration du\ndélai prévu au premier alinéa de l'article R. 643-11 de procéder à la clôture de l'ordre. Il dépose le procès-\nverbal de clôture de l'ordre au greffe du tribunal devant lequel s'est déroulée la procédure de liquidation\njudiciaire.\n \n \nA compter du dépôt du procès-verbal de clôture de l'ordre, la collocation des créanciers est définitivement\narrêtée en capital et intérêts. Toutefois, les intérêts de la somme ainsi liquidée continuent de courir au\nbénéfice des créanciers au taux servi par la Caisse des dépôts et consignations.",
+   "chunk_text": "S'il ne s'élève aucune contestation, le liquidateur est tenu dans les quinze jours qui suivent l'expiration du\ndélai prévu au premier alinéa de l'article R. 643-11 de procéder à la clôture de l'ordre. Il dépose le procès-\nverbal de clôture de l'ordre au greffe du tribunal devant lequel s'est déroulée la procédure de liquidation\njudiciaire.\n \n \nA compter du dépôt du procès-verbal de clôture de l'ordre, la collocation des créanciers est définitivement\narrêtée en capital et intérêts. Toutefois, les intérêts de la somme ainsi liquidée continuent de courir au\nbénéfice des créanciers au taux servi par la Caisse des dépôts et consignations.",
+   "chunk_idx": 0,
+   "score": 0.5253753137047489
+  },
+  {
+   "code": "Code de commerce",
+   "article": "A71371",
+   "text": "Le montant maximum de remboursement des dépenses engagées par les candidats est fixé, dans chaque\ncirconscription de chambre de commerce et d'industrie de région, par le préfet de région en prenant comme\ncadre de référence les dispositions de l'arrêté en vigueur fixant les tarifs maxima de remboursement des frais\nd'impression et d'affichage des documents électoraux pour les élections municipales, communautaires et\nmétropolitaines. \nLa demande de remboursement est adressée à la chambre de commerce et d'industrie territoriale, ou pour les\nchambres de commerce et d'industrie locales et départementales d'Ile-de-France, à la chambre de commerce\net d'industrie de région, sous pli recommandé avec avis de réception, dans le délai de quinze jours suivant la\ndate de la proclamation des résultats des élections. \nA la demande de remboursement est joint un exemplaire de chacun des documents susceptibles d'être pris en\ncompte pour la détermination du droit à remboursement ainsi que les pièces justificatives correspondant aux\nfrais réellement exposés. \nAprès visa, le président en exercice de la chambre de commerce et d'industrie concernée donne suite à la\ndemande de remboursement qui constitue pour l'établissement une dépense obligatoire. Une copie de cette\ndécision est transmise, sans délai, pour information au préfet de région. \nDans le délai d'un mois suivant la réception de la demande visée par le président, la chambre de commerce et\nd'industrie concernée fait procéder au paiement des sommes dues.\n\nPartie Arrêtés\n\ncommerce.\nTITRE Ier : Du réseau des chambres de commerce et d'industrie.\n\net d'industrie territoriales et de région",
+   "chunk_text": "é avec avis de réception, dans le délai de quinze jours suivant la\ndate de la proclamation des résultats des élections. \nA la demande de remboursement est joint un exemplaire de chacun des documents susceptibles d'être pris en\ncompte pour la détermination du droit à remboursement ainsi que les pièces justificatives correspondant aux\nfrais réellement exposés. \nAprès visa, le président en exercice de la chambre de commerce et d'industrie concernée donne suite à la\ndemande de remboursement qui constitue pour l'établissement une dépense obligatoire. Une copie de cette\ndécision est transmise, sans délai, pour information au préfet de région. \nDans le délai d'un mois suivant la réception de la demande visée par le président, la chambre de commerce et\nd'industrie concernée fait procéder au paiement des sommes dues.\nPartie Arrêtés\ncommerce.",
+   "chunk_idx": 1,
+   "score": 0.520474647505609
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L51130",
+   "text": "A défaut de présentation de la lettre de change au paiement le jour de son échéance, ou l'un des deux jours\nouvrables qui suivent, tout débiteur a la faculté d'en remettre le montant en dépôt à la Caisse des dépôts et\nconsignations, aux frais, risques et périls du porteur.",
+   "chunk_text": "A défaut de présentation de la lettre de change au paiement le jour de son échéance, ou l'un des deux jours\nouvrables qui suivent, tout débiteur a la faculté d'en remettre le montant en dépôt à la Caisse des dépôts et\nconsignations, aux frais, risques et périls du porteur.",
+   "chunk_idx": 0,
+   "score": 0.5155624542689394
+  }
+ ]
+}

@@ -1,0 +1,687 @@
+{
+  "schema_version": "2.0.0",
+  "doc_id": "mandat-suisse-conseil-chf-01",
+  "language": "fr",
+  "jurisdiction": "CH",
+  "governing_law": "Droit matériel suisse (CO art. 394–406 · LPD)",
+  "forum": "For exclusif à Lausanne (Canton de Vaud)",
+  "title": "Contrat de mandat de conseil et de déploiement numérique",
+  "reader_question": "Comment le contrat encadre-t-il les honoraires (CHF 85'000.-), la recette du prototype, la sécurité des données (LPD) et la révocation en tout temps (art. 404 CO) ?",
+  "executive_answer": "Mandat de droit suisse rémunéré CHF 85'000.- hors TVA en trois tranches (30 % / 40 % / 30 %), avec hébergement exclusif en Suisse (art. 9 LPD), annonce d'incident sous 24 heures (art. 24 LPD), responsabilité plafonnée aux honoraires sauf dol ou faute grave (art. 100 al. 1 CO) et révocation libre en tout temps sous réserve d'indemnisation en temps inopportun (art. 404 CO).",
+  "status": "review_ready",
+  "template_placeholders": 0,
+  "parties": [
+    {
+      "role": "Mandant",
+      "legal_name": "Léman Biotech SA",
+      "domicile": "Lausanne",
+      "clause_id": "C1",
+      "quote": "Léman Biotech SA, sise à Lausanne, ci-après « le Mandant »"
+    },
+    {
+      "role": "Mandataire",
+      "legal_name": "Helvetia Conseil Numérique Sàrl",
+      "domicile": "Genève",
+      "clause_id": "C1",
+      "quote": "Helvetia Conseil Numérique Sàrl, sise à Genève, ci-après « le Mandataire »"
+    }
+  ],
+  "clauses": [
+    {
+      "id": "C1",
+      "number": "1",
+      "title": "Objet et droit applicable",
+      "text": "Le Mandant confie au Mandataire la conception et la sécurisation de son portail de gouvernance documentaire. Le présent contrat est régi par le droit matériel suisse, en particulier les art. 394 à 406 CO relatifs au mandat et la loi fédérale sur la protection des données (LPD). Le for exclusif est à Lausanne.",
+      "char_start": 301,
+      "char_end": 648,
+      "page": 1
+    },
+    {
+      "id": "C2",
+      "number": "2",
+      "title": "Honoraires et facturation",
+      "text": "Les honoraires forfaitaires s'élèvent à CHF 85'000.- hors TVA. Un acompte de 30 % (CHF 25'500.- hors TVA) est versé à la signature ; un second versement de 40 % intervient à la livraison du prototype ; le solde de 30 % est payable dans les 30 jours calendaires suivant l'acceptation écrite finale. Tout travail hors périmètre exige un avenant écrit signé par les deux parties.",
+      "char_start": 648,
+      "char_end": 1061,
+      "page": 1
+    },
+    {
+      "id": "C3",
+      "number": "3",
+      "title": "Délais, diligence et réserves",
+      "text": "Le Mandataire exécute le mandat avec diligence et fidélité conformément à l'art. 398 CO. Il remet le prototype dans les 20 jours ouvrables suivant la remise des accès par le Mandant. Le Mandant dispose de 10 jours ouvrables pour communiquer ses réserves écrites ; son silence ne vaut pas acceptation. En cas de retard imputable au Mandataire dépassant 15 jours ouvrables, une peine conventionnelle de 5 % des honoraires hors TVA s'applique, sous réserve de l'art. 163 CO.",
+      "char_start": 1061,
+      "char_end": 1573,
+      "page": 1
+    },
+    {
+      "id": "C4",
+      "number": "4",
+      "title": "Protection des données et sous-traitance",
+      "text": "Les données hébergées restent exclusivement en Suisse. Le Mandataire agit comme sous-traitant au sens de l'art. 9 LPD et applique des mesures techniques et organisationnelles conformes à l'art. 8 LPD (chiffrement des sauvegardes, journalisation des accès, gestion nominative des habilitations). Toute violation de la sécurité des données est annoncée au Mandant dans les 24 heures suivant sa constatation afin de permettre l'annonce au PFPDT (art. 24 LPD).",
+      "char_start": 1573,
+      "char_end": 2081,
+      "page": 1
+    },
+    {
+      "id": "C5",
+      "number": "5",
+      "title": "Confidentialité et responsabilité",
+      "text": "Chaque partie garde strictement confidentielles les informations non publiques reçues de l'autre pendant toute la durée du mandat et pendant 3 ans après sa fin. La responsabilité contractuelle du Mandataire (art. 97 CO) est plafonnée au montant total des honoraires perçus, soit CHF 85'000.- hors TVA, sauf dol ou faute grave conformément à l'art. 100 al. 1 CO.",
+      "char_start": 2081,
+      "char_end": 2487,
+      "page": 1
+    },
+    {
+      "id": "C6",
+      "number": "6",
+      "title": "Révocation et fin du mandat",
+      "text": "Conformément à l'art. 404 CO, chacune des parties peut révoquer ou répudier le mandat en tout temps par écrit. Toutefois, la résiliation en temps inopportun oblige la partie qui résilie à indemniser l'autre du dommage causé. Dans les 15 jours ouvrables suivant la fin du mandat, le Mandataire restitue ou détruit l'ensemble des données du Mandant selon ses instructions écrites et remet une attestation écrite.",
+      "char_start": 2487,
+      "char_end": 2935,
+      "page": 1
+    }
+  ],
+  "money_terms": [
+    {
+      "label": "Honoraires forfaitaires",
+      "amount_display": "85 000 CHF",
+      "kind": "amount",
+      "currency": "CHF",
+      "tax_basis": "hors TVA",
+      "note": "3 tranches : 30 % · 40 % · 30 %",
+      "trigger": "Signature, livraison prototype, acceptation finale",
+      "clause_id": "C2",
+      "quote": "Les honoraires forfaitaires s'élèvent à CHF 85'000.- hors TVA.",
+      "state": "verified_contract"
+    },
+    {
+      "label": "Acompte à la signature",
+      "amount_display": "25 500 CHF",
+      "kind": "amount",
+      "currency": "CHF",
+      "tax_basis": "hors TVA",
+      "note": "30 % des honoraires",
+      "trigger": "À la signature du mandat",
+      "clause_id": "C2",
+      "quote": "Un acompte de 30 % (CHF 25'500.- hors TVA) est versé à la signature",
+      "state": "verified_contract"
+    },
+    {
+      "label": "Peine conventionnelle",
+      "amount_display": "5 %",
+      "kind": "penalty",
+      "currency": "%",
+      "tax_basis": "des honoraires hors TVA",
+      "note": "Retard > 15 jours ouvrables",
+      "trigger": "Retard imputable au Mandataire dépassant 15 jours ouvrables",
+      "clause_id": "C3",
+      "quote": "une peine conventionnelle de 5 % des honoraires hors TVA s'applique, sous réserve de l'art. 163 CO.",
+      "state": "verified_contract"
+    },
+    {
+      "label": "Plafond de responsabilité",
+      "amount_display": "85 000 CHF",
+      "kind": "cap",
+      "currency": "CHF",
+      "tax_basis": "hors TVA",
+      "note": "Sauf dol ou faute grave (art. 100 al. 1 CO)",
+      "trigger": "Responsabilité contractuelle (art. 97 CO)",
+      "clause_id": "C5",
+      "quote": "plafonnée au montant total des honoraires perçus, soit CHF 85'000.- hors TVA, sauf dol ou faute grave conformément à l'art. 100 al. 1 CO.",
+      "state": "verified_contract"
+    }
+  ],
+  "time_terms": [
+    {
+      "label": "Livraison du prototype",
+      "value_display": "20 jours ouvrables",
+      "kind": "milestone",
+      "trigger_event": "Remise des accès par le Mandant",
+      "note": "Délai d'exécution initial",
+      "resolved": true,
+      "clause_id": "C3",
+      "quote": "Il remet le prototype dans les 20 jours ouvrables suivant la remise des accès par le Mandant.",
+      "state": "verified_contract"
+    },
+    {
+      "label": "Réserves écrites (recette)",
+      "value_display": "10 jours ouvrables",
+      "kind": "deadline",
+      "trigger_event": "Réception du prototype",
+      "note": "Le silence ne vaut pas acceptation",
+      "resolved": true,
+      "clause_id": "C3",
+      "quote": "Le Mandant dispose de 10 jours ouvrables pour communiquer ses réserves écrites ; son silence ne vaut pas acceptation.",
+      "state": "verified_contract"
+    },
+    {
+      "label": "Règlement du solde (30 %)",
+      "value_display": "30 jours calendaires",
+      "kind": "deadline",
+      "trigger_event": "Acceptation écrite finale",
+      "note": "Déclenche le dernier versement",
+      "resolved": true,
+      "clause_id": "C2",
+      "quote": "le solde de 30 % est payable dans les 30 jours calendaires suivant l'acceptation écrite finale.",
+      "state": "verified_contract"
+    },
+    {
+      "label": "Annonce d'incident sécurité",
+      "value_display": "24 heures",
+      "kind": "deadline",
+      "trigger_event": "Constatation d'une violation de données",
+      "note": "Permet l'annonce au PFPDT (art. 24 LPD)",
+      "resolved": true,
+      "clause_id": "C4",
+      "quote": "Toute violation de la sécurité des données est annoncée au Mandant dans les 24 heures suivant sa constatation afin de permettre l'annonce au PFPDT (art. 24 LPD).",
+      "state": "verified_contract"
+    },
+    {
+      "label": "Restitution / destruction",
+      "value_display": "15 jours ouvrables",
+      "kind": "deadline",
+      "trigger_event": "Fin du mandat (date non fixée)",
+      "note": "Selon instructions écrites + attestation",
+      "resolved": true,
+      "clause_id": "C6",
+      "quote": "Dans les 15 jours ouvrables suivant la fin du mandat, le Mandataire restitue ou détruit l'ensemble des données du Mandant selon ses instructions écrites et remet une attestation écrite.",
+      "state": "verified_contract"
+    },
+    {
+      "label": "Durée de confidentialité",
+      "value_display": "3 ans post-mandat",
+      "kind": "duration",
+      "trigger_event": "Fin effective du mandat",
+      "note": "Durée d'engagement post-contractuelle",
+      "resolved": true,
+      "clause_id": "C5",
+      "quote": "pendant toute la durée du mandat et pendant 3 ans après sa fin.",
+      "state": "verified_contract"
+    }
+  ],
+  "decision_gates": [
+    {
+      "title": "Acceptation du prototype & déclenchement du solde",
+      "question": "Le Mandant communique-t-il son acceptation écrite dans les 10 jours ouvrables ?",
+      "if_true": "Acceptation écrite finale → solde de 30 % payable dans les 30 jours calendaires.",
+      "if_false": "Réserves écrites → corrections requises avant clôture.",
+      "silence_rule": "Le silence du Mandant ne vaut pas acceptation.",
+      "exception": "Retard imputable > 15 jours ouvrables → peine conventionnelle de 5 % (art. 163 CO).",
+      "clause_id": "C3",
+      "quote": "Le Mandant dispose de 10 jours ouvrables pour communiquer ses réserves écrites ; son silence ne vaut pas acceptation.",
+      "state": "verified_contract"
+    },
+    {
+      "title": "Révocation ou répudiation du mandat (art. 404 CO)",
+      "question": "La révocation écrite intervient-elle en temps inopportun ?",
+      "if_true": "Mandat résilié immédiatement, mais indemnisation obligatoire du dommage causé.",
+      "if_false": "Fin du mandat sans indemnité ; restitution ou destruction des données sous 15 jours ouvrables.",
+      "silence_rule": "Un écrit est requis pour la révocation comme pour le sort des données.",
+      "exception": "Règle impérative du droit suisse : droit de révocation en tout temps (art. 404 al. 1 CO).",
+      "clause_id": "C6",
+      "quote": "Conformément à l'art. 404 CO, chacune des parties peut révoquer ou répudier le mandat en tout temps par écrit. Toutefois, la résiliation en temps inopportun oblige la partie qui résilie à indemniser l'autre du dommage causé.",
+      "state": "verified_contract"
+    }
+  ],
+  "obligations": [
+    {
+      "actor": "Mandant",
+      "topic": "Paiement échelonné",
+      "action": "Verser CHF 85'000.- hors TVA en trois tranches (30 % signature, 40 % prototype, 30 % solde).",
+      "deadline": "Solde sous 30 jours calendaires après acceptation écrite",
+      "remedy_on_breach": "Demeure du débiteur (CO) ; tout travail hors périmètre exige un avenant écrit.",
+      "clause_id": "C2",
+      "quote": "Les honoraires forfaitaires s'élèvent à CHF 85'000.- hors TVA.",
+      "statutes": [],
+      "state": "verified_contract"
+    },
+    {
+      "actor": "Mandataire",
+      "topic": "Diligence & livraison prototype",
+      "action": "Exécuter le mandat avec diligence et fidélité et livrer le prototype du portail.",
+      "deadline": "20 jours ouvrables dès remise des accès",
+      "remedy_on_breach": "Peine conventionnelle de 5 % HT au-delà de 15 jours ouvrables de retard.",
+      "clause_id": "C3",
+      "quote": "Le Mandataire exécute le mandat avec diligence et fidélité conformément à l'art. 398 CO.",
+      "statutes": [
+        {
+          "kind": "statute",
+          "label": "CO art. 398",
+          "clause_id": "",
+          "code": "Code des obligations (CO)",
+          "article": "398",
+          "quote": "1 La responsabilité du mandataire est soumise, d’une manière générale, aux mêmes règles que celle du travailleur dans les rapports de travail.",
+          "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+          "version_date": "2026-10-01",
+          "state": "verified_statute"
+        }
+      ],
+      "state": "verified_contract"
+    },
+    {
+      "actor": "Mandataire",
+      "topic": "Sécurité & hébergement suisse (LPD)",
+      "action": "Héberger exclusivement en Suisse, chiffrer les sauvegardes, journaliser les accès, gérer les habilitations.",
+      "deadline": "Annonce de toute violation dans les 24 heures",
+      "remedy_on_breach": "Responsabilité contractuelle (art. 97 CO) et obligations LPD / PFPDT.",
+      "clause_id": "C4",
+      "quote": "Les données hébergées restent exclusivement en Suisse. Le Mandataire agit comme sous-traitant au sens de l'art. 9 LPD",
+      "statutes": [
+        {
+          "kind": "statute",
+          "label": "LPD art. 9",
+          "clause_id": "",
+          "code": "Loi fédérale sur la protection des données (LPD)",
+          "article": "9",
+          "quote": "1 Le traitement de données personnelles peut être confié à un sous-traitant pour autant qu’un contrat ou la loi le prévoie et que les conditions suivantes soient réunies:",
+          "official_url": "https://www.fedlex.admin.ch/eli/cc/2022/491/20250707/fr",
+          "version_date": "2025-07-07",
+          "state": "verified_statute"
+        },
+        {
+          "kind": "statute",
+          "label": "LPD art. 24",
+          "clause_id": "",
+          "code": "Loi fédérale sur la protection des données (LPD)",
+          "article": "24",
+          "quote": "Annonce des violations de la sécurité des données",
+          "official_url": "https://www.fedlex.admin.ch/eli/cc/2022/491/20250707/fr",
+          "version_date": "2025-07-07",
+          "state": "verified_statute"
+        }
+      ],
+      "state": "verified_contract"
+    },
+    {
+      "actor": "Mandataire",
+      "topic": "Confidentialité & plafond",
+      "action": "Préserver la confidentialité de toute information non publique reçue du Mandant.",
+      "deadline": "Durée du mandat + 3 ans",
+      "remedy_on_breach": "Responsabilité plafonnée à CHF 85'000.- HT sauf dol ou faute grave.",
+      "clause_id": "C5",
+      "quote": "Chaque partie garde strictement confidentielles les informations non publiques reçues de l'autre pendant toute la durée du mandat et pendant 3 ans après sa fin.",
+      "statutes": [
+        {
+          "kind": "statute",
+          "label": "CO art. 97",
+          "clause_id": "",
+          "code": "Code des obligations (CO)",
+          "article": "97",
+          "quote": "1 Lorsque le créancier ne peut obtenir l’exécution de l’obligation ou ne peut l’obtenir qu’imparfaitement, le débiteur est tenu de réparer le dommage en résultant, à moins qu’il ne prouve qu’aucune faute ne lui est imputable.",
+          "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+          "version_date": "2026-10-01",
+          "state": "verified_statute"
+        },
+        {
+          "kind": "statute",
+          "label": "CO art. 100",
+          "clause_id": "",
+          "code": "Code des obligations (CO)",
+          "article": "100",
+          "quote": "1 Est nulle toute stipulation tendant à libérer d’avance le débiteur de la responsabilité qu’il encourrait en cas de dol ou de faute grave.",
+          "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+          "version_date": "2026-10-01",
+          "state": "verified_statute"
+        }
+      ],
+      "state": "verified_contract"
+    },
+    {
+      "actor": "Mandataire",
+      "topic": "Réversibilité en fin de mandat",
+      "action": "Restituer ou détruire l'ensemble des données selon instructions écrites et remettre une attestation.",
+      "deadline": "15 jours ouvrables après la fin du mandat",
+      "remedy_on_breach": "Dommages-intérêts contractuels et violation LPD.",
+      "clause_id": "C6",
+      "quote": "Dans les 15 jours ouvrables suivant la fin du mandat, le Mandataire restitue ou détruit l'ensemble des données du Mandant selon ses instructions écrites et remet une attestation écrite.",
+      "statutes": [
+        {
+          "kind": "statute",
+          "label": "CO art. 404",
+          "clause_id": "",
+          "code": "Code des obligations (CO)",
+          "article": "404",
+          "quote": "1 Le mandat peut être révoqué ou répudié en tout temps.",
+          "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+          "version_date": "2026-10-01",
+          "state": "verified_statute"
+        }
+      ],
+      "state": "verified_contract"
+    }
+  ],
+  "risks": [
+    {
+      "label": "Révocation en tout temps (art. 404 CO)",
+      "severity": "high",
+      "detail": "Règle impérative suisse : fin immédiate possible, indemnité due uniquement si temps inopportun.",
+      "deadline": "",
+      "clause_id": "C6"
+    },
+    {
+      "label": "Plafond écarté en cas de faute grave",
+      "severity": "high",
+      "detail": "Plafond de CHF 85'000.- HT nul pour dol ou faute grave (art. 100 al. 1 CO).",
+      "deadline": "",
+      "clause_id": "C5"
+    },
+    {
+      "label": "Annonce violation données · 24 h",
+      "severity": "high",
+      "detail": "Fenêtre serrée pour permettre au Mandant d'annoncer au PFPDT (art. 24 LPD).",
+      "deadline": "24 heures",
+      "clause_id": "C4"
+    },
+    {
+      "label": "Peine conventionnelle 5 %",
+      "severity": "medium",
+      "detail": "Applicable dès > 15 jours ouvrables de retard, réductible par le juge (art. 163 CO).",
+      "deadline": "15 jours ouvrables",
+      "clause_id": "C3"
+    }
+  ],
+  "sections": [
+    {
+      "id": "S1",
+      "number": 1,
+      "chapter": "01 · Le cadre",
+      "title": "Objet, droit suisse et for exclusif",
+      "summary": "Léman Biotech SA confie à Helvetia Conseil Numérique Sàrl la conception et la sécurisation d'un portail de gouvernance documentaire. Le contrat est expressément régi par le droit matériel suisse (CO art. 394–406 et LPD), avec for exclusif à Lausanne.",
+      "key_points": [
+        "Qualification explicite de mandat (art. 394–406 CO)",
+        "Soumission à la nouvelle LPD (RS 235.1)",
+        "For juridique exclusif à Lausanne (Vaud)"
+      ],
+      "clause_ids": [
+        "C1"
+      ],
+      "statutes": [
+        {
+          "kind": "statute",
+          "label": "CO art. 394",
+          "clause_id": "",
+          "code": "Code des obligations (CO)",
+          "article": "394",
+          "quote": "1 Le mandat est un contrat par lequel le mandataire s’oblige, dans les termes de la convention, à gérer l’affaire dont il s’est chargé ou à rendre les services qu’il a promis.",
+          "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+          "version_date": "2026-10-01",
+          "state": "verified_statute"
+        }
+      ],
+      "unbound_notes": []
+    },
+    {
+      "id": "S2",
+      "number": 2,
+      "chapter": "01 · Le cadre",
+      "title": "Honoraires forfaitaires et échéancier (CHF 85'000.-)",
+      "summary": "Forfait de CHF 85'000.- hors TVA réglé en trois tranches : 30 % (CHF 25'500.-) à la signature, 40 % à la livraison du prototype et 30 % dans les 30 jours calendaires suivant l'acceptation écrite finale. Aucun dépassement sans avenant signé.",
+      "key_points": [
+        "Forfait CHF 85'000.- hors TVA (30 % / 40 % / 30 %)",
+        "Solde déclenché uniquement par acceptation écrite finale",
+        "Avenant écrit obligatoire hors périmètre"
+      ],
+      "clause_ids": [
+        "C2"
+      ],
+      "statutes": [],
+      "unbound_notes": []
+    },
+    {
+      "id": "S3",
+      "number": 3,
+      "chapter": "02 · Exécution & sécurité",
+      "title": "Livraison, recette et peine conventionnelle",
+      "summary": "Le Mandataire exécute avec diligence (art. 398 CO) et livre le prototype sous 20 jours ouvrables dès remise des accès. Le Mandant dispose de 10 jours ouvrables pour formuler ses réserves ; son silence ne vaut pas acceptation. Retard > 15 jours ouvrables : peine de 5 % HT.",
+      "key_points": [
+        "Livraison : 20 jours ouvrables dès accès",
+        "Recette : 10 jours ouvrables · silence ≠ acceptation",
+        "Peine conventionnelle : 5 % HT si retard > 15 j. ouvrables"
+      ],
+      "clause_ids": [
+        "C3"
+      ],
+      "statutes": [
+        {
+          "kind": "statute",
+          "label": "CO art. 398",
+          "clause_id": "",
+          "code": "Code des obligations (CO)",
+          "article": "398",
+          "quote": "1 La responsabilité du mandataire est soumise, d’une manière générale, aux mêmes règles que celle du travailleur dans les rapports de travail.",
+          "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+          "version_date": "2026-10-01",
+          "state": "verified_statute"
+        },
+        {
+          "kind": "statute",
+          "label": "CO art. 163",
+          "clause_id": "",
+          "code": "Code des obligations (CO)",
+          "article": "163",
+          "quote": "1 Les parties fixent librement le montant de la peine.",
+          "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+          "version_date": "2026-10-01",
+          "state": "verified_statute"
+        }
+      ],
+      "unbound_notes": []
+    },
+    {
+      "id": "S4",
+      "number": 4,
+      "chapter": "02 · Exécution & sécurité",
+      "title": "Sous-traitance et sécurité des données (LPD)",
+      "summary": "Hébergement exclusivement en Suisse. Le Mandataire intervient comme sous-traitant (art. 9 LPD) avec chiffrement des sauvegardes, journalisation des accès et gestion nominative des habilitations (art. 8 LPD). Toute violation est signalée dans les 24 heures (art. 24 LPD).",
+      "key_points": [
+        "Hébergement 100 % en Suisse (aucun transfert étranger)",
+        "Mesures techniques & organisationnelles (art. 8–9 LPD)",
+        "Notification de violation sous 24 h (PFPDT art. 24 LPD)"
+      ],
+      "clause_ids": [
+        "C4"
+      ],
+      "statutes": [
+        {
+          "kind": "statute",
+          "label": "LPD art. 9",
+          "clause_id": "",
+          "code": "Loi fédérale sur la protection des données (LPD)",
+          "article": "9",
+          "quote": "1 Le traitement de données personnelles peut être confié à un sous-traitant pour autant qu’un contrat ou la loi le prévoie et que les conditions suivantes soient réunies:",
+          "official_url": "https://www.fedlex.admin.ch/eli/cc/2022/491/20250707/fr",
+          "version_date": "2025-07-07",
+          "state": "verified_statute"
+        },
+        {
+          "kind": "statute",
+          "label": "LPD art. 24",
+          "clause_id": "",
+          "code": "Loi fédérale sur la protection des données (LPD)",
+          "article": "24",
+          "quote": "Annonce des violations de la sécurité des données",
+          "official_url": "https://www.fedlex.admin.ch/eli/cc/2022/491/20250707/fr",
+          "version_date": "2025-07-07",
+          "state": "verified_statute"
+        }
+      ],
+      "unbound_notes": []
+    },
+    {
+      "id": "S5",
+      "number": 5,
+      "chapter": "03 · Responsabilité & sortie",
+      "title": "Confidentialité et plafond de responsabilité",
+      "summary": "Confidentialité réciproque pendant le mandat puis 3 ans après sa fin. La responsabilité contractuelle du Mandataire (art. 97 CO) est plafonnée aux honoraires perçus (CHF 85'000.- HT), réserve impérative faite du dol ou de la faute grave (art. 100 al. 1 CO).",
+      "key_points": [
+        "Confidentialité : durée du mandat + 3 ans",
+        "Plafond : CHF 85'000.- hors TVA",
+        "Exclusions impératives : dol et faute grave (art. 100 CO)"
+      ],
+      "clause_ids": [
+        "C5"
+      ],
+      "statutes": [
+        {
+          "kind": "statute",
+          "label": "CO art. 97",
+          "clause_id": "",
+          "code": "Code des obligations (CO)",
+          "article": "97",
+          "quote": "1 Lorsque le créancier ne peut obtenir l’exécution de l’obligation ou ne peut l’obtenir qu’imparfaitement, le débiteur est tenu de réparer le dommage en résultant, à moins qu’il ne prouve qu’aucune faute ne lui est imputable.",
+          "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+          "version_date": "2026-10-01",
+          "state": "verified_statute"
+        },
+        {
+          "kind": "statute",
+          "label": "CO art. 100",
+          "clause_id": "",
+          "code": "Code des obligations (CO)",
+          "article": "100",
+          "quote": "1 Est nulle toute stipulation tendant à libérer d’avance le débiteur de la responsabilité qu’il encourrait en cas de dol ou de faute grave.",
+          "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+          "version_date": "2026-10-01",
+          "state": "verified_statute"
+        }
+      ],
+      "unbound_notes": []
+    },
+    {
+      "id": "S6",
+      "number": 6,
+      "chapter": "03 · Responsabilité & sortie",
+      "title": "Révocation en tout temps et réversibilité",
+      "summary": "Conformément à l'art. 404 CO, chaque partie peut révoquer ou répudier le mandat en tout temps par écrit, la résiliation en temps inopportun ouvrant droit à indemnisation. Dans les 15 jours ouvrables suivant la fin, le Mandataire restitue ou détruit les données avec attestation écrite.",
+      "key_points": [
+        "Révocation / répudiation en tout temps (art. 404 CO)",
+        "Indemnisation uniquement si temps inopportun",
+        "Restitution ou destruction + attestation sous 15 j. ouvrables"
+      ],
+      "clause_ids": [
+        "C6"
+      ],
+      "statutes": [
+        {
+          "kind": "statute",
+          "label": "CO art. 404",
+          "clause_id": "",
+          "code": "Code des obligations (CO)",
+          "article": "404",
+          "quote": "1 Le mandat peut être révoqué ou répudié en tout temps.",
+          "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+          "version_date": "2026-10-01",
+          "state": "verified_statute"
+        }
+      ],
+      "unbound_notes": []
+    }
+  ],
+  "statutes": [
+    {
+      "kind": "statute",
+      "label": "CO art. 394",
+      "clause_id": "",
+      "code": "Code des obligations (CO)",
+      "article": "394",
+      "quote": "1 Le mandat est un contrat par lequel le mandataire s’oblige, dans les termes de la convention, à gérer l’affaire dont il s’est chargé ou à rendre les services qu’il a promis.",
+      "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+      "version_date": "2026-10-01",
+      "state": "verified_statute"
+    },
+    {
+      "kind": "statute",
+      "label": "CO art. 398",
+      "clause_id": "",
+      "code": "Code des obligations (CO)",
+      "article": "398",
+      "quote": "1 La responsabilité du mandataire est soumise, d’une manière générale, aux mêmes règles que celle du travailleur dans les rapports de travail.",
+      "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+      "version_date": "2026-10-01",
+      "state": "verified_statute"
+    },
+    {
+      "kind": "statute",
+      "label": "CO art. 404",
+      "clause_id": "",
+      "code": "Code des obligations (CO)",
+      "article": "404",
+      "quote": "1 Le mandat peut être révoqué ou répudié en tout temps.",
+      "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+      "version_date": "2026-10-01",
+      "state": "verified_statute"
+    },
+    {
+      "kind": "statute",
+      "label": "CO art. 97",
+      "clause_id": "",
+      "code": "Code des obligations (CO)",
+      "article": "97",
+      "quote": "1 Lorsque le créancier ne peut obtenir l’exécution de l’obligation ou ne peut l’obtenir qu’imparfaitement, le débiteur est tenu de réparer le dommage en résultant, à moins qu’il ne prouve qu’aucune faute ne lui est imputable.",
+      "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+      "version_date": "2026-10-01",
+      "state": "verified_statute"
+    },
+    {
+      "kind": "statute",
+      "label": "CO art. 100",
+      "clause_id": "",
+      "code": "Code des obligations (CO)",
+      "article": "100",
+      "quote": "1 Est nulle toute stipulation tendant à libérer d’avance le débiteur de la responsabilité qu’il encourrait en cas de dol ou de faute grave.",
+      "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+      "version_date": "2026-10-01",
+      "state": "verified_statute"
+    },
+    {
+      "kind": "statute",
+      "label": "CO art. 163",
+      "clause_id": "",
+      "code": "Code des obligations (CO)",
+      "article": "163",
+      "quote": "1 Les parties fixent librement le montant de la peine.",
+      "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+      "version_date": "2026-10-01",
+      "state": "verified_statute"
+    },
+    {
+      "kind": "statute",
+      "label": "LPD art. 9",
+      "clause_id": "",
+      "code": "Loi fédérale sur la protection des données (LPD)",
+      "article": "9",
+      "quote": "1 Le traitement de données personnelles peut être confié à un sous-traitant pour autant qu’un contrat ou la loi le prévoie et que les conditions suivantes soient réunies:",
+      "official_url": "https://www.fedlex.admin.ch/eli/cc/2022/491/20250707/fr",
+      "version_date": "2025-07-07",
+      "state": "verified_statute"
+    },
+    {
+      "kind": "statute",
+      "label": "LPD art. 24",
+      "clause_id": "",
+      "code": "Loi fédérale sur la protection des données (LPD)",
+      "article": "24",
+      "quote": "Annonce des violations de la sécurité des données",
+      "official_url": "https://www.fedlex.admin.ch/eli/cc/2022/491/20250707/fr",
+      "version_date": "2025-07-07",
+      "state": "verified_statute"
+    }
+  ],
+  "unresolved_notes": [
+    "Date de remise des accès et date de fin du mandat non fixées dans le texte : le calendrier exact dépend de l'entrée en vigueur effective.",
+    "Le montant d'indemnisation en cas de révocation en temps inopportun (art. 404 al. 2 CO) n'est pas forfaitisé."
+  ],
+  "audit": {
+    "document_sha256": "c0138e4139937d91",
+    "model": "gemma4:31b-cloud",
+    "execution_mode": "replay",
+    "jurisdiction": "CH",
+    "corpus_version": "Fedlex CH (CO 2026-10-01 · LPD 2025-07-07)",
+    "verified_contract_claims": 17,
+    "verified_statutes": 8,
+    "unbound_claims": 0,
+    "template_placeholders": 0,
+    "edits": []
+  }
+}

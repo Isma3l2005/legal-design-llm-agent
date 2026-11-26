@@ -1,0 +1,853 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE MANDAT D'AGENT COMMERCIAL",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Ce contrat engage l’Agent à représenter le Mandant de façon permanente et exclusive sur un territoire défini, en échange d’une commission de 8 % sur les ventes acceptées. Il prévoit des obligations de loyauté, de communication, de non‑concurrence et de confidentialité, ainsi qu’une durée indéterminée avec possibilité de résiliation sans indemnité.",
+ "sections": [
+  {
+   "title": "1. Objet et qualité",
+   "text": "L’Agent est un mandataire commercial indépendant chargé de négocier et de conclure des contrats de vente de matériel de manutention industrielle pour le compte du Mandant.",
+   "key_points": [
+    "Mandataire commercial indépendant",
+    "Négociation et conclusion de contrats",
+    "Mandat permanent"
+   ],
+   "claims": [
+    {
+     "text": "L'Agent est un mandataire commercial indépendant",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le présent contrat a pour objet de définir les conditions dans lesquelles l'Agent, en sa qualité d'agent commercial au sens de l'article L. 134-1 du Code de commerce, c'est-à-dire un mandataire qui, à titre de profession indépendante, sans être lié par un contrat de louage de services, est chargé, de façon permanente, de négocier et, éventuellement, de conclure des contrats de vente au nom et pour le compte du Mandant, négociera des contrats de vente de matériel de manutention industrielle fabriqué par le Mandant, sur le secteur géographique défini à l'article 4.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET ET QUALITE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "L'Agent négocie et conclut des contrats de vente de matériel de manutention industrielle",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le présent contrat a pour objet de définir les conditions dans lesquelles l'Agent, en sa qualité d'agent commercial au sens de l'article L. 134-1 du Code de commerce, c'est-à-dire un mandataire qui, à titre de profession indépendante, sans être lié par un contrat de louage de services, est chargé, de façon permanente, de négocier et, éventuellement, de conclure des contrats de vente au nom et pour le compte du Mandant, négociera des contrats de vente de matériel de manutention industrielle fabriqué par le Mandant, sur le secteur géographique défini à l'article 4.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET ET QUALITE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le mandat est permanent",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le présent contrat a pour objet de définir les conditions dans lesquelles l'Agent, en sa qualité d'agent commercial au sens de l'article L. 134-1 du Code de commerce, c'est-à-dire un mandataire qui, à titre de profession indépendante, sans être lié par un contrat de louage de services, est chargé, de façon permanente, de négocier et, éventuellement, de conclure des contrats de vente au nom et pour le compte du Mandant, négociera des contrats de vente de matériel de manutention industrielle fabriqué par le Mandant, sur le secteur géographique défini à l'article 4.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET ET QUALITE"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "2. Permanence et représentation",
+   "text": "L'Agent exerce ses fonctions de façon permanente et indépendante, et ne peut conclure des commandes supérieures à 40 000 € HT sans confirmation écrite du Mandant.",
+   "key_points": [
+    "Fonctions permanentes et indépendantes",
+    "Limite de 40 000 € HT sans confirmation"
+   ],
+   "claims": [
+    {
+     "text": "L'Agent exerce ses fonctions de façon permanente et indépendante",
+     "sources": [
+      "C2"
+     ],
+     "quote": "L'Agent exercera ses fonctions de façon permanente et indépendante.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — PERMANENCE ET REPRESENTATION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "L'Agent ne peut conclure des commandes supérieures à 40 000 € HT sans confirmation écrite du Mandant",
+     "sources": [
+      "C2"
+     ],
+     "quote": "sans conclure au nom du Mandant que dans la limite du seuil de 40 000 euros HT par commande, au-delà duquel les commandes requièrent la confirmation écrite du Mandant.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — PERMANENCE ET REPRESENTATION"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "3. Intérêts communs, loyauté et information",
+   "text": "Les rapports entre l'Agent et le Mandant sont régis par une obligation de loyauté et un devoir réciproque d'information, et le Mandant doit fournir toutes les informations nécessaires.",
+   "key_points": [
+    "Obligation de loyauté",
+    "Devoir d'information réciproque",
+    "Communication des informations techniques"
+   ],
+   "claims": [
+    {
+     "text": "Les rapports entre l'Agent et le Mandant sont régis par une obligation de loyauté",
+     "sources": [
+      "C3"
+     ],
+     "quote": "Les rapports entre l'Agent et le Mandant sont régis par une obligation de loyauté et un devoir réciproque d'information.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — INTERET COMMUN, LOYAUTE ET INFORMATION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Mandant doit communiquer toutes les informations nécessaires à l'Agent",
+     "sources": [
+      "C3"
+     ],
+     "quote": "Le Mandant s'engage à communiquer à l'Agent toutes les informations nécessaires à l'exécution du mandat, notamment la documentation technique et commerciale, les tarifs en vigueur et les délais de livraison, et à informer l'Agent sans délai de toute circonstance susceptible d'entraver sensiblement l'exécution du contrat.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — INTERET COMMUN, LOYAUTE ET INFORMATION"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "4. Territoire et exclusivité",
+   "text": "Le Mandant confie à l'Agent la représentation exclusive sur les départements du Nord, du Pas-de-Calais et la Belgique francophone, et l'Agent s'engage à consacrer l'activité nécessaire.",
+   "key_points": [
+    "Territoire exclusif",
+    "Engagement de développement des ventes"
+   ],
+   "claims": [
+    {
+     "text": "Le Mandant confie à l'Agent la représentation sur les départements 59, 62 et Belgique francophone",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Le Mandant confie à l'Agent la représentation pour les produits visés à l'article 1 sur les départements du Nord (59), du Pas-de-Calais (62) et de Belgique francophone, pour la durée du présent contrat.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — TERRITOIRE ET EXCLUSIVITE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "L'Agent s'engage à consacrer l'activité nécessaire pour développer la vente",
+     "sources": [
+      "C4"
+     ],
+     "quote": "En contrepartie de cette exclusivité, l'Agent s'engage à consacrer à la représentation du Mandant l'activité nécessaire pour développer au mieux la vente des produits du Mandant sur ce secteur.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — TERRITOIRE ET EXCLUSIVITE"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "5. Non-concurrence",
+   "text": "L'Agent ne peut accepter la représentation d'une entreprise concurrente sans accord, et une clause de non-concurrence de 12 mois est prévue après la cessation du contrat avec une contrepartie de 1 200 € bruts par mois.",
+   "key_points": [
+    "Interdiction de représenter un concurrent",
+    "Clause de non-concurrence 12 mois",
+    "Contrepartie financière"
+   ],
+   "claims": [
+    {
+     "text": "L'Agent ne peut accepter la représentation d'une entreprise concurrente sans accord",
+     "sources": [
+      "C5"
+     ],
+     "quote": "Conformément à l'article L. 134-3 du Code de commerce, l'Agent ne peut accepter la représentation d'une entreprise concurrente de celle de l'un de ses mandants sans accord de ce dernier.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — NON-CONCURRENCE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Une clause de non-concurrence après la cessation du contrat est convenue pour 12 mois",
+     "sources": [
+      "C5"
+     ],
+     "quote": "Conformément à l'article L. 134-14 du Code de commerce, une clause de non-concurrence après la cessation du contrat est convenue par les parties, établie par écrit : elle se limite au secteur géographique défini à l'article 4, au groupe de clients confiés à l'Agent et au type de biens visés à l'article 1, pour une durée de douze (12) mois ;",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — NON-CONCURRENCE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "La contrepartie financière est de 1 200 € bruts par mois pendant la durée de la clause",
+     "sources": [
+      "C5"
+     ],
+     "quote": "elle ne constitue pas un empêchement de gagner sa vie et donne lieu au versement d'une contrepartie financière de 1 200 euros bruts par mois pendant toute sa durée.",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — NON-CONCURRENCE"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "6. Rémunération",
+   "text": "L'Agent reçoit une commission de 8 % sur le montant hors taxes des commandes acceptées, versée le dernier jour du mois suivant l'encaissement, et a droit à la commission pour les opérations conclues après la cessation du contrat dans un délai raisonnable.",
+   "key_points": [
+    "Commission de 8 %",
+    "Paiement mensuel",
+    "Commission post‑cessation"
+   ],
+   "claims": [
+    {
+     "text": "La rémunération est une commission de 8 % du montant hors taxes des commandes acceptées",
+     "sources": [
+      "C6"
+     ],
+     "quote": "La commission est fixée à 8 % du montant hors taxes des commandes enregistrées par l'Agent et acceptées par le Mandant, et versée au plus tard le dernier jour du mois civil suivant celui de l'encaissement par le Mandant du prix facturé au client.",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — REMUNERATION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "La commission est versée au plus tard le dernier jour du mois civil suivant l'encaissement",
+     "sources": [
+      "C6"
+     ],
+     "quote": "et versée au plus tard le dernier jour du mois civil suivant celui de l'encaissement par le Mandant du prix facturé au client.",
+     "kind": "duree",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — REMUNERATION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "L'Agent a droit à la commission pour toute opération conclue après la cessation du contrat dans un délai raisonnable",
+     "sources": [
+      "C6"
+     ],
+     "quote": "Conformément à l'article L. 134-7 du Code de commerce, l'Agent a droit à la commission pour toute opération commerciale conclue après la cessation du contrat d'agence lorsque l'opération est principalement due à son activité au cours du contrat d'agence et a été conclue dans un délai raisonnable à compter de la cessation du contrat.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — REMUNERATION"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "7. Obligations du Mandant et de l'Agent",
+   "text": "Le Mandant doit confirmer les commandes dans cinq jours ouvrés, facturer et encaisser, et tenir l'Agent informé. L'Agent doit transmettre les informations, vérifier la solvabilité des clients et se conformer aux directives commerciales.",
+   "key_points": [
+    "Confirmation des commandes",
+    "Facturation et encaissement",
+    "Transmission d'informations",
+    "Vérification de solvabilité"
+   ],
+   "claims": [
+    {
+     "text": "Le Mandant doit confirmer ou modifier les commandes dans un délai de cinq jours ouvrés",
+     "sources": [
+      "C7"
+     ],
+     "quote": "Le Mandant s'engage : - à procéder à la confirmation ou modification éventuelle des commandes transmisses par l'Agent, ou au refus motivé, dans un délai de cinq jours ouvrés ;",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — OBLIGATIONS DU MANDANT"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Mandant doit facturer et encaisser lui-même les prix des affaires conclues par l'Agent",
+     "sources": [
+      "C7"
+     ],
+     "quote": "- à facturer et encaisser lui-même les prix des affaires conclues par l'Agent ;",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — OBLIGATIONS DU MANDANT"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Mandant doit tenir l'Agent informé de l'acceptation ou du refus des commandes",
+     "sources": [
+      "C7"
+     ],
+     "quote": "- à tenir l'Agent informé de l'acceptation ou du refus des commandes au fur et à mesure de leur arrivée.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — OBLIGATIONS DU MANDANT"
+     ],
+     "repair": null
+    },
+    {
+     "text": "L'Agent doit transmettre toutes les informations utiles et les commandes enregistrées",
+     "sources": [
+      "C8"
+     ],
+     "quote": "L'Agent s'engage : - à transmettre au Mandant toutes les informations utiles et les commandes enregistrées au fur et à mesure de son travail, conformément à l'article L. 134-6 du Code de commerce ;",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — OBLIGATIONS DE L'AGENT"
+     ],
+     "repair": null
+    },
+    {
+     "text": "L'Agent doit vérifier la solvabilité des clients et signaler tout risque d'insolvabilité",
+     "sources": [
+      "C8"
+     ],
+     "quote": "- à vérifier la solvabilité des clients et à signaler au Mandant tout risque d'insolvabilité dont il aurait connaissance ;",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — OBLIGATIONS DE L'AGENT"
+     ],
+     "repair": null
+    },
+    {
+     "text": "L'Agent doit se conformer aux directives commerciales raisonnables communiquées par le Mandant",
+     "sources": [
+      "C8"
+     ],
+     "quote": "- à se conformer aux directives commerciales raisonnables communiquées par le Mandant, dans le respect de son indépendance professionnelle.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — OBLIGATIONS DE L'AGENT"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "8. Durée, résiliation, confidentialité, indépendance et droit applicable",
+   "text": "Le contrat est à durée indéterminée à compter du 1er avril 2026, peut être résilié sans indemnité, l'Agent a droit à la réparation prévue à l'article L. 134-12 sauf faute grave, les informations restent la propriété du Mandant et l'Agent s'abstiendra de les utiliser pendant la durée du contrat et 12 mois après, l'Agent est responsable de son administration, et le contrat est régi par le droit français.",
+   "key_points": [
+    "Durée indéterminée",
+    "Résiliation sans indemnité",
+    "Réparation en cas de faute grave",
+    "Confidentialité 12 mois",
+    "Responsabilité de l'Agent",
+    "Droit français"
+   ],
+   "claims": [
+    {
+     "text": "Le contrat est à durée indéterminée à compter du 1er avril 2026",
+     "sources": [
+      "C9"
+     ],
+     "quote": "Le présent contrat est conclu à durée indéterminée, à compter du 1er avril 2026.",
+     "kind": "duree",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 9 — DUREE ET RESILIATION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Chaque partie peut mettre fin par notification écrite sans indemnité",
+     "sources": [
+      "C9"
+     ],
+     "quote": "Chacune des parties pourra y mettre fin par avocat ou notification écrite, sans indemnité, l'Agent étant toutefois en droit de la réparation prévue à l'article L. 134-12 du Code de commerce sauf dans les cas de l'article L. 134-13, notamment lorsque la cessation du contrat est provoquée par la faute grave de l'Agent, ou résulte de l'initiative de l'Agent.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 9 — DUREE ET RESILIATION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "L'Agent a droit à la réparation prévue à l'article L. 134-12 sauf faute grave",
+     "sources": [
+      "C9"
+     ],
+     "quote": "l'Agent étant toutefois en droit de la réparation prévue à l'article L. 134-12 du Code de commerce sauf dans les cas de l'article L. 134-13, notamment lorsque la cessation du contrat est provoquée par la faute grave de l'Agent, ou résulte de l'initiative de l'Agent.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 9 — DUREE ET RESILIATION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Les éléments d'information demeurent la propriété du Mandant et l'Agent s'abstiendra de les utiliser pendant la durée du contrat et 12 mois après",
+     "sources": [
+      "C10"
+     ],
+     "quote": "Les éléments d'information commerciale, listes de clients et documentation communiqués demeurent la propriété du Mandant. Pendant toute la durée du contrat et douze mois après sa cessation, l'Agent s'abstiendra de les utiliser pour toute fin étrangère à l'exécution du présent contrat.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 10 — INTELLECTUALITE ET CONFIDENTIALITE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "L'Agent est responsable de l'administration, de la gestion et des charges de son entreprise",
+     "sources": [
+      "C11"
+     ],
+     "quote": "L'Agent demeure responsable de l'administration, de la gestion et des charges de son entreprise, notamment sociales et fiscales.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 11 — INDEPENDANCE, RENONCIATION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le contrat est régi par le droit français et les différends seront soumis à la juridiction compétente du siège du Mandant",
+     "sources": [
+      "C12"
+     ],
+     "quote": "Le présent contrat est régi par le droit français. Tout différend issu de son interpretation ou de son exécution sera soumis à la juridiction compétente du ressort du siège social du Mandant, sauf règles impératives tenant à la compétence territoriale protectrice de l'Agent.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 12 — DROIT APPLICABLE ET JURIDICTION"
+     ],
+     "repair": null
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Non-concurrence",
+   "level": "high",
+   "deadline": "12 mois après cessation",
+   "sources": [
+    "C5"
+   ],
+   "basis": "Clause 5",
+   "basis_refs": [
+    "Contrat · art. Clause 5 — NON-CONCURRENCE"
+   ]
+  },
+  {
+   "label": "Commission",
+   "level": "medium",
+   "deadline": "mensuel",
+   "sources": [
+    "C6"
+   ],
+   "basis": "Clause 6",
+   "basis_refs": [
+    "Contrat · art. Clause 6 — REMUNERATION"
+   ]
+  },
+  {
+   "label": "Résiliation sans indemnité",
+   "level": "high",
+   "deadline": "instantané",
+   "sources": [
+    "C9"
+   ],
+   "basis": "Clause 9",
+   "basis_refs": [
+    "Contrat · art. Clause 9 — DUREE ET RESILIATION"
+   ]
+  },
+  {
+   "label": "Confidentialité 12 mois",
+   "level": "medium",
+   "deadline": "12 mois après cessation",
+   "sources": [
+    "C10"
+   ],
+   "basis": "Clause 10",
+   "basis_refs": [
+    "Contrat · art. Clause 10 — INTELLECTUALITE ET CONFIDENTIALITE"
+   ]
+  },
+  {
+   "label": "Indépendance fiscale",
+   "level": "medium",
+   "deadline": "continu",
+   "sources": [
+    "C11"
+   ],
+   "basis": "Clause 11",
+   "basis_refs": [
+    "Contrat · art. Clause 11 — INDEPENDANCE, RENONCIATION"
+   ]
+  },
+  {
+   "label": "Droit applicable",
+   "level": "low",
+   "deadline": null,
+   "sources": [
+    "C12"
+   ],
+   "basis": "Clause 12",
+   "basis_refs": [
+    "Contrat · art. Clause 12 — DROIT APPLICABLE ET JURIDICTION"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Obligations",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Commission",
+    "role": "outcome"
+   },
+   {
+    "id": "D",
+    "label": "Non-concurrence",
+    "role": "outcome"
+   },
+   {
+    "id": "E",
+    "label": "Résiliation",
+    "role": "outcome"
+   },
+   {
+    "id": "F",
+    "label": "Confidentialité",
+    "role": "outcome"
+   },
+   {
+    "id": "G",
+    "label": "Indépendance",
+    "role": "outcome"
+   },
+   {
+    "id": "H",
+    "label": "Juridiction",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "F",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "G",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "H",
+    "label": ""
+   }
+  ]
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 8,
+   "priority": 1,
+   "why": "Durees des obligations post‑clôture",
+   "spec": {
+    "milestones": [
+     {
+      "date": "2026-04-01",
+      "label": "Signature",
+      "status": "past"
+     },
+     {
+      "date": "2026-04-06",
+      "label": "Confirmation commande",
+      "status": "future"
+     },
+     {
+      "date": "2027-04-01",
+      "label": "Fin confidentialité",
+      "status": "future"
+     },
+     {
+      "date": "2027-04-01",
+      "label": "Fin non‑concurrence",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 5,
+   "priority": 2,
+   "why": "Évaluation des risques clés",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Non-concurrence",
+      "level": "high",
+      "description": "Obligation de ne pas représenter un concurrent pendant 12 mois après cessation.",
+      "deadline": "12 mois après cessation"
+     },
+     {
+      "concept": "Commission",
+      "level": "medium",
+      "description": "Paiement mensuel de 8 % sur les ventes acceptées.",
+      "deadline": "mensuel"
+     },
+     {
+      "concept": "Résiliation",
+      "level": "high",
+      "description": "Résiliation sans indemnité possible par notification écrite.",
+      "deadline": "instantané"
+     },
+     {
+      "concept": "Confidentialité",
+      "level": "medium",
+      "description": "Interdiction d'utiliser les informations pendant 12 mois après cessation.",
+      "deadline": "12 mois après cessation"
+     },
+     {
+      "concept": "Indépendance fiscale",
+      "level": "medium",
+      "description": "Responsabilité de l'Agent sur ses charges sociales et fiscales.",
+      "deadline": "continu"
+     }
+    ]
+   }
+  },
+  {
+   "type": "obligation_matrix",
+   "anchor": 7,
+   "priority": 3,
+   "why": "Suivi des engagements des parties",
+   "spec": {
+    "obligations": [
+     {
+      "obligor": "Agent",
+      "obligee": "Mandant",
+      "duty": "Transmettre informations et commandes",
+      "deadline": "continu",
+      "status": "pending"
+     },
+     {
+      "obligor": "Agent",
+      "obligee": "Mandant",
+      "duty": "Vérifier solvabilité clients",
+      "deadline": "continu",
+      "status": "pending"
+     },
+     {
+      "obligor": "Mandant",
+      "obligee": "Agent",
+      "duty": "Confirmer commandes dans 5 jours ouvrés",
+      "deadline": "5 jours ouvrés",
+      "status": "pending"
+     },
+     {
+      "obligor": "Mandant",
+      "obligee": "Agent",
+      "duty": "Facturer et encaisser",
+      "deadline": "continu",
+      "status": "pending"
+     },
+     {
+      "obligor": "Agent",
+      "obligee": "Mandant",
+      "duty": "Respecter non‑concurrence 12 mois",
+      "deadline": "12 mois après cessation",
+      "status": "pending"
+     },
+     {
+      "obligor": "Agent",
+      "obligee": "Mandant",
+      "duty": "Respecter confidentialité 12 mois",
+      "deadline": "12 mois après cessation",
+      "status": "pending"
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 27,
+  "claims_supported": 27,
+  "claims_unsupported": 0,
+  "claims_unsourced": 0,
+  "claims_rebound_clause": 0,
+  "claims_rebound_law": 0,
+  "claims_downgraded": 0,
+  "score": 1.0
+ },
+ "_lang": "fr",
+ "number_warnings": [],
+ "retrieved_articles": [
+  {
+   "code": "Code de commerce",
+   "article": "L1341",
+   "text": "L'agent commercial est un mandataire qui, à titre de profession indépendante, sans être lié par un contrat\nde louage de services, est chargé, de façon permanente, de négocier et, éventuellement, de conclure des\ncontrats de vente, d'achat, de location ou de prestation de services, au nom et pour le compte de producteurs,\nd'industriels, de commerçants ou d'autres agents commerciaux. Il peut être une personne physique ou une\npersonne morale et s'immatricule, sur sa déclaration, au registre spécial des agents commerciaux.\n \nNe relèvent pas des dispositions du présent chapitre les agents dont la mission de représentation s'exerce\ndans le cadre d'activités économiques qui font l'objet, en ce qui concerne cette mission, de dispositions\nlégislatives particulières.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1342",
+   "text": "Chaque partie a le droit, sur sa demande, d'obtenir de l'autre partie un écrit signé mentionnant le contenu du\ncontrat d'agence, y compris celui de ses avenants.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1344",
+   "text": "Les contrats intervenus entre les agents commerciaux et leurs mandants sont conclus dans l'intérêt commun\ndes parties.\n \n \n\nLes rapports entre l'agent commercial et le mandant sont régis par une obligation de loyauté et un devoir\nréciproque d'information.\n \n \nL'agent commercial doit exécuter son mandat en bon professionnel ; le mandant doit mettre l'agent\ncommercial en mesure d'exécuter son mandat.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1343",
+   "text": "L'agent commercial peut accepter sans autorisation la représentation de nouveaux mandants. Toutefois, il ne\npeut accepter la représentation d'une entreprise concurrente de celle de l'un de ses mandants sans accord de\nce dernier.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L13414",
+   "text": "Le contrat peut contenir une clause de non-concurrence après la cessation du contrat.\n \n \nCette clause doit être établie par écrit et concerner le secteur géographique et, le cas échéant, le groupe de\npersonnes confiés à l'agent commercial ainsi que le type de biens ou de services pour lesquels il exerce la\nreprésentation aux termes du contrat.\n \n \nLa clause de non-concurrence n'est valable que pour une période maximale de deux ans après la cessation\nd'un contrat.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1345",
+   "text": "Tout élément de la rémunération variant avec le nombre ou la valeur des affaires constitue une commission\nau sens du présent chapitre.\n \n \nLes articles L. 134-6 à L. 134-9 s'appliquent lorsque l'agent est rémunéré en tout ou partie à la commission\nainsi définie.\n \n \nDans le silence du contrat, l'agent commercial a droit à une rémunération conforme aux usages pratiqués,\ndans le secteur d'activité couvert par son mandat, là où il exerce son activité. En l'absence d'usages, l'agent\ncommercial a droit à une rémunération raisonnable qui tient compte de tous les éléments qui ont trait à\nl'opération.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1347",
+   "text": "Pour toute opération commerciale conclue après la cessation du contrat d'agence, l'agent commercial a droit\nà la commission, soit lorsque l'opération est principalement due à son activité au cours du contrat d'agence et\na été conclue dans un délai raisonnable à compter de la cessation du contrat, soit lorsque, dans les conditions\nprévues à l'article L. 134-6, l'ordre du tiers a été reçu par le mandant ou par l'agent commercial avant la\ncessation du contrat d'agence.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1346",
+   "text": "Pour toute opération commerciale conclue pendant la durée du contrat d'agence, l'agent commercial a droit\nà la commission définie à l'article L. 134-5 lorsqu'elle a été conclue grâce à son intervention ou lorsque\nl'opération a été conclue avec un tiers dont il a obtenu antérieurement la clientèle pour des opérations du\nmême genre.\n \n \nLorsqu'il est chargé d'un secteur géographique ou d'un groupe de personnes déterminé, l'agent commercial a\négalement droit à la commission pour toute opération conclue pendant la durée du contrat d'agence avec une\npersonne appartenant à ce secteur ou à ce groupe.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L13412",
+   "text": "En cas de cessation de ses relations avec le mandant, l'agent commercial a droit à une indemnité\ncompensatrice en réparation du préjudice subi.\n \n \nL'agent commercial perd le droit à réparation s'il n'a pas notifié au mandant, dans un délai d'un an à compter\nde la cessation du contrat, qu'il entend faire valoir ses droits.\n \n \nLes ayants droit de l'agent commercial bénéficient également du droit à réparation lorsque la cessation du\ncontrat est due au décès de l'agent.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L13415",
+   "text": "Lorsque l'activité d'agent commercial est exercée en exécution d'un contrat écrit passé entre les parties à titre\nprincipal pour un autre objet, celles-ci peuvent décider par écrit que les dispositions du présent chapitre ne\nsont pas applicables à la partie correspondant à l'activité d'agence commerciale.\n \n \nCette renonciation est nulle si l'exécution du contrat fait apparaître que l'activité d'agence commerciale est\nexercée, en réalité, à titre principal ou déterminant.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L13416",
+   "text": "Est réputée non écrite toute clause ou convention contraire aux dispositions des articles L. 134-2 et L. 134-4,\ndes troisième et quatrième alinéas de l'article L. 134-11, et de l'article L. 134-15 ou dérogeant, au détriment\nde l'agent commercial, aux dispositions du deuxième alinéa de l'article L. 134-9, du premier alinéa de l'article\nL. 134-10, des articles L. 134-12 et L. 134-13 et du troisième alinéa de l'article L. 134-14.",
+   "chunk_text": "Est réputée non écrite toute clause ou convention contraire aux dispositions des articles L. 134-2 et L. 134-4,\ndes troisième et quatrième alinéas de l'article L. 134-11, et de l'article L. 134-15 ou dérogeant, au détriment\nde l'agent commercial, aux dispositions du deuxième alinéa de l'article L. 134-9, du premier alinéa de l'article\nL. 134-10, des articles L. 134-12 et L. 134-13 et du troisième alinéa de l'article L. 134-14.",
+   "chunk_idx": 0,
+   "score": 0.6822438207544735
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R1344",
+   "text": "Conformément à l'article L. 134-16, est réputée non écrite toute clause ou convention contraire aux\ndispositions des articles R. 134-1 et R. 134-2 ou dérogeant, au détriment de l'agent commercial, aux\ndispositions de l'article R. 134-3.",
+   "chunk_text": "Conformément à l'article L. 134-16, est réputée non écrite toute clause ou convention contraire aux\ndispositions des articles R. 134-1 et R. 134-2 ou dérogeant, au détriment de l'agent commercial, aux\ndispositions de l'article R. 134-3.",
+   "chunk_idx": 0,
+   "score": 0.6767235297000938
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R1342",
+   "text": "Le mandant met à la disposition de l'agent commercial toute documentation utile sur les produits ou services\nqui font l'objet du contrat d'agence. Il communique à l'agent commercial les informations nécessaires\nà l'exécution du contrat. Il l'avise dans un délai raisonnable, notamment s'il prévoit que le volume des\nopérations sera sensiblement inférieur à celui auquel l'agent commercial aurait pu normalement s'attendre.\n \n \nIl informe également l'agent commercial, dans un délai raisonnable, de son acceptation, de son refus ou de\nl'inexécution d'une opération que celui-ci lui a apportée.",
+   "chunk_text": "Le mandant met à la disposition de l'agent commercial toute documentation utile sur les produits ou services\nqui font l'objet du contrat d'agence. Il communique à l'agent commercial les informations nécessaires\nà l'exécution du contrat. Il l'avise dans un délai raisonnable, notamment s'il prévoit que le volume des\nopérations sera sensiblement inférieur à celui auquel l'agent commercial aurait pu normalement s'attendre.\n \n \nIl informe également l'agent commercial, dans un délai raisonnable, de son acceptation, de son refus ou de\nl'inexécution d'une opération que celui-ci lui a apportée.",
+   "chunk_idx": 0,
+   "score": 0.6475107304065768
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1464",
+   "text": "Le contrat liant le mandant et le gérant-mandataire peut prendre fin à tout moment dans les conditions fixées\npar les parties. Toutefois, en cas de résiliation du contrat par le mandant, sauf faute grave de la part du\ngérant-mandataire, le mandant lui verse une indemnité égale, sauf conditions plus favorables fixées par les\nparties, au montant des commissions acquises, ou à la commission minimale garantie mentionnée à l'article\nL. 146-3, pendant les six mois précédant la résiliation du contrat, ou pendant la durée d'exécution du contrat\nsi celle-ci a été inférieure à six mois.\n \n \n\nLIVRE Ier : Du commerce en général.\n\nChapitre Ier : De l'objet et des conditions de la protection",
+   "chunk_text": "Le contrat liant le mandant et le gérant-mandataire peut prendre fin à tout moment dans les conditions fixées\npar les parties. Toutefois, en cas de résiliation du contrat par le mandant, sauf faute grave de la part du\ngérant-mandataire, le mandant lui verse une indemnité égale, sauf conditions plus favorables fixées par les\nparties, au montant des commissions acquises, ou à la commission minimale garantie mentionnée à l'article\nL. 146-3, pendant les six mois précédant la résiliation du contrat, ou pendant la durée d'exécution du contrat\nsi celle-ci a été inférieure à six mois.\n \n \n\nLIVRE Ier : Du commerce en général.\n\nChapitre Ier : De l'objet et des conditions de la protection",
+   "chunk_idx": 0,
+   "score": 0.6437605303403511
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L221076",
+   "text": "I.-Dans les sociétés dont les actions sont admises aux négociations sur un marché réglementé, la\nrémunération du ou des gérants et la rémunération des membres du conseil de surveillance sont déterminées\nconformément à une politique de rémunération. Cette politique est conforme à l'intérêt social de la société,\ncontribue à sa pérennité et s'inscrit dans sa stratégie commerciale. Elle décrit toutes les composantes de la\nrémunération fixe et variable et explique le processus de décision suivi pour sa détermination, sa révision et\nsa mise en œuvre.\n \nLes éléments de cette politique s'appliquant aux gérants sont établis par les associés commandités délibérant,\nsauf clause contraire des statuts, à l'unanimité. Cette décision est prise après avis consultatif du conseil de\n\nsurveillance et en tenant compte, le cas échéant, des principes et conditions prévus par les statuts. Toutefois,\nles statuts peuvent prévoir que ces éléments sont établis par le conseil de surveillance.\n \nLes éléments de cette politique s'appliquant aux membres du conseil de surveillance sont établis par le\nconseil de surveillance.\n \nElle est présentée de manière claire et compréhensible au sein du rapport sur le gouvernement d'entreprise\nmentionné au dernier alinéa de l'article L. 226-10-1.\n \nLe contenu et les modalités de la publicité de la politique de rémunération sont fixés par décret en Conseil\nd'Etat.\n \nII.-La politique de rémunération du ou des gérants et des membres du conseil de surveillance fait l'objet d'un\nprojet de résolution soumis à l'approbation de l'assemblée générale ordinaire et à l'accord des commandités\ndonné, sauf clause contraire, à l'unanimité, chaque année et lors de chaque modification importante dans la\npolitique de rémunération.\n \nLorsque la résolution n'est pas approuvée et qu'une politique de rémunération a été précédemment approuvée\ndans les conditions prévues au présent article, celle-ci continue de s'appliquer et un projet de résolution\nprésentant une politique de rémunération révisée et indiquant de quelle manière ont été pris en compte le\nvote des actionnaires et des commandités et, le cas échéant, les avis exprimés lors de l'assemblée générale,\nest soumis à l'approbation de la prochaine assemblée générale ordinaire et à l'accord des commandités donné,\nsauf clause contraire, à l'unanimité.\n \nEn l'absence de politique de rémunération précédemment approuvée dans les conditions prévues au présent\narticle, si l'assemblée générale des actionnaires et les commandités n'approuvent pas le projet de résolution,\nla rémunération est déterminée conformément à la rémunération attribuée au titre de l'exercice précédent ou,\nen l'absence de rémunération attribuée au titre de l'exercice précédent, conformément aux pratiques existant\nau sein de la société, et un projet de résolution présentant une politique de rémunération révisée et indiquant\nde quelle manière ont été pris en compte le vote des actionnaires et des commandités et, le cas échéant, les\navis exprimés lors de l'assemblée générale est soumis à l'approbation de la prochaine assemblée générale\nordinaire et à l'accord des commandités donné, sauf clause contraire, à l'unanimité.\n \nIII.-Aucun élément de rémunération des mandataires sociaux, de quelque nature que ce soit, ne peut\nêtre déterminé, attribué ou versé par la société, ni aucun engagement correspondant à des éléments de\nrémunération, des indemnités ou des avantages dus ou susceptibles d'être dus à raison de la prise, de la\ncessation ou du changement de leurs fonctions ou postérieurement à l'exercice de celles-ci ne peut être\npris par la société, s'il n'est pas conforme à la politique de rémunération approuvée ou, en son absence, aux\nrémunérations ou aux pratiques mentionnées au dernier alinéa du II.\n \nToutefois, les associés commandités, en ce qui concerne le ou les gérants, ou le conseil de surveillance,\nen ce qui concerne les membres du conseil de surveillance, peuvent déroger à l'application de la politique\nde rémunération si cette dérogation est temporaire, subordonnée à la survenance de circonstances\nexceptionnelles, conforme à l'intérêt social et nécessaire pour garantir la pérennité ou la viabilité de la\nsociété.\n \nTout versement, attribution ou engagement effectué ou pris en méconnaissance des dispositions du présent\nIII est nul. L'article 1844-12-1 du code civil n'est pas applicable.\n \nIV.-Les éléments ou les engagements mentionnés au premier alinéa du III sont déterminés, attribués, ou pris\npar délibération du conseil de surveillance.",
+   "chunk_text": " de la prochaine assemblée générale ordinaire et à l'accord des commandités donné,\nsauf clause contraire, à l'unanimité.\nEn l'absence de politique de rémunération précédemment approuvée dans les conditions prévues au présent\narticle, si l'assemblée générale des actionnaires et les commandités n'approuvent pas le projet de résolution,\nla rémunération est déterminée conformément à la rémunération attribuée au titre de l'exercice précédent ou,\nen l'absence de rémunération attribuée au titre de l'exercice précédent, conformément aux pratiques existant\nau sein de la société, et un projet de résolution présentant une politique de rémunération révisée et indiquant\nde quelle manière ont été pris en compte le vote des actionnaires et des commandités et, le cas échéant, les\navis exprimés lors de l'assemblée générale est soumis à l'approbation de la prochaine assemblée générale",
+   "chunk_idx": 3,
+   "score": 0.633330557310745
+  }
+ ]
+}

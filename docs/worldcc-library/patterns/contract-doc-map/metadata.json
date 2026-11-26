@@ -1,0 +1,67 @@
+{
+  "kind": "patterns",
+  "slug": "contract-doc-map",
+  "title": "Contract document map",
+  "url": "https://contract-design.worldcc.foundation/contract-doc-map?",
+  "families": [
+    "navigation",
+    "organizing",
+    "visuals"
+  ],
+  "images": [
+    {
+      "file": "01-20221026115813-blobid1666785490930.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026115813-blobid1666785490930.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20190313071319-screen-shot-2019-02-21-at-9-59-16.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190313071319-Screen%20Shot%202019-02-21%20at%209.59.16.png",
+      "alt": "",
+      "example": "2",
+      "title": "DXC Technology: navigating the Fast Track Modular Contract with a tabular contract document ma",
+      "description": "p Fast Track is DXC Technology’s standard modular contract, designed to make IT contract negotiations faster and less bespoke. To help prospective clients get an understanding of the Fast Track approach and contract structure, DXC created a tabular document map to help users locate more easily various contract topics across documents. This example shows an excerpt of the Fast Track contract map, as presented in an instructional brochure. 2018 DXC Technology. Used with permission.",
+      "source": "",
+      "rights": "© 2018 DXC Technology. Used with permission."
+    },
+    {
+      "file": "03-20190328090120-dxc.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190328090120-dxc.png",
+      "alt": "",
+      "example": "3",
+      "title": "A \"visual\" table of content can be a contract document map",
+      "description": "The table of content of this framework agreement for processing services doubles as a contract document map. The table of contents lists all contract documents, their pages, and icons and color-coding are used to signal recurring topics across documents. Stefania Passera . Used with permission.",
+      "source": "",
+      "rights": "© 2018 Stefania Passera"
+    },
+    {
+      "file": "04-20190220100544-toc-icons.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190220100544-toc_icons.png",
+      "alt": "",
+      "example": "4",
+      "title": "Using contract document maps to start a simplification journey",
+      "description": "In this example, the contract document map was used to show to an organization how complex and long their contract documents look in the eyes of someone who has not seen them before, for example a new customer or supplier. Several documents were included in the agreement by reference only, \"hiding\" almost 200 additional pages! Helena Haapio / Lexpert Ltd . Used with permission.",
+      "source": "",
+      "rights": "© 2018 Helena Haapio / Lexpert Ltd"
+    },
+    {
+      "file": "05-20190304120024-documap.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190304120024-documap.png",
+      "alt": "",
+      "example": "5",
+      "title": "Using contract maps to explain the document structure to clients",
+      "description": "Valmet uses a contract map in its Service Agreement to help clients understand the contract structure and navigate more easily between legal and technical documents. The map also works as a checklist to guide Valmet’s drafters in correctly packaging and documenting the contents of each agreement. Design: Stefania Passera, Paula Doyle, Peter Hornsby",
+      "source": "",
+      "rights": "© 2023 Valmet. Used with permission."
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library",
+    "https://journals.sagepub.com/doi/full/10.1177/2055563616668893"
+  ]
+}

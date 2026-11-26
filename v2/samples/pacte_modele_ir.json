@@ -1,0 +1,386 @@
+{
+  "schema_version": "2.0.0",
+  "doc_id": "pacte-actionnaires-modele-ch-02",
+  "language": "fr",
+  "jurisdiction": "CH",
+  "governing_law": "Droit suisse (Code des obligations · CO art. 685b, 100, 163)",
+  "forum": "Tribunaux compétents du canton de Vaud (siège de Lausanne)",
+  "title": "Convention d'actionnaires et de cession d'actions (modèle incomplet)",
+  "reader_question": "Quels champs essentiels manquent avant signature, et quels engagements chiffrés sont déjà fixés (préemption 30 j., clause pénale CHF 50'000.-, non-concurrence 24 mois) ?",
+  "executive_answer": "Modèle non signable en l'état comportant 13 champs [PLACEHOLDER] à compléter (identité des trois parties, nombre et valeur des actions, prix de cession, date de clôture, plafond de garantie). Les délais de préemption (30 jours calendaires), l'interdiction de concurrence (24 mois en Suisse romande) et la peine conventionnelle (CHF 50'000.-, art. 163 al. 3 CO) sont déjà arrêtés.",
+  "status": "draft_template",
+  "template_placeholders": 13,
+  "parties": [
+    {
+      "role": "Cédant",
+      "legal_name": "[NOM DU CÉDANT]",
+      "domicile": "[ADRESSE]",
+      "clause_id": "",
+      "quote": "Entre [NOM DU CÉDANT], domicilié à [ADRESSE], ci-après « le Cédant »"
+    },
+    {
+      "role": "Investisseur",
+      "legal_name": "[NOM DE L'INVESTISSEUR]",
+      "domicile": "[ADRESSE]",
+      "clause_id": "",
+      "quote": "et [NOM DE L'INVESTISSEUR], sis à [ADRESSE], ci-après « l'Investisseur »"
+    },
+    {
+      "role": "Société",
+      "legal_name": "[NOM DE LA SOCIÉTÉ] SA",
+      "domicile": "Lausanne (Canton de Vaud)",
+      "clause_id": "",
+      "quote": "en présence de [NOM DE LA SOCIÉTÉ] SA, société anonyme de droit suisse sise à Lausanne, ci-après « la Société »"
+    }
+  ],
+  "clauses": [
+    {
+      "id": "C1",
+      "number": "1",
+      "title": "Objet et prix de cession",
+      "text": "Le Cédant cède à l'Investisseur [NOMBRE] actions nominatives d'une valeur nominale de CHF [VALEUR NOMINALE] chacune, représentant [POURCENTAGE] % du capital-actions de la Société. Le prix total de cession est fixé à CHF [MONTANT TOTAL] payable au plus tard le [DATE DE CLÔTURE].",
+      "char_start": 425,
+      "char_end": 739,
+      "page": 1
+    },
+    {
+      "id": "C2",
+      "number": "2",
+      "title": "Restriction à la transmissibilité et droit de préemption",
+      "text": "Conformément à l'art. 685b CO et aux statuts de la Société, tout transfert d'actions nominatives liées requiert l'approbation du conseil d'administration. Avant toute cession à un tiers, les autres actionnaires disposent d'un droit de préemption exerçable dans un délai de 30 jours calendaires dès la notification écrite.",
+      "char_start": 739,
+      "char_end": 1128,
+      "page": 1
+    },
+    {
+      "id": "C3",
+      "number": "3",
+      "title": "Garantie d'actif et plafond",
+      "text": "Le Cédant garantit l'exactitude des déclarations figurant en Annexe A à la date du [DATE DE CLÔTURE]. Toute réclamation doit être notifiée par écrit dans un délai de [DURÉE DE GARANTIE] mois. La responsabilité totale du Cédant est plafonnée à CHF [PLAFOND CHF], sauf dol ou faute grave (art. 100 al. 1 CO).",
+      "char_start": 1128,
+      "char_end": 1473,
+      "page": 1
+    },
+    {
+      "id": "C4",
+      "number": "4",
+      "title": "Prohibition de faire concurrence et peine conventionnelle",
+      "text": "Le Cédant s'engage à ne pas exercer d'activité concurrente en Suisse romande pendant 24 mois dès la date de clôture. En cas de violation, une peine conventionnelle de CHF 50'000.- est due par infraction, sous réserve du pouvoir de réduction du juge (art. 163 al. 3 CO).",
+      "char_start": 1473,
+      "char_end": 1811,
+      "page": 1
+    },
+    {
+      "id": "C5",
+      "number": "5",
+      "title": "Droit applicable et for",
+      "text": "La présente convention est régie par le droit suisse (CO). Tout litige est soumis aux tribunaux compétents du canton de Vaud, siège de Lausanne.",
+      "char_start": 1811,
+      "char_end": 1988,
+      "page": 1
+    }
+  ],
+  "money_terms": [
+    {
+      "label": "Peine conventionnelle (par infraction)",
+      "amount_display": "50 000 CHF",
+      "kind": "penalty",
+      "currency": "CHF",
+      "tax_basis": "",
+      "note": "Réductible par le juge (art. 163 al. 3 CO)",
+      "trigger": "Violation de la prohibition de faire concurrence",
+      "clause_id": "C4",
+      "quote": "une peine conventionnelle de CHF 50'000.- est due par infraction, sous réserve du pouvoir de réduction du juge (art. 163 al. 3 CO).",
+      "state": "verified_contract"
+    }
+  ],
+  "time_terms": [
+    {
+      "label": "Clôture et paiement du prix",
+      "value_display": "[DATE DE CLÔTURE]",
+      "kind": "milestone",
+      "trigger_event": "Date de clôture non complétée",
+      "note": "Champ [DATE DE CLÔTURE] manquant",
+      "resolved": false,
+      "clause_id": "C1",
+      "quote": "payable au plus tard le [DATE DE CLÔTURE].",
+      "state": "unresolved"
+    },
+    {
+      "label": "Droit de préemption des actionnaires",
+      "value_display": "30 jours calendaires",
+      "kind": "deadline",
+      "trigger_event": "Notification écrite du projet de cession",
+      "note": "Préalable à toute cession à un tiers",
+      "resolved": true,
+      "clause_id": "C2",
+      "quote": "les autres actionnaires disposent d'un droit de préemption exerçable dans un délai de 30 jours calendaires dès la notification écrite.",
+      "state": "verified_contract"
+    },
+    {
+      "label": "Délai de réclamation (garantie)",
+      "value_display": "[DURÉE DE GARANTIE] mois",
+      "kind": "deadline",
+      "trigger_event": "Clôture — durée laissée entre crochets",
+      "note": "Notification écrite obligatoire",
+      "resolved": false,
+      "clause_id": "C3",
+      "quote": "Toute réclamation doit être notifiée par écrit dans un délai de [DURÉE DE GARANTIE] mois.",
+      "state": "unresolved"
+    },
+    {
+      "label": "Prohibition de faire concurrence",
+      "value_display": "24 mois",
+      "kind": "duration",
+      "trigger_event": "À compter de la date de clôture",
+      "note": "Périmètre : Suisse romande",
+      "resolved": true,
+      "clause_id": "C4",
+      "quote": "Le Cédant s'engage à ne pas exercer d'activité concurrente en Suisse romande pendant 24 mois dès la date de clôture.",
+      "state": "verified_contract"
+    }
+  ],
+  "decision_gates": [],
+  "obligations": [
+    {
+      "actor": "Cédant",
+      "topic": "Garantie des déclarations (Annexe A)",
+      "action": "Garantir l'exactitude des déclarations d'actif et supporter les réclamations jusqu'au plafond convenu.",
+      "deadline": "[DURÉE DE GARANTIE] mois dès clôture",
+      "remedy_on_breach": "Responsabilité plafonnée à CHF [PLAFOND CHF], sauf dol ou faute grave (art. 100 al. 1 CO).",
+      "clause_id": "C3",
+      "quote": "Le Cédant garantit l'exactitude des déclarations figurant en Annexe A à la date du [DATE DE CLÔTURE].",
+      "statutes": [
+        {
+          "kind": "statute",
+          "label": "CO art. 100",
+          "clause_id": "",
+          "code": "Code des obligations (CO)",
+          "article": "100",
+          "quote": "1 Est nulle toute stipulation tendant à libérer d’avance le débiteur de la responsabilité qu’il encourrait en cas de dol ou de faute grave.",
+          "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+          "version_date": "2026-10-01",
+          "state": "verified_statute"
+        }
+      ],
+      "state": "verified_contract"
+    },
+    {
+      "actor": "Société",
+      "topic": "Agrément du conseil d'administration",
+      "action": "Soumettre tout transfert d'actions nominatives liées à l'approbation préalable du conseil d'administration.",
+      "deadline": "Avant inscription au registre des actions",
+      "remedy_on_breach": "Refus de transfert (art. 685b CO) et exercice du droit de préemption.",
+      "clause_id": "C2",
+      "quote": "Conformément à l'art. 685b CO et aux statuts de la Société, tout transfert d'actions nominatives liées requiert l'approbation du conseil d'administration.",
+      "statutes": [
+        {
+          "kind": "statute",
+          "label": "CO art. 685b",
+          "clause_id": "",
+          "code": "Code des obligations (CO)",
+          "article": "685b",
+          "quote": "1 La société peut refuser son approbation en invoquant un juste motif prévu par les statuts ou en offrant à l’aliénateur de reprendre les actions pour son propre compte, pour le compte d’autres actionnaires ou pour celui de tiers, à leur va",
+          "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+          "version_date": "2026-10-01",
+          "state": "verified_statute"
+        }
+      ],
+      "state": "verified_contract"
+    },
+    {
+      "actor": "Cédant",
+      "topic": "Clause de non-concurrence (Suisse romande)",
+      "action": "S'abstenir de toute activité concurrente en Suisse romande.",
+      "deadline": "24 mois dès la date de clôture",
+      "remedy_on_breach": "Peine conventionnelle de CHF 50'000.- par infraction (art. 163 al. 3 CO).",
+      "clause_id": "C4",
+      "quote": "En cas de violation, une peine conventionnelle de CHF 50'000.- est due par infraction, sous réserve du pouvoir de réduction du juge (art. 163 al. 3 CO).",
+      "statutes": [
+        {
+          "kind": "statute",
+          "label": "CO art. 163",
+          "clause_id": "",
+          "code": "Code des obligations (CO)",
+          "article": "163",
+          "quote": "1 Les parties fixent librement le montant de la peine.",
+          "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+          "version_date": "2026-10-01",
+          "state": "verified_statute"
+        }
+      ],
+      "state": "verified_contract"
+    }
+  ],
+  "risks": [
+    {
+      "label": "13 champs vides — modèle non signable",
+      "severity": "high",
+      "detail": "Identités, prix total, nombre d'actions, date de clôture, durée et plafond de garantie sont à compléter.",
+      "deadline": "",
+      "clause_id": "C1"
+    },
+    {
+      "label": "Peine conventionnelle CHF 50'000.- réductible",
+      "severity": "medium",
+      "detail": "Le juge suisse peut réduire toute peine jugée excessive (art. 163 al. 3 CO impératif).",
+      "deadline": "",
+      "clause_id": "C4"
+    }
+  ],
+  "sections": [
+    {
+      "id": "S1",
+      "number": 1,
+      "chapter": "01 · Cession & agrément",
+      "title": "Cession d'actions (champs financiers incomplets)",
+      "summary": "Cession d'un bloc d'actions nominatives à l'Investisseur ; nombre, valeur nominale, pourcentage, prix total et date de clôture restent entre crochets.",
+      "key_points": [
+        "Champs [NOMBRE], [VALEUR NOMINALE], [MONTANT TOTAL] à compléter",
+        "Clôture subordonnée à la fixation de [DATE DE CLÔTURE]"
+      ],
+      "clause_ids": [
+        "C1"
+      ],
+      "statutes": [],
+      "unbound_notes": []
+    },
+    {
+      "id": "S2",
+      "number": 2,
+      "chapter": "01 · Cession & agrément",
+      "title": "Transmissibilité restreinte et préemption (30 j.)",
+      "summary": "Les transferts d'actions nominatives liées requièrent l'accord du conseil d'administration (art. 685b CO), et les actionnaires disposent d'un droit de préemption sous 30 jours calendaires.",
+      "key_points": [
+        "Approbation statutaire du conseil d'administration (art. 685b CO)",
+        "Préemption exerçable sous 30 jours calendaires"
+      ],
+      "clause_ids": [
+        "C2"
+      ],
+      "statutes": [
+        {
+          "kind": "statute",
+          "label": "CO art. 685b",
+          "clause_id": "",
+          "code": "Code des obligations (CO)",
+          "article": "685b",
+          "quote": "1 La société peut refuser son approbation en invoquant un juste motif prévu par les statuts ou en offrant à l’aliénateur de reprendre les actions pour son propre compte, pour le compte d’autres actionnaires ou pour celui de tiers, à leur va",
+          "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+          "version_date": "2026-10-01",
+          "state": "verified_statute"
+        }
+      ],
+      "unbound_notes": []
+    },
+    {
+      "id": "S3",
+      "number": 3,
+      "chapter": "02 · Garanties & non-concurrence",
+      "title": "Garantie d'actif, plafond et dol / faute grave",
+      "summary": "Garantie sur les déclarations de l'Annexe A avec durée [DURÉE DE GARANTIE] et plafond CHF [PLAFOND CHF] à renseigner ; le dol et la faute grave demeurent exclus du plafond (art. 100 al. 1 CO).",
+      "key_points": [
+        "Annexe A à joindre et champs de garantie à compléter",
+        "Plafond inapplicable au dol ou à la faute grave (art. 100 al. 1 CO)"
+      ],
+      "clause_ids": [
+        "C3"
+      ],
+      "statutes": [
+        {
+          "kind": "statute",
+          "label": "CO art. 100",
+          "clause_id": "",
+          "code": "Code des obligations (CO)",
+          "article": "100",
+          "quote": "1 Est nulle toute stipulation tendant à libérer d’avance le débiteur de la responsabilité qu’il encourrait en cas de dol ou de faute grave.",
+          "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+          "version_date": "2026-10-01",
+          "state": "verified_statute"
+        }
+      ],
+      "unbound_notes": []
+    },
+    {
+      "id": "S4",
+      "number": 4,
+      "chapter": "02 · Garanties & non-concurrence",
+      "title": "Non-concurrence (24 mois) et peine de CHF 50'000.-",
+      "summary": "Interdiction de concurrence en Suisse romande durant 24 mois dès la clôture, sanctionnée par CHF 50'000.- par infraction sous réserve du contrôle judiciaire (art. 163 al. 3 CO).",
+      "key_points": [
+        "Durée 24 mois en Suisse romande",
+        "Peine conventionnelle de CHF 50'000.- par violation"
+      ],
+      "clause_ids": [
+        "C4",
+        "C5"
+      ],
+      "statutes": [
+        {
+          "kind": "statute",
+          "label": "CO art. 163",
+          "clause_id": "",
+          "code": "Code des obligations (CO)",
+          "article": "163",
+          "quote": "1 Les parties fixent librement le montant de la peine.",
+          "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+          "version_date": "2026-10-01",
+          "state": "verified_statute"
+        }
+      ],
+      "unbound_notes": []
+    }
+  ],
+  "statutes": [
+    {
+      "kind": "statute",
+      "label": "CO art. 685b",
+      "clause_id": "",
+      "code": "Code des obligations (CO)",
+      "article": "685b",
+      "quote": "1 La société peut refuser son approbation en invoquant un juste motif prévu par les statuts ou en offrant à l’aliénateur de reprendre les actions pour son propre compte, pour le compte d’autres actionnaires ou pour celui de tiers, à leur va",
+      "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+      "version_date": "2026-10-01",
+      "state": "verified_statute"
+    },
+    {
+      "kind": "statute",
+      "label": "CO art. 100",
+      "clause_id": "",
+      "code": "Code des obligations (CO)",
+      "article": "100",
+      "quote": "1 Est nulle toute stipulation tendant à libérer d’avance le débiteur de la responsabilité qu’il encourrait en cas de dol ou de faute grave.",
+      "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+      "version_date": "2026-10-01",
+      "state": "verified_statute"
+    },
+    {
+      "kind": "statute",
+      "label": "CO art. 163",
+      "clause_id": "",
+      "code": "Code des obligations (CO)",
+      "article": "163",
+      "quote": "1 Les parties fixent librement le montant de la peine.",
+      "official_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/20261001/fr",
+      "version_date": "2026-10-01",
+      "state": "verified_statute"
+    }
+  ],
+  "unresolved_notes": [
+    "Modèle non complété (13 champ(s) à remplir) — document non signable en l'état.",
+    "Annexe A mentionnée à l'art. 3 absente du texte source.",
+    "Montant du plafond de garantie [PLAFOND CHF] et durée [DURÉE DE GARANTIE] mois non renseignés."
+  ],
+  "audit": {
+    "document_sha256": "2216d87b9f835531",
+    "model": "replay-verified",
+    "execution_mode": "replay",
+    "jurisdiction": "CH",
+    "corpus_version": "Fedlex CH SQLite",
+    "verified_contract_claims": 6,
+    "verified_statutes": 3,
+    "unbound_claims": 0,
+    "template_placeholders": 13,
+    "edits": []
+  }
+}

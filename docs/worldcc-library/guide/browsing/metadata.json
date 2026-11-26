@@ -1,0 +1,44 @@
+{
+  "kind": "guide",
+  "slug": "browsing",
+  "title": "Browsing the Library",
+  "url": "https://contract-design.worldcc.foundation/browsing",
+  "families": [],
+  "images": [
+    {
+      "file": "01-20221115130116-blobid1668517272268.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221115130116-blobid1668517272268.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20221115130240-blobid1668517356012.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221115130240-blobid1668517356012.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "03-20221115125748-blobid1668517064349.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221115125748-blobid1668517064349.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library",
+    "https://contract-design.worldcc.foundation/families-overview",
+    "https://contract-design.worldcc.foundation/contact"
+  ]
+}

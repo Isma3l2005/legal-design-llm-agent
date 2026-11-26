@@ -1,0 +1,35 @@
+{
+  "kind": "patterns",
+  "slug": "time-series-graph",
+  "title": "Time-series graph",
+  "url": "https://contract-design.worldcc.foundation/time-series-graph?",
+  "families": [
+    "explainers",
+    "visuals"
+  ],
+  "images": [
+    {
+      "file": "01-20240826070422-blobid1724655848823.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20240826070422-blobid1724655848823.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20240815120649-blobid1723723600028.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20240815120649-blobid1723723600028.png",
+      "alt": "",
+      "example": "2",
+      "title": "How liquidated damages accrue",
+      "description": "This example from Valmet’s Service Agreement shows how liquidated damages for delay accrue over time. The same visual can be customized with deal-specific amounts and used as part of internal contract implementation guides. . Used with permission. Design: Stefania Passera, Paula Doyle, and Peter Hornsby",
+      "source": "",
+      "rights": "© 2023 Valmet . Used with permission."
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library"
+  ]
+}

@@ -1,0 +1,36 @@
+CONTRAT DE PRESTATION ET DE DÉPLOIEMENT LOGICIEL
+Contrat fictif pour test — toutes les parties et données sont inventées.
+
+Entre Atelier Mirador, ci-après « le Client », et Cadran Numérique, ci-après « le Prestataire », il est convenu ce qui suit.
+
+ARTICLE 1 — OBJET
+Le Prestataire configure et déploie un portail interne de suivi des interventions. Il remet une version de test, une version de production et un guide d’exploitation. Les développements supplémentaires exigent un avenant écrit précisant leur prix et leurs délais.
+
+ARTICLE 2 — PRIX ET PAIEMENT
+Le prix forfaitaire est de 18 000 € HT. Le Client verse 30 % à la signature et 70 % après la mise en production effective. Une recette favorable ne déclenche pas à elle seule le paiement du solde. Les factures sont payables dans les trente jours calendaires suivant leur réception.
+
+ARTICLE 3 — PRÉPARATION DU PROJET
+Le Client remet au Prestataire le cahier des charges signé et les accès à l’environnement de test. Le Prestataire accuse réception séparément pour chaque élément. Le délai de livraison commence à réception du dernier de ces deux éléments. La date de signature du contrat ne déclenche pas ce délai.
+
+ARTICLE 4 — LIVRAISON ET RECETTE
+Le Prestataire met la version de test à disposition au plus tard dix jours ouvrés après le point de départ défini à l’article 3. Le Client dispose de cinq jours ouvrés à compter de cette mise à disposition pour transmettre un procès-verbal favorable ou une liste écrite de réserves bloquantes.
+
+Si des réserves bloquantes sont reçues, le Prestataire fournit une version corrigée dans les sept jours ouvrés suivant leur réception. Une nouvelle période de recette de cinq jours ouvrés commence à la mise à disposition de la version corrigée.
+
+En l’absence de réponse du Client, la recette reste en attente. Le silence ne vaut pas acceptation.
+
+ARTICLE 5 — MISE EN PRODUCTION
+Après réception d’un procès-verbal de recette favorable, le Prestataire propose un créneau de mise en production. La mise en production a lieu au créneau confirmé par écrit par le Client. Le présent contrat ne fixe aucune date ferme de mise en production. Le Prestataire remet le guide d’exploitation lors de la mise en production effective.
+
+ARTICLE 6 — ASSISTANCE
+Pendant les trente jours calendaires qui suivent la mise en production, le Prestataire prend en charge les anomalies reproductibles affectant les fonctions prévues à l’article 1. Les demandes d’évolution font l’objet d’un devis distinct.
+
+ARTICLE 7 — CONFIDENTIALITÉ ET DURÉE
+Chaque partie limite l’accès aux informations confidentielles de l’autre aux personnes qui en ont besoin pour exécuter le contrat. Le contrat prend effet à sa signature et se termine après la période d’assistance, sous réserve des obligations de paiement. La confidentialité continue pendant deux ans après la fin du contrat.
+
+ARTICLE 8 — MODIFICATIONS ET NOTIFICATIONS
+Toute modification du prix, des livrables ou du calendrier convenu doit être confirmée par écrit par les deux parties. Les notifications opérationnelles sont adressées aux référents désignés à la signature. Les parties tentent de résoudre leurs désaccords par une réunion de leurs référents.
+
+Fait le 12 janvier 2027 en deux exemplaires.
+Pour le Client : [signature fictive]
+Pour le Prestataire : [signature fictive]

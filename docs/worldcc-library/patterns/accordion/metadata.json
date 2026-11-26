@@ -1,0 +1,47 @@
+{
+  "kind": "patterns",
+  "slug": "accordion",
+  "title": "Accordion",
+  "url": "https://contract-design.worldcc.foundation/accordion?",
+  "families": [
+    "layering",
+    "layout",
+    "navigation",
+    "organizing"
+  ],
+  "images": [
+    {
+      "file": "01-20221026105726-blobid1666781840055.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026105726-blobid1666781840055.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20220825104415-blobid1661424252765.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20220825104415-blobid1661424252765.png",
+      "alt": "",
+      "example": "2",
+      "title": "Privacy policy of a European railways service",
+      "description": "In this privacy policy, all the topics are presented in a more compact accordion layout, where only the topic heading is visible at first glance. Users can open each topic and read more on demand.",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "03-20220825105100-blobid1661424654237.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20220825105100-blobid1661424654237.png",
+      "alt": "",
+      "example": "3",
+      "title": "Privacy Icons Forum privacy policy",
+      "description": "This design uses accordions as well as an icon system to describe their purposes for data processing in a structured and systematic way. Privacy Icons Forum",
+      "source": "Privacy",
+      "rights": ""
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library"
+  ]
+}

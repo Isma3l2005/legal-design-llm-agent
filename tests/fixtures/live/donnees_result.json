@@ -1,0 +1,638 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE SOUS-TRAITANCE ET DE CONSERVATION DES DONNÉES",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Le Client confie à Orbite Archives la conservation et la restauration de ses données d’assistance. Le contrat prévoit un prix mensuel, une durée d’un an, une conservation de trois ans après fin, ainsi que des garanties de sécurité et un processus de sort final des données.",
+ "sections": [
+  {
+   "title": "Objet du contrat",
+   "text": "Le Sous-traitant héberge l’historique des demandes d’assistance des utilisateurs du Client et assure la restauration des copies de sauvegarde sur instruction du Client.",
+   "key_points": [
+    "Hébergement et restauration des données d’assistance",
+    "Utilisation exclusive des données pour le service"
+   ],
+   "claims": [
+    {
+     "text": "Le Sous-traitant héberge l’historique des demandes d’assistance des utilisateurs du Client.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le Sous-traitant héberge l’historique des demandes d’assistance des utilisateurs du Client et assure la restauration des copies de sauvegarde sur instruction du Client.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Sous-traitant ne peut utiliser les données que pour fournir le service décrit.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le Sous-traitant utilise ces données uniquement pour fournir le service décrit au présent article.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Instructions et gestion des données",
+   "text": "Le Client désigne les interlocuteurs habilités à transmettre des instructions écrites. Le Sous-traitant tient un registre des instructions reçues et signale celles qui sont ambiguës.",
+   "key_points": [
+    "Transmission d’instructions écrites par le Client",
+    "Registre des instructions et signalement des ambiguïtés"
+   ],
+   "claims": [
+    {
+     "text": "Le Client désigne les interlocuteurs habilités à transmettre des instructions écrites.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Le Client désigne les interlocuteurs habilités à transmettre des instructions écrites.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — INSTRUCTIONS"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Sous-traitant tient un registre des instructions reçues.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Le Sous-traitant tient un registre des instructions reçues et signale au Client celles qui sont ambiguës.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — INSTRUCTIONS"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Garanties de sécurité",
+   "text": "Le Sous-traitant applique quatre garanties cumulatives pendant toute la période de conservation, y compris après la fin du contrat.",
+   "key_points": [
+    "Mise à jour de la liste des habilités",
+    "Chiffrement des copies de sauvegarde",
+    "Conservation sécurisée des documents papier",
+    "Examen trimestriel des journaux d’accès"
+   ],
+   "claims": [
+    {
+     "text": "Le Sous-traitant doit tenir à jour la liste nominative des personnes habilitées.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "tenir à jour la liste nominative des personnes habilitées",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — GARANTIES DE SÉCURITÉ"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Sous-traitant doit chiffrer les copies de sauvegarde et séparer les clés.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "chiffrer les copies de sauvegarde et en séparer les clés de chiffrement",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — GARANTIES DE SÉCURITÉ"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Sous-traitant doit conserver les documents papier éventuels dans une armoire fermée.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "conserver les documents papier éventuels dans une armoire fermée et limiter leur accès aux personnes habilitées",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — GARANTIES DE SÉCURITÉ"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Sous-traitant doit examiner les journaux d’accès tous les trimestres.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "examiner les journaux d’accès tous les trimestres et consigner les anomalies et leurs suites",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — GARANTIES DE SÉCURITÉ"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Incidents",
+   "text": "Le Sous-traitant informe le Client dans les vingt-quatre heures suivant la constatation d’un incident qui affecte les données.",
+   "key_points": [
+    "Notification dans les 24h",
+    "Transmission des faits connus si enquête en cours",
+    "Conservation des éléments nécessaires à l’analyse"
+   ],
+   "claims": [
+    {
+     "text": "Le Sous-traitant doit informer le Client dans les vingt-quatre heures suivant la constatation d’un incident.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Le Sous-traitant informe le Client dans les vingt-quatre heures suivant la constatation d’un incident qui affecte les données.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — INCIDENTS"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Sous-traitant doit transmettre les faits connus si l’enquête est en cours à l’échéance.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Si l’enquête est en cours à l’échéance, il transmet les faits connus et complète son rapport au fur et à mesure.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — INCIDENTS"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Prix et durée du contrat",
+   "text": "Le prix est de 950 € HT par mois. Le contrat prend effet le 1er février 2027 et prend fin le 31 janvier 2028, sauf prolongation écrite.",
+   "key_points": [
+    "Prix mensuel de 950 € HT",
+    "Durée d’un an, du 1er février 2027 au 31 janvier 2028",
+    "Prolongation écrite possible"
+   ],
+   "claims": [
+    {
+     "text": "Le prix est de 950 € HT par mois.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "Le prix est de 950 € HT par mois.",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — PRIX ET DURÉE DU CONTRAT"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le contrat prend effet le 1er février 2027.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "Le contrat prend effet le 1er février 2027",
+     "kind": "duree",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — PRIX ET DURÉE DU CONTRAT"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le contrat prend fin le 31 janvier 2028, sauf prolongation écrite.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "et prend fin le 31 janvier 2028, sauf prolongation écrite.",
+     "kind": "duree",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — PRIX ET DURÉE DU CONTRAT"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Conservation des données",
+   "text": "Sauf instruction écrite convenue par avenant, le Sous-traitant conserve les données pendant le contrat, puis durant trois ans après sa date de fin effective.",
+   "key_points": [
+    "Conservation pendant la durée du contrat",
+    "Conservation supplémentaire de trois ans après fin",
+    "Garanties de sécurité restent applicables"
+   ],
+   "claims": [
+    {
+     "text": "Le Sous-traitant conserve les données pendant le contrat.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "le Sous-traitant conserve les données pendant le contrat",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — CONSERVATION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Sous-traitant conserve les données pendant trois ans après la fin effective.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "puis durant trois ans après sa date de fin effective",
+     "kind": "duree",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — CONSERVATION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Les garanties de l’article 3 restent applicables pendant la période de conservation supplémentaire.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "Les garanties de l’article 3 restent applicables pendant cette période.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — CONSERVATION"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Sort final des données",
+   "text": "À l’expiration de la période de conservation, le Sous-traitant exécute l’une des trois instructions écrites du Client : supprimer, anonymiser ou remettre les données.",
+   "key_points": [
+    "Choix du Client trois mois avant expiration",
+    "Pas d’opération par défaut",
+    "Escalade en cas d’absence de choix écrit"
+   ],
+   "claims": [
+    {
+     "text": "Le Client doit transmettre son choix au plus tard trente jours calendaires avant l’expiration de la période de conservation.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "Le Client transmet son choix au plus tard trente jours calendaires avant l’expiration de la période de conservation.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — SORT FINAL DES DONNÉES"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Sous-traitant exécute l’une des trois instructions écrites : supprimer, anonymiser ou remettre les données.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "le Sous-traitant exécute l’une des trois instructions écrites suivantes du Client : supprimer les données, les anonymiser, ou les remettre au destinataire désigné par le Client.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — SORT FINAL DES DONNÉES"
+     ],
+     "repair": null
+    },
+    {
+     "text": "En l’absence de choix écrit, le Sous-traitant signale la situation et escalade le dossier.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "En l’absence de choix écrit, le Sous-traitant signale la situation au Client et escalade le dossier auprès des deux référents contractuels.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — SORT FINAL DES DONNÉES"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Suivi et modifications",
+   "text": "Le Sous-traitant remet un compte rendu annuel des contrôles effectués. Tout changement des catégories de données ou des durées convenues est consigné dans un avenant signé par les deux parties.",
+   "key_points": [
+    "Compte rendu annuel des contrôles",
+    "Avenants pour modifications"
+   ],
+   "claims": [
+    {
+     "text": "Le Sous-traitant remet un compte rendu annuel des contrôles effectués.",
+     "sources": [
+      "C8"
+     ],
+     "quote": "Le Sous-traitant remet un compte rendu annuel des contrôles effectués.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — SUIVI ET MODIFICATIONS"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Tout changement des catégories de données ou des durées convenues doit être consigné dans un avenant signé par les deux parties.",
+     "sources": [
+      "C8"
+     ],
+     "quote": "Tout changement des catégories de données ou des durées convenues est consigné dans un avenant signé par les deux parties.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — SUIVI ET MODIFICATIONS"
+     ],
+     "repair": null
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Conservation des données",
+   "level": "high",
+   "deadline": "3 ans après fin",
+   "sources": [
+    "C6"
+   ],
+   "basis": "Clause 6",
+   "basis_refs": [
+    "Contrat · art. Clause 6 — CONSERVATION"
+   ]
+  },
+  {
+   "label": "Sort final des données",
+   "level": "high",
+   "deadline": "30 jours avant expiration",
+   "sources": [
+    "C7"
+   ],
+   "basis": "Clause 7",
+   "basis_refs": [
+    "Contrat · art. Clause 7 — SORT FINAL DES DONNÉES"
+   ]
+  },
+  {
+   "label": "Incidents",
+   "level": "medium",
+   "deadline": "24h notification",
+   "sources": [
+    "C4"
+   ],
+   "basis": "Clause 4",
+   "basis_refs": [
+    "Contrat · art. Clause 4 — INCIDENTS"
+   ]
+  },
+  {
+   "label": "Prix et durée",
+   "level": "medium",
+   "deadline": "1 an contractuel",
+   "sources": [
+    "C5"
+   ],
+   "basis": "Clause 5",
+   "basis_refs": [
+    "Contrat · art. Clause 5 — PRIX ET DURÉE DU CONTRAT"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Service d’hébergement",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Surveillance incidents",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Conservation des données",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Sort final des données",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "A",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "E",
+    "label": ""
+   }
+  ]
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 5,
+   "priority": 1,
+   "why": "Durée du contrat et période de conservation",
+   "spec": {
+    "milestones": [
+     {
+      "date": "2027-02-01",
+      "label": "Début du contrat",
+      "status": "past"
+     },
+     {
+      "date": "2028-01-31",
+      "label": "Fin du contrat",
+      "status": "past"
+     },
+     {
+      "date": "2028-04-30",
+      "label": "Fin de la conservation",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 7,
+   "priority": 2,
+   "why": "Exposition aux risques de conservation et de sort final",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Conservation des données",
+      "level": "high",
+      "description": "Données conservées 3 ans après fin du contrat",
+      "deadline": "3 ans"
+     },
+     {
+      "concept": "Sort final des données",
+      "level": "high",
+      "description": "Choix du Client 30 jours avant fin",
+      "deadline": "30 jours"
+     },
+     {
+      "concept": "Incidents",
+      "level": "medium",
+      "description": "Notification dans 24h",
+      "deadline": "24h"
+     },
+     {
+      "concept": "Prix et durée",
+      "level": "medium",
+      "description": "Paiement mensuel de 950 € HT",
+      "deadline": "mensuel"
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 21,
+  "claims_supported": 21,
+  "claims_unsupported": 0,
+  "claims_unsourced": 0,
+  "claims_rebound_clause": 0,
+  "claims_rebound_law": 0,
+  "claims_downgraded": 0,
+  "score": 1.0
+ },
+ "_lang": "fr",
+ "number_warnings": [
+  {
+   "value": "24",
+   "context": "chiffre du visuel (risks/description): « Notification dans 24h »"
+  }
+ ],
+ "retrieved_articles": [
+  {
+   "code": "Code civil",
+   "article": "1193",
+   "text": "Les contrats ne peuvent être modifiés ou révoqués que du consentement mutuel des parties, ou pour les\ncauses que la loi autorise.",
+   "chunk_text": "Les contrats ne peuvent être modifiés ou révoqués que du consentement mutuel des parties, ou pour les\ncauses que la loi autorise.",
+   "chunk_idx": 0,
+   "score": 0.6514049094011054,
+   "source": "concept"
+  },
+  {
+   "code": "Code civil",
+   "article": "373213",
+   "text": "Les dispositions contenues dans la convention homologuée ou dans la convention de divorce par\nconsentement mutuel prenant la forme d'un acte sous signature privée contresigné par avocats déposé au\nrang des minutes d'un notaire ainsi que les décisions relatives à l'exercice de l'autorité parentale peuvent être\nmodifiées ou complétées à tout moment par le juge, à la demande des ou d'un parent ou du ministère public,\nqui peut lui-même être saisi par un tiers, parent ou non.\n \n \nParagraphe 4 : De l'intervention des tiers",
+   "chunk_text": "Les dispositions contenues dans la convention homologuée ou dans la convention de divorce par\nconsentement mutuel prenant la forme d'un acte sous signature privée contresigné par avocats déposé au\nrang des minutes d'un notaire ainsi que les décisions relatives à l'exercice de l'autorité parentale peuvent être\nmodifiées ou complétées à tout moment par le juge, à la demande des ou d'un parent ou du ministère public,\nqui peut lui-même être saisi par un tiers, parent ou non.\n \n \nParagraphe 4 : De l'intervention des tiers",
+   "chunk_idx": 0,
+   "score": 0.5199843211889239,
+   "source": "concept"
+  },
+  {
+   "code": "Code civil",
+   "article": "1399",
+   "text": "Le majeur en tutelle ou en curatelle ne peut passer de conventions matrimoniales sans être assisté, dans le\ncontrat, par son tuteur ou son curateur.\n \nA défaut de cette assistance, l'annulation des conventions peut être poursuivie dans l'année du mariage, soit\npar la personne protégée elle-même, soit par ceux dont le consentement était requis, soit par le tuteur ou le\ncurateur.\n \nToutefois, la personne en charge de la mesure de protection peut saisir le juge pour être autorisée à conclure\nseule une convention matrimoniale, en vue de préserver les intérêts de la personne protégée.",
+   "chunk_text": "Le majeur en tutelle ou en curatelle ne peut passer de conventions matrimoniales sans être assisté, dans le\ncontrat, par son tuteur ou son curateur.\n \nA défaut de cette assistance, l'annulation des conventions peut être poursuivie dans l'année du mariage, soit\npar la personne protégée elle-même, soit par ceux dont le consentement était requis, soit par le tuteur ou le\ncurateur.\n \nToutefois, la personne en charge de la mesure de protection peut saisir le juge pour être autorisée à conclure\nseule une convention matrimoniale, en vue de préserver les intérêts de la personne protégée.",
+   "chunk_idx": 0,
+   "score": 0.5079222300080218,
+   "source": "concept"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "A76217",
+   "text": "Les données à caractère personnel sont conservées sur support informatique pendant une durée de cinq ans à\ncompter de la date à laquelle est intervenue leur dernière modification.\n \nLes données à caractère non personnel sont conservées sur support informatique pendant une durée de dix\nans à compter de la date à laquelle est intervenue leur dernière modification.",
+   "chunk_text": "Les données à caractère personnel sont conservées sur support informatique pendant une durée de cinq ans à\ncompter de la date à laquelle est intervenue leur dernière modification.\n \nLes données à caractère non personnel sont conservées sur support informatique pendant une durée de dix\nans à compter de la date à laquelle est intervenue leur dernière modification.",
+   "chunk_idx": 0,
+   "score": 0.6001791063945241
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R814587",
+   "text": "I.-Les données à caractère personnel et informations mentionnées à l'article R. 814-58-6 sont détruites\nà l'expiration d'un délai de cinq ans à compter de la révocation du consentement à la communication\nélectronique ou, en l'absence de révocation, à compter de la décision définitive de clôture de la procédure de\nsauvegarde, de redressement judiciaire ou de liquidation judiciaire. \nLorsque l'ouverture de la procédure a fait l'objet d'une décision définitive de réformation ou d'annulation,\nelles sont détruites dans l'année de cette décision. \nII.-Les actions réalisées dans le portail électronique font l'objet d'un enregistrement comprenant l'identifiant\nde la personne, la date et l'heure de l'accès. Ces informations sont conservées pendant la même durée que les\ndonnées à caractère personnel et informations mentionnées à l'article R. 814-58-6 auxquelles elles ont été\nassociées.",
+   "chunk_text": "I.-Les données à caractère personnel et informations mentionnées à l'article R. 814-58-6 sont détruites\nà l'expiration d'un délai de cinq ans à compter de la révocation du consentement à la communication\nélectronique ou, en l'absence de révocation, à compter de la décision définitive de clôture de la procédure de\nsauvegarde, de redressement judiciaire ou de liquidation judiciaire. \nLorsque l'ouverture de la procédure a fait l'objet d'une décision définitive de réformation ou d'annulation,\nelles sont détruites dans l'année de cette décision. \nII.-Les actions réalisées dans le portail électronique font l'objet d'un enregistrement comprenant l'identifiant\nde la personne, la date et l'heure de l'accès. Ces informations sont conservées pendant la même durée que les\ndonnées à caractère personnel et informations mentionnées à l'article R. 814-58-6 auxquelles elles ont été\nassociées.",
+   "chunk_idx": 0,
+   "score": 0.57632491966225
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L22836",
+   "text": "I.-Les données à caractère personnel collectées par les personnes mentionnées aux articles L. 228-2 à L.\n228-3-1 selon les modalités définies aux mêmes articles L. 228-2 à L. 228-3-1 font l'objet d'un traitement\nautomatisé mis en œuvre par la société émettrice aux fins d'identification des propriétaires de ses titres et de\ncommunication avec ces propriétaires pour faciliter leur participation aux assemblées générales, leur accès à\ntoute information intéressant l'activité de la société et, de façon générale, l'exercice de leurs droits. \nII.-Les données à caractère personnel collectées par les personnes mentionnées aux articles L. 228-2 à L.\n228-3-1 selon les modalités prévues aux mêmes articles L. 228-2 à L. 228-3-1 et par la société émettrice en\napplication du I du présent article ne peuvent être conservées que douze mois après que les responsables\nde traitement ont eu connaissance du fait que la personne dont les données à caractère personnel ont été\nenregistrées n'était plus propriétaire des titres. \nDurant la même période, lorsque le propriétaire des titres est une personne morale, celle-ci a le droit\nd'obtenir, dans les meilleurs délais, de toute personne traitant les informations recueillies selon les\nmodalités prévues aux articles L. 228-2 à L. 228-3-1 que les informations inexactes la concernant soient\nrectifiées et que les informations incomplètes soient complétées, y compris en fournissant une déclaration\ncomplémentaire.",
+   "chunk_text": "té émettrice en\napplication du I du présent article ne peuvent être conservées que douze mois après que les responsables\nde traitement ont eu connaissance du fait que la personne dont les données à caractère personnel ont été\nenregistrées n'était plus propriétaire des titres. \nDurant la même période, lorsque le propriétaire des titres est une personne morale, celle-ci a le droit\nd'obtenir, dans les meilleurs délais, de toute personne traitant les informations recueillies selon les\nmodalités prévues aux articles L. 228-2 à L. 228-3-1 que les informations inexactes la concernant soient\nrectifiées et que les informations incomplètes soient complétées, y compris en fournissant une déclaration\ncomplémentaire.",
+   "chunk_idx": 1,
+   "score": 0.5670824871270274
+  },
+  {
+   "code": "Code de commerce",
+   "article": "A12397",
+   "text": "Les données personnelles mentionnées à l'article R. 123-222 sont conservées jusqu'à la fin de la cinquième\nannée suivant le décès de la personne concernée. Au-delà de cette durée, les données sont conservées sous\nforme d'archive intermédiaire. \nLa désignation de la ou des personnes de contact avec l'administration parmi les représentants légaux,\nl'adresse électronique de contact et le numéro de téléphone sont conservées pendant un an après la date de fin\ndu rôle de contact avec l'administration.",
+   "chunk_text": "Les données personnelles mentionnées à l'article R. 123-222 sont conservées jusqu'à la fin de la cinquième\nannée suivant le décès de la personne concernée. Au-delà de cette durée, les données sont conservées sous\nforme d'archive intermédiaire. \nLa désignation de la ou des personnes de contact avec l'administration parmi les représentants légaux,\nl'adresse électronique de contact et le numéro de téléphone sont conservées pendant un an après la date de fin\ndu rôle de contact avec l'administration.",
+   "chunk_idx": 0,
+   "score": 0.5451836186272073
+  },
+  {
+   "code": "Code de commerce",
+   "article": "A82166",
+   "text": "La norme d'exercice professionnel relative à la documentation de l'audit des comptes, homologuée par le\ngarde des sceaux, ministre de la justice, figure ci-dessous : \nNEP-230. Documentation de l'audit des comptes \nIntroduction \n01. Le commissaire aux comptes constitue pour chaque entité qu'il contrôle un dossier contenant la\ndocumentation de l'audit des comptes. Cette obligation résulte des dispositions de l'article D. 821-186 du\ncode de commerce. \n02. Le commissaire aux comptes fait figurer dans son dossier les documents qui permettent d'étayer l'opinion\nformulée dans son rapport et qui permettent d'établir que l'audit des comptes a été réalisé dans le respect des\ntextes légaux et réglementaires et conformément aux normes d'exercice professionnel. \n03. La présente norme a pour objet de définir les principes relatifs à la documentation des travaux effectués\npar le commissaire aux comptes dans le cadre de sa mission d'audit. \nCertaines autres normes d'exercice professionnel apportent des précisions quant à des éléments particuliers à\nfaire figurer au dossier sans que cela remette en cause les principes énoncés dans la présente norme. \nForme, contenu et étendue de la documentation \n04. Le commissaire aux comptes consigne dans son dossier les éléments qui permettent à toute autre\npersonne ayant une expérience de la pratique de l'audit et n'ayant pas participé à la mission d'être en mesure\nde comprendre :\n \n-la planification de l'audit dont les principaux éléments sont formalisés dans le plan de mission et le\nprogramme de travail ; \n-la nature, le calendrier et l'étendue des procédures d'audit effectuées ; \n-les caractéristiques qui permettent d'identifier les éléments qu'il a testés afin de préciser l'étendue des\nprocédures mises en œuvre ; \n-les résultats de ces procédures et les éléments collectés ; \n-les problématiques concernant les éléments significatifs des comptes qui ont été relevées au cours de l'audit\net les conclusions du commissaire aux comptes sur ces problématiques.\n \n05. Le commissaire aux comptes formalise également dans son dossier les échanges intervenus avec la\ndirection de l'entité ou avec d'autres interlocuteurs au titre des éléments significatifs des comptes. \nLorsque le commissaire aux comptes identifie une information contradictoire ou incohérente avec la\nconclusion qu'il a formulée sur une problématique concernant des éléments significatifs des comptes, il\ndocumente dans le dossier la manière dont il a traité cette contradiction ou cette incohérence pour parvenir à\nsa conclusion finale. \n06. Le commissaire aux comptes formalise la documentation sur un support papier, un support électronique\nou tout support permettant de conserver l'intégralité des données lisibles pendant la durée légale de\nconservation du dossier. \n\n07. En application de l'article D. 821-186 du code de commerce, le commissaire aux comptes fournit les\nexplications et les justifications que les autorités de contrôle estiment nécessaires. Ces explications et\njustifications ne constituent pas un élément de documentation même si elles sont fournies par le commissaire\naux comptes pour préciser l'information contenue dans son dossier. \n08. Les éléments de documentation consignés dans le dossier mentionnent l'identité du membre de l'équipe\nd'audit qui a effectué les travaux et leur date de réalisation. \nS'il existe une revue des travaux, les éléments de documentation mentionnent également l'identité de la\npersonne qui a effectué la revue ainsi que la date et l'étendue de cette revue. \nCalendrier \n09. Le commissaire aux comptes documente ses travaux au fur et à mesure de leur réalisation et dans des\ndélais compatibles avec leur revue. \nAu-delà de la date de signature de son rapport, le commissaire aux comptes ne peut apporter aucune\nmodification de fond aux éléments de documentation. Il ne peut y apporter que des modifications de forme\nou revoir leur classement dans un délai de soixante jours après la date de signature du rapport sur les\ncomptes. \n10. Lorsque le commissaire aux comptes a connaissance, entre la date de signature de son rapport et la date\nd'approbation des comptes, d'un évènement qui le conduit à mettre en œuvre de nouvelles procédures d'audit\nou à formuler de nouvelles conclusions, il complète son dossier en y consignant :\n \n-les circonstances de la survenance de cet évènement ; \n-la nature de cet évènement ; \n-la nature, le calendrier et l'étendue des procédures d'audit mises en œuvre en conséquence ; \n-les caractéristiques qui permettent d'identifier les éléments qu'il a testés afin de préciser l'étendue des\nprocédures mises en œuvre ; \n-les résultats de ces procédures et les éléments collectés.\n \nIl s'agit notamment d'évènements postérieurs à la clôture de l'exercice. \n11. Conformément aux dispositions de l'article R. 820-42 du code de commerce, sans préjudice des\ndispositions des paragraphes 74 et 75 de la norme d'exercice professionnel relative aux obligations du\ncommissaire aux comptes en matière de lutte contre le blanchiment des capitaux et le financement du\nterrorisme, le dossier est conservé dans son intégralité durant la durée légale de conservation de six ans.",
+   "chunk_text": "ux comptes documente ses travaux au fur et à mesure de leur réalisation et dans des\ndélais compatibles avec leur revue. \nAu-delà de la date de signature de son rapport, le commissaire aux comptes ne peut apporter aucune\nmodification de fond aux éléments de documentation. Il ne peut y apporter que des modifications de forme\nou revoir leur classement dans un délai de soixante jours après la date de signature du rapport sur les\ncomptes. \n10. Lorsque le commissaire aux comptes a connaissance, entre la date de signature de son rapport et la date\nd'approbation des comptes, d'un évènement qui le conduit à mettre en œuvre de nouvelles procédures d'audit\nou à formuler de nouvelles conclusions, il complète son dossier en y consignant :\n-les circonstances de la survenance de cet évènement ; \n-la nature de cet évènement ; ",
+   "chunk_idx": 5,
+   "score": 0.5349889099467247
+  },
+  {
+   "code": "Règlement (UE) 596/2014 (MAR)",
+   "article": "19",
+   "text": "Transactions effectuées par les personnes exerçant des responsabilités dirigeantes\n\n1.\n\nLes personnes exerçant des responsabilités dirigeantes et les personnes ayant un lien étroit avec elles notifient à l’émetteur ou au participant au marché des quotas d’émission et à l’autorité compétente visée au deuxième alinéa du paragraphe 2:\n\na)\n\nen ce qui concerne les émetteurs, toute transaction effectuée pour leur compte propre et se rapportant aux actions ou à des titres de créance dudit émetteur, ou à des instruments dérivés ou à d’autres instruments financiers qui leur sont liés;\n\nb)\n\nen ce qui concerne les participants au marché des quotas d’émission, toute transaction effectuée pour leur compte propre ayant trait à des quotas d’émission, à des produits mis aux enchères basés sur ces derniers ou à des instruments dérivés qui leur sont liés.\n\nCes notifications sont effectuées rapidement et au plus tard trois jours ouvrés après la date de la transaction.\n\nLe premier alinéa s’applique une fois que le montant total des transactions a atteint le seuil énoncé au paragraphe 8 ou 9, selon le cas, au cours d’une année civile.\n\n1 bis.\n\nL'obligation de notification visée au paragraphe 1 ne s'applique pas aux transactions portant sur des instruments financiers liés à des actions ou à des titres de créance de l'émetteur visé audit paragraphe lorsque, au moment de la transaction, l'une des conditions suivantes est remplie:\n\na)\n\nl'instrument financier est une part ou une action d'un organisme de placement collectif dans lequel l'exposition aux actions ou aux titres de créance de l'émetteur ne dépasse pas 20 % des actifs détenus par cet organisme de placement collectif;\n\nb)\n\nl'instrument financier fournit une exposition à un portefeuille d'actifs dans lequel l'exposition aux actions ou aux titres de créance de l'émetteur ne dépasse pas 20 % des actifs du portefeuille;\n\nc)\n\nl'instrument financier est une part ou une action d'un organisme de placement collectif ou fournit une exposition à un portefeuille d'actifs et la personne exerçant des responsabilités dirigeantes ou la personne qui lui est étroitement liée ne connaît pas, et ne pouvait pas connaître, la composition de l'investissement ou l'exposition à un tel organisme de placement collectif ou portefeuille d'actifs en ce qui concerne les actions ou les titres de créance de l'émetteur, et elle n'a, en outre, aucune raison de penser que les actions ou les titres de créance de l'émetteur dépassent les seuils établis au point a) ou b).\n\nSi des informations relatives à la composition de l'investissement de l'organisme de placement collectif ou à l'exposition du portefeuille d'actifs sont disponibles, la personne exerçant des responsabilités dirigeantes ou la personne qui lui est étroitement liée déploie tous les efforts raisonnables pour tirer parti de ces informations.\n\n2.\n\nAux fins du paragraphe 1, et sans préjudice du droit des États membres de prévoir des obligations de notification autres que celles visées au présent article, toutes les transactions effectuées pour le compte des personnes visées au paragraphe 1 sont notifiées par ces personnes aux autorités compétentes.\n\nLes règles applicables aux notifications que les personnes visées au paragraphe 1 sont tenues de respecter sont celles de l’État membre dans lequel l’émetteur ou le participant au marché des quotas d’émission a son siège social.\n\n►C1\n\nLes notifications sont effectuées dans un délai de trois jours ouvrés à compter de la date  de la transaction auprès de l’autorité compétente de cet État membre. Lorsque l’émetteur n’a pas son siège social dans un État membre, les notifications sont effectuées auprès de l’autorité compétente de l’État membre d’origine conformément à l’article 2, paragraphe 1, point i), de la directive 2004/109/CE ou, si elle n’existe pas, à l’autorité compétente de la plate-forme de négociation.\n\n3.\n\nL’émetteur ou le participant au marché des quotas d’émission publie les informations contenues dans une notification visée au paragraphe 1 dans un délai de deux jours ouvrables à compter de la réception d’une telle notification.\n\nL’émetteur ou le participant au marché des quotas d’émission recourt à des médias dont on peut raisonnablement attendre qu’ils assurent une diffusion efficace des informations auprès du public dans l’ensemble de l’Union et, le cas échéant, utilise le mécanisme officiellement désigné visé à l’article 21 de directive 2004/109/CE.\n\nÀ titre de solution de substitution, le droit national peut prévoir qu’une autorité compétente peut publier elle-même les informations.\n\n4.\n\nLe présent article s’applique aux émetteurs qui:\n\na)\n\nont sollicité ou approuvé l’admission de leurs instruments financiers à la négociation sur un marché réglementé; ou\n\nb)\n\ns’il s’agit d’un instrument négocié exclusivement sur un MTF ou sur un OTF, ont approuvé la négociation de leurs instruments financiers sur un MTF ou sur un OTF, ou ont sollicité l’admission à la négociation de leurs instruments financiers sur un MTF.\n\n5.\n\nLes émetteurs et les participants au marché des quotas d’émission notifient, par écrit, aux personnes exerçant des responsabilités dirigeantes leurs obligations au titre du présent article. Les émetteurs et les participants au marché des quotas d’émission établissent une liste de toutes les personnes exerçant des responsabilités dirigeantes et des personnes qui leur sont étroitement liées.\n\nLes personnes exerçant des responsabilités dirigeantes notifient, par écrit, aux personnes qui leur sont étroitement liées, leurs obligations au titre du présent article et conservent une copie de cette notification.\n\n6.\n\nLa notification des transactions visées au paragraphe 1 comporte les informations suivantes:\n\na)\n\nle nom de la personne;\n\nb)\n\nle motif de la notification;\n\nc)\n\nle nom de l’émetteur ou du participant au marché des quotas d’émission concerné;\n\nd)\n\nla description et l’identifiant de l’instrument financier;\n\ne)\n\nla nature de la ou des transactions (par exemple acquisition ou cession), en indiquant si elles sont liées à l’exercice de programmes d’options sur actions ou aux exemples spécifiques énoncés au paragraphe 7;\n\nf)\n\nla date et le lieu de la ou des transactions; et\n\ng)\n\nle prix et le volume de la ou des transactions. Dans le cas d’un gage dont les conditions prévoient un changement de valeur, cette information devrait être divulguée en même temps que sa valeur à la date du gage.\n\n7.\n\nAux fins du paragraphe 1, les transactions à notifier comprennent également:\n\na)\n\nla mise en gage ou le prêt d’instruments financiers par une personne exerçant des responsabilités dirigeantes ou une personne qui lui est étroitement liée, visée au paragraphe 1, ou au nom de celle-ci;\n\nb)\n\nles transactions effectuées par des personnes qui organisent ou exécutent des transactions à titre professionnel ou par une autre personne au nom d’une personne exerçant des responsabilités dirigeantes ou d’une personne qui lui est étroitement liée, telle que visée au paragraphe 1, y compris lorsqu’un pouvoir discrétionnaire est exercé;\n\nc)\n\nles transactions effectuées dans le cadre d’une police d’assurance vie, définie conformément à la directive 2009/138/CE du Parlement européen et du Conseil (\n11\n), où:\n\ni)\n\nle preneur d’assurance est une personne exerçant des responsabilités dirigeantes ou une personne qui lui est étroitement liée, visée au paragraphe 1;\n\nii)\n\nle risque d’investissement est supporté par le preneur d’assurance; et\n\niii)\n\nle preneur d’assurance a le pouvoir ou est libre de prendre des décisions d’investissement concernant des instruments spécifiques contenus dans cette police d’assurance vie ou d’exécuter des transactions concernant des instruments spécifiques contenus dans cette police d’assurance vie.\n\nAux fins du point a), un gage ou une sûreté similaire portant sur des instruments financiers lié au dépôt des instruments financiers sur un compte de dépôt de titres ne doit pas être notifié, dès lors et tant que ce gage ou cette sûreté n'est pas destiné à garantir une ligne de crédit particulière.\n\nAux fins du point b), les transactions exécutées portant sur des actions ou des titres de créance d'un émetteur, ou sur des produits dérivés ou d'autres instruments financiers qui y sont liés, par les gestionnaires d'un organisme de placement collectif dans lequel la personne exerçant des responsabilités dirigeantes ou une personne qui lui est étroitement liée a investi ne sont pas soumises à l'obligation de notification si le gestionnaire de l'organisme de placement collectif fait preuve d'une discrétion totale, ce qui exclut la possibilité pour le gestionnaire de recevoir des instructions ou des suggestions sur la composition du portefeuille, directement ou indirectement, par les investisseurs de cet organisme de placement collectif.\n\nDès lors qu’un preneur d’assurance est tenu de notifier des transactions conformément au présent paragraphe, l’entreprise d’assurances n’est tenue par aucune obligation de notification.\n\n8.\n\nLe paragraphe 1 s’applique à toutes les transactions ultérieures une fois le montant total de 20 000 EUR atteint au cours d’une année civile. Le seuil de 20 000 EUR est calculé en ajoutant sans compensation toutes les transactions visées au paragraphe 1.\n\n9.\n\nUne autorité compétente peut décider de porter le seuil énoncé au paragraphe 8 à 50 000 EUR ou de le ramener à 10 000 EUR et, préalablement à son application, informe l’AEMF de sa décision d’adopter un seuil plus ou moins élevé et des motifs de sa décision, en faisant spécifiquement référence aux conditions du marché. L’AEMF publie sur son site internet la liste des seuils qui s’appliquent conformément au présent article et les justifications fournies par les autorités compétentes concernant ces seuils.\n\n10.\n\nLe présent article s’applique également aux transactions effectuées par des personnes exerçant des responsabilités dirigeantes auprès de toute plate-forme d’enchères, de tout adjudicateur et de l’instance de surveillance des enchères participant aux enchères organisées en vertu du règlement (UE) no 1031/2010 et aux personnes qui leur sont étroitement liées, dès lors que leurs transactions impliquent des quotas d’émission, des instruments dérivés de ceux-ci ou des produits mis aux enchères basés sur ces derniers. Ces personnes notifient leurs transactions aux plates-formes d’enchères, aux adjudicateurs et à l’instance de surveillance des enchères, selon le cas, et à l’autorité compétente lorsque la plate-forme d’enchères, l’adjudicateur ou l’instance de surveillance des enchères, selon le cas, est enregistré. Les informations ainsi notifiées sont rendues publiques par les plates-formes d’enchères, les adjudicateurs, l’instance de surveillance des enchères ou l’autorité compétente conformément au paragraphe 3.\n\n11.\n\nSans préjudice des articles 14 et 15, toute personne exerçant des responsabilités dirigeantes auprès d’un émetteur n’effectue aucune transaction pour son compte propre ou pour le compte d’un tiers, que ce soit directement ou indirectement, se rapportant aux actions ou à des titres de créance de l’émetteur ou à des instruments dérivés ou à d’autres instruments financiers qui leur sont liés, pendant une période d’arrêt de 30 jours calendaires avant l’annonce d’un rapport financier intermédiaire ou d’un rapport de fin d’année que l’émetteur est tenu de rendre public conformément:\n\na)\n\naux règles de la plate-forme de négociation sur laquelle les actions de l’émetteur sont admises à la négociation; ou\n\nb)\n\nau droit national.\n\n12.\n\nSans préjudice des articles 14 et 15, un émetteur peut autoriser une personne exerçant des responsabilités dirigeantes en son sein à négocier ou à effectuer des transactions pour son propre compte ou pour le compte d’un tiers pendant une période d’arrêt telle qu’elle est visée au paragraphe 11 du présent article:\n\na)\n\nau cas par cas en raison de l’existence de circonstances exceptionnelles, telles que de graves difficultés financières, nécessitant la vente immédiate d’actions ou d’instruments financiers autres que des actions; ou\n\nb)\n\nen raison des spécificités de la négociation concernée dans le cas de transactions réalisées dans le cadre de, ou ayant trait à, un système d’actionnariat salarié ou d’épargne salariale ou des programmes en faveur du personnel concernant des instruments financiers autres que des actions, ou l’accomplissement de formalités ou l’exercice de droits attachés aux actions ou à des instruments financiers autres que des actions, ou de transactions n’impliquant pas de changement dans la détention de la valeur concernée;\n\n12 bis.\n\nSans préjudice des articles 14 et 15, un émetteur autorise une personne exerçant des responsabilités dirigeantes en son sein à négocier ou à effectuer des transactions pour son propre compte ou pour le compte d’un tiers pendant une période d’arrêt telle qu’elle est visée au paragraphe 11 du présent article dans le cas de transactions ou d’activités commerciales qui ne sont pas liées à des décisions d’investissement actives prises par la personne exerçant des responsabilités dirigeantes, ou qui résultent exclusivement de facteurs externes ou d’actions de tiers, ou qui sont des transactions ou des activités commerciales, y compris l’exercice de produits dérivés, basées sur des conditions prédéterminées.\n\n13.\n\nLa Commission est habilitée à adopter des actes délégués en conformité avec l’article 35 précisant les circonstances dans lesquelles la négociation peut être autorisée par l’émetteur pendant une période d’arrêt, comme visé au paragraphe 12, y compris les circonstances qui seraient considérées comme exceptionnelles et les types de transactions qui justifieraient l’autorisation de négociation.\n\n14.\n\nLa Commission est habilitée à adopter des actes délégués en conformité avec l’article 35 précisant les types de transactions qui déclencheraient l’exigence visée au paragraphe 1.\n\n15.\n\nAfin de garantir l’application uniforme du paragraphe 1, l’AEMF élabore des normes techniques d’exécution concernant le format et le modèle sous lesquels les informations visées au paragraphe 1 doivent être notifiées et rendues publiques.\n\nL’AEMF soumet ces projets de normes techniques d’exécution à la Commission au plus tard le 3 juillet 2015.\n\nLe pouvoir d’adopter les normes techniques d’exécution visées au premier alinéa est conféré à la Commission conformément à l’article 15 du règlement (UE) no 1095/2010.",
+   "chunk_text": "liste de toutes les personnes exerçant des responsabilités dirigeantes et des personnes qui leur sont étroitement liées.\nLes personnes exerçant des responsabilités dirigeantes notifient, par écrit, aux personnes qui leur sont étroitement liées, leurs obligations au titre du présent article et conservent une copie de cette notification.\n6.\nLa notification des transactions visées au paragraphe 1 comporte les informations suivantes:\na)\nle nom de la personne;\nb)\nle motif de la notification;\nc)\nle nom de l’émetteur ou du participant au marché des quotas d’émission concerné;\nd)\nla description et l’identifiant de l’instrument financier;\ne)\nla nature de la ou des transactions (par exemple acquisition ou cession), en indiquant si elles sont liées à l’exercice de programmes d’options sur actions ou aux exemples spécifiques énoncés au paragraphe 7;\nf)",
+   "chunk_idx": 8,
+   "score": 0.5295230858453681
+  },
+  {
+   "code": "Code civil",
+   "article": "11271",
+   "text": "Quiconque propose à titre professionnel, par voie électronique, la fourniture de biens ou la prestation\nde services, met à disposition les stipulations contractuelles applicables d'une manière qui permette leur\nconservation et leur reproduction.\n \nL'auteur d'une offre reste engagé par elle tant qu'elle est accessible par voie électronique de son fait.\n \nL'offre énonce en outre :\n \n1° Les différentes étapes à suivre pour conclure le contrat par voie électronique ;\n \n\n2° Les moyens techniques permettant au destinataire de l'offre, avant la conclusion du contrat, d'identifier\nd'éventuelles erreurs commises dans la saisie des données et de les corriger ;\n \n3° Les langues proposées pour la conclusion du contrat au nombre desquelles doit figurer la langue\nfrançaise ;\n \n4° Le cas échéant, les modalités d'archivage du contrat par l'auteur de l'offre et les conditions d'accès au\ncontrat archivé ;\n \n5° Les moyens de consulter par voie électronique les règles professionnelles et commerciales auxquelles\nl'auteur de l'offre entend, le cas échéant, se soumettre.",
+   "chunk_text": "Quiconque propose à titre professionnel, par voie électronique, la fourniture de biens ou la prestation\nde services, met à disposition les stipulations contractuelles applicables d'une manière qui permette leur\nconservation et leur reproduction.\nL'auteur d'une offre reste engagé par elle tant qu'elle est accessible par voie électronique de son fait.\nL'offre énonce en outre :\n1° Les différentes étapes à suivre pour conclure le contrat par voie électronique ;\n2° Les moyens techniques permettant au destinataire de l'offre, avant la conclusion du contrat, d'identifier\nd'éventuelles erreurs commises dans la saisie des données et de les corriger ;\n3° Les langues proposées pour la conclusion du contrat au nombre desquelles doit figurer la langue\nfrançaise ;\n4° Le cas échéant, les modalités d'archivage du contrat par l'auteur de l'offre et les conditions d'accès au\ncontrat archivé ;",
+   "chunk_idx": 0,
+   "score": 0.5189372159517114
+  }
+ ],
+ "_contract_text": "CONTRAT DE SOUS-TRAITANCE ET DE CONSERVATION DES DONNÉES\nContrat fictif pour test — toutes les parties et données sont inventées.\n\nEntre Lanterne Services, ci-après « le Client », et Orbite Archives, ci-après « le Sous-traitant », il est convenu ce qui suit.\n\nARTICLE 1 — OBJET\nLe Sous-traitant héberge l’historique des demandes d’assistance des utilisateurs du Client et assure la restauration des copies de sauvegarde sur instruction du Client. Le service porte sur les identifiants internes des utilisateurs, leurs coordonnées professionnelles et le contenu des demandes d’assistance. Le Sous-traitant utilise ces données uniquement pour fournir le service décrit au présent article.\n\nARTICLE 2 — INSTRUCTIONS\nLe Client désigne les interlocuteurs habilités à transmettre des instructions écrites. Le Sous-traitant tient un registre des instructions reçues et signale au Client celles qui sont ambiguës. Le Client reste chargé de décider du sort final des données dans les conditions de l’article 7.\n\nARTICLE 3 — GARANTIES DE SÉCURITÉ\nLe Sous-traitant applique les quatre garanties cumulatives suivantes pendant toute la période où il conserve des données, y compris après la fin du contrat :\n\na) tenir à jour la liste nominative des personnes habilitées et retirer les droits lors d’un changement de fonction ;\nb) chiffrer les copies de sauvegarde et en séparer les clés de chiffrement ;\nc) conserver les documents papier éventuels dans une armoire fermée et limiter leur accès aux personnes habilitées ;\nd) examiner les journaux d’accès tous les trimestres et consigner les anomalies et leurs suites.\n\nCes garanties s’appliquent sans ordre de mise en œuvre imposé par le contrat.\n\nARTICLE 4 — INCIDENTS\nLe Sous-traitant informe le Client dans les vingt-quatre heures suivant la constatation d’un incident qui affecte les données. Si l’enquête est en cours à l’échéance, il transmet les faits connus et complète son rapport au fur et à mesure. Il conserve les éléments nécessaires à l’analyse de l’incident.\n\nARTICLE 5 — PRIX ET DURÉE DU CONTRAT\nLe prix est de 950 € HT par mois. Le contrat prend effet le 1er février 2027 et prend fin le 31 janvier 2028, sauf prolongation écrite. Toute prolongation déplace la date de fin effective utilisée à l’article 6.\n\nARTICLE 6 — CONSERVATION\nSauf instruction écrite convenue par avenant, le Sous-traitant conserve les données pendant le contrat, puis durant trois ans après sa date de fin effective. Le délai de trois ans court à compter de cette fin effective, y compris en cas de prolongation. Les garanties de l’article 3 restent applicables pendant cette période.\n\nARTICLE 7 — SORT FINAL DES DONNÉES\nÀ l’expiration de la période de conservation, le Sous-traitant exécute l’une des trois instructions écrites suivantes du Client : supprimer les données, les anonymiser, ou les remettre au destinataire désigné par le Client. Ces trois opérations constituent des alternatives pour le même lot de données.\n\nLe Client transmet son choix au plus tard trente jours calendaires avant l’expiration de la période de conservation. En l’absence de choix écrit, le Sous-traitant signale la situation au Client et escalade le dossier auprès des deux référents contractuels. Le contrat ne prévoit aucune opération par défaut.\n\nARTICLE 8 — SUIVI ET MODIFICATIONS\nLe Sous-traitant remet un compte rendu annuel des contrôles effectués. Tout changement des catégories de données ou des durées convenues est consigné dans un avenant signé par les deux parties.\n\nFait le 20 janvier 2027 en deux exemplaires.\nPour le Client : [signature fictive]\nPour le Sous-traitant : [signature fictive]\n"
+}

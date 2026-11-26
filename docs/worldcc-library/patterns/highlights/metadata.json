@@ -1,0 +1,37 @@
+{
+  "kind": "patterns",
+  "slug": "highlights",
+  "title": "Highlights",
+  "url": "https://contract-design.worldcc.foundation/highlights?",
+  "families": [
+    "emphasis",
+    "navigation",
+    "visuals"
+  ],
+  "images": [
+    {
+      "file": "01-20221026131620-blobid1666790177423.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026131620-blobid1666790177423.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20190220110129-liability-buzz.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190220110129-liability_buzz.png",
+      "alt": "",
+      "example": "2",
+      "title": "Valmet Service Agreement: liability clause",
+      "description": "This example from Valmet’s Service Agreement shows how clauses requiring “conspicuousness” do not necessarily need to be written in all-caps. All-caps is perceptually hard to read. Using a colored box, bold text, and an icon makes this clause unmissable while keeping it easily readable. Stefania Passera , Paula Doyle, and Peter Hornsby",
+      "source": "",
+      "rights": "© 2023. Used with permission. Designer: Stefania Passera"
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library",
+    "https://www.stefaniapassera.com"
+  ]
+}

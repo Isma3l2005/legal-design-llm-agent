@@ -1,0 +1,66 @@
+{
+  "kind": "patterns",
+  "slug": "comic-contracts",
+  "title": "Comic contracts",
+  "url": "https://contract-design.worldcc.foundation/comic-contracts?",
+  "families": [
+    "explainers",
+    "tone-of-voice",
+    "visuals"
+  ],
+  "images": [
+    {
+      "file": "01-20221026115109-blobid1666785065881.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026115109-blobid1666785065881.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20191014093935-discipline.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20191014093935-discipline.png",
+      "alt": "",
+      "example": "2",
+      "title": "Signature section of a farm contract",
+      "description": "Low-literate people often sign in the wrong place. This frame clearly indicates through the illustrations who is meant to sign where. Similar frames can be used in all types of contracts. Creative Contracts . Used with permission.",
+      "source": "",
+      "rights": "© 2018 Creative Contracts"
+    },
+    {
+      "file": "03-20191014094035-signature-page.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20191014094035-signature page.PNG",
+      "alt": "",
+      "example": "3",
+      "title": "Grant agreement cancellation clause",
+      "description": "These frames, with the help of text, illustrate the terms on which the grant donor my cancel the grant contract to the receiver. More text is appropriate here due to the complexity of the clause, but also because users of these contracts tend to be of higher levels of literacy. Creative Contracts . Used with permission.",
+      "source": "",
+      "rights": "© 2018 Creative Contracts"
+    },
+    {
+      "file": "04-20191014094350-cancellation.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20191014094350-cancellation.png",
+      "alt": "",
+      "example": "4",
+      "title": "Drop-off and pick up times",
+      "description": "This is an example from a school contract. Clock illustrations are powerful and effective tools to manage expectations for parents. These also work well in employment contracts when illustrating working hours. Creative Contracts . Used with permission.",
+      "source": "",
+      "rights": "© 2018 Creative Contracts"
+    },
+    {
+      "file": "05-20191014094315-drop-offpick-up.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20191014094315-drop offpick up.PNG",
+      "alt": "",
+      "example": "5",
+      "title": "Explaining key concepts",
+      "description": "This comic is an extract from a medical consent form in which the medical provider must explain to the individual what health is. The use of images helps to simplify and provide examples to users who may be of low levels of literacy. Creative Contracts . Used with permission.",
+      "source": "",
+      "rights": "© 2018 Creative Contracts"
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library"
+  ]
+}

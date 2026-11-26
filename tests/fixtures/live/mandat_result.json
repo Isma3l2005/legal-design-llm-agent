@@ -1,0 +1,704 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE MANDAT COMMERCIAL",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Le Mandant confie à l’Agent la prospection de clients pour ses équipements de manutention dans deux régions. L’Agent reçoit une commission de 8 % sur les ventes encaissées et doit respecter des obligations de suivi et de confidentialité. Le contrat est à durée indéterminée, avec un préavis de 60 jours pour la résiliation.",
+ "sections": [
+  {
+   "title": "Objet et territoire",
+   "text": "Le Mandant charge l’Agent de prospecter des clients professionnels pour ses équipements de manutention dans les régions Grand Est et Bourgogne-Franche-Comté. Toute extension du territoire est convenue par écrit.",
+   "key_points": [
+    "Prospection limitée aux deux régions.",
+    "Extension du territoire requiert un accord écrit."
+   ],
+   "claims": [
+    {
+     "text": "L’Agent doit prospecter des clients professionnels dans les régions Grand Est et Bourgogne-Franche-Comté.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le Mandant charge l’Agent de prospecter des clients professionnels pour ses équipements de manutention dans les régions Grand Est et Bourgogne-Franche-Comté.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET ET TERRITOIRE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Toute extension du territoire doit être convenue par écrit.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Toute extension du territoire est convenue par écrit.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET ET TERRITOIRE"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Commandes et validation",
+   "text": "L’Agent vérifie la commande et l’inscrit au registre partagé. Pour une commande d’un montant inférieur ou égal à 40 000 € HT, il peut confirmer lui‑même la commande au client. Au-delà de 40 000 € HT, il transmet le dossier au Mandant et attend son accord écrit avant de la confirmer au client.",
+   "key_points": [
+    "Confirmation autonome jusqu’à 40 000 € HT.",
+    "Accord écrit requis pour les commandes supérieures."
+   ],
+   "claims": [
+    {
+     "text": "L’Agent peut confirmer lui‑même les commandes dont le montant est inférieur ou égal à 40 000 € HT.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Pour une commande d’un montant inférieur ou égal à 40 000 € HT, il peut confirmer lui-même la commande au client.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — COMMANDES ET VALIDATION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Pour les commandes supérieures à 40 000 € HT, l’Agent doit transmettre le dossier au Mandant et attendre son accord écrit avant de confirmer la commande.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Au-delà de 40 000 € HT, il transmet le dossier au Mandant et attend son accord écrit avant de la confirmer au client.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — COMMANDES ET VALIDATION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "L’absence de réponse du Mandant ne vaut pas accord.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "L’absence de réponse du Mandant ne vaut pas accord.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — COMMANDES ET VALIDATION"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Obligations des parties",
+   "text": "L’Agent tient à jour le registre des commandes et transmet un rapport d’activité mensuel. Le Mandant traite les demandes de validation qu’il reçoit et informe l’Agent des changements de tarifs.",
+   "key_points": [
+    "Registre et rapport mensuel par l’Agent.",
+    "Traitement des validations et communication tarifaire par le Mandant."
+   ],
+   "claims": [
+    {
+     "text": "L’Agent doit tenir à jour le registre des commandes et transmettre un rapport d’activité mensuel.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "L’Agent tient à jour le registre des commandes et transmet un rapport d’activité mensuel.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — OBLIGATIONS DES PARTIES"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Mandant doit traiter les demandes de validation et informer l’Agent des changements de tarifs.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "Le Mandant traite les demandes de validation qu’il reçoit et informe l’Agent des changements de tarifs.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — OBLIGATIONS DES PARTIES"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Commission et relevé",
+   "text": "L’Agent perçoit une commission de 8 % du montant HT effectivement encaissé par le Mandant sur les commandes confirmées. Le Mandant prépare un relevé et verse la commission au plus tard le dernier jour du mois civil suivant l’encaissement.",
+   "key_points": [
+    "Commission de 8 % sur le montant HT encaissé.",
+    "Paiement au plus tard le dernier jour du mois suivant."
+   ],
+   "claims": [
+    {
+     "text": "L’Agent perçoit une commission de 8 % du montant HT effectivement encaissé par le Mandant.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "L’Agent perçoit une commission de 8 % du montant HT effectivement encaissé par le Mandant sur les commandes confirmées dans le cadre du mandat.",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — COMMISSION ET RELEVÉ"
+     ],
+     "repair": null
+    },
+    {
+     "text": "La commission est versée au plus tard le dernier jour du mois civil suivant l’encaissement.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Le Mandant prépare un relevé et verse la commission au plus tard le dernier jour du mois civil suivant celui de l’encaissement.",
+     "kind": "duree",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — COMMISSION ET RELEVÉ"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Un acompte déclenche le calcul de la commission sur la somme effectivement encaissée.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Un acompte déclenche le calcul de la commission sur la seule somme effectivement encaissée.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — COMMISSION ET RELEVÉ"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Durée et fin du mandat",
+   "text": "Le contrat prend effet le 1er avril 2027 pour une durée indéterminée. Chaque partie peut y mettre fin par notification écrite. La cessation prend effet 60 jours calendaires après la réception de la notification, sauf date ultérieure convenue par écrit.",
+   "key_points": [
+    "Durée indéterminée à partir du 1er avril 2027.",
+    "Résiliation possible par notification écrite.",
+    "Effet de la cessation 60 jours après notification."
+   ],
+   "claims": [
+    {
+     "text": "Le contrat prend effet le 1er avril 2027 pour une durée indéterminée.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "Le contrat prend effet le 1er avril 2027 pour une durée indéterminée.",
+     "kind": "duree",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — DURÉE ET FIN DU MANDAT"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Chaque partie peut mettre fin au contrat par notification écrite.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "Chaque partie peut y mettre fin par notification écrite.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — DURÉE ET FIN DU MANDAT"
+     ],
+     "repair": null
+    },
+    {
+     "text": "La cessation prend effet 60 jours calendaires après la réception de la notification, sauf date ultérieure convenue par écrit.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "Dans le cadre du présent exemple contractuel, la cessation prend effet soixante jours calendaires après la réception de la notification, sauf date ultérieure convenue par écrit.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — DURÉE ET FIN DU MANDAT"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Confidentialité et restitution",
+   "text": "L’Agent restitue au Mandant les supports commerciaux dans les dix jours ouvrés qui suivent la cessation effective. Les deux parties gardent confidentielles les informations échangées pendant le contrat et pendant les douze mois qui suivent sa cessation effective.",
+   "key_points": [
+    "Restitution des supports dans 10 jours ouvrés.",
+    "Confidentialité pendant 12 mois après cessation."
+   ],
+   "claims": [
+    {
+     "text": "L’Agent doit restituer les supports commerciaux dans les dix jours ouvrés suivant la cessation effective.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "L’Agent restitue au Mandant les supports commerciaux dans les dix jours ouvrés qui suivent la cessation effective.",
+     "kind": "duree",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — CONFIDENTIALITÉ ET RESTITUTION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Les informations échangées restent confidentielles pendant douze mois après la cessation effective.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "Les deux parties gardent confidentielles les informations échangées pendant le contrat et pendant les douze mois qui suivent sa cessation effective.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — CONFIDENTIALITÉ ET RESTITUTION"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "Relevé de clôture et modifications",
+   "text": "À la cessation, le Mandant prépare un relevé des commandes confirmées. Les encaissements ultérieurs concernant ces commandes restent traités selon l’article 4. Toute modification du seuil de validation, de la commission ou du territoire doit faire l’objet d’un avenant signé.",
+   "key_points": [
+    "Relevé des commandes à la cessation.",
+    "Encaissements ultérieurs traités selon la commission.",
+    "Modifications nécessitent un avenant signé."
+   ],
+   "claims": [
+    {
+     "text": "Le Mandant prépare un relevé des commandes confirmées à la cessation.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "À la cessation, le Mandant prépare un relevé des commandes confirmées.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — RELEVÉ DE CLÔTURE ET MODIFICATIONS"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Les encaissements ultérieurs concernant ces commandes restent traités selon l’article 4.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "Les encaissements ultérieurs concernant ces commandes restent traités selon l’article 4.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — RELEVÉ DE CLÔTURE ET MODIFICATIONS"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Toute modification du seuil de validation, de la commission ou du territoire doit faire l’objet d’un avenant signé.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "Toute modification du seuil de validation, de la commission ou du territoire doit faire l’objet d’un avenant signé.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — RELEVÉ DE CLÔTURE ET MODIFICATIONS"
+     ],
+     "repair": null
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Commission",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "C4"
+   ],
+   "basis": "Clause 4",
+   "basis_refs": [
+    "Contrat · art. Clause 4 — COMMISSION ET RELEVÉ"
+   ]
+  },
+  {
+   "label": "Résiliation",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "C5"
+   ],
+   "basis": "Clause 5",
+   "basis_refs": [
+    "Contrat · art. Clause 5 — DURÉE ET FIN DU MANDAT"
+   ]
+  },
+  {
+   "label": "Confidentialité",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C6"
+   ],
+   "basis": "Clause 6",
+   "basis_refs": [
+    "Contrat · art. Clause 6 — CONFIDENTIALITÉ ET RESTITUTION"
+   ]
+  },
+  {
+   "label": "Modification du seuil",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C7"
+   ],
+   "basis": "Clause 7",
+   "basis_refs": [
+    "Contrat · art. Clause 7 — RELEVÉ DE CLÔTURE ET MODIFICATIONS"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Mandat actif",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Commande",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Validation",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Confirmation",
+    "role": "action"
+   },
+   {
+    "id": "F",
+    "label": "Commission",
+    "role": "outcome"
+   },
+   {
+    "id": "G",
+    "label": "Fin du mandat",
+    "role": "action"
+   },
+   {
+    "id": "H",
+    "label": "Restitution",
+    "role": "outcome"
+   },
+   {
+    "id": "I",
+    "label": "Confidentialité",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "E",
+    "to": "F",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "G",
+    "label": ""
+   },
+   {
+    "from": "G",
+    "to": "H",
+    "label": ""
+   },
+   {
+    "from": "G",
+    "to": "I",
+    "label": ""
+   }
+  ]
+ },
+ "visuals": [
+  {
+   "type": "flowchart",
+   "anchor": 1,
+   "priority": 1,
+   "why": "Processus de prospection, validation et paiement",
+   "spec": {
+    "nodes": [
+     {
+      "id": "A",
+      "label": "Signature",
+      "role": "action"
+     },
+     {
+      "id": "B",
+      "label": "Mandat actif",
+      "role": "action"
+     },
+     {
+      "id": "C",
+      "label": "Commande",
+      "role": "action"
+     },
+     {
+      "id": "D",
+      "label": "Validation",
+      "role": "action"
+     },
+     {
+      "id": "E",
+      "label": "Confirmation",
+      "role": "action"
+     },
+     {
+      "id": "F",
+      "label": "Commission",
+      "role": "outcome"
+     },
+     {
+      "id": "G",
+      "label": "Fin du mandat",
+      "role": "action"
+     },
+     {
+      "id": "H",
+      "label": "Restitution",
+      "role": "outcome"
+     },
+     {
+      "id": "I",
+      "label": "Confidentialité",
+      "role": "outcome"
+     }
+    ],
+    "edges": [
+     {
+      "from": "A",
+      "to": "B"
+     },
+     {
+      "from": "B",
+      "to": "C"
+     },
+     {
+      "from": "C",
+      "to": "D"
+     },
+     {
+      "from": "D",
+      "to": "E"
+     },
+     {
+      "from": "E",
+      "to": "F"
+     },
+     {
+      "from": "B",
+      "to": "G"
+     },
+     {
+      "from": "G",
+      "to": "H"
+     },
+     {
+      "from": "G",
+      "to": "I"
+     }
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "anchor": 5,
+   "priority": 2,
+   "why": "Durée du contrat et délai de résiliation",
+   "spec": {
+    "milestones": [
+     {
+      "date": "15 mars 2027",
+      "label": "Signature",
+      "status": "past"
+     },
+     {
+      "date": "01 avril 2027",
+      "label": "Effet du contrat",
+      "status": "current"
+     },
+     {
+      "date": "60 jours après notification",
+      "label": "Effet de la cessation",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 7,
+   "priority": 3,
+   "why": "Identification des principaux risques contractuels",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Commission",
+      "level": "high",
+      "description": "Montant de la commission et délai de paiement",
+      "deadline": null
+     },
+     {
+      "concept": "Résiliation",
+      "level": "high",
+      "description": "Effet de la notification et délai de préavis",
+      "deadline": null
+     },
+     {
+      "concept": "Confidentialité",
+      "level": "medium",
+      "description": "Obligation de confidentialité pendant 12 mois",
+      "deadline": null
+     },
+     {
+      "concept": "Modification du seuil",
+      "level": "medium",
+      "description": "Nécessité d’un avenant signé pour toute modification",
+      "deadline": null
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 18,
+  "claims_supported": 18,
+  "claims_unsupported": 0,
+  "claims_unsourced": 0,
+  "claims_rebound_clause": 0,
+  "claims_rebound_law": 0,
+  "claims_downgraded": 0,
+  "score": 1.0
+ },
+ "_lang": "fr",
+ "number_warnings": [],
+ "retrieved_articles": [
+  {
+   "code": "Code civil",
+   "article": "1193",
+   "text": "Les contrats ne peuvent être modifiés ou révoqués que du consentement mutuel des parties, ou pour les\ncauses que la loi autorise.",
+   "chunk_text": "Les contrats ne peuvent être modifiés ou révoqués que du consentement mutuel des parties, ou pour les\ncauses que la loi autorise.",
+   "chunk_idx": 0,
+   "score": 0.6514049094011054,
+   "source": "concept"
+  },
+  {
+   "code": "Code civil",
+   "article": "373213",
+   "text": "Les dispositions contenues dans la convention homologuée ou dans la convention de divorce par\nconsentement mutuel prenant la forme d'un acte sous signature privée contresigné par avocats déposé au\nrang des minutes d'un notaire ainsi que les décisions relatives à l'exercice de l'autorité parentale peuvent être\nmodifiées ou complétées à tout moment par le juge, à la demande des ou d'un parent ou du ministère public,\nqui peut lui-même être saisi par un tiers, parent ou non.\n \n \nParagraphe 4 : De l'intervention des tiers",
+   "chunk_text": "Les dispositions contenues dans la convention homologuée ou dans la convention de divorce par\nconsentement mutuel prenant la forme d'un acte sous signature privée contresigné par avocats déposé au\nrang des minutes d'un notaire ainsi que les décisions relatives à l'exercice de l'autorité parentale peuvent être\nmodifiées ou complétées à tout moment par le juge, à la demande des ou d'un parent ou du ministère public,\nqui peut lui-même être saisi par un tiers, parent ou non.\n \n \nParagraphe 4 : De l'intervention des tiers",
+   "chunk_idx": 0,
+   "score": 0.5199843211889239,
+   "source": "concept"
+  },
+  {
+   "code": "Code civil",
+   "article": "1399",
+   "text": "Le majeur en tutelle ou en curatelle ne peut passer de conventions matrimoniales sans être assisté, dans le\ncontrat, par son tuteur ou son curateur.\n \nA défaut de cette assistance, l'annulation des conventions peut être poursuivie dans l'année du mariage, soit\npar la personne protégée elle-même, soit par ceux dont le consentement était requis, soit par le tuteur ou le\ncurateur.\n \nToutefois, la personne en charge de la mesure de protection peut saisir le juge pour être autorisée à conclure\nseule une convention matrimoniale, en vue de préserver les intérêts de la personne protégée.",
+   "chunk_text": "Le majeur en tutelle ou en curatelle ne peut passer de conventions matrimoniales sans être assisté, dans le\ncontrat, par son tuteur ou son curateur.\n \nA défaut de cette assistance, l'annulation des conventions peut être poursuivie dans l'année du mariage, soit\npar la personne protégée elle-même, soit par ceux dont le consentement était requis, soit par le tuteur ou le\ncurateur.\n \nToutefois, la personne en charge de la mesure de protection peut saisir le juge pour être autorisée à conclure\nseule une convention matrimoniale, en vue de préserver les intérêts de la personne protégée.",
+   "chunk_idx": 0,
+   "score": 0.5079222300080218,
+   "source": "concept"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "R1343",
+   "text": "Le mandant remet à l'agent commercial un relevé des commissions dues, au plus tard le dernier jour du mois\nsuivant le trimestre au cours duquel elles sont acquises. Ce relevé mentionne tous les éléments sur la base\ndesquels le montant des commissions a été calculé.\n \n \nL'agent commercial a le droit d'exiger de son mandant qu'il lui fournisse toutes les informations, en\nparticulier un extrait des documents comptables nécessaires pour vérifier le montant des commissions qui lui\nsont dues.",
+   "chunk_text": "Le mandant remet à l'agent commercial un relevé des commissions dues, au plus tard le dernier jour du mois\nsuivant le trimestre au cours duquel elles sont acquises. Ce relevé mentionne tous les éléments sur la base\ndesquels le montant des commissions a été calculé.\n \n \nL'agent commercial a le droit d'exiger de son mandant qu'il lui fournisse toutes les informations, en\nparticulier un extrait des documents comptables nécessaires pour vérifier le montant des commissions qui lui\nsont dues.",
+   "chunk_idx": 0,
+   "score": 0.6572528930346253
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1464",
+   "text": "Le contrat liant le mandant et le gérant-mandataire peut prendre fin à tout moment dans les conditions fixées\npar les parties. Toutefois, en cas de résiliation du contrat par le mandant, sauf faute grave de la part du\ngérant-mandataire, le mandant lui verse une indemnité égale, sauf conditions plus favorables fixées par les\nparties, au montant des commissions acquises, ou à la commission minimale garantie mentionnée à l'article\nL. 146-3, pendant les six mois précédant la résiliation du contrat, ou pendant la durée d'exécution du contrat\nsi celle-ci a été inférieure à six mois.\n \n \n\nLIVRE Ier : Du commerce en général.\n\nChapitre Ier : De l'objet et des conditions de la protection",
+   "chunk_text": "Le contrat liant le mandant et le gérant-mandataire peut prendre fin à tout moment dans les conditions fixées\npar les parties. Toutefois, en cas de résiliation du contrat par le mandant, sauf faute grave de la part du\ngérant-mandataire, le mandant lui verse une indemnité égale, sauf conditions plus favorables fixées par les\nparties, au montant des commissions acquises, ou à la commission minimale garantie mentionnée à l'article\nL. 146-3, pendant les six mois précédant la résiliation du contrat, ou pendant la durée d'exécution du contrat\nsi celle-ci a été inférieure à six mois.\n \n \n\nLIVRE Ier : Du commerce en général.\n\nChapitre Ier : De l'objet et des conditions de la protection",
+   "chunk_idx": 0,
+   "score": 0.6119783761693289
+  },
+  {
+   "code": "Code civil",
+   "article": "1211",
+   "text": "Lorsque le contrat est conclu pour une durée indéterminée, chaque partie peut y mettre fin à tout moment,\nsous réserve de respecter le délai de préavis contractuellement prévu ou, à défaut, un délai raisonnable.",
+   "chunk_text": "Lorsque le contrat est conclu pour une durée indéterminée, chaque partie peut y mettre fin à tout moment,\nsous réserve de respecter le délai de préavis contractuellement prévu ou, à défaut, un délai raisonnable.",
+   "chunk_idx": 0,
+   "score": 0.5995747984465886
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1349",
+   "text": "La commission est acquise dès que le mandant a exécuté l'opération ou devrait l'avoir exécutée en vertu de\nl'accord conclu avec le tiers ou bien encore dès que le tiers a exécuté l'opération.\n \n \nLa commission est acquise au plus tard lorsque le tiers a exécuté sa part de l'opération ou devrait l'avoir\nexécutée si le mandant avait exécuté sa propre part. Elle est payée au plus tard le dernier jour du mois qui\nsuit le trimestre au cours duquel elle était acquise.",
+   "chunk_text": "La commission est acquise dès que le mandant a exécuté l'opération ou devrait l'avoir exécutée en vertu de\nl'accord conclu avec le tiers ou bien encore dès que le tiers a exécuté l'opération.\n \n \nLa commission est acquise au plus tard lorsque le tiers a exécuté sa part de l'opération ou devrait l'avoir\nexécutée si le mandant avait exécuté sa propre part. Elle est payée au plus tard le dernier jour du mois qui\nsuit le trimestre au cours duquel elle était acquise.",
+   "chunk_idx": 0,
+   "score": 0.5982602556503106
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L13411",
+   "text": "Un contrat à durée déterminée qui continue à être exécuté par les deux parties après son terme est réputé\ntransformé en un contrat à durée indéterminée.\n \n \nLorsque le contrat d'agence est à durée indéterminée, chacune des parties peut y mettre fin moyennant un\npréavis. Les dispositions du présent article sont applicables au contrat à durée déterminée transformé en\ncontrat à durée indéterminée. Dans ce cas, le calcul de la durée du préavis tient compte de la période à durée\ndéterminée qui précède.\n \n \nLa durée du préavis est d'un mois pour la première année du contrat, de deux mois pour la deuxième année\ncommencée, de trois mois pour la troisième année commencée et les années suivantes. En l'absence de\nconvention contraire, la fin du délai de préavis coïncide avec la fin d'un mois civil.\n \n \nLes parties ne peuvent convenir de délais de préavis plus courts. Si elles conviennent de délais plus longs, le\ndélai de préavis prévu pour le mandant ne doit pas être plus court que celui qui est prévu pour l'agent.\n \n \nCes dispositions ne s'appliquent pas lorsque le contrat prend fin en raison d'une faute grave de l'une des\nparties ou de la survenance d'un cas de force majeure.",
+   "chunk_text": "Un contrat à durée déterminée qui continue à être exécuté par les deux parties après son terme est réputé\ntransformé en un contrat à durée indéterminée.\nLorsque le contrat d'agence est à durée indéterminée, chacune des parties peut y mettre fin moyennant un\npréavis. Les dispositions du présent article sont applicables au contrat à durée déterminée transformé en\ncontrat à durée indéterminée. Dans ce cas, le calcul de la durée du préavis tient compte de la période à durée\ndéterminée qui précède.\nLa durée du préavis est d'un mois pour la première année du contrat, de deux mois pour la deuxième année\ncommencée, de trois mois pour la troisième année commencée et les années suivantes. En l'absence de\nconvention contraire, la fin du délai de préavis coïncide avec la fin d'un mois civil.",
+   "chunk_idx": 0,
+   "score": 0.5936836751841578
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1345",
+   "text": "Tout élément de la rémunération variant avec le nombre ou la valeur des affaires constitue une commission\nau sens du présent chapitre.\n \n \nLes articles L. 134-6 à L. 134-9 s'appliquent lorsque l'agent est rémunéré en tout ou partie à la commission\nainsi définie.\n \n \nDans le silence du contrat, l'agent commercial a droit à une rémunération conforme aux usages pratiqués,\ndans le secteur d'activité couvert par son mandat, là où il exerce son activité. En l'absence d'usages, l'agent\ncommercial a droit à une rémunération raisonnable qui tient compte de tous les éléments qui ont trait à\nl'opération.",
+   "chunk_text": "Tout élément de la rémunération variant avec le nombre ou la valeur des affaires constitue une commission\nau sens du présent chapitre.\n \n \nLes articles L. 134-6 à L. 134-9 s'appliquent lorsque l'agent est rémunéré en tout ou partie à la commission\nainsi définie.\n \n \nDans le silence du contrat, l'agent commercial a droit à une rémunération conforme aux usages pratiqués,\ndans le secteur d'activité couvert par son mandat, là où il exerce son activité. En l'absence d'usages, l'agent\ncommercial a droit à une rémunération raisonnable qui tient compte de tous les éléments qui ont trait à\nl'opération.",
+   "chunk_idx": 0,
+   "score": 0.586078892097579
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L13412",
+   "text": "En cas de cessation de ses relations avec le mandant, l'agent commercial a droit à une indemnité\ncompensatrice en réparation du préjudice subi.\n \n \nL'agent commercial perd le droit à réparation s'il n'a pas notifié au mandant, dans un délai d'un an à compter\nde la cessation du contrat, qu'il entend faire valoir ses droits.\n \n \nLes ayants droit de l'agent commercial bénéficient également du droit à réparation lorsque la cessation du\ncontrat est due au décès de l'agent.",
+   "chunk_text": "En cas de cessation de ses relations avec le mandant, l'agent commercial a droit à une indemnité\ncompensatrice en réparation du préjudice subi.\n \n \nL'agent commercial perd le droit à réparation s'il n'a pas notifié au mandant, dans un délai d'un an à compter\nde la cessation du contrat, qu'il entend faire valoir ses droits.\n \n \nLes ayants droit de l'agent commercial bénéficient également du droit à réparation lorsque la cessation du\ncontrat est due au décès de l'agent.",
+   "chunk_idx": 0,
+   "score": 0.5688772805634482
+  }
+ ],
+ "_contract_text": "CONTRAT DE MANDAT COMMERCIAL\nContrat fictif pour test — toutes les parties et données sont inventées.\n\nEntre Comète Équipements, ci-après « le Mandant », et Cabinet Méridien, ci-après « l’Agent », il est convenu ce qui suit.\n\nARTICLE 1 — OBJET ET TERRITOIRE\nLe Mandant charge l’Agent de prospecter des clients professionnels pour ses équipements de manutention dans les régions Grand Est et Bourgogne-Franche-Comté. Toute extension du territoire est convenue par écrit. Le Mandant fournit à l’Agent la documentation et les tarifs en vigueur.\n\nARTICLE 2 — COMMANDES ET VALIDATION\nL’Agent vérifie la commande et l’inscrit au registre partagé. Pour une commande d’un montant inférieur ou égal à 40 000 € HT, il peut confirmer lui-même la commande au client. Au-delà de 40 000 € HT, il transmet le dossier au Mandant et attend son accord écrit avant de la confirmer au client. L’absence de réponse du Mandant ne vaut pas accord.\n\nPour toute commande, quel que soit son montant, si le client demande une modification des conditions de garantie, l’Agent doit obtenir l’accord écrit du Mandant avant de confirmer. Cette exigence s’applique également aux commandes de 40 000 € HT ou moins.\n\nAprès toute confirmation, l’Agent transmet au Mandant une copie de la confirmation envoyée au client.\n\nARTICLE 3 — OBLIGATIONS DES PARTIES\nL’Agent tient à jour le registre des commandes et transmet un rapport d’activité mensuel. Le Mandant traite les demandes de validation qu’il reçoit et informe l’Agent des changements de tarifs. Chaque partie désigne un interlocuteur opérationnel.\n\nARTICLE 4 — COMMISSION ET RELEVÉ\nL’Agent perçoit une commission de 8 % du montant HT effectivement encaissé par le Mandant sur les commandes confirmées dans le cadre du mandat. Le Mandant prépare un relevé et verse la commission au plus tard le dernier jour du mois civil suivant celui de l’encaissement. Un acompte déclenche le calcul de la commission sur la seule somme effectivement encaissée. Aucun montant TTC ne sert de base au calcul.\n\nARTICLE 5 — DURÉE ET FIN DU MANDAT\nLe contrat prend effet le 1er avril 2027 pour une durée indéterminée. Chaque partie peut y mettre fin par notification écrite. Dans le cadre du présent exemple contractuel, la cessation prend effet soixante jours calendaires après la réception de la notification, sauf date ultérieure convenue par écrit. Aucune date de cessation ne peut être déduite de la seule date de prise d’effet du contrat.\n\nARTICLE 6 — CONFIDENTIALITÉ ET RESTITUTION\nL’Agent restitue au Mandant les supports commerciaux dans les dix jours ouvrés qui suivent la cessation effective. Les deux parties gardent confidentielles les informations échangées pendant le contrat et pendant les douze mois qui suivent sa cessation effective.\n\nARTICLE 7 — RELEVÉ DE CLÔTURE ET MODIFICATIONS\nÀ la cessation, le Mandant prépare un relevé des commandes confirmées. Les encaissements ultérieurs concernant ces commandes restent traités selon l’article 4. Toute modification du seuil de validation, de la commission ou du territoire doit faire l’objet d’un avenant signé.\n\nFait le 15 mars 2027 en deux exemplaires.\nPour le Mandant : [signature fictive]\nPour l’Agent : [signature fictive]\n"
+}

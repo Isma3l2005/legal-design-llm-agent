@@ -1,0 +1,59 @@
+{
+  "kind": "patterns",
+  "slug": "swimlanes",
+  "title": "Swimlanes",
+  "url": "https://contract-design.worldcc.foundation/swimlanes?",
+  "families": [
+    "explainers",
+    "layering",
+    "reviewing",
+    "visuals"
+  ],
+  "images": [
+    {
+      "file": "01-20221026132754-blobid1666790870464.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026132754-blobid1666790870464.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20190220114105-jyse-swimlanes.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190220114105-JYSE_swimlanes.png",
+      "alt": "",
+      "example": "2",
+      "title": "Coffin Mew's Terms of Business: \"swimlane layout\"",
+      "description": "A side-by-side layout inspired by swimlanes juxtaposes the equivalent rights of the customer and the firm. This makes them easy to compare, and it also accords equivalent respect to the two parties in the relationship. Stefania Passera",
+      "source": "",
+      "rights": "© 2015 Coffin Mew LLP. Used with Permission. Designer: Stefania Passera"
+    },
+    {
+      "file": "03-20190226133519-cm-swimlanes.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190226133519-CM_swimlanes.png",
+      "alt": "",
+      "example": "3",
+      "title": "Using swimlanes to strategize IP rights allocation",
+      "description": "In this example, swimlanes are used to explain the strategy to allocate background and foreground IP rights in a co-creation case. The Innovation Matrix and BIS Publishers Rachel Ericson-Carmiggelt",
+      "source": "The",
+      "rights": "© 2019 Deepika Jeyakodi, Mirjam E. Ros, and BIS Publishers. Used with Permission. Designer: Rachel Ericson-Carmiggelt"
+    },
+    {
+      "file": "04-20190304121542-swimlanes-innomatrix.jpg",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190304121542-swimlanes_innomatrix.jpg",
+      "alt": "",
+      "example": "4",
+      "title": "500-Words Construction Contract",
+      "description": "This swimlane, used in a short form construction contract (intended for use with smaller projects, but both B2B and B2C) illustrates the parties' respective obligations. Each party has one side of the contract, and a different colour. Shared or mutual obligations are full width and in a third colour. Sarah Fox , 500 Words Ltd . Used with permission. Layout: Robert Hempsall . Content: Sarah Fox",
+      "source": "",
+      "rights": "© 2016 Sarah"
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library",
+    "https://stefaniapassera.com/portfolio/jyse-visual-guide/",
+    "http://theinnovationmatrix.com/"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "patterns",
+  "slug": "toc",
+  "title": "Table of contents",
+  "url": "https://contract-design.worldcc.foundation/toc?",
+  "families": [
+    "navigation",
+    "organizing",
+    "reviewing",
+    "summarizing"
+  ],
+  "images": [
+    {
+      "file": "01-20221026133300-blobid1666791177254.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026133300-blobid1666791177254.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20190220092835-toc1.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190220092835-toc1.png",
+      "alt": "",
+      "example": "2",
+      "title": "Table of contents of multiple contract documents",
+      "description": "Table of contents of a framework agreement for processing services. The table of contents includes all contract documents. Icons and color-coding are used to signal recurring topics across documents. Stefania Passera . Used with permission.",
+      "source": "",
+      "rights": "© 2011 Stefania Passera"
+    },
+    {
+      "file": "03-20190220100544-toc-icons.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190220100544-toc_icons.png",
+      "alt": "",
+      "example": "3",
+      "title": "Quick access menu in Telstra dealership agreement",
+      "description": "Telstra's dealership agreement features a clickable quick access table of contents, where each section is identified by an icon. Telstra contract re-design finalist in Clear Communication Award Used with permission. Courtesy of Verity White.",
+      "source": "Telstra",
+      "rights": "© 2019 Telstra Corporation Limited."
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library",
+    "https://www.linkedin.com/pulse/telstra-contract-re-design-finalist-clear-awards-verity-white/"
+  ]
+}

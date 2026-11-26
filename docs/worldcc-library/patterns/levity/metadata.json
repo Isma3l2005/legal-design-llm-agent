@@ -1,0 +1,46 @@
+{
+  "kind": "patterns",
+  "slug": "levity",
+  "title": "Levity",
+  "url": "https://contract-design.worldcc.foundation/levity?",
+  "families": [
+    "tone-of-voice"
+  ],
+  "images": [
+    {
+      "file": "01-20221027114739-blobid1666871256509.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221027114739-blobid1666871256509.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20220825110741-blobid1661425657708.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20220825110741-blobid1661425657708.png",
+      "alt": "",
+      "example": "2",
+      "title": "BuzzSumo's terms of service",
+      "description": "The BuzzSumo terms use a conversational tone and humor in the summaries accompanying each clause. www.buzzsumo.com/terms-conditions Stefania Passera",
+      "source": "www.buzzsumo.com/terms-conditions",
+      "rights": "© 2018 Buzzsumo Ltd. Used with permission. Designer: Stefania Passera"
+    },
+    {
+      "file": "03-20190220111228-buzz-metallica.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190220111228-buzz_metallica.png",
+      "alt": "",
+      "example": "3",
+      "title": "Terms of service of a microblogging platform",
+      "description": "These terms use tongue-in-cheek language in the summary explanation of the age limits to using their services.",
+      "source": "",
+      "rights": ""
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library",
+    "https://www.edutopia.org/blog/laughter-learning-humor-boosts-retention-sarah-henderson",
+    "https://greatergood.berkeley.edu/article/item/how_laughter_brings_us_together"
+  ]
+}

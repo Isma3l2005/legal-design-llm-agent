@@ -1,0 +1,29 @@
+{
+  "kind": "patterns",
+  "slug": "icon-system",
+  "title": "Icon system",
+  "url": "https://contract-design.worldcc.foundation/icon-system?",
+  "families": [
+    "emphasis",
+    "navigation",
+    "organizing",
+    "visuals"
+  ],
+  "images": [
+    {
+      "file": "01-20221026131828-blobid1666790304868.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026131828-blobid1666790304868.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library",
+    "https://www.airbusdefenceandspacenetherlands.nl/dsstuff/uploads/2019/10/General_Terms-and-Conditions-of-Sale.pdf",
+    "https://www.airbusdefenceandspacenetherlands.nl/dsstuff/uploads/2019/10/General_Terms-and-Conditions-of-Purchase.pdf"
+  ]
+}

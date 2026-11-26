@@ -1,0 +1,49 @@
+{
+  "kind": "patterns",
+  "slug": "companion-icons",
+  "title": "Companion icons",
+  "url": "https://contract-design.worldcc.foundation/companion-icons?",
+  "families": [
+    "emphasis",
+    "navigation",
+    "tone-of-voice",
+    "visuals"
+  ],
+  "images": [
+    {
+      "file": "01-20221026120933-blobid1666786170301.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026120933-blobid1666786170301.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20191014103559-loomland-p2.jpg",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20191014103559-Loomland%20p2.jpg",
+      "alt": "",
+      "example": "2",
+      "title": "BuzzSumo terms of service",
+      "description": "Each clause heading is accompanied by an icon. Stefania Passera",
+      "source": "",
+      "rights": "© 2018 Buzzsumo Ltd. Used with permission. Designer: Stefania Passera"
+    },
+    {
+      "file": "03-20190220110721-summaries-buzz.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190220110721-summaries_buzz.png",
+      "alt": "",
+      "example": "3",
+      "title": "Quick access menu in Telstra dealership agreement",
+      "description": "Telstra's dealership agreement features a clickable quick access table of contents, where each section is identified by an icon. Telstra contract re-design finalist in Clear Communication Award Used with permission. Courtesy of Verity White.",
+      "source": "Telstra",
+      "rights": "© 2019 Telstra Corporation Limited."
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library",
+    "https://contract-design.worldcc.foundation/library/tone-of-voice",
+    "https://contract-design.worldcc.foundation/library/visuals"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "patterns",
+  "slug": "skimmable-headings",
+  "title": "Skimmable headings",
+  "url": "https://contract-design.worldcc.foundation/skimmable-headings?",
+  "families": [
+    "layering",
+    "layout",
+    "navigation",
+    "organizing",
+    "reviewing",
+    "summarizing"
+  ],
+  "images": [
+    {
+      "file": "01-20221026132254-blobid1666790570667.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026132254-blobid1666790570667.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library"
+  ]
+}

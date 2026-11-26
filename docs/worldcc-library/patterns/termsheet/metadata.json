@@ -1,0 +1,57 @@
+{
+  "kind": "patterns",
+  "slug": "termsheet",
+  "title": "Term sheet",
+  "url": "https://contract-design.worldcc.foundation/termsheet?",
+  "families": [
+    "layering",
+    "organizing",
+    "reviewing",
+    "summarizing"
+  ],
+  "images": [
+    {
+      "file": "01-20221026133525-blobid1666791323012.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026133525-blobid1666791323012.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20190308111546-termsheet-anon.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190308111546-TermSheet_anon.png",
+      "alt": "",
+      "example": "2",
+      "title": "Construction contract term sheet",
+      "description": "This term sheet, page 1 in a short form construction contract (intended for use with smaller projects, but both B2B and B2C), illustrates the key data the parties need for the project. It was designed to ensure all project specific information was available at a glance and that no other elements had to be completed within the conditions. The previous edition of this contract had over 100 separate items to be completed across 30 pages for the same type of project. The client was the UK's largest construction trade association and the contracts are available only to members (2019). Federation of Master Builders . Used with permission. Layout: Robert Hempsall . Content: Sarah Fox and Federation of Master Builders",
+      "source": "",
+      "rights": "© 2018 Federation of Master Builders"
+    },
+    {
+      "file": "03-20191015071232-fmb-consumer-no-final-payment-eng-may19-1.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20191015071232-FMB-CONSUMER_NO_FINAL_PAYMENT_ENG_MAY19-1.png",
+      "alt": "",
+      "example": "3",
+      "title": "Small projects term sheet",
+      "description": "This term sheet, page 1 in a 4-page construction contract illustrates the key data the parties need for the project. It is included in contracts for use for vulnerable or elderly home-owners having works to enable them to continue to live in their own home. It was used to ensure the customer - wholly unused to reading or understanding contracts could check all key details at a glance. These customers are easily overwhelmed with information so this term sheet focuses on the most important elements. Sarah Fox , 500 Words Ltd . Used with permission. Layout & content: Sarah Fox",
+      "source": "",
+      "rights": "© Sarah"
+    },
+    {
+      "file": "04-20191015071853-sample-consumer-building-contract-2-1.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20191015071853-Sample Consumer Building Contract 2-1.png",
+      "alt": "",
+      "example": "4",
+      "title": "Small projects term sheet #2",
+      "description": "This term sheet, page 1 in a 2-page construction contract illustrates the key data the parties need for the project. It was an initial format for a concept contract which has since been superseded. Sarah Fox , 500 Words Ltd . Used with permission. Layout: Robert Hempsall . Content: Sarah Fox",
+      "source": "",
+      "rights": "© 2013 Sarah"
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library"
+  ]
+}

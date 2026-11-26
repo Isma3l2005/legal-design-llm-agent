@@ -1,0 +1,108 @@
+{
+  "kind": "patterns",
+  "slug": "timeline",
+  "title": "Timeline",
+  "url": "https://contract-design.worldcc.foundation/timeline?",
+  "families": [
+    "explainers",
+    "reviewing",
+    "visuals"
+  ],
+  "images": [
+    {
+      "file": "01-20221027112646-blobid1666870003416.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221027112646-blobid1666870003416.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20190218100023-buzz-timeline.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190218100023-buzz_timeline.png",
+      "alt": "",
+      "example": "2",
+      "title": "Acceptance process timeline",
+      "description": "The timeline clarifies the steps of a product acceptance process and the consequences for the supplier if the product is defective and the client rejects it. Stefania Passera . Used with permission.",
+      "source": "",
+      "rights": "© 2016 Stefania Passera"
+    },
+    {
+      "file": "03-20190220091509-fat-sat-timeline.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190220091509-FAT_SAT_timeline.png",
+      "alt": "",
+      "example": "3",
+      "title": "Shell Marine Lubricants Terms & Conditions",
+      "description": "A timeline is used to show the consequences of late delivery. Shell Marine Lubricants Terms & Conditions Rob Waller",
+      "source": "Shell",
+      "rights": "© 2018 Royal Dutch Shell plc. Used with permission. Designer: Rob Waller"
+    },
+    {
+      "file": "04-20190301123409-s-timeline.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190301123409-S_timeline.png",
+      "alt": "",
+      "example": "4",
+      "title": "Using timelines to strategize IP rights allocation",
+      "description": "In this example, parallel timelines are used to explain the allocation of background and foreground IP rights in a co-creation case. The Innovation Matrix and BIS Publishers Rachel Ericson-Carmiggelt",
+      "source": "The",
+      "rights": "© 2019 Deepika Jeyakodi, Mirjam E. Ros, and BIS Publishers. Used with Permission. Designer: Rachel Ericson-Carmiggelt"
+    },
+    {
+      "file": "05-20190304122233-innomatrix-timeline.jpg",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190304122233-innomatrix_timeline.jpg",
+      "alt": "",
+      "example": "5",
+      "title": "Construction contract timeline",
+      "description": "This timeline was developed to explain to home-owners how the initial completion date and timeline for the project and contract remedies could change depending on a variety of different acts or omissions by the home-owner or due to unexpected events. It was incorporated in construction contracts for both B2B and B2C. The client was the UK's largest construction trade association and the contracts are available only to members (2019). Federation of Master Builders . Used with permission. Layout: Robert Hempsall . Content: Sarah Fox and Federation of Master Builders",
+      "source": "",
+      "rights": "© 2018 Federation of Master Builders"
+    },
+    {
+      "file": "06-20191015070105-fmb-consumer-no-final-payment-eng-may19-9.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20191015070105-FMB-CONSUMER_NO_FINAL_PAYMENT_ENG_MAY19-9.png",
+      "alt": "",
+      "example": "6",
+      "title": "Double timeline in Juro's Privacy Notice",
+      "description": "A double timeline explains when and how Juro collects users' personal data. Juro's Privacy Notice Stefania Passera",
+      "source": "Juro's",
+      "rights": "© 2018 Juro Ltd. Used with permission. Designer: Stefania Passera"
+    },
+    {
+      "file": "07-20191016104824-juro-timelines-png.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20191016104824-Juro_timelines_PNG.png",
+      "alt": "",
+      "example": "7",
+      "title": "Cyclical timeline for recurrent annual reporting requirements",
+      "description": "Novo Nordisk uses a cyclical timeline in their service specification attachments to their Framework Trading Agreement. Their \"annual wheel\" shows the reporting requirements for suppliers, which must coordinate with Novo Nordisk’s own budget and audit schedules. Courtesy of Gina Schaar.",
+      "source": "",
+      "rights": "© 2019 Novo Nordisk A/S (Denmark)"
+    },
+    {
+      "file": "08-20191016111512-nn-supplier-reporting-wheel-waste-mgmt-for-iaccm-design-pattern-library-pag.jpg",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20191016111512-NN%20Supplier%20reporting%20wheel-Waste%20mgmt%20for%20IACCM%20Design%20Pattern%20Library_Page_2.jpg",
+      "alt": "",
+      "example": "8",
+      "title": "Duration of the confidentiality obligation in Novo Nordisk's Confidentiality Disclosure Agreement",
+      "description": "Novo Nordisk uses a timeline in their Confidentiality Disclosure Agreement to illustrate clearly the duration of the confidentiality obligation. Courtesy of Gina Schaar.",
+      "source": "",
+      "rights": "© 2018 Novo Nordisk A/S (Denmark)"
+    },
+    {
+      "file": "09-20191016112132-cda-excerpt-nn.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20191016112132-CDA_excerpt_NN.png",
+      "alt": "",
+      "example": "9",
+      "title": "Duration of the warranty period",
+      "description": "Valmet uses timelines in many provisions of its Service Agreement to illustrate processes clearly. This example shows how timelines can be used to communicate warranty period clauses. Design: Stefania Passera, Paula Doyle, and Peter Hornsby",
+      "source": "",
+      "rights": "© 2023 Valmet. Used with permission."
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library",
+    "https://www.shell.com/business-customers/marine/contact-shell-marine/lubricants/_jcr_content/par/toptasks.stream/1537866042257/c7bee825d39c4d348e74c9dfa91efb4f0664e5747d10f15c6960e1d83bba6b1c/new-shell-marine-gtc-english-law-2.pdf",
+    "http://theinnovationmatrix.com/"
+  ]
+}

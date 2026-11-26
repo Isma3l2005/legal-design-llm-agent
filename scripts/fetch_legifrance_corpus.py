@@ -1,15 +1,3 @@
-"""
-Fetch authoritative legal corpus from Légifrance via the PISTE API.
-
-This script uses the official PISTE API (https://piste.gouv.fr) and/or
-OpenLegi as a convenience gateway. Credentials are read from the .env file:
-    LEGIFRANCE_CLIENT_ID
-    LEGIFRANCE_CLIENT_SECRET
-
-Usage:
-    python3 scripts/fetch_legifrance_corpus.py
-"""
-
 import json
 import os
 import sys
@@ -33,7 +21,6 @@ CLIENT_SECRET = os.environ.get("LEGIFRANCE_CLIENT_SECRET", "").strip()
 PISTE_TOKEN_URL = "https://oauth.piste.gouv.fr/api/oauth/token"
 PISTE_API_BASE = "https://api.piste.gouv.fr/dila/legifrance/lf-engine-app/consult"
 
-# Codes to fetch (canonical names accepted by the PISTE /consult/code endpoint)
 TARGET_CODES = [
     "Code civil",
     "Code de commerce",
@@ -41,7 +28,6 @@ TARGET_CODES = [
 
 
 def get_access_token() -> str:
-    """Obtain an OAuth2 access token from PISTE."""
     if not CLIENT_ID or not CLIENT_SECRET:
         raise RuntimeError(
             "Missing LEGIFRANCE_CLIENT_ID or LEGIFRANCE_CLIENT_SECRET in .env"
@@ -65,8 +51,7 @@ def get_access_token() -> str:
 
 
 def fetch_code_articles(code_name: str, token: str) -> list[dict]:
-    """Fetch all articles for a given code using the /code endpoint."""
-    # 1. First call: get the code structure and article list
+
     url = f"{PISTE_API_BASE}/code"
     headers = {"Authorization": f"Bearer {token}"}
     payload = {
@@ -78,7 +63,6 @@ def fetch_code_articles(code_name: str, token: str) -> list[dict]:
     resp.raise_for_status()
     data = resp.json()
 
-    # The PISTE response is deeply nested. We recursively collect article IDs.
     article_ids = []
 
     def collect_articles(node):
@@ -88,7 +72,7 @@ def fetch_code_articles(code_name: str, token: str) -> list[dict]:
             article_ids.append(node["id"])
         for child in node.get("children", []):
             collect_articles(child)
-        # Some endpoints return articles under different keys
+
         for key in ("articles", "articleIds"):
             for item in node.get(key, []):
                 if isinstance(item, dict) and item.get("id"):
@@ -99,7 +83,6 @@ def fetch_code_articles(code_name: str, token: str) -> list[dict]:
     collect_articles(data)
     print(f"  {code_name}: found {len(article_ids)} article IDs")
 
-    # 2. Fetch each article by ID
     articles = []
     for i, article_id in enumerate(article_ids):
         try:
@@ -111,14 +94,13 @@ def fetch_code_articles(code_name: str, token: str) -> list[dict]:
 
         if (i + 1) % 50 == 0:
             print(f"    Fetched {i + 1}/{len(article_ids)} articles")
-            # Be polite to the API
+
             time.sleep(0.5)
 
     return articles
 
 
 def fetch_article_by_id(article_id: str, token: str) -> Optional[dict]:
-    """Fetch a single article by its Légifrance article ID (LEGIARTI...)."""
     url = f"{PISTE_API_BASE}/article"
     headers = {"Authorization": f"Bearer {token}"}
     payload = {"id": article_id}
@@ -135,13 +117,11 @@ def fetch_article_by_id(article_id: str, token: str) -> Optional[dict]:
     if not text or len(text.strip()) < 80:
         return None
 
-    # Determine article number and code
     article_num = article.get("num", "")
     code_name = article.get("code", "")
     if not article_num or not code_name:
-        # Try to parse from article title / context
         title = article.get("title", "")
-        # Format is often "Code civil - Article 1709"
+
         if " - Article " in title:
             code_name, article_num = title.split(" - Article ", 1)
 
@@ -158,7 +138,6 @@ def fetch_article_by_id(article_id: str, token: str) -> Optional[dict]:
 
 
 def build_corpus_from_api() -> list[dict]:
-    """Fetch all target codes and build the clean corpus."""
     token = get_access_token()
     print("✅ Authenticated with PISTE\n")
 
@@ -169,7 +148,6 @@ def build_corpus_from_api() -> list[dict]:
         print(f"  -> {len(articles)} valid articles\n")
         all_articles.extend(articles)
 
-    # Deduplicate by (code, article)
     dedup_map: dict[tuple[str, str], dict] = {}
     for art in all_articles:
         key = (art["code"], art["article"])

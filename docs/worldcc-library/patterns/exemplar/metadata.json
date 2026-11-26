@@ -1,0 +1,47 @@
+{
+  "kind": "patterns",
+  "slug": "exemplar",
+  "title": "Exemplar",
+  "url": "https://contract-design.worldcc.foundation/exemplar?",
+  "families": [
+    "emphasis",
+    "explainers",
+    "layering",
+    "visuals"
+  ],
+  "images": [
+    {
+      "file": "01-20221026121710-blobid1666786626835.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026121710-blobid1666786626835.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20240902093217-blobid1725269529911.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20240902093217-blobid1725269529911.png",
+      "alt": "",
+      "example": "2",
+      "title": "Brandwatch Author Privacy Statement",
+      "description": "In its Author Privacy Statement, Brandwatch uses a practical example to show what personal data they can infer from a publicly available post on social media. Brandwatch Author Privacy Statement Design: Stefania Passera , Francesca Oprandi",
+      "source": "Brandwatch",
+      "rights": "© 2020 Runtime Collective Ltd. Used with permission."
+    },
+    {
+      "file": "03-20200303140732-brandwatch.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20200303140732-brandwatch.png",
+      "alt": "",
+      "example": "3",
+      "title": "Greater Than X Privacy Notice",
+      "description": "Consultancy Greater Than X shows an example of their contact form, and how it is deliberately designed to collect the bare minimum personal information (in this case, just an email address). The goal is to provide evidence of good data minimization practices to clients, and gain their trust. Greater Than X Privacy Notice Greater Than Experience . Used with Permission.",
+      "source": "Greater",
+      "rights": "© 2020 Greater Than Experience"
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library"
+  ]
+}

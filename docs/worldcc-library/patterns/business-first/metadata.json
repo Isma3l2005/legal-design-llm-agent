@@ -1,0 +1,38 @@
+{
+  "kind": "patterns",
+  "slug": "business-first",
+  "title": "Business terms first",
+  "url": "https://contract-design.worldcc.foundation/business-first?",
+  "families": [
+    "navigation",
+    "organizing",
+    "tone-of-voice"
+  ],
+  "images": [
+    {
+      "file": "01-20221026111423-blobid1666782860332.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026111423-blobid1666782860332.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20190220092835-toc1.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190220092835-toc1.png",
+      "alt": "",
+      "example": "2",
+      "title": "Clause order in an agreement on the purchase of machinery",
+      "description": "The first half of the contract focuses on operational and business topics. The second half of the contract covers the \"legal\" issues. Stefania Passera . Used with permission.",
+      "source": "",
+      "rights": "© 2011 Stefania Passera"
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library",
+    "https://www.iaccm.com/resources/?id=9372%20",
+    "https://www.iaccm.com/resources/?id=10243&cb=1528797889&"
+  ]
+}

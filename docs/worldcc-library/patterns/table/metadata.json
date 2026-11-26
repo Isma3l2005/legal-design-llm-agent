@@ -1,0 +1,40 @@
+{
+  "kind": "patterns",
+  "slug": "table",
+  "title": "Table",
+  "url": "https://contract-design.worldcc.foundation/table?",
+  "families": [
+    "explainers",
+    "layout",
+    "organizing",
+    "summarizing",
+    "visuals"
+  ],
+  "images": [
+    {
+      "file": "01-20221026133034-blobid1666791030831.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026133034-blobid1666791030831.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20191014105446-dictionary-table-telstra.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20191014105446-dictionary_table_telstra.png",
+      "alt": "",
+      "example": "2",
+      "title": "DIMECC consortium agreement",
+      "description": "These tables from DIMECC Consortium Agreement helps compare and contrast the intellectual property rights that different parties have in relation to the foreground and background information during a research project. DIMECC is an open-innovation community facilitating joint R&D between Finnish companies: access to IP is thus an important issue for its participating organizations. The tables were originally placed close to the text of the foreground and background information clauses. In this example, they are shown stand-alone for concision's sake. Haapio & Passera – Contracts as interfaces: Exploring visual representation patterns in contract design Stefania Passera",
+      "source": "Haapio",
+      "rights": "© 2016 DIMECC Ltd. Used with permission. Designer: Stefania Passera"
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library",
+    "https://contract-design.worldcc.foundation/library/layout",
+    "https://contract-design.worldcc.foundation/termsheet?"
+  ]
+}

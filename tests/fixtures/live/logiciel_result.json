@@ -1,0 +1,810 @@
+{
+ "mode": "contract",
+ "title": "CONTRAT DE PRESTATION ET DE DÉPLOIEMENT LOGICIEL",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Le Prestataire s’engage à configurer, déployer et assurer un portail interne de suivi des interventions pour le Client, avec un prix forfaitaire de 18 000 € HT. Le paiement se fait en deux tranches, la première à la signature et la seconde après mise en production. Le contrat prévoit des délais précis pour la livraison, la recette, la mise en production et une assistance de 30 jours.",
+ "sections": [
+  {
+   "title": "1. Objet",
+   "text": "Le Prestataire configure et déploie un portail interne de suivi des interventions, remet une version de test, une version de production et un guide d’exploitation. Les développements supplémentaires nécessitent un avenant écrit.",
+   "key_points": [
+    "Configuration et déploiement du portail",
+    "Remise de versions test et production",
+    "Avenant requis pour développements supplémentaires"
+   ],
+   "claims": [
+    {
+     "text": "Le Prestataire configure et déploie un portail interne de suivi des interventions.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le Prestataire configure et déploie un portail interne de suivi des interventions.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Prestataire remet une version de test, une version de production et un guide d’exploitation.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Il remet une version de test, une version de production et un guide d’exploitation.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Les développements supplémentaires exigent un avenant écrit précisant leur prix et leurs délais.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Les développements supplémentaires exigent un avenant écrit précisant leur prix et leurs délais.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "2. Prix et paiement",
+   "text": "Le prix forfaitaire est de 18 000 € HT. Le Client verse 30 % à la signature et 70 % après mise en production. Les factures sont payables dans les trente jours calendaires suivant leur réception.",
+   "key_points": [
+    "Prix forfaitaire de 18 000 € HT",
+    "Paiement 30 % à la signature",
+    "Paiement 70 % après mise en production",
+    "30 jours de paiement après réception"
+   ],
+   "claims": [
+    {
+     "text": "Le prix forfaitaire est de 18 000 € HT.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Le prix forfaitaire est de 18 000 € HT.",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — PRIX ET PAIEMENT"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Client verse 30 % à la signature.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Le Client verse 30 % à la signature",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — PRIX ET PAIEMENT"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Client verse 70 % après la mise en production effective.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "70 % après la mise en production effective",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — PRIX ET PAIEMENT"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Les factures sont payables dans les trente jours calendaires suivant leur réception.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Les factures sont payables dans les trente jours calendaires suivant leur réception.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — PRIX ET PAIEMENT"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "3. Préparation du projet",
+   "text": "Le Client remet le cahier des charges signé et les accès à l’environnement de test. Le Prestataire accuse réception séparément pour chaque élément. Le délai de livraison commence à réception du dernier élément.",
+   "key_points": [
+    "Remise du cahier des charges et accès test",
+    "Réception séparée par le Prestataire",
+    "Délai de livraison à réception du dernier élément"
+   ],
+   "claims": [
+    {
+     "text": "Le Client remet le cahier des charges signé et les accès à l’environnement de test.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "Le Client remet au Prestataire le cahier des charges signé et les accès à l’environnement de test.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — PRÉPARATION DU PROJET"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Prestataire accuse réception séparément pour chaque élément.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "Le Prestataire accuse réception séparément pour chaque élément.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — PRÉPARATION DU PROJET"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le délai de livraison commence à réception du dernier de ces deux éléments.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "Le délai de livraison commence à réception du dernier de ces deux éléments.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — PRÉPARATION DU PROJET"
+     ],
+     "repair": null
+    },
+    {
+     "text": "La date de signature du contrat ne déclenche pas ce délai.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "La date de signature du contrat ne déclenche pas ce délai.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — PRÉPARATION DU PROJET"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "4. Livraison et recette",
+   "text": "Le Prestataire met la version de test à disposition dans les dix jours ouvrés suivant le point de départ. Le Client dispose de cinq jours ouvrés pour transmettre un procès‑verbal favorable ou des réserves bloquantes. En cas de réserves, le Prestataire corrige dans sept jours ouvrés et une nouvelle période de recette de cinq jours commence.",
+   "key_points": [
+    "Livraison test dans 10 jours ouvrés",
+    "Recette de 5 jours ouvrés",
+    "Correction en 7 jours ouvrés si réserves",
+    "Nouvelle recette de 5 jours"
+   ],
+   "claims": [
+    {
+     "text": "Le Prestataire met la version de test à disposition au plus tard dix jours ouvrés après le point de départ.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Le Prestataire met la version de test à disposition au plus tard dix jours ouvrés après le point de départ défini à l’article 3.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — LIVRAISON ET RECETTE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Client dispose de cinq jours ouvrés pour transmettre un procès‑verbal favorable ou une liste de réserves bloquantes.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Le Client dispose de cinq jours ouvrés à compter de cette mise à disposition pour transmettre un procès‑verbal favorable ou une liste écrite de réserves bloquantes.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — LIVRAISON ET RECETTE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Si des réserves bloquantes sont reçues, le Prestataire fournit une version corrigée dans les sept jours ouvrés suivant leur réception.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Si des réserves bloquantes sont reçues, le Prestataire fournit une version corrigée dans les sept jours ouvrés suivant leur réception.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — LIVRAISON ET RECETTE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Une nouvelle période de recette de cinq jours ouvrés commence à la mise à disposition de la version corrigée.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Une nouvelle période de recette de cinq jours ouvrés commence à la mise à disposition de la version corrigée.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — LIVRAISON ET RECETTE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "En l’absence de réponse du Client, la recette reste en attente. Le silence ne vaut pas acceptation.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "En l’absence de réponse du Client, la recette reste en attente. Le silence ne vaut pas acceptation.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — LIVRAISON ET RECETTE"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "5. Mise en production",
+   "text": "Après réception d’un procès‑verbal de recette favorable, le Prestataire propose un créneau de mise en production confirmé par écrit par le Client. Le guide d’exploitation est remis lors de la mise en production effective.",
+   "key_points": [
+    "Créneau de mise en production après recette",
+    "Confirmation écrite par le Client",
+    "Remise du guide d’exploitation"
+   ],
+   "claims": [
+    {
+     "text": "Après réception d’un procès‑verbal de recette favorable, le Prestataire propose un créneau de mise en production.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "Après réception d’un procès-verbal de recette favorable, le Prestataire propose un créneau de mise en production.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — MISE EN PRODUCTION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "La mise en production a lieu au créneau confirmé par écrit par le Client.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "La mise en production a lieu au créneau confirmé par écrit par le Client.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — MISE EN PRODUCTION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Prestataire remet le guide d’exploitation lors de la mise en production effective.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "Le Prestataire remet le guide d’exploitation lors de la mise en production effective.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — MISE EN PRODUCTION"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "6. Assistance",
+   "text": "Pendant les trente jours calendaires suivant la mise en production, le Prestataire prend en charge les anomalies reproductibles affectant les fonctions prévues. Les demandes d’évolution font l’objet d’un devis distinct.",
+   "key_points": [
+    "Assistance de 30 jours après mise en production",
+    "Prise en charge des anomalies reproductibles",
+    "Devis distinct pour évolutions"
+   ],
+   "claims": [
+    {
+     "text": "Pendant les trente jours calendaires qui suivent la mise en production, le Prestataire prend en charge les anomalies reproductibles affectant les fonctions prévues.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "Pendant les trente jours calendaires qui suivent la mise en production, le Prestataire prend en charge les anomalies reproductibles affectant les fonctions prévues à l’article 1.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — ASSISTANCE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Les demandes d’évolution font l’objet d’un devis distinct.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "Les demandes d’évolution font l’objet d’un devis distinct.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — ASSISTANCE"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "7. Confidentialité et durée",
+   "text": "Chaque partie limite l’accès aux informations confidentielles aux personnes nécessaires. Le contrat prend effet à la signature et se termine après la période d’assistance, sous réserve des obligations de paiement. La confidentialité continue pendant deux ans après la fin du contrat.",
+   "key_points": [
+    "Limitation d’accès aux informations confidentielles",
+    "Effet à la signature, fin après assistance",
+    "Confidentialité pendant 2 ans après fin"
+   ],
+   "claims": [
+    {
+     "text": "Chaque partie limite l’accès aux informations confidentielles de l’autre aux personnes qui en ont besoin pour exécuter le contrat.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "Chaque partie limite l’accès aux informations confidentielles de l’autre aux personnes qui en ont besoin pour exécuter le contrat.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — CONFIDENTIALITÉ ET DURÉE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le contrat prend effet à sa signature et se termine après la période d’assistance, sous réserve des obligations de paiement.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "Le contrat prend effet à sa signature et se termine après la période d’assistance, sous réserve des obligations de paiement.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — CONFIDENTIALITÉ ET DURÉE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "La confidentialité continue pendant deux ans après la fin du contrat.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "La confidentialité continue pendant deux ans après la fin du contrat.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — CONFIDENTIALITÉ ET DURÉE"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "8. Modifications et notifications",
+   "text": "Toute modification du prix, des livrables ou du calendrier doit être confirmée par écrit par les deux parties. Les notifications opérationnelles sont adressées aux référents désignés à la signature. Les parties tentent de résoudre leurs désaccords par une réunion de leurs référents.",
+   "key_points": [
+    "Modifications écrites requises",
+    "Notifications aux référents",
+    "Réunion de résolution des désaccords"
+   ],
+   "claims": [
+    {
+     "text": "Toute modification du prix, des livrables ou du calendrier convenu doit être confirmée par écrit par les deux parties.",
+     "sources": [
+      "C8"
+     ],
+     "quote": "Toute modification du prix, des livrables ou du calendrier convenu doit être confirmée par écrit par les deux parties.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — MODIFICATIONS ET NOTIFICATIONS"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Les notifications opérationnelles sont adressées aux référents désignés à la signature.",
+     "sources": [
+      "C8"
+     ],
+     "quote": "Les notifications opérationnelles sont adressées aux référents désignés à la signature.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — MODIFICATIONS ET NOTIFICATIONS"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Les parties tentent de résoudre leurs désaccords par une réunion de leurs référents.",
+     "sources": [
+      "C8"
+     ],
+     "quote": "Les parties tentent de résoudre leurs désaccords par une réunion de leurs référents.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — MODIFICATIONS ET NOTIFICATIONS"
+     ],
+     "repair": null
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Confidentialité",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "C7"
+   ],
+   "basis": "Clause 7",
+   "basis_refs": [
+    "Contrat · art. Clause 7 — CONFIDENTIALITÉ ET DURÉE"
+   ]
+  },
+  {
+   "label": "Paiement",
+   "level": "high",
+   "deadline": "30 jours après réception",
+   "sources": [
+    "C2"
+   ],
+   "basis": "Clause 2",
+   "basis_refs": [
+    "Contrat · art. Clause 2 — PRIX ET PAIEMENT"
+   ]
+  },
+  {
+   "label": "Livraison",
+   "level": "high",
+   "deadline": "10 jours ouvrés après point de départ",
+   "sources": [
+    "C4"
+   ],
+   "basis": "Clause 4",
+   "basis_refs": [
+    "Contrat · art. Clause 4 — LIVRAISON ET RECETTE"
+   ]
+  },
+  {
+   "label": "Assistance",
+   "level": "medium",
+   "deadline": "30 jours calendaires",
+   "sources": [
+    "C6"
+   ],
+   "basis": "Clause 6",
+   "basis_refs": [
+    "Contrat · art. Clause 6 — ASSISTANCE"
+   ]
+  },
+  {
+   "label": "Fin du contrat",
+   "level": "medium",
+   "deadline": "Fin du contrat",
+   "sources": [
+    "C7"
+   ],
+   "basis": "Clause 7",
+   "basis_refs": [
+    "Contrat · art. Clause 7 — CONFIDENTIALITÉ ET DURÉE"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Livraison test",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Recette",
+    "role": "action"
+   },
+   {
+    "id": "D",
+    "label": "Mise en production",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Assistance",
+    "role": "outcome"
+   },
+   {
+    "id": "F",
+    "label": "Fin du contrat",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "D",
+    "to": "E",
+    "label": ""
+   },
+   {
+    "from": "E",
+    "to": "F",
+    "label": ""
+   }
+  ]
+ },
+ "visuals": [
+  {
+   "type": "timeline",
+   "anchor": 2,
+   "priority": 1,
+   "why": "Durees des obligations post-cloture",
+   "spec": {
+    "milestones": [
+     {
+      "date": "J0",
+      "label": "Signature",
+      "status": "past"
+     },
+     {
+      "date": "J+10",
+      "label": "Livraison test",
+      "status": "past"
+     },
+     {
+      "date": "J+15",
+      "label": "Recette",
+      "status": "past"
+     },
+     {
+      "date": "J+15",
+      "label": "Mise en production",
+      "status": "future"
+     },
+     {
+      "date": "J+45",
+      "label": "Fin assistance",
+      "status": "future"
+     }
+    ]
+   }
+  },
+  {
+   "type": "risk_matrix",
+   "anchor": 4,
+   "priority": 2,
+   "why": "Exposition aux risques clés",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Confidentialité",
+      "level": "high",
+      "description": "Obligation de limiter l’accès aux informations confidentielles",
+      "deadline": null
+     },
+     {
+      "concept": "Paiement",
+      "level": "high",
+      "description": "Paiement 30 % à la signature, 70 % après mise en production",
+      "deadline": "30 jours après réception"
+     },
+     {
+      "concept": "Livraison",
+      "level": "high",
+      "description": "Livraison test dans 10 jours ouvrés",
+      "deadline": "10 jours ouvrés"
+     },
+     {
+      "concept": "Assistance",
+      "level": "medium",
+      "description": "Assistance de 30 jours après mise en production",
+      "deadline": "30 jours"
+     }
+    ]
+   }
+  },
+  {
+   "type": "obligation_matrix",
+   "anchor": 1,
+   "priority": 3,
+   "why": "Suivi des engagements des parties",
+   "spec": {
+    "obligations": [
+     {
+      "obligor": "Prestataire",
+      "obligee": "Client",
+      "duty": "Configurer et déployer le portail",
+      "deadline": null,
+      "status": "pending"
+     },
+     {
+      "obligor": "Client",
+      "obligee": "Prestataire",
+      "duty": "Remettre cahier des charges et accès test",
+      "deadline": null,
+      "status": "pending"
+     },
+     {
+      "obligor": "Prestataire",
+      "obligee": "Client",
+      "duty": "Livrer version test dans 10 jours ouvrés",
+      "deadline": "10 jours ouvrés",
+      "status": "pending"
+     },
+     {
+      "obligor": "Client",
+      "obligee": "Prestataire",
+      "duty": "Transmettre procès-verbal favorable ou réserves dans 5 jours",
+      "deadline": "5 jours",
+      "status": "pending"
+     },
+     {
+      "obligor": "Prestataire",
+      "obligee": "Client",
+      "duty": "Corriger version en 7 jours si réserves",
+      "deadline": "7 jours",
+      "status": "pending"
+     },
+     {
+      "obligor": "Prestataire",
+      "obligee": "Client",
+      "duty": "Proposer créneau mise en production après recette",
+      "deadline": null,
+      "status": "pending"
+     },
+     {
+      "obligor": "Prestataire",
+      "obligee": "Client",
+      "duty": "Assurer assistance 30 jours après mise en production",
+      "deadline": "30 jours",
+      "status": "pending"
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [],
+ "grounding": {
+  "claims_total": 27,
+  "claims_supported": 27,
+  "claims_unsupported": 0,
+  "claims_unsourced": 0,
+  "claims_rebound_clause": 0,
+  "claims_rebound_law": 0,
+  "claims_downgraded": 0,
+  "score": 1.0
+ },
+ "_lang": "fr",
+ "number_warnings": [
+  {
+   "value": "15",
+   "context": "chiffre du visuel (milestones/date): « J+15 »"
+  },
+  {
+   "value": "45",
+   "context": "chiffre du visuel (milestones/date): « J+45 »"
+  }
+ ],
+ "retrieved_articles": [
+  {
+   "code": "Code civil",
+   "article": "1193",
+   "text": "Les contrats ne peuvent être modifiés ou révoqués que du consentement mutuel des parties, ou pour les\ncauses que la loi autorise.",
+   "chunk_text": "Les contrats ne peuvent être modifiés ou révoqués que du consentement mutuel des parties, ou pour les\ncauses que la loi autorise.",
+   "chunk_idx": 0,
+   "score": 0.6514049094011054,
+   "source": "concept"
+  },
+  {
+   "code": "Code civil",
+   "article": "373213",
+   "text": "Les dispositions contenues dans la convention homologuée ou dans la convention de divorce par\nconsentement mutuel prenant la forme d'un acte sous signature privée contresigné par avocats déposé au\nrang des minutes d'un notaire ainsi que les décisions relatives à l'exercice de l'autorité parentale peuvent être\nmodifiées ou complétées à tout moment par le juge, à la demande des ou d'un parent ou du ministère public,\nqui peut lui-même être saisi par un tiers, parent ou non.\n \n \nParagraphe 4 : De l'intervention des tiers",
+   "chunk_text": "Les dispositions contenues dans la convention homologuée ou dans la convention de divorce par\nconsentement mutuel prenant la forme d'un acte sous signature privée contresigné par avocats déposé au\nrang des minutes d'un notaire ainsi que les décisions relatives à l'exercice de l'autorité parentale peuvent être\nmodifiées ou complétées à tout moment par le juge, à la demande des ou d'un parent ou du ministère public,\nqui peut lui-même être saisi par un tiers, parent ou non.\n \n \nParagraphe 4 : De l'intervention des tiers",
+   "chunk_idx": 0,
+   "score": 0.5199843211889239,
+   "source": "concept"
+  },
+  {
+   "code": "Code civil",
+   "article": "1399",
+   "text": "Le majeur en tutelle ou en curatelle ne peut passer de conventions matrimoniales sans être assisté, dans le\ncontrat, par son tuteur ou son curateur.\n \nA défaut de cette assistance, l'annulation des conventions peut être poursuivie dans l'année du mariage, soit\npar la personne protégée elle-même, soit par ceux dont le consentement était requis, soit par le tuteur ou le\ncurateur.\n \nToutefois, la personne en charge de la mesure de protection peut saisir le juge pour être autorisée à conclure\nseule une convention matrimoniale, en vue de préserver les intérêts de la personne protégée.",
+   "chunk_text": "Le majeur en tutelle ou en curatelle ne peut passer de conventions matrimoniales sans être assisté, dans le\ncontrat, par son tuteur ou son curateur.\n \nA défaut de cette assistance, l'annulation des conventions peut être poursuivie dans l'année du mariage, soit\npar la personne protégée elle-même, soit par ceux dont le consentement était requis, soit par le tuteur ou le\ncurateur.\n \nToutefois, la personne en charge de la mesure de protection peut saisir le juge pour être autorisée à conclure\nseule une convention matrimoniale, en vue de préserver les intérêts de la personne protégée.",
+   "chunk_idx": 0,
+   "score": 0.5079222300080218,
+   "source": "concept"
+  },
+  {
+   "code": "Code de commerce",
+   "article": "L1532",
+   "text": "Toute personne ayant accès à une pièce ou au contenu d'une pièce considérée par le juge comme étant\ncouverte ou susceptible d'être couverte par le secret des affaires est tenue à une obligation de confidentialité\nlui interdisant toute utilisation ou divulgation des informations qu'elle contient. \nDans le cas d'une personne morale, l'obligation prévue au premier alinéa du présent article s'applique à ses\nreprésentants légaux ou statutaires et aux personnes qui la représentent devant la juridiction. \nLes personnes ayant accès à la pièce ou à son contenu ne sont liées par cette obligation ni dans leurs rapports\nentre elles ni à l'égard des représentants légaux ou statutaires de la personne morale partie à la procédure. \nLes personnes habilitées à assister ou représenter les parties ne sont pas liées par cette obligation de\nconfidentialité à l'égard de celles-ci, sauf dans le cas prévu au 1° de l'article L. 153-1. \nL'obligation de confidentialité perdure à l'issue de la procédure. Toutefois, elle prend fin si une juridiction\ndécide, par une décision non susceptible de recours, qu'il n'existe pas de secret des affaires ou si les\ninformations en cause ont entre-temps cessé de constituer un secret des affaires ou sont devenues aisément\naccessibles.\n\nLIVRE Ier : Du commerce en général.",
+   "chunk_text": " la procédure. \nLes personnes habilitées à assister ou représenter les parties ne sont pas liées par cette obligation de\nconfidentialité à l'égard de celles-ci, sauf dans le cas prévu au 1° de l'article L. 153-1. \nL'obligation de confidentialité perdure à l'issue de la procédure. Toutefois, elle prend fin si une juridiction\ndécide, par une décision non susceptible de recours, qu'il n'existe pas de secret des affaires ou si les\ninformations en cause ont entre-temps cessé de constituer un secret des affaires ou sont devenues aisément\naccessibles.\nLIVRE Ier : Du commerce en général.",
+   "chunk_idx": 1,
+   "score": 0.6293050169804775
+  },
+  {
+   "code": "Règlement (UE) 596/2014 (MAR)",
+   "article": "17",
+   "text": "Publication d’informations privilégiées\n\n1.\n\nTout émetteur rend publiques, dès que possible, les informations privilégiées qui concernent directement ledit émetteur. Cette exigence ne s’applique pas aux informations privilégiées relatives aux étapes intermédiaires d’un processus en plusieurs étapes au sens de l’article 7, paragraphes 2 et 3, lorsque ces étapes ont partie liée au fait de donner lieu à, ou de résulter en des circonstances particulières ou à un événement particulier. Dans le cadre d’un processus en plusieurs étapes, seuls les circonstances finales ou l’événement final doivent être divulgués, dès que possible après qu’ils se sont produits.\n\nL’émetteur veille à ce que les informations privilégiées soient rendues publiques d’une façon permettant un accès rapide et complet à ces informations ainsi qu’une évaluation correcte et rapide de celles-ci par le public et, le cas échéant, par le biais du mécanisme officiellement désigné visé à l’article 21 de la directive 2004/109/CE du Parlement européen et du Conseil (\n9\n). L’émetteur ne combine pas la publication d’informations privilégiées avec la commercialisation de ses activités. L’émetteur affiche et conserve sur son site internet, pour une période d’au moins cinq ans, toutes les informations privilégiées qu’il est tenu de publier.\n\nLe présent article s’applique aux émetteurs qui ont sollicité ou approuvé l’admission de leurs instruments financiers à la négociation sur un marché réglementé dans un État membre ou, s’il s’agit d’un instrument qui est négocié uniquement sur un MTF ou sur un OTF, aux émetteurs qui ont approuvé la négociation de leurs instruments financiers sur un MTF ou sur un OTF, ou qui ont sollicité l’admission à la négociation de leurs instruments financiers sur un MTF dans un État membre.\n\n1 bis.\n\nUn émetteur garantit la confidentialité des informations qui remplissent les critères relatifs aux informations privilégiées comme prévu à l’article 7 jusqu’à ce que ces informations soient divulguées conformément au paragraphe 1 du présent article.\n\n2.\n\nTout participant au marché des quotas d’émission publie efficacement et en temps opportun les informations privilégiées relatives aux quotas d’émission qu’il détient du fait de ses activités, y compris les activités aéronautiques définies à l’annexe I de la directive 2003/87/CE ou les installations au sens de l’article 3, point e), de ladite directive que le participant concerné, son entreprise mère ou une entreprise liée possède ou contrôle ou pour lesquelles le participant, son entreprise mère ou une entreprise liée est chargé des questions opérationnelles, dans leur ensemble ou en partie. En ce qui concerne les installations, cette publication comprend des informations pertinentes sur leur capacité et leur utilisation, y compris toute indisponibilité prévue ou imprévue de ces installations.\n\nLe premier alinéa ne s’applique pas à un participant au marché des quotas d’émission lorsque les installations ou activités aéronautiques qu’il possède ou contrôle, ou dont il est responsable, ont présenté au cours de l’année précédente des émissions égales ou inférieures à un seuil minimal d’équivalent-dioxyde de carbone et, lorsqu’il exerce des activités de combustion, ont présenté une puissance thermique nominale égale ou inférieure à un seuil minimal.\n\nLa Commission est habilitée à adopter des actes délégués en conformité avec l’article 35 établissant un seuil minimal d’équivalent-dioxyde de carbone et un seuil minimal de puissance thermique nominale aux fins de l’application de la dérogation prévue par le deuxième alinéa du présent paragraphe.\n\n3.\n\nLa Commission est habilitée à adopter des actes délégués en conformité avec l’article 35 précisant l’autorité compétente pour les notifications visées aux paragraphes 4 et 5 du présent article.\n\n4.\n\nTout émetteur ou un participant au marché des quotas d’émission peut, sous sa propre responsabilité, différer la publication d’une information privilégiée pour autant que toutes les conditions suivantes soient réunies:\n\na)\n\nla publication immédiate est susceptible de porter atteinte aux intérêts légitimes de l’émetteur ou du participant au marché des quotas d’émission;\n\nb)\n\nl’information privilégiée dont l’émetteur ou le participant au marché des quotas d’émission entend différer la publication n’est pas en contradiction avec la dernière annonce publique ou un autre type de communication de l’émetteur ou du participant au marché des quotas d’émission sur la même matière que celle à laquelle l’information privilégiée se rapporte;\n\nc)\n\nl’émetteur ou le participant au marché des quotas d’émission est en mesure d’assurer la confidentialité de ladite information.\n\nLorsqu’un émetteur ou un participant au marché des quotas d’émission a différé la publication d’une information privilégiée au titre du présent paragraphe, il informe l’autorité compétente précisée au paragraphe 3, immédiatement après la publication de l’information, que la publication de l’information a été différée et fait état, par écrit, de la manière dont les conditions énoncées au présent paragraphe ont été satisfaites. À titre de solution de substitution, les États membres peuvent prévoir que l’enregistrement de ces explications ne doit être présenté que sur demande de l’autorité compétente précisée au paragraphe 3.\n\nPar dérogation au deuxième alinéa du présent paragraphe, un émetteur dont les instruments financiers ne sont admis à la négociation que sur un marché de croissance des PME ne fournit d’explications écrites à l’autorité compétente précisée au paragraphe 3 que sur demande. Aussi longtemps que l’émetteur est en mesure de justifier sa décision de différer la publication, il n’est pas tenu de conserver un enregistrement de ces explications.\n\n4 bis.\n\nLa non-divulgation par un émetteur d’informations privilégiées relatives aux étapes intermédiaires d’un processus en plusieurs étapes, conformément au paragraphe 1, n’est pas soumise aux exigences énoncées au paragraphe 4.\n\n5.\n\n►M5\n\nUn émetteur qui est un établissement de crédit ou un établissement financier ou un émetteur qui est l’entreprise mère d’un tel établissement peut, sous sa propre responsabilité, différer la publication d’une information privilégiée, y compris les informations liées à un problème temporaire de liquidité, et notamment la nécessité d’une aide d’urgence en matière de liquidité de la part d’une banque centrale ou d’un prêteur en dernier ressort, pour autant que toutes les conditions suivantes soient remplies: \n\na)\n\nla publication de l’information privilégiée risque de nuire à la stabilité financière de l’émetteur et du système financier;\n\nb)\n\nil est dans l’intérêt public de différer sa publication;\n\nc)\n\nla confidentialité de cette information peut être assurée; et\n\nd)\n\nl’autorité compétente précisée au paragraphe 3 a consenti à ce que la publication soit différée au motif que les conditions énoncées aux points a), b) et c) sont satisfaites.\n\n6.\n\nAux fins des points a) à d) du paragraphe 5, un émetteur notifie à l’autorité compétente précisée au paragraphe 3 son intention de différer la publication de l’information privilégiée et fournit la preuve que les conditions énoncées aux points a), b) et c) du paragraphe 5 sont satisfaites. L’autorité compétente précisée au paragraphe 3 consulte, s’il y a lieu, la banque centrale nationale ou l’autorité macroprudentielle, lorsqu’elle a été établie, ou, dans le cas contraire, les autorités suivantes:\n\na)\n\nsi l’émetteur est un établissement de crédit ou une entreprise d’investissement, l’autorité désignée conformément à l’article 133, paragraphe 1, de la directive 2013/36/UE du Parlement européen et du Conseil (\n10\n);\n\nb)\n\ndans les cas autres que ceux visés au point a), toute autre autorité nationale chargée de la surveillance de l’émetteur.\n\nL’autorité compétente précisée au paragraphe 3 veille à ce que la publication de l’information privilégiée ne soit différée que pour une durée nécessaire dans l’intérêt public. L’autorité compétente précisée au paragraphe 3 évalue au moins chaque semaine si les conditions énoncées aux points a), b) et c) du paragraphe 5 sont toujours satisfaites.\n\nSi l’autorité compétente précisée au paragraphe 3 n’autorise pas le report de la publication de l’information privilégiée, l’émetteur communique l’information privilégiée immédiatement.\n\nLe présent paragraphe s’applique aux cas où l’émetteur ne prend pas la décision de différer la publication d’une information privilégiée conformément au paragraphe 4.\n\nLa référence au présent paragraphe à l’autorité compétente précisée au paragraphe 3 contenue dans le présent paragraphe est sans préjudice de la capacité de l’autorité compétente à exercer ses fonctions selon n’importe laquelle des modalités visées à l’article 23, paragraphe 1.\n\n7.\n\nLorsque la publication d’une information privilégiée a été différée conformément au paragraphe 4 ou 5, ou lorsqu’une information privilégiée relative aux étapes intermédiaires d’un processus en plusieurs étapes n’a pas été divulguée conformément au paragraphe 1, et que la confidentialité de cette information privilégiée n’est plus assurée, l’émetteur ou le participant au marché des quotas d’émission publie cette information privilégiée dès que possible.\n\nLe présent paragraphe inclut les situations où une rumeur fait explicitement référence à une information privilégiée dont la publication a été différée conformément au paragraphe 4 ou 5, ou à une information privilégiée relative aux étapes intermédiaires d’un processus en plusieurs étapes qui n’a pas été divulguée conformément au paragraphe 1, lorsque cette rumeur est suffisamment précise pour que la confidentialité de cette information ne soit plus assurée.\n\n8.\n\nLorsqu’un émetteur ou un participant au marché des quotas d’émission, ou une personne agissant au nom ou pour le compte de ceux-ci, communique une information privilégiée à un tiers dans l’exercice normal d’un travail, d’une profession ou de fonctions, tels que visés à l’article 10, paragraphe 1, ils sont tenus de rendre cette information intégralement et effectivement publique, simultanément en cas de communication intentionnelle, et rapidement en cas de communication non intentionnelle. Le présent paragraphe ne s’applique pas lorsque la personne qui reçoit l’information est tenue par une obligation de confidentialité, que cette obligation soit légale, réglementaire, statutaire ou contractuelle.\n\n9.\n\nUne information privilégiée qui se rapporte aux émetteurs dont les instruments financiers sont admis à la négociation sur un marché de croissance des PME peut être publiée sur le site internet de la plate-forme de négociation au lieu du site internet de l’émetteur, lorsque celle-ci choisit de fournir ce service aux émetteurs opérant sur ce marché.\n\n10.\n\nAfin d’assurer des conditions uniformes d’application du présent article, l’AEMF élabore des projets de normes techniques d’exécution visant à définir:\n\na)\n\nles modalités techniques selon lesquelles les informations privilégiées sont publiées, comme le prévoient les paragraphes 1, 2, 8 et 9; et\n\nb)\n\nles modalités techniques selon lesquelles la publication d’informations privilégiées est différée, comme le prévoient les paragraphes 4 et 5.\n\nL’AEMF soumet les projets de normes techniques d’exécution à la Commission, au plus tard le 3 juillet 2016.\n\nLe pouvoir d’adopter les normes techniques d’exécution visées au premier alinéa est conféré à la Commission conformément à l’article 15 du règlement (UE) no 1095/2010.\n\n11.\n\nL’AEMF émet des orientations en vue de l’établissement d’une liste indicative et non exhaustive des intérêts légitimes des émetteurs visés au paragraphe 4, premier alinéa, point a).\n\n12.\n\nLa Commission est habilitée à adopter un acte délégué en vue d’établir et de réexaminer, si nécessaire, une liste non exhaustive de ce qui suit:\n\na)\n\nles événements ou circonstances finaux dans le cadre de processus en plusieurs étapes et, pour chaque événement ou circonstance, le moment où il est réputé s’être produit et doit être divulgué conformément au paragraphe 1;\n\nb)\n\nles situations dans lesquelles l’information privilégiée dont l’émetteur ou le participant au marché des quotas d’émission entend différer la publication est en contradiction avec la dernière annonce publique ou un autre type de communication de l’émetteur ou du participant au marché des quotas d’émission sur la même matière que celle à laquelle l’information privilégiée se rapporte, conformément au paragraphe 4, premier alinéa, point b).",
+   "chunk_text": " lorsque cette rumeur est suffisamment précise pour que la confidentialité de cette information ne soit plus assurée.\n8.\nLorsqu’un émetteur ou un participant au marché des quotas d’émission, ou une personne agissant au nom ou pour le compte de ceux-ci, communique une information privilégiée à un tiers dans l’exercice normal d’un travail, d’une profession ou de fonctions, tels que visés à l’article 10, paragraphe 1, ils sont tenus de rendre cette information intégralement et effectivement publique, simultanément en cas de communication intentionnelle, et rapidement en cas de communication non intentionnelle. Le présent paragraphe ne s’applique pas lorsque la personne qui reçoit l’information est tenue par une obligation de confidentialité, que cette obligation soit légale, réglementaire, statutaire ou contractuelle.\n9.",
+   "chunk_idx": 15,
+   "score": 0.5919341709143346
+  },
+  {
+   "code": "Code de commerce",
+   "article": "D4414",
+   "text": "I.-Le compte rendu écrit de la renégociation menée en application de la clause prévue à l'article L. 441-8\ncontient notamment : \n1° Une partie 1 justifiant la mise en œuvre de la clause et le chiffrage de la demande de variation du prix en\nrésultant ; \n2° Une partie 2 présentant la réponse à cette demande ; \n3° Une partie 3 présentant les modalités et le résultat de la renégociation. \nII.-La partie 1 est remplie librement par le contractant qui a demandé la mise en œuvre de la clause. Elle\ncontient : \n1° La démonstration que les conditions de déclenchement de la renégociation, telles que définies par les\nparties dans la clause prévue à l'article L. 441-8, sont réunies ; \n2° Le chiffrage, circonstancié et argumenté, de la demande de variation du prix précédemment convenu entre\nles parties, en vigueur au moment du déclenchement de la renégociation ; \n3° La date d'envoi de la demande de mise en œuvre de la clause. \n\nIII.-La partie 2 est remplie librement par le contractant qui n'est pas à l'origine de la demande de\nrenégociation. Sauf dans le cas où il accepte sans réserve la demande de renégociation, et l'indique\nexpressément, elle contient : \n1° Soit la démonstration que les conditions de déclenchement de la renégociation, telles que définies par les\nparties dans la clause prévue à l'article L. 441-8, ne sont pas réunies ; \n2° Soit, le cas échéant, le chiffrage, circonstancié et argumenté, de la variation du prix précédemment\nconvenu entre les parties dans la convention, tel qu'il devrait, selon lui, être fixé, ou les raisons pour\nlesquelles il refuse toute variation ; \n3° La date de réception de la demande de mise en œuvre de la clause. \nIV.-La partie 3 est établie conjointement par les deux contractants. \nLorsque la mise en œuvre de la clause aboutit à un accord des parties sur une variation du prix\nprécédemment convenu entre elles, en vigueur au moment du déclenchement de la renégociation, cette partie\n3 indique : \n1° Le chiffrage de la variation telle que décidée par les parties à l'issue de la renégociation ; \n2° La date d'entrée en vigueur du nouveau prix convenu. \nDans le cas contraire, cette partie 3 dresse le constat de désaccord. \nV.-Le compte rendu est daté et signé par chacune des parties au contrat à l'issue de la renégociation, que\ncelle-ci aboutisse ou non à un accord des parties sur une variation du prix précédemment convenu entre elles\nen vigueur au moment du déclenchement de la renégociation. \nLa signature du compte rendu atteste de l'effectivité de la renégociation et ne vaut pas accord de la partie\ndemandant la renégociation sur la partie 2 ni accord de son cocontractant sur la partie 1.\n\nPartie réglementaire\n\nconcurrence et d'autres pratiques prohibées.\nChapitre Ier : De la transparence dans la relation commerciale.",
+   "chunk_text": "dans la convention, tel qu'il devrait, selon lui, être fixé, ou les raisons pour\nlesquelles il refuse toute variation ; \n3° La date de réception de la demande de mise en œuvre de la clause. \nIV.-La partie 3 est établie conjointement par les deux contractants. \nLorsque la mise en œuvre de la clause aboutit à un accord des parties sur une variation du prix\nprécédemment convenu entre elles, en vigueur au moment du déclenchement de la renégociation, cette partie\n3 indique : \n1° Le chiffrage de la variation telle que décidée par les parties à l'issue de la renégociation ; \n2° La date d'entrée en vigueur du nouveau prix convenu. \nDans le cas contraire, cette partie 3 dresse le constat de désaccord. \nV.-Le compte rendu est daté et signé par chacune des parties au contrat à l'issue de la renégociation, que",
+   "chunk_idx": 2,
+   "score": 0.5815843832314153
+  },
+  {
+   "code": "Règlement délégué (UE) 2016/522",
+   "article": "10",
+   "text": "Transactions à notifier\n\n1.\n\nConformément à l'article 19 du règlement (UE) no 596/2014 et en plus des transactions visées à l'article 19, paragraphe 7, dudit règlement, les personnes exerçant des responsabilités dirigeantes au sein d'un émetteur ou d'un participant au marché des quotas d'émission, et les personnes ayant un lien étroit avec elles, notifient leurs transactions à l'émetteur ou au participant au marché des quotas d'émission et à l'autorité compétente.\n\nCes transactions notifiées comprennent toutes les transactions réalisées par des personnes exerçant des responsabilités dirigeantes pour leur compte propre et se rapportant, pour ce qui est des émetteurs, aux actions ou aux titres de créance dudit émetteur, ou à des instruments dérivés ou à d'autres instruments financiers qui leur sont liés, et, pour ce qui est des participants au marché des quotas d'émission, à des quotas d'émission, à des produits mis aux enchères basés sur ces derniers ou des instruments dérivés qui leur sont liés.\n\n2.\n\nCes transactions notifiées comprennent notamment:\n\na)\n\nl'acquisition, la cession, la vente à découvert, la souscription ou l'échange;\n\nb)\n\nl'acceptation ou l'exercice d'une option d'achat d'actions, y compris d'une option d'achat d'actions accordée aux dirigeants ou aux membres du personnel dans le cadre de leur rémunération, et la cession d'actions issues de l'exercice d'une option d'achat d'actions;\n\nc)\n\nla conclusion ou l'exercice de contrats d'échange (swaps) sur actions;\n\nd)\n\nles transactions sur ou en rapport avec des instruments dérivés, y compris les transactions donnant lieu à un règlement en espèces;\n\ne)\n\nla conclusion d'un contrat pour différences sur un instrument financier de l'émetteur concerné ou sur des quotas d'émission ou de produits mis aux enchères basés sur ces derniers;\n\nf)\n\nl'acquisition, la cession ou l'exercice de droits, y compris d'options d'achat et de vente, et de warrants;\n\ng)\n\nla souscription à une augmentation de capital ou émission de titres de créance;\n\nh)\n\nles transactions sur produits dérivés et instruments financiers liés à un titre de créance de l'émetteur concerné, y compris les contrats d'échange sur risque de crédit;\n\ni)\n\nles transactions subordonnées à la survenance de certaines conditions et l'exécution effective des transactions;\n\nj)\n\nla conversion automatique ou non automatique d'un instrument financier en autre instrument financier, y compris l'échange d'obligations convertibles en actions;\n\nk)\n\nles cadeaux et dons effectués ou reçus, et l'héritage reçu;\n\nl)\n\nles transactions réalisées sur des produits, paniers et instruments dérivés liés à un indice, dans la mesure requise par l'article 19 du règlement (UE) no 596/2014;\n\nm)\n\nles transactions réalisées sur des actions ou des parts de fonds d'investissement, y compris les fonds d'investissement alternatifs (FIA) visés à l'article 1er de la directive 2011/61/UE du Parlement européen et du Conseil (\n3\n), dans la mesure requise par l'article 19 du règlement (UE) no 596/2014;\n\nn)\n\nles transactions réalisées par le gestionnaire d'un FIA dans lequel la personne exerçant des responsabilités dirigeantes ou une personne ayant un lien étroit avec elle a investi, dans la mesure requise par l'article 19 du règlement (UE) no 596/2014;\n\no)\n\nles transactions réalisées par un tiers dans le cadre d'un mandat individuel de gestion de portefeuille ou d'actifs au nom ou pour le compte d'une personne exerçant des responsabilités dirigeantes ou d'une personne ayant un lien étroit avec elle;\n\np)\n\nl'emprunt ou le prêt d'actions ou de titres de créance de l'émetteur ou d'instruments dérivés ou d'autres instruments financiers qui y sont liés.\n\nArticle 10 bis\n\nPlates-formes de négociation désignées pour l’échange de données relatives aux ordres\n\nLes plates-formes de négociation énumérées à l’annexe III sont considérées comme étant les plates-formes de négociation revêtant une dimension transfrontière importante dans le cadre de la surveillance des abus de marché en ce qui concerne les actions, comme visées à l’article 25 bis du règlement (UE) no 596/2014.",
+   "chunk_text": "ns notifiées comprennent notamment:\na)\nl'acquisition, la cession, la vente à découvert, la souscription ou l'échange;\nb)\nl'acceptation ou l'exercice d'une option d'achat d'actions, y compris d'une option d'achat d'actions accordée aux dirigeants ou aux membres du personnel dans le cadre de leur rémunération, et la cession d'actions issues de l'exercice d'une option d'achat d'actions;\nc)\nla conclusion ou l'exercice de contrats d'échange (swaps) sur actions;\nd)\nles transactions sur ou en rapport avec des instruments dérivés, y compris les transactions donnant lieu à un règlement en espèces;\ne)\nla conclusion d'un contrat pour différences sur un instrument financier de l'émetteur concerné ou sur des quotas d'émission ou de produits mis aux enchères basés sur ces derniers;\nf)\nl'acquisition, la cession ou l'exercice de droits, y compris d'options d'achat et de vente, et de warrants;\ng)",
+   "chunk_idx": 2,
+   "score": 0.5744024245567183
+  },
+  {
+   "code": "Règlement (UE) 596/2014 (MAR)",
+   "article": "19",
+   "text": "Transactions effectuées par les personnes exerçant des responsabilités dirigeantes\n\n1.\n\nLes personnes exerçant des responsabilités dirigeantes et les personnes ayant un lien étroit avec elles notifient à l’émetteur ou au participant au marché des quotas d’émission et à l’autorité compétente visée au deuxième alinéa du paragraphe 2:\n\na)\n\nen ce qui concerne les émetteurs, toute transaction effectuée pour leur compte propre et se rapportant aux actions ou à des titres de créance dudit émetteur, ou à des instruments dérivés ou à d’autres instruments financiers qui leur sont liés;\n\nb)\n\nen ce qui concerne les participants au marché des quotas d’émission, toute transaction effectuée pour leur compte propre ayant trait à des quotas d’émission, à des produits mis aux enchères basés sur ces derniers ou à des instruments dérivés qui leur sont liés.\n\nCes notifications sont effectuées rapidement et au plus tard trois jours ouvrés après la date de la transaction.\n\nLe premier alinéa s’applique une fois que le montant total des transactions a atteint le seuil énoncé au paragraphe 8 ou 9, selon le cas, au cours d’une année civile.\n\n1 bis.\n\nL'obligation de notification visée au paragraphe 1 ne s'applique pas aux transactions portant sur des instruments financiers liés à des actions ou à des titres de créance de l'émetteur visé audit paragraphe lorsque, au moment de la transaction, l'une des conditions suivantes est remplie:\n\na)\n\nl'instrument financier est une part ou une action d'un organisme de placement collectif dans lequel l'exposition aux actions ou aux titres de créance de l'émetteur ne dépasse pas 20 % des actifs détenus par cet organisme de placement collectif;\n\nb)\n\nl'instrument financier fournit une exposition à un portefeuille d'actifs dans lequel l'exposition aux actions ou aux titres de créance de l'émetteur ne dépasse pas 20 % des actifs du portefeuille;\n\nc)\n\nl'instrument financier est une part ou une action d'un organisme de placement collectif ou fournit une exposition à un portefeuille d'actifs et la personne exerçant des responsabilités dirigeantes ou la personne qui lui est étroitement liée ne connaît pas, et ne pouvait pas connaître, la composition de l'investissement ou l'exposition à un tel organisme de placement collectif ou portefeuille d'actifs en ce qui concerne les actions ou les titres de créance de l'émetteur, et elle n'a, en outre, aucune raison de penser que les actions ou les titres de créance de l'émetteur dépassent les seuils établis au point a) ou b).\n\nSi des informations relatives à la composition de l'investissement de l'organisme de placement collectif ou à l'exposition du portefeuille d'actifs sont disponibles, la personne exerçant des responsabilités dirigeantes ou la personne qui lui est étroitement liée déploie tous les efforts raisonnables pour tirer parti de ces informations.\n\n2.\n\nAux fins du paragraphe 1, et sans préjudice du droit des États membres de prévoir des obligations de notification autres que celles visées au présent article, toutes les transactions effectuées pour le compte des personnes visées au paragraphe 1 sont notifiées par ces personnes aux autorités compétentes.\n\nLes règles applicables aux notifications que les personnes visées au paragraphe 1 sont tenues de respecter sont celles de l’État membre dans lequel l’émetteur ou le participant au marché des quotas d’émission a son siège social.\n\n►C1\n\nLes notifications sont effectuées dans un délai de trois jours ouvrés à compter de la date  de la transaction auprès de l’autorité compétente de cet État membre. Lorsque l’émetteur n’a pas son siège social dans un État membre, les notifications sont effectuées auprès de l’autorité compétente de l’État membre d’origine conformément à l’article 2, paragraphe 1, point i), de la directive 2004/109/CE ou, si elle n’existe pas, à l’autorité compétente de la plate-forme de négociation.\n\n3.\n\nL’émetteur ou le participant au marché des quotas d’émission publie les informations contenues dans une notification visée au paragraphe 1 dans un délai de deux jours ouvrables à compter de la réception d’une telle notification.\n\nL’émetteur ou le participant au marché des quotas d’émission recourt à des médias dont on peut raisonnablement attendre qu’ils assurent une diffusion efficace des informations auprès du public dans l’ensemble de l’Union et, le cas échéant, utilise le mécanisme officiellement désigné visé à l’article 21 de directive 2004/109/CE.\n\nÀ titre de solution de substitution, le droit national peut prévoir qu’une autorité compétente peut publier elle-même les informations.\n\n4.\n\nLe présent article s’applique aux émetteurs qui:\n\na)\n\nont sollicité ou approuvé l’admission de leurs instruments financiers à la négociation sur un marché réglementé; ou\n\nb)\n\ns’il s’agit d’un instrument négocié exclusivement sur un MTF ou sur un OTF, ont approuvé la négociation de leurs instruments financiers sur un MTF ou sur un OTF, ou ont sollicité l’admission à la négociation de leurs instruments financiers sur un MTF.\n\n5.\n\nLes émetteurs et les participants au marché des quotas d’émission notifient, par écrit, aux personnes exerçant des responsabilités dirigeantes leurs obligations au titre du présent article. Les émetteurs et les participants au marché des quotas d’émission établissent une liste de toutes les personnes exerçant des responsabilités dirigeantes et des personnes qui leur sont étroitement liées.\n\nLes personnes exerçant des responsabilités dirigeantes notifient, par écrit, aux personnes qui leur sont étroitement liées, leurs obligations au titre du présent article et conservent une copie de cette notification.\n\n6.\n\nLa notification des transactions visées au paragraphe 1 comporte les informations suivantes:\n\na)\n\nle nom de la personne;\n\nb)\n\nle motif de la notification;\n\nc)\n\nle nom de l’émetteur ou du participant au marché des quotas d’émission concerné;\n\nd)\n\nla description et l’identifiant de l’instrument financier;\n\ne)\n\nla nature de la ou des transactions (par exemple acquisition ou cession), en indiquant si elles sont liées à l’exercice de programmes d’options sur actions ou aux exemples spécifiques énoncés au paragraphe 7;\n\nf)\n\nla date et le lieu de la ou des transactions; et\n\ng)\n\nle prix et le volume de la ou des transactions. Dans le cas d’un gage dont les conditions prévoient un changement de valeur, cette information devrait être divulguée en même temps que sa valeur à la date du gage.\n\n7.\n\nAux fins du paragraphe 1, les transactions à notifier comprennent également:\n\na)\n\nla mise en gage ou le prêt d’instruments financiers par une personne exerçant des responsabilités dirigeantes ou une personne qui lui est étroitement liée, visée au paragraphe 1, ou au nom de celle-ci;\n\nb)\n\nles transactions effectuées par des personnes qui organisent ou exécutent des transactions à titre professionnel ou par une autre personne au nom d’une personne exerçant des responsabilités dirigeantes ou d’une personne qui lui est étroitement liée, telle que visée au paragraphe 1, y compris lorsqu’un pouvoir discrétionnaire est exercé;\n\nc)\n\nles transactions effectuées dans le cadre d’une police d’assurance vie, définie conformément à la directive 2009/138/CE du Parlement européen et du Conseil (\n11\n), où:\n\ni)\n\nle preneur d’assurance est une personne exerçant des responsabilités dirigeantes ou une personne qui lui est étroitement liée, visée au paragraphe 1;\n\nii)\n\nle risque d’investissement est supporté par le preneur d’assurance; et\n\niii)\n\nle preneur d’assurance a le pouvoir ou est libre de prendre des décisions d’investissement concernant des instruments spécifiques contenus dans cette police d’assurance vie ou d’exécuter des transactions concernant des instruments spécifiques contenus dans cette police d’assurance vie.\n\nAux fins du point a), un gage ou une sûreté similaire portant sur des instruments financiers lié au dépôt des instruments financiers sur un compte de dépôt de titres ne doit pas être notifié, dès lors et tant que ce gage ou cette sûreté n'est pas destiné à garantir une ligne de crédit particulière.\n\nAux fins du point b), les transactions exécutées portant sur des actions ou des titres de créance d'un émetteur, ou sur des produits dérivés ou d'autres instruments financiers qui y sont liés, par les gestionnaires d'un organisme de placement collectif dans lequel la personne exerçant des responsabilités dirigeantes ou une personne qui lui est étroitement liée a investi ne sont pas soumises à l'obligation de notification si le gestionnaire de l'organisme de placement collectif fait preuve d'une discrétion totale, ce qui exclut la possibilité pour le gestionnaire de recevoir des instructions ou des suggestions sur la composition du portefeuille, directement ou indirectement, par les investisseurs de cet organisme de placement collectif.\n\nDès lors qu’un preneur d’assurance est tenu de notifier des transactions conformément au présent paragraphe, l’entreprise d’assurances n’est tenue par aucune obligation de notification.\n\n8.\n\nLe paragraphe 1 s’applique à toutes les transactions ultérieures une fois le montant total de 20 000 EUR atteint au cours d’une année civile. Le seuil de 20 000 EUR est calculé en ajoutant sans compensation toutes les transactions visées au paragraphe 1.\n\n9.\n\nUne autorité compétente peut décider de porter le seuil énoncé au paragraphe 8 à 50 000 EUR ou de le ramener à 10 000 EUR et, préalablement à son application, informe l’AEMF de sa décision d’adopter un seuil plus ou moins élevé et des motifs de sa décision, en faisant spécifiquement référence aux conditions du marché. L’AEMF publie sur son site internet la liste des seuils qui s’appliquent conformément au présent article et les justifications fournies par les autorités compétentes concernant ces seuils.\n\n10.\n\nLe présent article s’applique également aux transactions effectuées par des personnes exerçant des responsabilités dirigeantes auprès de toute plate-forme d’enchères, de tout adjudicateur et de l’instance de surveillance des enchères participant aux enchères organisées en vertu du règlement (UE) no 1031/2010 et aux personnes qui leur sont étroitement liées, dès lors que leurs transactions impliquent des quotas d’émission, des instruments dérivés de ceux-ci ou des produits mis aux enchères basés sur ces derniers. Ces personnes notifient leurs transactions aux plates-formes d’enchères, aux adjudicateurs et à l’instance de surveillance des enchères, selon le cas, et à l’autorité compétente lorsque la plate-forme d’enchères, l’adjudicateur ou l’instance de surveillance des enchères, selon le cas, est enregistré. Les informations ainsi notifiées sont rendues publiques par les plates-formes d’enchères, les adjudicateurs, l’instance de surveillance des enchères ou l’autorité compétente conformément au paragraphe 3.\n\n11.\n\nSans préjudice des articles 14 et 15, toute personne exerçant des responsabilités dirigeantes auprès d’un émetteur n’effectue aucune transaction pour son compte propre ou pour le compte d’un tiers, que ce soit directement ou indirectement, se rapportant aux actions ou à des titres de créance de l’émetteur ou à des instruments dérivés ou à d’autres instruments financiers qui leur sont liés, pendant une période d’arrêt de 30 jours calendaires avant l’annonce d’un rapport financier intermédiaire ou d’un rapport de fin d’année que l’émetteur est tenu de rendre public conformément:\n\na)\n\naux règles de la plate-forme de négociation sur laquelle les actions de l’émetteur sont admises à la négociation; ou\n\nb)\n\nau droit national.\n\n12.\n\nSans préjudice des articles 14 et 15, un émetteur peut autoriser une personne exerçant des responsabilités dirigeantes en son sein à négocier ou à effectuer des transactions pour son propre compte ou pour le compte d’un tiers pendant une période d’arrêt telle qu’elle est visée au paragraphe 11 du présent article:\n\na)\n\nau cas par cas en raison de l’existence de circonstances exceptionnelles, telles que de graves difficultés financières, nécessitant la vente immédiate d’actions ou d’instruments financiers autres que des actions; ou\n\nb)\n\nen raison des spécificités de la négociation concernée dans le cas de transactions réalisées dans le cadre de, ou ayant trait à, un système d’actionnariat salarié ou d’épargne salariale ou des programmes en faveur du personnel concernant des instruments financiers autres que des actions, ou l’accomplissement de formalités ou l’exercice de droits attachés aux actions ou à des instruments financiers autres que des actions, ou de transactions n’impliquant pas de changement dans la détention de la valeur concernée;\n\n12 bis.\n\nSans préjudice des articles 14 et 15, un émetteur autorise une personne exerçant des responsabilités dirigeantes en son sein à négocier ou à effectuer des transactions pour son propre compte ou pour le compte d’un tiers pendant une période d’arrêt telle qu’elle est visée au paragraphe 11 du présent article dans le cas de transactions ou d’activités commerciales qui ne sont pas liées à des décisions d’investissement actives prises par la personne exerçant des responsabilités dirigeantes, ou qui résultent exclusivement de facteurs externes ou d’actions de tiers, ou qui sont des transactions ou des activités commerciales, y compris l’exercice de produits dérivés, basées sur des conditions prédéterminées.\n\n13.\n\nLa Commission est habilitée à adopter des actes délégués en conformité avec l’article 35 précisant les circonstances dans lesquelles la négociation peut être autorisée par l’émetteur pendant une période d’arrêt, comme visé au paragraphe 12, y compris les circonstances qui seraient considérées comme exceptionnelles et les types de transactions qui justifieraient l’autorisation de négociation.\n\n14.\n\nLa Commission est habilitée à adopter des actes délégués en conformité avec l’article 35 précisant les types de transactions qui déclencheraient l’exigence visée au paragraphe 1.\n\n15.\n\nAfin de garantir l’application uniforme du paragraphe 1, l’AEMF élabore des normes techniques d’exécution concernant le format et le modèle sous lesquels les informations visées au paragraphe 1 doivent être notifiées et rendues publiques.\n\nL’AEMF soumet ces projets de normes techniques d’exécution à la Commission au plus tard le 3 juillet 2015.\n\nLe pouvoir d’adopter les normes techniques d’exécution visées au premier alinéa est conféré à la Commission conformément à l’article 15 du règlement (UE) no 1095/2010.",
+   "chunk_text": "lles sont liées à l’exercice de programmes d’options sur actions ou aux exemples spécifiques énoncés au paragraphe 7;\nf)\nla date et le lieu de la ou des transactions; et\ng)\nle prix et le volume de la ou des transactions. Dans le cas d’un gage dont les conditions prévoient un changement de valeur, cette information devrait être divulguée en même temps que sa valeur à la date du gage.\n7.\nAux fins du paragraphe 1, les transactions à notifier comprennent également:\na)\nla mise en gage ou le prêt d’instruments financiers par une personne exerçant des responsabilités dirigeantes ou une personne qui lui est étroitement liée, visée au paragraphe 1, ou au nom de celle-ci;\nb)",
+   "chunk_idx": 9,
+   "score": 0.5716765732438615
+  },
+  {
+   "code": "Code civil",
+   "article": "17926",
+   "text": "La réception est l'acte par lequel le maître de l'ouvrage déclare accepter l'ouvrage avec ou sans réserves. Elle\nintervient à la demande de la partie la plus diligente, soit à l'amiable, soit à défaut judiciairement. Elle est, en\ntout état de cause, prononcée contradictoirement.\n \n\n \nLa garantie de parfait achèvement, à laquelle l'entrepreneur est tenu pendant un délai d'un an, à compter de\nla réception, s'étend à la réparation de tous les désordres signalés par le maître de l'ouvrage, soit au moyen\nde réserves mentionnées au procès-verbal de réception, soit par voie de notification écrite pour ceux révélés\npostérieurement à la réception.\n \n \nLes délais nécessaires à l'exécution des travaux de réparation sont fixés d'un commun accord par le maître de\nl'ouvrage et l'entrepreneur concerné.\n \n \nEn l'absence d'un tel accord ou en cas d'inexécution dans le délai fixé, les travaux peuvent, après mise en\ndemeure restée infructueuse, être exécutés aux frais et risques de l'entrepreneur défaillant.\n \n \nL'exécution des travaux exigés au titre de la garantie de parfait achèvement est constatée d'un commun\naccord, ou, à défaut, judiciairement.\n \n \nLa garantie ne s'étend pas aux travaux nécessaires pour remédier aux effets de l'usure normale ou de l'usage.",
+   "chunk_text": "La réception est l'acte par lequel le maître de l'ouvrage déclare accepter l'ouvrage avec ou sans réserves. Elle\nintervient à la demande de la partie la plus diligente, soit à l'amiable, soit à défaut judiciairement. Elle est, en\ntout état de cause, prononcée contradictoirement.\nLa garantie de parfait achèvement, à laquelle l'entrepreneur est tenu pendant un délai d'un an, à compter de\nla réception, s'étend à la réparation de tous les désordres signalés par le maître de l'ouvrage, soit au moyen\nde réserves mentionnées au procès-verbal de réception, soit par voie de notification écrite pour ceux révélés\npostérieurement à la réception.\nLes délais nécessaires à l'exécution des travaux de réparation sont fixés d'un commun accord par le maître de\nl'ouvrage et l'entrepreneur concerné.\nEn l'absence d'un tel accord ou en cas d'inexécution dans le délai fixé, les travaux peuvent, après mise en",
+   "chunk_idx": 0,
+   "score": 0.5678493739371111
+  },
+  {
+   "code": "Code civil",
+   "article": "1128",
+   "text": "Sont nécessaires à la validité d'un contrat :\n\n \n1° Le consentement des parties ;\n \n2° Leur capacité de contracter ;\n \n3° Un contenu licite et certain.\nSous-\nParagraphe 1 : L'existence du consentement",
+   "chunk_text": "Sont nécessaires à la validité d'un contrat :\n\n \n1° Le consentement des parties ;\n \n2° Leur capacité de contracter ;\n \n3° Un contenu licite et certain.\nSous-\nParagraphe 1 : L'existence du consentement",
+   "chunk_idx": 0,
+   "score": 0.5646866482772515
+  }
+ ],
+ "_contract_text": "CONTRAT DE PRESTATION ET DE DÉPLOIEMENT LOGICIEL\nContrat fictif pour test — toutes les parties et données sont inventées.\n\nEntre Atelier Mirador, ci-après « le Client », et Cadran Numérique, ci-après « le Prestataire », il est convenu ce qui suit.\n\nARTICLE 1 — OBJET\nLe Prestataire configure et déploie un portail interne de suivi des interventions. Il remet une version de test, une version de production et un guide d’exploitation. Les développements supplémentaires exigent un avenant écrit précisant leur prix et leurs délais.\n\nARTICLE 2 — PRIX ET PAIEMENT\nLe prix forfaitaire est de 18 000 € HT. Le Client verse 30 % à la signature et 70 % après la mise en production effective. Une recette favorable ne déclenche pas à elle seule le paiement du solde. Les factures sont payables dans les trente jours calendaires suivant leur réception.\n\nARTICLE 3 — PRÉPARATION DU PROJET\nLe Client remet au Prestataire le cahier des charges signé et les accès à l’environnement de test. Le Prestataire accuse réception séparément pour chaque élément. Le délai de livraison commence à réception du dernier de ces deux éléments. La date de signature du contrat ne déclenche pas ce délai.\n\nARTICLE 4 — LIVRAISON ET RECETTE\nLe Prestataire met la version de test à disposition au plus tard dix jours ouvrés après le point de départ défini à l’article 3. Le Client dispose de cinq jours ouvrés à compter de cette mise à disposition pour transmettre un procès-verbal favorable ou une liste écrite de réserves bloquantes.\n\nSi des réserves bloquantes sont reçues, le Prestataire fournit une version corrigée dans les sept jours ouvrés suivant leur réception. Une nouvelle période de recette de cinq jours ouvrés commence à la mise à disposition de la version corrigée.\n\nEn l’absence de réponse du Client, la recette reste en attente. Le silence ne vaut pas acceptation.\n\nARTICLE 5 — MISE EN PRODUCTION\nAprès réception d’un procès-verbal de recette favorable, le Prestataire propose un créneau de mise en production. La mise en production a lieu au créneau confirmé par écrit par le Client. Le présent contrat ne fixe aucune date ferme de mise en production. Le Prestataire remet le guide d’exploitation lors de la mise en production effective.\n\nARTICLE 6 — ASSISTANCE\nPendant les trente jours calendaires qui suivent la mise en production, le Prestataire prend en charge les anomalies reproductibles affectant les fonctions prévues à l’article 1. Les demandes d’évolution font l’objet d’un devis distinct.\n\nARTICLE 7 — CONFIDENTIALITÉ ET DURÉE\nChaque partie limite l’accès aux informations confidentielles de l’autre aux personnes qui en ont besoin pour exécuter le contrat. Le contrat prend effet à sa signature et se termine après la période d’assistance, sous réserve des obligations de paiement. La confidentialité continue pendant deux ans après la fin du contrat.\n\nARTICLE 8 — MODIFICATIONS ET NOTIFICATIONS\nToute modification du prix, des livrables ou du calendrier convenu doit être confirmée par écrit par les deux parties. Les notifications opérationnelles sont adressées aux référents désignés à la signature. Les parties tentent de résoudre leurs désaccords par une réunion de leurs référents.\n\nFait le 12 janvier 2027 en deux exemplaires.\nPour le Client : [signature fictive]\nPour le Prestataire : [signature fictive]\n"
+}

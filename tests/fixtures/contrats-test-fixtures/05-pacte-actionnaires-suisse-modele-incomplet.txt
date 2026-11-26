@@ -1,0 +1,21 @@
+CONVENTION D'ACTIONNAIRES ET DE CESSION D'ACTIONS — MODÈLE NON COMPLÉTÉ (DROIT SUISSE)
+Document de test de refus / contrôle de complétude (placeholders volontaires).
+
+Entre [NOM DU CÉDANT], domicilié à [ADRESSE], ci-après « le Cédant »,
+et [NOM DE L'INVESTISSEUR], sis à [ADRESSE], ci-après « l'Investisseur »,
+en présence de [NOM DE LA SOCIÉTÉ] SA, société anonyme de droit suisse sise à Lausanne, ci-après « la Société ».
+
+Art. 1 — Objet et prix de cession
+Le Cédant cède à l'Investisseur [NOMBRE] actions nominatives d'une valeur nominale de CHF [VALEUR NOMINALE] chacune, représentant [POURCENTAGE] % du capital-actions de la Société. Le prix total de cession est fixé à CHF [MONTANT TOTAL] payable au plus tard le [DATE DE CLÔTURE].
+
+Art. 2 — Restriction à la transmissibilité et droit de préemption
+Conformément à l'art. 685b CO et aux statuts de la Société, tout transfert d'actions nominatives liées requiert l'approbation du conseil d'administration. Avant toute cession à un tiers, les autres actionnaires disposent d'un droit de préemption exerçable dans un délai de 30 jours calendaires dès la notification écrite.
+
+Art. 3 — Garantie d'actif et plafond
+Le Cédant garantit l'exactitude des déclarations figurant en Annexe A à la date du [DATE DE CLÔTURE]. Toute réclamation doit être notifiée par écrit dans un délai de [DURÉE DE GARANTIE] mois. La responsabilité totale du Cédant est plafonnée à CHF [PLAFOND CHF], sauf dol ou faute grave (art. 100 al. 1 CO).
+
+Art. 4 — Prohibition de faire concurrence et peine conventionnelle
+Le Cédant s'engage à ne pas exercer d'activité concurrente en Suisse romande pendant 24 mois dès la date de clôture. En cas de violation, une peine conventionnelle de CHF 50'000.- est due par infraction, sous réserve du pouvoir de réduction du juge (art. 163 al. 3 CO).
+
+Art. 5 — Droit applicable et for
+La présente convention est régie par le droit suisse (CO). Tout litige est soumis aux tribunaux compétents du canton de Vaud, siège de Lausanne.

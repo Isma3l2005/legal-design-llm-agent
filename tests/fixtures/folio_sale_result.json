@@ -1,0 +1,792 @@
+{
+ "mode": "contract",
+ "title": "COMPROMIS DE VENTE D'IMMEUBLE A USAGE D'HABITATION",
+ "subtitle": "Analyse simplifiée — vue pour le client",
+ "summary": "Le vendeur s’engage à vendre un immeuble à Nantes à l’acquéreur, qui accepte d’acheter pour 540 000 €. Le prix est payable comptant à la signature, avec un séquestre de 4 % et des garanties d’éviction et de vices cachés. La vente dépend d’une condition suspensive d’obtention de prêt et prévoit des clauses de résolution et de pénalité.",
+ "sections": [
+  {
+   "title": "1. OBJET",
+   "text": "Le vendeur promet de vendre à l’acquéreur un immeuble à Nantes, 12 rue Voltaire, comprenant un appartement, une cave et un emplacement de stationnement. L’acquéreur accepte d’acheter conformément à l’article 1582 du Code civil.",
+   "key_points": [
+    "Vente d’un immeuble à Nantes",
+    "Acquéreur accepte d’acheter",
+    "Conformité à l’article 1582"
+   ],
+   "claims": [
+    {
+     "text": "Le Vendeur promet de vendre l’immeuble à l’Acquéreur.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le Vendeur promet de vendre à l'Acquéreur, qui accepte d'acheter, conformément à l'article 1582 du Code civil, un immeuble à usage exclusif d'habitation et ses dépendances, sis à Nantes (44000), 12 rue Voltaire, constitué :",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET"
+     ],
+     "repair": null
+    },
+    {
+     "text": "L'Acquéreur accepte d'acheter l'immeuble.",
+     "sources": [
+      "C1"
+     ],
+     "quote": "Le Vendeur promet de vendre à l'Acquéreur, qui accepte d'acheter, conformément à l'article 1582 du Code civil, un immeuble à usage exclusif d'habitation et ses dépendances, sis à Nantes (44000), 12 rue Voltaire, constitué :",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET"
+     ],
+     "repair": null
+    },
+    {
+     "text": "La vente est conforme à l'article 1582 du Code civil.",
+     "sources": [
+      "L1"
+     ],
+     "quote": "La vente est une convention par laquelle l'un s'oblige à livrer une chose, et l'autre à la payer.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code civil · art. 1582"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le Vendeur est propriétaire de l'immeuble.",
+     "sources": [
+      "C1",
+      "L2"
+     ],
+     "quote": "Conformément à l'article 1599 du Code civil, le Vendeur déclare être propriétaire de l'immeuble et avoir la libre disposition de celui-ci, aucune vente de la chose d'autrui n'étant ici visée.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 1 — OBJET",
+      "Code civil · art. 1599"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "2. PRIX",
+   "text": "Le prix de vente est fixé à 540 000 € hors honoraires, payable comptant le jour de la signature de l’acte authentique. Un séquestre de 21 600 € (4 %) est versé par l’acquéreur entre les mains de la SELARL des notaires.",
+   "key_points": [
+    "Prix fixe de 540 000 €",
+    "Paiement comptant à la signature",
+    "Séquestre de 4 %"
+   ],
+   "claims": [
+    {
+     "text": "Le prix de vente est de 540 000 €.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Le prix de vente est fixé à 540 000 euros (cinq cent quarante mille euros), hors honoraires, payable comptant le jour de la signature de l'acte authentique, l'exigibilité du prix n'ayant été suspendue que dans les hypothèses visées à l'article 11 des présentes.",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — PRIX"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le paiement du prix est comptant le jour de la signature de l'acte authentique.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Le prix de vente est fixé à 540 000 euros (cinq cent quarante mille euros), hors honoraires, payable comptant le jour de la signature de l'acte authentique, l'exigibilité du prix n'ayant été suspendue que dans les hypothèses visées à l'article 11 des présentes.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — PRIX"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Un séquestre de 21 600 € est versé par l’acquéreur.",
+     "sources": [
+      "C2"
+     ],
+     "quote": "Un séquestre de 21 600 euros (4% du prix) est versé par l'Acquéreur entre les mains de la SELARL des notaires associés « PERRIN & CO » par chèque, séquestre s'imputant sur le prix.",
+     "kind": "montant",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 2 — PRIX"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "3. TRANSMISSION DE LA PROPRIÉTÉ",
+   "text": "La promesse ne devient vente qu’après la signature du contrat définitif sous seing privé ou authentique, dès que les parties se sont concertées sur la chose et le prix.",
+   "key_points": [
+    "Vente effective après signature définitive",
+    "Concertation préalable requise"
+   ],
+   "claims": [
+    {
+     "text": "La promesse ne devient vente qu’après la signature du contrat définitif.",
+     "sources": [
+      "C3"
+     ],
+     "quote": "La présente promesse ne deviendra vente qu'après la signature du contrat définitif sous seing privé ou authentique intervenu entre les Parties, conformément à l'article 1583 du Code civil, dès lors que les Parties se seront concertées sur la chose et sur le prix.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 3 — TRANSMISSION DE LA PROPRIÉTÉ ET CONCERTATION"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "4. DÉCLARATIONS DU VENDEUR",
+   "text": "Le vendeur déclare l’absence de charges ou servitudes, l’absence d’arriérés de charges, et la présence ponctuelle de termites dans la charpente de la dépendance. Il est tenu d’expliquer clairement ses obligations.",
+   "key_points": [
+    "Pas de charges ou servitudes",
+    "Pas d’arriérés de charges",
+    "Termites présents",
+    "Obligation d’explication"
+   ],
+   "claims": [
+    {
+     "text": "L'immeuble ne fait l'objet d'aucune charge ou servitude, hormis la servitude de passage en pied de cage d'escalier.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "Le Vendeur déclare notamment : 1. que l'immeuble ne fait l'objet d'aucune charge ou servitude, hormis la servitude de passage en pied de cage d'escalier au profit du fonds voisin sis 14 rue Voltaire, servitude consentie par convention de voisinage en date du 2 juin 2014, conformément à l'article 686 du Code civil et dont l'extinction ne peut survenir qu'aux conditions de l'article 705 du Code civil ;",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — DECLARATIONS DU VENDEUR ET OBLIGATION D'EXPLICATION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "L'appartement fait partie d'une copropriété sans arriéré de charges.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "2. que l'appartement fait partie d'une copropriété de 24 lots, n'ayant à sa charge aucun arriéré de charges au dépens des charges, copropriété non soumise à projet de travaux voté ;",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — DECLARATIONS DU VENDEUR ET OBLIGATION D'EXPLICATION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Des termites sont présents dans la charpente de la dépendance.",
+     "sources": [
+      "C4"
+     ],
+     "quote": "3. que les diagnostics techniques obligatoires, annexés à la promesse, révèlent la présence ponctuelle de termites dans la charpente de la dépendance.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 4 — DECLARATIONS DU VENDEUR ET OBLIGATION D'EXPLICATION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le vendeur est tenu d'expliquer clairement ce à quoi il s'oblige.",
+     "sources": [
+      "L5"
+     ],
+     "quote": "Le Vendeur est tenu d'expliquer clairement ce à quoi il s'oblige.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Code civil · art. 1602"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "5. GARANTIE D'ÉVICITION ET DE POSSESSION PACIFIQUE",
+   "text": "Le vendeur garantit l’acquéreur contre l’éviction et les charges non déclarées. En cas d’éviction, l’acquéreur a droit au remboursement du prix, aux indemnités et aux frais de l’instance.",
+   "key_points": [
+    "Garantie d’éviction",
+    "Droit à remboursement",
+    "Exclusion de garantie sans effet"
+   ],
+   "claims": [
+    {
+     "text": "Le vendeur garantit l’acquéreur de l’éviction.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "Le Vendeur oblige à garantir l'Acquéreur de l'éviction dans les conditions de la garantie légale posée par l'article 1626 du Code civil, quoique aucune stipulation particulière n'ait été prévue à ce sujet : le Vendeur est de droit obligé à garantir l'Acquéreur de tout trouble dans la possession paisible de la chose vendue ou des charges non déclarées lors de la vente.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — GARANTIE D'EVICITION ET DE POSSESSION PACIFIQUE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "En cas d’éviction, l’acquéreur a droit au remboursement du prix, aux indemnités et aux frais de l’instance.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "En cas d'éviction, l'Acquéreur aura droit, conformément à l'article 1630 du Code civil, au remboursement du prix, indemnités et frais de l'instance sur la première demande, et à tous dommages-intérêts conformément à l'article 1631 du Code civil.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — GARANTIE D'EVICITION ET DE POSSESSION PACIFIQUE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Toute exclusion de garantie demeure sans effet sur la garantie résultant d'un fait personnel du vendeur.",
+     "sources": [
+      "C5"
+     ],
+     "quote": "Il est expressément convenu que toute stipulation d'exclusion de garantie demeurera sans effet sur la garantie résultant d'un fait personnel du Vendeur, conformément à l'article 1628 du Code civil.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 5 — GARANTIE D'EVICITION ET DE POSSESSION PACIFIQUE"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "6. GARANTIE DES VICES CACHÉS",
+   "text": "Le vendeur garantit les vices cachés qui rendent l’immeuble impropre à l’usage ou diminuent son usage. Il n’est pas tenu des vices apparents. En cas de vice rédhibitoire, l’acquéreur peut choisir de rendre la chose ou de garder la chose et obtenir une partie du prix. L’action doit être intentée dans deux ans.",
+   "key_points": [
+    "Garantie des vices cachés",
+    "Non-culpabilité des vices apparents",
+    "Choix en cas de vice rédhibitoire",
+    "Prescription de deux ans"
+   ],
+   "claims": [
+    {
+     "text": "Le vendeur garantit les vices cachés.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "Le Vendeur est tenu envers l'Acquéreur de la garantie à raison des défauts cachés de la chose vendue qui la rendent impropre à l'usage auquel on la destine, ou qui diminuent tellement cet usage que l'Acquéreur ne l'aurait pas acquise, ou n'en aurait donné qu'un moindre prix, s'il les avait connus, conformément à l'article 1641 du Code civil.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — GARANTIE DES VICES CACHES"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Le vendeur n'est pas tenu des vices apparents.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "Conformément à l'article 1642 du Code civil, le Vendeur n'est pas tenu des vices apparents et dont l'Acquéreur a pu se convaincre lui-même.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — GARANTIE DES VICES CACHES"
+     ],
+     "repair": null
+    },
+    {
+     "text": "En cas de vice rédhibitoire, l’acquéreur a le choix de rendre la chose ou de garder la chose et obtenir une partie du prix.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "Dans le cas de découverte d'un vice rédhibitoire, l'Acquéreur aura, conformément à l'article 1644 du Code civil, le choix de rendre la chose et de se faire restituer le prix, ou de garder la chose et de se faire rendre une partie du prix, telle qu'elle lui sera arbitrée par experts.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — GARANTIE DES VICES CACHES"
+     ],
+     "repair": null
+    },
+    {
+     "text": "L’action doit être intentée dans deux ans à compter de la découverte du vice.",
+     "sources": [
+      "C6"
+     ],
+     "quote": "Conformément à l'article 1648 du Code civil, l'action résultant des vices rédhibitoires devra être intentée par l'Acquéreur dans un délai de deux ans à compter de la découverte du vice ; toute action en garantie sera par ailleurs soumise à la prescription quinquennale de l'article 2224 du Code civil.",
+     "kind": "duree",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 6 — GARANTIE DES VICES CACHES"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "7. SUSPENSION DU PAIEMENT DU PRIX",
+   "text": "En cas de trouble de droit ou d'action possessoire, l’acquéreur peut suspendre le paiement du prix jusqu’à ce que le trouble cesse.",
+   "key_points": [
+    "Suspension possible en cas de trouble",
+    "Suspension jusqu’à cessation du trouble"
+   ],
+   "claims": [
+    {
+     "text": "L’acquéreur peut suspendre le paiement du prix en cas de trouble de droit ou d'action possessoire.",
+     "sources": [
+      "C7"
+     ],
+     "quote": "En cas de trouble de droit ou d'action possessoire, en cas de demande en rescision pour hypothèque, l'Acquéreur pourra suspendre le paiement du prix jusqu'à ce que le trouble cesse, conformément à l'article 1653 du Code civil.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 7 — SUSPENSION DU PAIEMENT DU PRIX"
+     ],
+     "repair": null
+    }
+   ]
+  },
+  {
+   "title": "8. CONDITION SUSPENSIVE, RÉSOLUTION ET CLAUSES PENALES",
+   "text": "La promesse est soumise à l’obtention d’un prêt de 400 000 € d’une durée minimale de 15 ans. Si la condition n’est pas réalisée, la promesse devient caduque et le séquestre est restitué. En cas de défaillance de l’acquéreur, le vendeur peut demander la résolution de la vente. Une clause pénale conventionnelle est prévue.",
+   "key_points": [
+    "Condition suspensive d’obtention de prêt",
+    "Caduque si non réalisée",
+    "Résolution possible en cas de défaillance",
+    "Clause pénale conventionnelle"
+   ],
+   "claims": [
+    {
+     "text": "La promesse est soumise à l’obtention d’un prêt de 400 000 € d’une durée minimale de 15 ans.",
+     "sources": [
+      "C9"
+     ],
+     "quote": "La présente promesse est conclue sous la condition suspensive de l'obtention par l'Acquéreur d'un ou plusieurs prêts d'un montant total de 400 000 euros, destinés au financement de tout ou partie de cet objet, d'une durée de 15 ans minimum, en cours à la date de la présente.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 9 — CONDITION SUSPENSIVE D'OBTENTION DE PRET"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Si la condition suspensive n’est pas réalisée, la promesse devient caduque et le séquestre est restitué.",
+     "sources": [
+      "C9"
+     ],
+     "quote": "Si la condition suspensive n'est pas réalisée dans le délai convenu, la promesse sera caduque et le séquestre restitué.",
+     "kind": "condition",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 9 — CONDITION SUSPENSIVE D'OBTENTION DE PRET"
+     ],
+     "repair": null
+    },
+    {
+     "text": "En cas de défaillance de l’acquéreur, le vendeur peut demander la résolution de la vente.",
+     "sources": [
+      "C8"
+     ],
+     "quote": "En cas de défaillance de l'Acquéreur non imputable au Vendeur, le Vendeur pourra demander la résolution de la vente conformément à l'article 1654 du Code civil.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — RESOLUTION DE LA VENTE ET CLAUSE PENALE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Une clause pénale conventionnelle est prévue en cas de manquement.",
+     "sources": [
+      "C8"
+     ],
+     "quote": "Conformément à l'article 1231-5 du Code civil, en cas de manquement, chaque partie pourra réclamer à l'autre la pénalité conventionnelle convenue ; le juge pourra, conformément au même article, modérer ou augmenter la pénalité convenue.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 8 — RESOLUTION DE LA VENTE ET CLAUSE PENALE"
+     ],
+     "repair": null
+    },
+    {
+     "text": "En cas de lésion de plus des sept douzièmes, le vendeur peut demander la résiliation de la vente.",
+     "sources": [
+      "C10"
+     ],
+     "quote": "En cas de lésion de plus des sept douzièmes, le Vendeur pourra demander la rescision de la vente conformément à l'article 1674 du Code civil, nonobstant toute renonciation expresse dans le contrat.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 10 — RESCISION POUR LESION"
+     ],
+     "repair": null
+    },
+    {
+     "text": "Les frais et actes seront supportés par l’acquéreur.",
+     "sources": [
+      "C11"
+     ],
+     "quote": "Les frais et actes seront supportés par l'Acquéreur suivant l'usage français. Les charges courantes seront supportées par l'Acquéreur à compter de la date de signature de l'acte authentique.",
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 11 — NOTAIRE, FRAIS ET CHARGES"
+     ],
+     "repair": null
+    }
+   ]
+  }
+ ],
+ "risk_chips": [
+  {
+   "label": "Condition suspensive d'obtention de prêt",
+   "level": "high",
+   "deadline": "15 ans",
+   "sources": [
+    "C9"
+   ],
+   "basis": "Clause 9",
+   "basis_refs": [
+    "Contrat · art. Clause 9 — CONDITION SUSPENSIVE D'OBTENTION DE PRET"
+   ]
+  },
+  {
+   "label": "Clause pénale conventionnelle",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "C8"
+   ],
+   "basis": "Clause 8",
+   "basis_refs": [
+    "Contrat · art. Clause 8 — RESOLUTION DE LA VENTE ET CLAUSE PENALE"
+   ]
+  },
+  {
+   "label": "Garantie des vices cachés",
+   "level": "high",
+   "deadline": "2 ans",
+   "sources": [
+    "C6"
+   ],
+   "basis": "Clause 6",
+   "basis_refs": [
+    "Contrat · art. Clause 6 — GARANTIE DES VICES CACHES"
+   ]
+  },
+  {
+   "label": "Suspension du paiement",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C7"
+   ],
+   "basis": "Clause 7",
+   "basis_refs": [
+    "Contrat · art. Clause 7 — SUSPENSION DU PAIEMENT DU PRIX"
+   ]
+  },
+  {
+   "label": "Résolution de la vente",
+   "level": "high",
+   "deadline": null,
+   "sources": [
+    "C8"
+   ],
+   "basis": "Clause 8",
+   "basis_refs": [
+    "Contrat · art. Clause 8 — RESOLUTION DE LA VENTE ET CLAUSE PENALE"
+   ]
+  },
+  {
+   "label": "Résiliation pour lésion",
+   "level": "medium",
+   "deadline": null,
+   "sources": [
+    "C10"
+   ],
+   "basis": "Clause 10",
+   "basis_refs": [
+    "Contrat · art. Clause 10 — RESCISION POUR LESION"
+   ]
+  }
+ ],
+ "overview_flowchart": {
+  "nodes": [
+   {
+    "id": "A",
+    "label": "Signature",
+    "role": "action"
+   },
+   {
+    "id": "B",
+    "label": "Condition suspensive",
+    "role": "action"
+   },
+   {
+    "id": "C",
+    "label": "Vente",
+    "role": "outcome"
+   },
+   {
+    "id": "D",
+    "label": "Suspension paiement",
+    "role": "action"
+   },
+   {
+    "id": "E",
+    "label": "Résolution",
+    "role": "outcome"
+   },
+   {
+    "id": "F",
+    "label": "Caduque",
+    "role": "outcome"
+   }
+  ],
+  "edges": [
+   {
+    "from": "A",
+    "to": "B",
+    "label": ""
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": "satisfait"
+   },
+   {
+    "from": "B",
+    "to": "F",
+    "label": "non satisfait"
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": ""
+   },
+   {
+    "from": "C",
+    "to": "E",
+    "label": "défaillance"
+   }
+  ]
+ },
+ "visuals": [
+  {
+   "type": "risk_matrix",
+   "anchor": 8,
+   "priority": 1,
+   "why": "exposition des risques clés du contrat",
+   "spec": {
+    "risks": [
+     {
+      "concept": "Condition suspensive d'obtention de prêt",
+      "level": "high",
+      "description": "La promesse dépend de l’obtention d’un prêt de 400 000 € d’une durée minimale de 15 ans.",
+      "deadline": "15 ans"
+     },
+     {
+      "concept": "Clause pénale conventionnelle",
+      "level": "high",
+      "description": "En cas de manquement, une pénalité conventionnelle est prévue.",
+      "deadline": null
+     },
+     {
+      "concept": "Garantie des vices cachés",
+      "level": "high",
+      "description": "Le vendeur garantit les vices cachés, action à intenter dans 2 ans.",
+      "deadline": "2 ans"
+     },
+     {
+      "concept": "Suspension du paiement",
+      "level": "medium",
+      "description": "Le paiement peut être suspendu en cas de trouble de droit ou d'action possessoire.",
+      "deadline": null
+     },
+     {
+      "concept": "Résolution de la vente",
+      "level": "high",
+      "description": "Le vendeur peut demander la résolution en cas de défaillance de l’acquéreur.",
+      "deadline": null
+     },
+     {
+      "concept": "Résiliation pour lésion",
+      "level": "medium",
+      "description": "Le vendeur peut demander la résiliation si lésion > 1/7.",
+      "deadline": null
+     }
+    ]
+   }
+  }
+ ],
+ "citations": [
+  {
+   "code": "Code civil",
+   "article": "1582",
+   "exact_quote_from_context": "La vente est une convention par laquelle l'un s'oblige à livrer une chose, et l'autre à la payer.",
+   "_span": "L1"
+  },
+  {
+   "code": "Code civil",
+   "article": "1602",
+   "exact_quote_from_context": "Le Vendeur est tenu d'expliquer clairement ce à quoi il s'oblige.",
+   "_span": "L5"
+  }
+ ],
+ "grounding": {
+  "claims_total": 26,
+  "claims_supported": 26,
+  "claims_unsupported": 0,
+  "claims_unsourced": 0,
+  "claims_rebound_clause": 0,
+  "claims_rebound_law": 0,
+  "claims_downgraded": 0,
+  "score": 1.0
+ },
+ "_lang": "fr",
+ "number_warnings": [],
+ "retrieved_articles": [
+  {
+   "code": "Code civil",
+   "article": "1582",
+   "text": "La vente est une convention par laquelle l'un s'oblige à livrer une chose, et l'autre à la payer.\n \n \nElle peut être faite par acte authentique ou sous seing privé.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1599",
+   "text": "La vente de la chose d'autrui est nulle : elle peut donner lieu à des dommages-intérêts lorsque l'acheteur a\nignoré que la chose fût à autrui.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1593",
+   "text": "Les frais d'actes et autres accessoires à la vente sont à la charge de l'acheteur.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1583",
+   "text": "Elle est parfaite entre les parties, et la propriété est acquise de droit à l'acheteur à l'égard du vendeur, dès\nqu'on est convenu de la chose et du prix, quoique la chose n'ait pas encore été livrée ni le prix payé.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1602",
+   "text": "Le vendeur est tenu d'expliquer clairement ce à quoi il s'oblige.\n \n \nTout pacte obscur ou ambigu s'interprète contre le vendeur.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "686",
+   "text": "Il est permis aux propriétaires d'établir sur leurs propriétés, ou en faveur de leurs propriétés, telles servitudes\nque bon leur semble, pourvu néanmoins que les services établis ne soient imposés ni à la personne, ni\nen faveur de la personne, mais seulement à un fonds et pour un fonds, et pourvu que ces services n'aient\nd'ailleurs rien de contraire à l'ordre public.\n \n \nL'usage et l'étendue des servitudes ainsi établies se règlent par le titre qui les constitue ; à défaut de titre, par\nles règles ci-après.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "705",
+   "text": "Toute servitude est éteinte lorsque le fonds à qui elle est due, et celui qui la doit, sont réunis dans la même\nmain.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1626",
+   "text": "Quoique lors de la vente il n'ait été fait aucune stipulation sur la garantie, le vendeur est obligé de droit\nà garantir l'acquéreur de l'éviction qu'il souffre dans la totalité ou partie de l'objet vendu, ou des charges\nprétendues sur cet objet, et non déclarées lors de la vente.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1630",
+   "text": "Lorsque la garantie a été promise, ou qu'il n'a rien été stipulé à ce sujet, si l'acquéreur est évincé, il a droit de\ndemander contre le vendeur :\n \n \n1° La restitution du prix ;\n \n \n2° Celle des fruits, lorsqu'il est obligé de les rendre au propriétaire qui l'évince ;\n \n \n3° Les frais faits sur la demande en garantie de l'acheteur, et ceux faits par le demandeur originaire ;\n \n \n4° Enfin les dommages et intérêts, ainsi que les frais et loyaux coûts du contrat.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1631",
+   "text": "Lorsqu'à l'époque de l'éviction, la chose vendue se trouve diminuée de valeur, ou considérablement\ndétériorée, soit par la négligence de l'acheteur, soit par des accidents de force majeure, le vendeur n'en est\npas moins tenu de restituer la totalité du prix.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1628",
+   "text": "Quoiqu'il soit dit que le vendeur ne sera soumis à aucune garantie, il demeure cependant tenu de celle qui\nrésulte d'un fait qui lui est personnel : toute convention contraire est nulle.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1641",
+   "text": "Le vendeur est tenu de la garantie à raison des défauts cachés de la chose vendue qui la rendent impropre à\nl'usage auquel on la destine, ou qui diminuent tellement cet usage que l'acheteur ne l'aurait pas acquise, ou\nn'en aurait donné qu'un moindre prix, s'il les avait connus.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1642",
+   "text": "Le vendeur n'est pas tenu des vices apparents et dont l'acheteur a pu se convaincre lui-même.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1643",
+   "text": "Il est tenu des vices cachés, quand même il ne les aurait pas connus, à moins que, dans ce cas, il n'ait stipulé\nqu'il ne sera obligé à aucune garantie.",
+   "score": 1.0,
+   "source": "cite_contrat"
+  },
+  {
+   "code": "Code civil",
+   "article": "1225",
+   "text": "La clause résolutoire précise les engagements dont l'inexécution entraînera la résolution du contrat.\n \n \nLa résolution est subordonnée à une mise en demeure infructueuse, s'il n'a pas été convenu que celle-\nci résulterait du seul fait de l'inexécution. La mise en demeure ne produit effet que si elle mentionne\nexpressément la clause résolutoire.",
+   "chunk_text": "La clause résolutoire précise les engagements dont l'inexécution entraînera la résolution du contrat.\n \n \nLa résolution est subordonnée à une mise en demeure infructueuse, s'il n'a pas été convenu que celle-\nci résulterait du seul fait de l'inexécution. La mise en demeure ne produit effet que si elle mentionne\nexpressément la clause résolutoire.",
+   "chunk_idx": 0,
+   "score": 0.7057770477650473,
+   "source": "concept"
+  },
+  {
+   "code": "Code civil",
+   "article": "1219",
+   "text": "Une partie peut refuser d'exécuter son obligation, alors même que celle-ci est exigible, si l'autre n'exécute pas\nla sienne et si cette inexécution est suffisamment grave.",
+   "chunk_text": "Une partie peut refuser d'exécuter son obligation, alors même que celle-ci est exigible, si l'autre n'exécute pas\nla sienne et si cette inexécution est suffisamment grave.",
+   "chunk_idx": 0,
+   "score": 0.6683570260907119,
+   "source": "concept"
+  },
+  {
+   "code": "Code civil",
+   "article": "1224",
+   "text": "La résolution résulte soit de l'application d'une clause résolutoire soit, en cas d'inexécution suffisamment\ngrave, d'une notification du créancier au débiteur ou d'une décision de justice.",
+   "chunk_text": "La résolution résulte soit de l'application d'une clause résolutoire soit, en cas d'inexécution suffisamment\ngrave, d'une notification du créancier au débiteur ou d'une décision de justice.",
+   "chunk_idx": 0,
+   "score": 0.6445740508354421,
+   "source": "concept"
+  },
+  {
+   "code": "Code civil",
+   "article": "1226",
+   "text": "Le créancier peut, à ses risques et périls, résoudre le contrat par voie de notification. Sauf urgence, il\ndoit préalablement mettre en demeure le débiteur défaillant de satisfaire à son engagement dans un délai\nraisonnable.\n \n \nLa mise en demeure mentionne expressément qu'à défaut pour le débiteur de satisfaire à son obligation, le\ncréancier sera en droit de résoudre le contrat.\n \n \nLorsque l'inexécution persiste, le créancier notifie au débiteur la résolution du contrat et les raisons qui la\nmotivent.\n \n \nLe débiteur peut à tout moment saisir le juge pour contester la résolution. Le créancier doit alors prouver la\ngravité de l'inexécution.",
+   "chunk_text": "Le créancier peut, à ses risques et périls, résoudre le contrat par voie de notification. Sauf urgence, il\ndoit préalablement mettre en demeure le débiteur défaillant de satisfaire à son engagement dans un délai\nraisonnable.\n \n \nLa mise en demeure mentionne expressément qu'à défaut pour le débiteur de satisfaire à son obligation, le\ncréancier sera en droit de résoudre le contrat.\n \n \nLorsque l'inexécution persiste, le créancier notifie au débiteur la résolution du contrat et les raisons qui la\nmotivent.\n \n \nLe débiteur peut à tout moment saisir le juge pour contester la résolution. Le créancier doit alors prouver la\ngravité de l'inexécution.",
+   "chunk_idx": 0,
+   "score": 0.564925437500206,
+   "source": "concept"
+  },
+  {
+   "code": "Code civil",
+   "article": "1220",
+   "text": "Une partie peut suspendre l'exécution de son obligation dès lors qu'il est manifeste que son cocontractant ne\ns'exécutera pas à l'échéance et que les conséquences de cette inexécution sont suffisamment graves pour elle.\nCette suspension doit être notifiée dans les meilleurs délais.\nSous-",
+   "chunk_text": "Une partie peut suspendre l'exécution de son obligation dès lors qu'il est manifeste que son cocontractant ne\ns'exécutera pas à l'échéance et que les conséquences de cette inexécution sont suffisamment graves pour elle.\nCette suspension doit être notifiée dans les meilleurs délais.\nSous-",
+   "chunk_idx": 0,
+   "score": 0.5513920965803416,
+   "source": "concept"
+  }
+ ],
+ "firewall_valid": true
+}

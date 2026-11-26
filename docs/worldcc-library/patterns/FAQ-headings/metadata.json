@@ -1,0 +1,36 @@
+{
+  "kind": "patterns",
+  "slug": "FAQ-headings",
+  "title": "FAQ-style headings",
+  "url": "https://contract-design.worldcc.foundation/FAQ-headings?",
+  "families": [
+    "tone-of-voice"
+  ],
+  "images": [
+    {
+      "file": "01-20221026125933-blobid1666789169712.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026125933-blobid1666789169712.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20190220123220-juro-faq.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190220123220-juro_FAQ.png",
+      "alt": "",
+      "example": "2",
+      "title": "Telstra dealership agreement",
+      "description": "Telstra's dealership agreement features clause headings framed as questions. Telstra contract re-design finalist in Clear Communication Award Used with permission. Courtesy of Verity White.",
+      "source": "Telstra",
+      "rights": "© 2019 Telstra Corporation Limited."
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library",
+    "https://juro.com/policy.html",
+    "https://www.linkedin.com/pulse/telstra-contract-re-design-finalist-clear-awards-verity-white/"
+  ]
+}

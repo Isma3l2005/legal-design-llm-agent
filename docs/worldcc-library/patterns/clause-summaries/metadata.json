@@ -1,0 +1,37 @@
+{
+  "kind": "patterns",
+  "slug": "clause-summaries",
+  "title": "Clause summaries",
+  "url": "https://contract-design.worldcc.foundation/clause-summaries?",
+  "families": [
+    "explainers",
+    "layering",
+    "layout",
+    "summarizing"
+  ],
+  "images": [
+    {
+      "file": "01-20221026114749-blobid1666784865840.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026114749-blobid1666784865840.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20190220110721-summaries-buzz.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190220110721-summaries_buzz.png",
+      "alt": "",
+      "example": "2",
+      "title": "Shell Marine Lubricants Terms & Conditions",
+      "description": "Each sub-clause of this document is briefly summarized in plain language. Shell Marine Lubricants Terms & Conditions Design: Rob Waller",
+      "source": "Shell",
+      "rights": "© 2018 Royal Dutch Shell plc. Used with permission."
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library"
+  ]
+}

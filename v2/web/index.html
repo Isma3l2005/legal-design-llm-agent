@@ -1,0 +1,2707 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Legal Design v2 · Espace Juridique</title>
+  <style>
+    :root {
+      --canvas: #F3F5F8;
+      --surface: #FFFFFF;
+      --surface-subtle: #F8FAFC;
+      --surface-hover: #F1F5F9;
+      --ink: #0F172A;
+      --ink-muted: #475569;
+      --ink-soft: #64748B;
+      --accent: #0F172A;
+      --accent-hover: #1E293B;
+      --link: #1D4ED8;
+      --link-bg: #EFF6FF;
+      --link-bd: #BFDBFE;
+      --green: #15803D;
+      --green-bg: #F0FDF4;
+      --green-bd: #BBF7D0;
+      --amber: #B45309;
+      --amber-bg: #FFFBEB;
+      --amber-bd: #FDE68A;
+      --red: #B91C1C;
+      --red-bg: #FEF2F2;
+      --red-bd: #FECACA;
+      --border: #DDE2EA;
+      --border-strong: #CBD3DF;
+      --divider: #CFD6E0;
+      --mark: #FEF08A;
+      --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.03);
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      --font-serif: "Charter", "Iowan Old Style", Georgia, serif;
+      --font-mono: "SF Mono", "Menlo", "Monaco", Consolas, monospace;
+      --r: 8px;
+      --r-sm: 6px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    button, input, select, textarea { font-family: inherit; }
+
+    /* ── Header Bar ─────────────────────────────────────────────────────── */
+    .topbar {
+      flex: 0 0 auto;
+      min-height: 54px;
+      padding: 8px 18px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      z-index: 20;
+    }
+
+    .topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+      flex: 1 1 420px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 13.5px;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .brand-mark {
+      width: 22px;
+      height: 22px;
+      border-radius: 5px;
+      background: var(--accent);
+      color: #FFFFFF;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 13px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .sep { color: var(--border-strong); user-select: none; }
+
+    .select-clean {
+      appearance: auto;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: var(--r-sm);
+      padding: 5px 9px;
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .select-clean:hover { border-color: #94A3B8; background: var(--surface-subtle); }
+    .sample-select { max-width: 270px; text-overflow: ellipsis; }
+
+    .meta-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      color: var(--ink-muted);
+      border-radius: var(--r-sm);
+      padding: 3px 8px;
+      font-size: 11.5px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .meta-tag-mono {
+      font-family: var(--font-mono);
+      font-weight: 500;
+      color: var(--ink-soft);
+      font-size: 11px;
+    }
+
+    .health-pill {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 11.5px;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background 0.12s ease, border-color 0.12s ease;
+    }
+    .health-pill:hover { background: var(--surface-hover); border-color: #94A3B8; }
+    .health-pill.is-warn { border-color: var(--amber-bd); background: var(--amber-bg); color: var(--amber); }
+    .health-pill.is-danger { border-color: var(--red-bd); background: var(--red-bg); color: var(--red); }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+    .dot-green { background: var(--green); }
+    .dot-amber { background: var(--amber); }
+    .dot-red { background: var(--red); }
+
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* ── Visible Buttons ────────────────────────────────────────────────── */
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: var(--r-sm);
+      padding: 5px 11px;
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+    }
+    .btn:hover { background: var(--surface-hover); border-color: #94A3B8; }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    .btn-sm {
+      padding: 3px 9px;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+
+    .btn-edit {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-subtle);
+      color: #1E293B;
+      border-radius: var(--r-sm);
+      padding: 3px 9px;
+      font-size: 11.5px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+    }
+    .btn-edit:hover {
+      background: #E2E8F0;
+      border-color: #64748B;
+      color: var(--ink);
+    }
+
+    /* ── Split Workspace ────────────────────────────────────────────────── */
+    .workspace {
+      flex: 1 1 auto;
+      display: flex;
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .pane {
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      overflow: hidden;
+      background: var(--canvas);
+    }
+
+    .pane-left {
+      width: 42%;
+      border-right: 1px solid var(--border);
+    }
+
+    .pane-right {
+      width: 58%;
+    }
+
+    .pane-header {
+      flex: 0 0 auto;
+      height: 44px;
+      padding: 0 18px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface);
+    }
+
+    .tabs {
+      display: flex;
+      align-items: stretch;
+      height: 100%;
+      gap: 16px;
+    }
+
+    .tab {
+      appearance: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      background: transparent;
+      color: var(--ink-soft);
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 0 2px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.12s ease, border-color 0.12s ease;
+    }
+    .tab:hover { color: var(--ink); }
+    .tab.is-active {
+      color: var(--ink);
+      font-weight: 600;
+      border-bottom-color: var(--accent);
+    }
+
+    .pane-scroll {
+      flex: 1 1 auto;
+      overflow-y: auto;
+      padding: 18px 20px 56px;
+      scroll-behavior: smooth;
+    }
+
+    /* ── Section & Chapter Delimiters ───────────────────────────────────── */
+    .section-divider {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 26px 0 12px;
+    }
+
+    .section-divider-title {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #334155;
+      white-space: nowrap;
+    }
+
+    .section-divider-line {
+      flex: 1 1 auto;
+      height: 1px;
+      background: var(--divider);
+    }
+
+    .section-divider-count {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 1px 9px;
+      white-space: nowrap;
+    }
+
+    .chapter-divider {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 18px 0 10px;
+    }
+
+    .chapter-divider-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: #334155;
+      white-space: nowrap;
+    }
+
+    .chapter-divider-line {
+      flex: 1 1 auto;
+      height: 1px;
+      background: #DCE2EA;
+    }
+
+    /* ── Left Pane: Source Contract Modular Cards ───────────────────────── */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      box-shadow: var(--shadow-card);
+    }
+
+    .masthead-card {
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    .masthead-kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--ink-soft);
+      margin-bottom: 10px;
+    }
+
+    .parties-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+    }
+
+    .party-box {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--r-sm);
+      padding: 10px 12px;
+    }
+
+    .party-role {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-soft);
+    }
+    .party-name { font-size: 13.5px; font-weight: 600; color: var(--ink); margin-top: 2px; }
+    .party-dom { font-size: 12px; color: var(--ink-muted); margin-top: 1px; }
+
+    .masthead-law {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .masthead-law strong { color: var(--ink); font-weight: 600; }
+
+    .clause-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      box-shadow: var(--shadow-card);
+      padding: 14px 16px;
+      margin-bottom: 10px;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .clause-card.is-active {
+      background: #FFFDF7;
+      border-color: #F59E0B;
+      box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.14);
+    }
+    .clause-card.is-unbound-hl {
+      background: #FFF9F9;
+      border-color: var(--red-bd);
+      box-shadow: 0 0 0 2px rgba(185, 28, 28, 0.10);
+    }
+
+    .clause-verify-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 6px 10px;
+      margin-bottom: 10px;
+      border-radius: var(--r-sm);
+      font-size: 11.5px;
+      font-weight: 600;
+      border: 1px solid var(--amber-bd);
+      background: var(--amber-bg);
+      color: var(--amber);
+    }
+    .clause-verify-banner.is-verified {
+      border-color: var(--green-bd);
+      background: var(--green-bg);
+      color: var(--green);
+    }
+
+    .clause-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #EEF1F5;
+    }
+    .clause-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+    .clause-num-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: #1E293B;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      padding: 1px 6px;
+      flex-shrink: 0;
+    }
+    .clause-title {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink);
+      margin: 0;
+    }
+    .clause-meta-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .clause-page-badge {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 1px 6px;
+    }
+    .clause-id-mono {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-soft);
+    }
+    .clause-text {
+      font-family: var(--font-serif);
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: var(--ink-muted);
+      white-space: pre-wrap;
+      margin: 0;
+    }
+
+    mark.quote-hl {
+      background: var(--mark);
+      color: var(--ink);
+      padding: 1px 2px;
+      border-radius: 2px;
+    }
+
+    /* ── Left Pane: Original File & Fedlex Search ───────────────────────── */
+    .subpanel-fill {
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+    .toolbar {
+      flex: 0 0 auto;
+      padding: 8px 18px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+    .toolbar-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+    .toolbar-name {
+      font-weight: 600;
+      color: var(--ink);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .iframe-fill {
+      flex: 1 1 auto;
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+      background: #E2E8F0;
+    }
+    .source-pre-wrap {
+      padding: 16px;
+    }
+    .source-pre {
+      margin: 0;
+      padding: 18px 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 1.65;
+      color: var(--ink);
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .source-binary-card {
+      margin: 20px;
+      padding: 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .fedlex-search-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      padding: 14px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-card);
+    }
+    .search-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .input-clean {
+      width: 100%;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      border-radius: var(--r-sm);
+      padding: 7px 10px;
+      font-size: 13px;
+      color: var(--ink);
+    }
+    .input-clean:focus { outline: none; border-color: var(--accent); }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-top: 8px;
+    }
+    .filter-label {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      margin-right: 2px;
+    }
+    .chip {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-muted);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 11.5px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.12s ease, border-color 0.12s ease;
+    }
+    .chip:hover { border-color: #64748B; background: var(--surface-hover); color: var(--ink); }
+    .chip.is-active { background: var(--accent); color: #FFFFFF; border-color: var(--accent); font-weight: 600; }
+    .chip.is-suggestion {
+      background: var(--surface-subtle);
+      border-style: dashed;
+      color: #334155;
+    }
+    .chip.is-suggestion:hover {
+      border-style: solid;
+      background: var(--link-bg);
+      border-color: var(--link-bd);
+      color: var(--link);
+    }
+
+    .fedlex-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      padding: 13px 15px;
+      margin-bottom: 10px;
+      box-shadow: var(--shadow-card);
+    }
+    .fedlex-row-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .fedlex-label { font-weight: 700; font-size: 13.5px; color: var(--link); }
+    .fedlex-meta { font-family: var(--font-mono); font-size: 11px; color: var(--ink-soft); }
+    .fedlex-heading { font-weight: 600; font-size: 12.5px; color: var(--ink); margin-bottom: 4px; }
+    .fedlex-snippet { font-family: var(--font-serif); font-size: 13px; color: var(--ink-muted); margin: 4px 0 10px; line-height: 1.55; }
+
+    /* ── Right Pane: Modular Brief ──────────────────────────────────────── */
+    .brief-wrap {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .draft-notice {
+      padding: 12px 15px;
+      margin-bottom: 16px;
+      background: var(--amber-bg);
+      border: 1px solid var(--amber-bd);
+      border-radius: var(--r);
+      font-size: 12.5px;
+      color: var(--amber);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .exec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      box-shadow: var(--shadow-card);
+      padding: 20px 22px;
+    }
+    .brief-title {
+      font-family: var(--font-serif);
+      font-size: 21px;
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      margin: 0 0 8px;
+    }
+    .brief-question {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      margin: 0 0 16px;
+      padding-left: 12px;
+      border-left: 2px solid var(--border-strong);
+    }
+    .exec-divider {
+      height: 1px;
+      background: var(--border);
+      margin: 0 0 14px;
+    }
+    .exec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--ink-soft);
+    }
+    .exec-body {
+      font-family: var(--font-serif);
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    /* Inline Editor */
+    .inline-editor {
+      margin-top: 8px;
+      padding: 12px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--r-sm);
+      background: var(--surface-subtle);
+    }
+    .inline-editor textarea {
+      width: 100%;
+      min-height: 86px;
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      padding: 8px 10px;
+      font-family: var(--font-serif);
+      font-size: 14px;
+      line-height: 1.5;
+      background: var(--surface);
+      color: var(--ink);
+      resize: vertical;
+    }
+    .inline-editor textarea:focus { outline: none; border-color: var(--accent); }
+    .inline-editor-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 8px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+    .inline-reviewer {
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      padding: 4px 8px;
+      font-size: 12px;
+      width: 170px;
+      background: var(--surface);
+      color: var(--ink);
+    }
+
+    /* Key Figures 4-card Modular Grid + Time Strip */
+    .figures-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(168px, 1fr));
+      gap: 10px;
+    }
+    .figure-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      box-shadow: var(--shadow-card);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .figure-val {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+      margin-top: 4px;
+    }
+    .figure-sub { font-size: 12px; color: var(--ink-muted); margin-top: 3px; }
+
+    .time-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .time-chip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r-sm);
+      padding: 8px 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      box-shadow: var(--shadow-card);
+    }
+    .time-val { font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
+    .time-val.is-open { color: var(--amber); }
+
+    /* Decision Gates */
+    .gates-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .gate-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      box-shadow: var(--shadow-card);
+      padding: 15px 17px;
+    }
+    .gate-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .gate-title { font-weight: 700; font-size: 14px; color: var(--ink); margin: 0; }
+    .gate-q { font-family: var(--font-serif); font-style: italic; font-size: 13.5px; color: var(--ink-muted); margin: 5px 0 10px; }
+    .gate-branches {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      font-size: 12.5px;
+    }
+    @media (max-width: 720px) { .gate-branches { grid-template-columns: 1fr; } }
+    .branch-box {
+      padding: 9px 11px;
+      border-radius: var(--r-sm);
+      border: 1px solid var(--border);
+      color: var(--ink-muted);
+    }
+    .branch-yes { background: #F4FBF6; border-color: #CCEBD6; }
+    .branch-no { background: #FAFAFC; border-color: #E2E6EF; }
+    .branch-tag {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+    .gate-footer {
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px solid #EEF1F5;
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    /* Obligations Matrix Card */
+    .matrix-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+    .obligations-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    .obligations-table th {
+      text-align: left;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-soft);
+      background: var(--surface-subtle);
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .obligations-table td {
+      padding: 12px;
+      border-bottom: 1px solid #EEF1F5;
+      vertical-align: top;
+    }
+    .obligations-table tr:last-child td { border-bottom: none; }
+
+    .actor-badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 11.5px;
+      font-weight: 600;
+      background: #F1F5F9;
+      border: 1px solid var(--border);
+      color: var(--ink);
+    }
+    .actor-badge.is-mandant {
+      background: var(--link-bg);
+      border-color: var(--link-bd);
+      color: var(--link);
+    }
+    .ob-head-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .ob-topic { font-weight: 600; color: var(--ink); }
+    .ob-action { font-family: var(--font-serif); font-size: 13.5px; color: var(--ink-muted); }
+    .ob-remedy { font-size: 12px; color: var(--ink-soft); margin-top: 4px; }
+
+    /* Risks 2-Column Modular Grid */
+    .risks-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    @media (max-width: 820px) { .risks-grid { grid-template-columns: 1fr; } }
+
+    .risk-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--amber);
+      border-radius: var(--r);
+      box-shadow: var(--shadow-card);
+      padding: 13px 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .risk-card.sev-high { border-top-color: var(--red); }
+    .risk-card.sev-low { border-top-color: var(--green); }
+
+    .risk-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .sev-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--amber);
+      background: var(--amber-bg);
+      border: 1px solid var(--amber-bd);
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+    .risk-card.sev-high .sev-badge {
+      color: var(--red);
+      background: var(--red-bg);
+      border-color: var(--red-bd);
+    }
+    .risk-card.sev-low .sev-badge {
+      color: var(--green);
+      background: var(--green-bg);
+      border-color: var(--green-bd);
+    }
+    .risk-label { font-weight: 700; font-size: 13.5px; color: var(--ink); }
+    .risk-detail { font-family: var(--font-serif); font-size: 13.5px; color: var(--ink-muted); margin: 0; line-height: 1.55; }
+    .risk-deadline { font-size: 11.5px; color: var(--ink-soft); margin-top: 2px; }
+
+    /* Clause-by-Clause Modular Section Cards */
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      box-shadow: var(--shadow-card);
+      padding: 15px 17px;
+      margin-bottom: 10px;
+    }
+    .section-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .section-num-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+    .section-num {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: #334155;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      padding: 1px 6px;
+      flex-shrink: 0;
+    }
+    .section-title { font-size: 14px; font-weight: 700; color: var(--ink); margin: 0; }
+    .section-summary { font-family: var(--font-serif); font-size: 14px; line-height: 1.6; color: var(--ink-muted); margin: 0 0 8px; }
+    .key-points { margin: 0 0 10px; padding-left: 18px; font-size: 12.5px; color: var(--ink-muted); }
+    .key-points li { margin-bottom: 3px; }
+    .section-card-foot {
+      padding-top: 9px;
+      border-top: 1px solid #EEF1F5;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    /* Pills & Verification Tags */
+    .pill-row {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+    }
+    .pill {
+      appearance: none;
+      border-radius: 5px;
+      padding: 2px 7px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: background 0.12s ease, border-color 0.12s ease;
+    }
+    .pill-clause {
+      border: 1px solid var(--border-strong);
+      background: var(--surface-subtle);
+      color: #1E293B;
+    }
+    .pill-clause:hover { border-color: #60A5FA; background: var(--link-bg); color: var(--link); }
+    .pill-clause.is-unbound { border-color: var(--amber-bd); background: var(--amber-bg); color: var(--amber); }
+
+    .pill-statute {
+      border: 1px solid var(--link-bd);
+      background: var(--link-bg);
+      color: var(--link);
+    }
+    .pill-statute:hover { border-color: var(--link); background: #DBEAFE; }
+    .pill-statute.is-unverified {
+      border: 1px dashed #F59E0B;
+      background: var(--amber-bg);
+      color: var(--amber);
+    }
+
+    .tag-warn {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--red);
+      background: var(--red-bg);
+      border: 1px solid var(--red-bd);
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+    .tag-open {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--amber);
+      background: var(--amber-bg);
+      border: 1px solid var(--amber-bd);
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+
+    /* Unresolved Notes & Verified Statute Index Cards */
+    .notice-amber {
+      background: var(--amber-bg);
+      border: 1px solid var(--amber-bd);
+      border-radius: var(--r);
+      padding: 13px 16px;
+      margin-bottom: 10px;
+      font-size: 13px;
+      color: var(--amber);
+    }
+    .notice-amber ul { margin: 6px 0 0; padding-left: 18px; }
+    .notice-amber li { margin-bottom: 3px; }
+
+    .statute-index-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      box-shadow: var(--shadow-card);
+      padding: 14px 16px;
+    }
+
+    /* ── Slide-Over Drawers & Analyze Modal ─────────────────────────────── */
+    .backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.30);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.15s ease;
+      z-index: 40;
+    }
+    .backdrop.is-open { opacity: 1; pointer-events: auto; }
+
+    .drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: 490px;
+      max-width: 94vw;
+      height: 100%;
+      background: var(--canvas);
+      border-left: 1px solid var(--border);
+      box-shadow: -8px 0 28px rgba(15, 23, 42, 0.10);
+      transform: translateX(100%);
+      transition: transform 0.18s ease;
+      z-index: 50;
+      display: flex;
+      flex-direction: column;
+    }
+    .drawer.is-open { transform: translateX(0); }
+
+    .drawer-head {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .drawer-title { margin: 0; font-size: 14.5px; font-weight: 700; color: var(--ink); }
+    .drawer-close {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      width: 28px;
+      height: 28px;
+      border-radius: var(--r-sm);
+      font-size: 18px;
+      line-height: 1;
+      color: var(--ink-muted);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .drawer-close:hover { background: var(--surface-hover); color: var(--ink); }
+    .drawer-body { flex: 1 1 auto; overflow-y: auto; padding: 18px; }
+
+    .statute-full-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      padding: 16px;
+    }
+    .statute-meta-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .statute-body-text {
+      font-family: var(--font-serif);
+      font-size: 14px;
+      line-height: 1.65;
+      color: var(--ink);
+      white-space: pre-wrap;
+      margin-bottom: 16px;
+    }
+
+    .audit-meta {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      padding: 10px 14px;
+      font-size: 12px;
+      margin-bottom: 18px;
+    }
+    .audit-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 5px 0;
+      border-bottom: 1px solid #EEF1F5;
+    }
+    .audit-row:last-child { border-bottom: none; }
+
+    .audit-entry {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      font-size: 12px;
+    }
+    .diff-old {
+      background: var(--red-bg);
+      color: var(--red);
+      padding: 6px 9px;
+      border-radius: 4px;
+      text-decoration: line-through;
+      margin-top: 6px;
+      font-family: var(--font-serif);
+    }
+    .diff-new {
+      background: var(--green-bg);
+      color: var(--green);
+      padding: 6px 9px;
+      border-radius: 4px;
+      margin-top: 4px;
+      font-family: var(--font-serif);
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.38);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 60;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.15s ease;
+    }
+    .modal-backdrop.is-open { opacity: 1; pointer-events: auto; }
+    .modal-dialog {
+      width: 590px;
+      max-width: 100%;
+      max-height: 90vh;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      box-shadow: 0 18px 44px rgba(15, 23, 42, 0.16);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .modal-body {
+      padding: 18px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .modal-footer {
+      padding: 12px 18px;
+      border-top: 1px solid var(--border);
+      background: var(--surface-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .dropzone {
+      border: 1.5px dashed var(--border-strong);
+      border-radius: var(--r);
+      background: var(--surface-subtle);
+      padding: 18px 14px;
+      text-align: center;
+      cursor: pointer;
+    }
+    .dropzone.is-dragover, .dropzone:hover, .dropzone:focus {
+      border-color: var(--accent);
+      background: var(--surface-hover);
+      outline: none;
+    }
+
+    .modal-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    @media (max-width: 600px) { .modal-grid { grid-template-columns: 1fr; } }
+
+    .modal-loading {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--link-bg);
+      border: 1px solid var(--link-bd);
+      border-radius: var(--r-sm);
+      padding: 10px 12px;
+      font-size: 12.5px;
+      color: var(--link);
+      font-weight: 600;
+    }
+    .spinner {
+      width: 15px;
+      height: 15px;
+      border: 2px solid rgba(29, 78, 216, 0.25);
+      border-top-color: var(--link);
+      border-radius: 50%;
+      animation: spin 0.75s linear infinite;
+      flex-shrink: 0;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .toast {
+      position: fixed;
+      bottom: 18px;
+      right: 20px;
+      background: var(--accent);
+      color: #FFFFFF;
+      padding: 9px 14px;
+      border-radius: var(--r-sm);
+      font-size: 12.5px;
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 0.15s ease, transform 0.15s ease;
+      z-index: 80;
+    }
+    .toast.is-visible { opacity: 1; transform: translateY(0); }
+    .toast.is-error { background: var(--red); }
+    .toast.is-success { background: var(--green); }
+
+    .empty-state {
+      text-align: center;
+      padding: 26px 16px;
+      color: var(--ink-soft);
+      font-size: 13px;
+    }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <span class="brand"><span class="brand-mark">§</span>Legal Design v2</span>
+      <span class="sep">/</span>
+      <select id="sample-select" class="select-clean sample-select" aria-label="Sélectionner un contrat">
+        <option value="">Chargement…</option>
+      </select>
+      <span id="badge-jurisdiction" class="meta-tag">CH · Fedlex</span>
+      <span id="badge-hash" class="meta-tag meta-tag-mono">SHA-256 · —</span>
+      <button type="button" id="health-summary" class="health-pill" title="Ouvrir le journal d'audit">
+        <span class="dot dot-green"></span>
+        <span id="health-text">—</span>
+      </button>
+    </div>
+
+    <div class="topbar-right">
+      <select id="status-select" class="select-clean" title="Statut de revue juridique">
+        <option value="draft_template">Brouillon modèle</option>
+        <option value="review_ready">Prêt pour revue</option>
+        <option value="lawyer_approved">Approuvé par l'avocat</option>
+      </select>
+      <button id="btn-open-audit" type="button" class="btn">Journal (<span id="audit-count">0</span>)</button>
+      <button id="btn-export-pdf" type="button" class="btn">↓ Exporter PDF</button>
+      <button id="btn-open-analyze" type="button" class="btn btn-primary">+ Analyser un contrat</button>
+    </div>
+  </header>
+
+  <!-- Split Workspace -->
+  <main class="workspace">
+    <!-- Left Pane (42%) -->
+    <section class="pane pane-left" aria-label="Document source et base Fedlex">
+      <div class="pane-header">
+        <div class="tabs" role="tablist">
+          <button id="tab-contract" class="tab is-active" role="tab" aria-selected="true">
+            Contrat source (<span id="clause-count">0</span>)
+          </button>
+          <button id="tab-source" class="tab" role="tab" aria-selected="false">
+            Fichier original
+          </button>
+          <button id="tab-fedlex" class="tab" role="tab" aria-selected="false">
+            Fedlex (CH)
+          </button>
+        </div>
+        <a
+          id="link-open-source"
+          class="btn btn-sm"
+          href="/api/source"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="Ouvrir le fichier original dans une nouvelle fenêtre"
+        >↗ Ouvrir l'original</a>
+      </div>
+
+      <div id="panel-contract" class="pane-scroll">
+        <div id="contract-masthead"></div>
+        <div id="clauses-list"></div>
+      </div>
+
+      <div id="panel-source" class="subpanel-fill hidden">
+        <div class="toolbar">
+          <div class="toolbar-left">
+            <span id="source-file-name" class="toolbar-name">Document source</span>
+            <span id="source-file-badge" class="meta-tag"></span>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px; flex-shrink:0;">
+            <a id="source-link-newtab" class="btn btn-sm" href="/api/source" target="_blank" rel="noopener noreferrer">↗ Nouvelle fenêtre</a>
+            <a id="source-link-download" class="btn btn-sm" href="/api/source?download=1">↓ Télécharger</a>
+          </div>
+        </div>
+        <div id="source-viewer-body" class="subpanel-fill" style="overflow-y:auto;"></div>
+      </div>
+
+      <div id="panel-fedlex" class="pane-scroll hidden">
+        <div class="fedlex-search-card">
+          <form id="fedlex-search-form" class="search-row">
+            <input id="fedlex-input" class="input-clean" type="search" placeholder="Ex. CO 404, LPD 9, peine conventionnelle…" autocomplete="off" />
+            <button type="submit" class="btn btn-primary">Chercher</button>
+          </form>
+
+          <div class="filter-row" id="code-filters">
+            <span class="filter-label">Code :</span>
+            <button type="button" class="chip is-active" data-code="">Tous</button>
+            <button type="button" class="chip" data-code="CO">CO</button>
+            <button type="button" class="chip" data-code="CC">CC</button>
+            <button type="button" class="chip" data-code="LPD">LPD</button>
+            <button type="button" class="chip" data-code="LCD">LCD</button>
+            <button type="button" class="chip" data-code="LSFin">LSFin</button>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-label">Exemples :</span>
+            <button type="button" class="chip is-suggestion" data-q="CO 404">CO 404</button>
+            <button type="button" class="chip is-suggestion" data-q="LPD 9">LPD 9</button>
+            <button type="button" class="chip is-suggestion" data-q="CO 100">CO 100</button>
+            <button type="button" class="chip is-suggestion" data-q="peine conventionnelle">Peine conventionnelle</button>
+            <button type="button" class="chip is-suggestion" data-q="violation sécurité données">Violation LPD</button>
+          </div>
+        </div>
+        <div id="fedlex-results">
+          <div class="empty-state">Recherche instantanée SQLite FTS5 dans 2 844 articles Fedlex (CO, CC, LPD, LCD, LSFin).</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Pane (58%) -->
+    <section class="pane pane-right" aria-label="Synthèse juridique et aperçu PDF">
+      <div class="pane-header">
+        <div class="tabs" role="tablist">
+          <button id="tab-brief" class="tab is-active" role="tab" aria-selected="true">Synthèse éditable</button>
+          <button id="tab-pdf" class="tab" role="tab" aria-selected="false">Aperçu PDF Typst</button>
+        </div>
+        <span id="corpus-version-label" class="meta-tag">Fedlex CH</span>
+      </div>
+
+      <div id="brief-scroll" class="pane-scroll">
+        <div id="brief-root" class="brief-wrap">
+          <div class="empty-state">Chargement du ContractIR…</div>
+        </div>
+      </div>
+
+      <div id="panel-pdf" class="subpanel-fill hidden">
+        <div class="toolbar">
+          <span>Compilation Typst directe (~125 ms) depuis le ContractIR actif et vos révisions</span>
+          <button type="button" id="btn-refresh-pdf" class="btn btn-sm">↻ Actualiser</button>
+        </div>
+        <iframe id="typst-pdf-frame" class="iframe-fill" title="Aperçu PDF Typst"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- Backdrop & Drawers -->
+  <div id="drawer-backdrop" class="backdrop"></div>
+
+  <aside id="statute-drawer" class="drawer" aria-label="Lecteur d'article Fedlex">
+    <div class="drawer-head">
+      <h2 id="statute-drawer-title" class="drawer-title">Article de loi suisse</h2>
+      <button id="btn-close-statute" class="drawer-close" aria-label="Fermer">&times;</button>
+    </div>
+    <div id="statute-drawer-body" class="drawer-body"></div>
+  </aside>
+
+  <aside id="audit-drawer" class="drawer" aria-label="Journal d'audit et des modifications">
+    <div class="drawer-head">
+      <h2 class="drawer-title">Journal d'audit &amp; révisions</h2>
+      <button id="btn-close-audit" class="drawer-close" aria-label="Fermer">&times;</button>
+    </div>
+    <div id="audit-drawer-body" class="drawer-body"></div>
+  </aside>
+
+  <!-- Analyze Contract Modal -->
+  <div id="analyze-modal-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="analyze-modal-title">
+    <div class="modal-dialog">
+      <div class="drawer-head">
+        <h2 id="analyze-modal-title" class="drawer-title">Analyser un contrat</h2>
+        <button id="btn-close-analyze" type="button" class="drawer-close" aria-label="Fermer">&times;</button>
+      </div>
+      <form id="analyze-form">
+        <div class="modal-body">
+          <div id="analyze-dropzone" class="dropzone" tabindex="0" role="button" aria-label="Déposer un fichier contrat">
+            <input id="analyze-file-input" type="file" accept=".pdf,.docx,.txt,.md,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain,text/markdown" class="hidden" />
+            <div style="font-weight:600; font-size:13px;">Déposer un contrat (PDF, DOCX, TXT, MD) ou cliquer</div>
+            <div style="font-size:12px; color:var(--ink-soft); margin-top:2px;">Max. 15 Mo</div>
+          </div>
+
+          <div id="analyze-file-chip" class="hidden" style="display:flex; align-items:center; justify-content:space-between; padding:7px 10px; border:1px solid var(--border); background:var(--surface-subtle); border-radius:var(--r-sm); font-size:12.5px;">
+            <span id="analyze-file-label"></span>
+            <button id="btn-clear-analyze-file" type="button" class="btn btn-sm">Retirer</button>
+          </div>
+
+          <div>
+            <label for="analyze-text-input" style="display:block; font-size:12px; font-weight:600; color:var(--ink-muted); margin-bottom:4px;">Ou coller le texte intégral du contrat</label>
+            <textarea id="analyze-text-input" class="input-clean" style="min-height:95px; font-family:var(--font-serif);" placeholder="Collez les clauses du contrat ici…"></textarea>
+          </div>
+
+          <div class="modal-grid">
+            <div>
+              <label for="analyze-jurisdiction" style="display:block; font-size:12px; font-weight:600; color:var(--ink-muted); margin-bottom:4px;">Corpus légal</label>
+              <select id="analyze-jurisdiction" class="input-clean">
+                <option value="CH" selected>Suisse — Fedlex (CH)</option>
+                <option value="CONTRACT_ONLY">Contrat seul (aucune loi externe)</option>
+                <option value="FR">France (FR)</option>
+              </select>
+            </div>
+            <div>
+              <label for="analyze-model" style="display:block; font-size:12px; font-weight:600; color:var(--ink-muted); margin-bottom:4px;">Modèle d'extraction</label>
+              <input id="analyze-model" class="input-clean" type="text" list="analyze-model-presets" value="gemma4:31b-cloud" placeholder="gemma4:31b-cloud" />
+              <datalist id="analyze-model-presets">
+                <option value="gemma4:31b-cloud"></option>
+                <option value="qwen2.5:14b"></option>
+                <option value="qwen2.5:32b"></option>
+                <option value="llama3.3:70b"></option>
+              </datalist>
+            </div>
+          </div>
+
+          <label style="display:flex; align-items:center; gap:8px; font-size:12.5px; cursor:pointer;">
+            <input id="analyze-anonymize" type="checkbox" style="accent-color:var(--accent);" />
+            <span><strong>Secret professionnel (art. 321 CP)</strong> — Anonymiser noms, IBAN et IDE localement avant envoi</span>
+          </label>
+
+          <div id="analyze-error" class="hidden" style="padding:8px 10px; background:var(--red-bg); border:1px solid var(--red-bd); color:var(--red); border-radius:var(--r-sm); font-size:12.5px;"></div>
+          <div id="analyze-loading" class="modal-loading hidden">
+            <div class="spinner" aria-hidden="true"></div>
+            <span>Analyse juridique et vérification déterministe en cours…</span>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <span id="analyze-source-summary" style="font-size:12px; color:var(--ink-soft);">Aucune source sélectionnée</span>
+          <div style="display:flex; gap:8px;">
+            <button id="btn-cancel-analyze" type="button" class="btn">Annuler</button>
+            <button id="btn-submit-analyze" type="submit" class="btn btn-primary">Lancer l'analyse</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      "use strict";
+
+      let _seq = 1;
+      const nextVer = () => `${Date.now()}-${++_seq}`;
+
+      const state = {
+        ir: null,
+        samples: [],
+        activeSampleId: "",
+        leftTab: "contract",
+        sourceMeta: null,
+        sourceVersion: nextVer(),
+        rightTab: "brief",
+        pdfVersion: nextVer(),
+        pdfLoadedVersion: null,
+        pendingFile: null,
+        isAnalyzing: false,
+        activeHighlight: null,
+        editingPath: null,
+        selectedCode: "",
+        reviewer: localStorage.getItem("ld_v2_reviewer") || "Me. Réviseur",
+      };
+
+      const $ = (id) => document.getElementById(id);
+      const esc = (s) => String(s ?? "")
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+
+      let toastTimer = null;
+      function showToast(msg, kind = "info") {
+        const el = $("toast");
+        el.textContent = msg;
+        el.className = "toast is-visible" + (kind === "error" ? " is-error" : kind === "success" ? " is-success" : "");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove("is-visible"), 3400);
+      }
+
+      /* ── Verbatim Quote Highlighter ───────────────────────────────────── */
+      function normalizeWithMap(raw) {
+        let norm = "";
+        const map = [];
+        let lastSpace = true;
+        for (let i = 0; i < raw.length; i++) {
+          const ch = raw[i]
+            .replace(/\u2019|\u2018/g, "'")
+            .replace(/\u00a0|\u202f/g, " ")
+            .replace(/\u2013|\u2014/g, "-")
+            .normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+          for (const c of ch) {
+            if (/\s/.test(c)) {
+              if (!lastSpace) { norm += " "; map.push(i); lastSpace = true; }
+            } else {
+              norm += c; map.push(i); lastSpace = false;
+            }
+          }
+        }
+        return { norm: norm.trimEnd(), map };
+      }
+
+      function normalizeSimple(raw) {
+        return String(raw || "")
+          .replace(/\u2019|\u2018/g, "'").replace(/\u00a0|\u202f/g, " ").replace(/\u2013|\u2014/g, "-")
+          .normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+          .replace(/\s+/g, " ").replace(/^[ .,;:!?]+|[ .,;:!?]+$/g, "");
+      }
+
+      function highlightQuoteHtml(clauseText, quote) {
+        if (!quote) return esc(clauseText);
+        const target = normalizeSimple(quote);
+        if (!target) return esc(clauseText);
+        const { norm, map } = normalizeWithMap(clauseText);
+        const idx = norm.indexOf(target);
+        if (idx === -1) return esc(clauseText);
+        const start = map[idx];
+        const end = map[Math.min(idx + target.length - 1, map.length - 1)] + 1;
+        return esc(clauseText.slice(0, start)) + '<mark class="quote-hl">' + esc(clauseText.slice(start, end)) + "</mark>" + esc(clauseText.slice(end));
+      }
+
+      /* ── Pills, Badges & Section Delimiters ───────────────────────────── */
+      function clauseNum(cid) {
+        if (!cid || !state.ir) return cid || "";
+        const f = (state.ir.clauses || []).find((c) => c.id === cid);
+        return f ? f.number : cid.replace(/^C/, "");
+      }
+
+      function renderClausePill(cid, opts = {}) {
+        if (!cid) return "";
+        const unb = opts.state === "unbound";
+        return `<button type="button" class="pill pill-clause${unb ? " is-unbound" : ""}" data-clause-id="${esc(cid)}" data-quote="${esc(opts.quote || "")}" data-claim-label="${esc(opts.label || `Cl. ${clauseNum(cid)}`)}" data-claim-state="${esc(opts.state || "verified_contract")}" title="Afficher la clause source">${unb ? "⚠ " : "§ "}Cl. ${esc(clauseNum(cid))}</button>`;
+      }
+
+      function renderStatutePill(st) {
+        if (!st) return "";
+        const verified = st.state === "verified_statute";
+        const lbl = st.label || `${st.code || ""} ${st.article || ""}`.trim();
+        return `<button type="button" class="pill pill-statute${verified ? "" : " is-unverified"}" data-statute-code="${esc(st.code || "")}" data-statute-article="${esc(st.article || "")}" data-statute-label="${esc(lbl)}" title="Consulter ${esc(lbl)}">${verified ? "✓ " : "? "}${esc(lbl)}</button>`;
+      }
+
+      function renderStateBadges(item, opts = {}) {
+        let html = "";
+        if (item && item.state === "unbound") {
+          html += `<span class="tag-warn" title="Citation non retrouvée mot pour mot">⚠ Non lié</span>`;
+        }
+        if (opts.checkResolved && item && (item.resolved === false || item.state === "unresolved")) {
+          html += `<span class="tag-open" title="Date ou délai non fixé">? Date non fixée</span>`;
+        }
+        return html;
+      }
+
+      function renderSectionDivider(title, countLabel) {
+        return `
+          <div class="section-divider">
+            <span class="section-divider-title">${title}</span>
+            <span class="section-divider-line" aria-hidden="true"></span>
+            ${countLabel ? `<span class="section-divider-count">${esc(countLabel)}</span>` : ""}
+          </div>`;
+      }
+
+      /* ── Topbar & Sample Switcher ─────────────────────────────────────── */
+      function renderTopbar() {
+        const ir = state.ir;
+        const a = ir.audit || {};
+        const jur = ir.jurisdiction || "CH";
+        document.title = `${ir.title} · Legal Design v2`;
+
+        $("badge-jurisdiction").textContent = jur === "CH" ? "CH · Fedlex" : jur === "FR" ? "FR · Légifrance" : jur === "CONTRACT_ONLY" ? "Contrat seul" : jur;
+        const sha = String(a.document_sha256 || "");
+        $("badge-hash").textContent = `SHA-256 · ${sha ? sha.slice(0, 10) : "—"}`;
+        $("badge-hash").title = sha || "Empreinte SHA-256";
+
+        $("status-select").value = ir.status || "review_ready";
+        $("audit-count").textContent = String((a.edits || []).length);
+        $("corpus-version-label").textContent = a.corpus_version || (jur === "CONTRACT_ONLY" ? "Contrat seul" : "Fedlex CH");
+
+        const unbound = a.unbound_claims || 0;
+        const verified = a.verified_contract_claims || 0;
+        const total = verified + unbound;
+        const statutes = a.verified_statutes || 0;
+        const placeholders = Number(ir.template_placeholders || 0);
+
+        const pill = $("health-summary");
+        const dot = pill.querySelector(".dot");
+        const txt = $("health-text");
+        if (placeholders > 0) {
+          pill.className = "health-pill is-warn";
+          dot.className = "dot dot-amber";
+          txt.textContent = `${placeholders} champ(s) vides`;
+        } else if (unbound > 0) {
+          pill.className = "health-pill is-danger";
+          dot.className = "dot dot-red";
+          txt.textContent = `${verified}/${total} vérifiés · ${unbound} non lié(s)`;
+        } else {
+          pill.className = "health-pill";
+          dot.className = "dot dot-green";
+          txt.textContent = jur === "CONTRACT_ONLY"
+            ? `${verified}/${total} vérifiés · contrat seul`
+            : `${verified}/${total} vérifiés · ${statutes} lois`;
+        }
+      }
+
+      function renderSampleSwitcher() {
+        const sel = $("sample-select");
+        if (!sel) return;
+        const list = state.samples || [];
+        if (!list.length) {
+          sel.innerHTML = `<option value="">${esc((state.ir && state.ir.title) || "Contrat actif")}</option>`;
+          return;
+        }
+        const fmtOpt = (s) => {
+          const prefix = (s.template_placeholders > 0 || s.status === "draft_template") ? "⚠ " : "";
+          const jur = s.jurisdiction ? ` [${s.jurisdiction}]` : "";
+          const selected = s.id === state.activeSampleId ? " selected" : "";
+          return `<option value="${esc(s.id)}"${selected}>${prefix}${esc(s.title)}${esc(jur)}</option>`;
+        };
+        const samples = list.filter((s) => s.source !== "run");
+        const runs = list.filter((s) => s.source === "run");
+        let html = "";
+        if (samples.length) html += `<optgroup label="Exemples de référence">${samples.map(fmtOpt).join("")}</optgroup>`;
+        if (runs.length) html += `<optgroup label="Analyses récentes">${runs.map(fmtOpt).join("")}</optgroup>`;
+        sel.innerHTML = html;
+        if (state.activeSampleId) sel.value = state.activeSampleId;
+      }
+
+      async function loadSamplesList() {
+        try {
+          const res = await fetch("/api/samples");
+          if (!res.ok) return;
+          const payload = await res.json();
+          state.samples = payload.samples || [];
+          state.activeSampleId = payload.active_id || "";
+          renderSampleSwitcher();
+        } catch (_) {}
+      }
+
+      async function loadSample(sampleId) {
+        if (!sampleId) return;
+        try {
+          const res = await fetch("/api/samples/load", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ id: sampleId }),
+          });
+          const payload = await res.json();
+          if (!res.ok) throw new Error(payload.error || "Erreur de chargement");
+          state.ir = payload;
+          state.activeSampleId = sampleId;
+          state.activeHighlight = null;
+          state.editingPath = null;
+          renderAll();
+          invalidatePdfPreview();
+          await Promise.all([loadSamplesList(), refreshSourceMeta()]);
+          $("panel-contract").scrollTop = 0;
+          $("brief-scroll").scrollTop = 0;
+          showToast(`Dossier chargé : ${payload.title}`, "success");
+        } catch (err) {
+          showToast(err.message, "error");
+          renderSampleSwitcher();
+        }
+      }
+
+      /* ── Left Pane: Source Contract Clauses ───────────────────────────── */
+      function renderSourceContract() {
+        const ir = state.ir;
+        const clauses = ir.clauses || [];
+        $("clause-count").textContent = String(clauses.length);
+
+        const partiesHtml = (ir.parties || []).length
+          ? `<div class="parties-grid">${(ir.parties || []).map((p) => `
+              <div class="party-box">
+                <div class="party-role">${esc(p.role)}</div>
+                <div class="party-name">${esc(p.legal_name || "[Non renseigné]")}</div>
+                ${p.domicile ? `<div class="party-dom">${esc(p.domicile)}</div>` : ""}
+              </div>`).join("")}</div>`
+          : `<div style="font-size:12px; color:var(--ink-soft);">Parties non renseignées</div>`;
+
+        const cleanForum = ir.forum ? String(ir.forum).replace(/^for\s*:\s*/i, "") : "Non précisé";
+        $("contract-masthead").innerHTML = `
+          <div class="card masthead-card">
+            <div class="masthead-kicker">Document source intégral · ${esc(ir.doc_id || "—")}</div>
+            ${partiesHtml}
+            <div class="masthead-law">
+              <div><strong>Droit applicable :</strong> ${esc(ir.governing_law || "Non précisé")}</div>
+              <div><strong>For :</strong> ${esc(cleanForum)}</div>
+            </div>
+          </div>`;
+
+        if (!clauses.length) {
+          $("clauses-list").innerHTML = `<div class="card empty-state">Aucune clause extraite dans ce document.</div>`;
+          return;
+        }
+
+        const hl = state.activeHighlight;
+        $("clauses-list").innerHTML = clauses.map((c) => {
+          const isActive = hl && hl.clauseId === c.id;
+          const isUnbound = isActive && hl.state === "unbound";
+          const body = isActive ? highlightQuoteHtml(c.text, hl.quote) : esc(c.text);
+          const pageBadge = c.page != null ? `<span class="clause-page-badge">p. ${esc(c.page)}</span>` : "";
+          const bannerHtml = isActive
+            ? `<div class="clause-verify-banner ${isUnbound ? "" : "is-verified"}">
+                 <span>${isUnbound ? "⚠ Citation non liée exactement" : "✓ Citation vérifiée dans la clause source"}${hl.label ? ` · ${esc(hl.label)}` : ""}</span>
+                 <button type="button" class="btn btn-sm" data-action="clear-hl">Effacer</button>
+               </div>`
+            : "";
+
+          return `
+            <article id="clause-card-${esc(c.id)}" class="clause-card${isActive ? (isUnbound ? " is-unbound-hl" : " is-active") : ""}">
+              ${bannerHtml}
+              <div class="clause-head">
+                <div class="clause-title-wrap">
+                  <span class="clause-num-tag">Cl. ${esc(c.number)}</span>
+                  <h3 class="clause-title">${esc(c.title)}</h3>
+                </div>
+                <div class="clause-meta-right">
+                  ${pageBadge}
+                  <span class="clause-id-mono">${esc(c.id)}</span>
+                </div>
+              </div>
+              <p class="clause-text">${body}</p>
+            </article>`;
+        }).join("");
+      }
+
+      function focusClause(clauseId, quote, label, claimState) {
+        if (state.leftTab !== "contract") setLeftTab("contract");
+        state.activeHighlight = { clauseId, quote: quote || "", label: label || "", state: claimState || "verified_contract" };
+        renderSourceContract();
+        const card = document.getElementById(`clause-card-${clauseId}`);
+        if (card) {
+          card.scrollIntoView({ behavior: "smooth", block: "center" });
+          const mark = card.querySelector("mark.quote-hl");
+          if (mark) mark.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+      }
+
+      /* ── Inline Editor & Audit Submission ─────────────────────────────── */
+      function renderEditor(path, currentVal) {
+        return `
+          <div class="inline-editor">
+            <textarea id="inline-edit-textarea" data-original="${esc(currentVal)}">${esc(currentVal)}</textarea>
+            <div class="inline-editor-bar">
+              <label>Réviseur : <input id="inline-edit-reviewer" class="inline-reviewer" type="text" value="${esc(state.reviewer)}" /></label>
+              <div style="display:flex; gap:6px;">
+                <button type="button" class="btn btn-sm" data-action="cancel-edit">Annuler</button>
+                <button type="button" class="btn btn-sm btn-primary" data-action="save-edit" data-path="${esc(path)}">Enregistrer</button>
+              </div>
+            </div>
+          </div>`;
+      }
+
+      async function submitEdit(path, value, reviewer) {
+        const rev = (reviewer || state.reviewer || "Me. Réviseur").trim() || "Me. Réviseur";
+        state.reviewer = rev;
+        localStorage.setItem("ld_v2_reviewer", rev);
+        const prevCount = ((state.ir && state.ir.audit && state.ir.audit.edits) || []).length;
+
+        const res = await fetch("/api/ir/edit", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ path, value, reviewer: rev }),
+        });
+        const payload = await res.json();
+        if (!res.ok) throw new Error(payload.error || "Erreur lors de l'enregistrement");
+
+        state.ir = payload;
+        state.editingPath = null;
+        renderAll();
+        if (((payload.audit && payload.audit.edits) || []).length === prevCount) {
+          showToast("Aucune modification détectée.", "info");
+          return;
+        }
+        invalidatePdfPreview();
+        if (path === "status") loadSamplesList();
+        showToast("Modification enregistrée dans le journal d'audit.", "success");
+      }
+
+      /* ── Right Pane: Modular Editorial Brief ──────────────────────────── */
+      function renderBrief() {
+        const ir = state.ir;
+        const ph = Number(ir.template_placeholders || 0);
+        const isDraft = ir.status === "draft_template" || ph > 0;
+        let html = "";
+
+        if (isDraft) {
+          html += `
+            <div class="draft-notice" role="alert">
+              <strong style="font-size:16px; line-height:1;">⚠</strong>
+              <div>
+                <strong>MODÈLE NON COMPLÉTÉ — ${ph} champ(s) à remplir — Document non signable en l'état</strong>
+                <div style="margin-top:2px;">Complétez les champs entre crochets ou blancs dans le contrat source avant validation juridique.</div>
+              </div>
+            </div>`;
+        }
+
+        // 1. Executive Answer modular card
+        const editExec = state.editingPath === "executive_answer";
+        html += `
+          <section class="exec-card">
+            <h1 class="brief-title">${esc(ir.title)}</h1>
+            <p class="brief-question">« ${esc(ir.reader_question)} »</p>
+            <div class="exec-divider"></div>
+            <div class="exec-head">
+              <span class="eyebrow">Réponse exécutive</span>
+              ${editExec ? "" : `<button type="button" class="btn-edit" data-edit-path="executive_answer">✎ Modifier</button>`}
+            </div>
+            ${editExec ? renderEditor("executive_answer", ir.executive_answer) : `<p class="exec-body">${esc(ir.executive_answer)}</p>`}
+          </section>`;
+
+        // 2. Key Figures & Deadlines
+        const money = ir.money_terms || [];
+        const times = ir.time_terms || [];
+        if (money.length || times.length) {
+          const cntParts = [];
+          if (money.length) cntParts.push(`${money.length} montant(s)`);
+          if (times.length) cntParts.push(`${times.length} délai(s)`);
+          html += renderSectionDivider("Chiffres &amp; délais clés", cntParts.join(" · "));
+
+          if (money.length) {
+            html += `<div class="figures-grid">${money.slice(0, 4).map((m) => `
+              <div class="figure-card">
+                <div>
+                  <div class="eyebrow">${esc(m.label)}</div>
+                  <div class="figure-val">${esc(m.amount_display)}</div>
+                  ${(m.tax_basis || m.note || m.trigger) ? `<div class="figure-sub">${esc([m.tax_basis || m.currency, m.note || m.trigger].filter(Boolean).join(" · "))}</div>` : ""}
+                </div>
+                <div class="pill-row">${renderStateBadges(m)}${renderClausePill(m.clause_id, { quote: m.quote, label: m.label, state: m.state })}</div>
+              </div>`).join("")}</div>`;
+          }
+          if (times.length) {
+            html += `<div class="time-strip">${times.map((t) => {
+              const isOpen = t.resolved === false || t.state === "unresolved";
+              return `
+                <div class="time-chip">
+                  <div>
+                    <span class="time-val${isOpen ? " is-open" : ""}">${esc(t.value_display)}</span>
+                    <span style="color:var(--ink-muted);"> · ${esc(t.label)}</span>
+                    ${t.trigger_event ? `<span style="color:var(--ink-soft);"> (${esc(t.trigger_event)})</span>` : ""}
+                  </div>
+                  ${renderStateBadges(t, { checkResolved: true })}
+                  ${renderClausePill(t.clause_id, { quote: t.quote, label: t.label, state: t.state })}
+                </div>`;
+            }).join("")}</div>`;
+          }
+        }
+
+        // 3. Decision Gates
+        const gates = ir.decision_gates || [];
+        if (gates.length) {
+          html += renderSectionDivider("Points de décision", `${gates.length} décision(s)`);
+          html += `<div class="gates-grid">${gates.map((g) => `
+            <div class="gate-card">
+              <div class="gate-head">
+                <h3 class="gate-title">${esc(g.title)}</h3>
+                <div class="pill-row">${renderStateBadges(g)}${renderClausePill(g.clause_id, { quote: g.quote, label: g.title, state: g.state })}</div>
+              </div>
+              <p class="gate-q">${esc(g.question)}</p>
+              <div class="gate-branches">
+                <div class="branch-box branch-yes"><span class="branch-tag">Si oui</span>${esc(g.if_true)}</div>
+                <div class="branch-box branch-no"><span class="branch-tag">Si non</span>${esc(g.if_false)}</div>
+              </div>
+              ${(g.silence_rule || g.exception) ? `<div class="gate-footer">${g.silence_rule ? `<span><strong>Règle du silence :</strong> ${esc(g.silence_rule)}</span>` : ""}${g.exception ? `<span><strong>Exception / réserve :</strong> ${esc(g.exception)}</span>` : ""}</div>` : ""}
+            </div>`).join("")}</div>`;
+        }
+
+        // 4. Obligations Matrix
+        const obligations = ir.obligations || [];
+        if (obligations.length) {
+          html += renderSectionDivider("Matrice des obligations", `${obligations.length} obligation(s)`);
+          html += `
+            <div class="matrix-card">
+              <table class="obligations-table">
+                <thead>
+                  <tr>
+                    <th style="width:15%;">Acteur</th>
+                    <th style="width:45%;">Obligation &amp; recours</th>
+                    <th style="width:18%;">Échéance</th>
+                    <th style="width:22%;">Sources</th>
+                  </tr>
+                </thead>
+                <tbody>${obligations.map((o, idx) => {
+                  const ep = `obligations.${idx}.action`;
+                  const isEd = state.editingPath === ep;
+                  const actorLow = String(o.actor || "").toLowerCase();
+                  const actorCls = actorLow.includes("mandant") && !actorLow.includes("mandataire") ? "actor-badge is-mandant" : "actor-badge";
+                  return `
+                    <tr>
+                      <td><span class="${actorCls}">${esc(o.actor)}</span></td>
+                      <td>
+                        <div class="ob-head-row">
+                          <span class="ob-topic">${esc(o.topic)}</span>
+                          ${isEd ? "" : `<button type="button" class="btn-edit" data-edit-path="${esc(ep)}">✎ Modifier</button>`}
+                        </div>
+                        ${isEd ? renderEditor(ep, o.action) : `<div class="ob-action">${esc(o.action)}</div>`}
+                        ${o.remedy_on_breach ? `<div class="ob-remedy"><strong>Manquement :</strong> ${esc(o.remedy_on_breach)}</div>` : ""}
+                      </td>
+                      <td style="font-size:12.5px; color:var(--ink-muted);">${esc(o.deadline || "—")}</td>
+                      <td><div class="pill-row">${renderStateBadges(o)}${renderClausePill(o.clause_id, { quote: o.quote, label: `${o.actor} · ${o.topic}`, state: o.state })}${(o.statutes || []).map(renderStatutePill).join("")}</div></td>
+                    </tr>`;
+                }).join("")}</tbody>
+              </table>
+            </div>`;
+        }
+
+        // 5. Risks Watchlist (2-col modular grid)
+        const risks = ir.risks || [];
+        if (risks.length) {
+          const sevLabels = { high: "Risque élevé", medium: "Risque modéré", low: "Risque faible" };
+          const sevDots = { high: "dot-red", medium: "dot-amber", low: "dot-green" };
+          html += renderSectionDivider("Points de vigilance", `${risks.length} point(s)`);
+          html += `<div class="risks-grid">${risks.map((r, idx) => {
+            const ep = `risks.${idx}.detail`;
+            const isEd = state.editingPath === ep;
+            return `
+              <div class="risk-card sev-${esc(r.severity || "medium")}">
+                <div class="risk-top">
+                  <span class="sev-badge"><span class="dot ${sevDots[r.severity] || "dot-amber"}"></span>${esc(sevLabels[r.severity] || r.severity || "Risque")}</span>
+                  <div class="pill-row">
+                    ${renderClausePill(r.clause_id, { label: r.label })}
+                    ${isEd ? "" : `<button type="button" class="btn-edit" data-edit-path="${esc(ep)}">✎ Modifier</button>`}
+                  </div>
+                </div>
+                <div class="risk-label">${esc(r.label)}</div>
+                ${isEd ? renderEditor(ep, r.detail) : `<p class="risk-detail">${esc(r.detail)}</p>`}
+                ${r.deadline ? `<div class="risk-deadline"><strong>Délai :</strong> ${esc(r.deadline)}</div>` : ""}
+              </div>`;
+          }).join("")}</div>`;
+        }
+
+        // 6. Clause-by-Clause Sections grouped under chapter dividers
+        const sections = ir.sections || [];
+        if (sections.length) {
+          let lastChapter = "";
+          html += renderSectionDivider("Analyse clause par clause", `${sections.length} section(s)`);
+          html += sections.map((sec, idx) => {
+            const chDivider = sec.chapter && sec.chapter !== lastChapter
+              ? `<div class="chapter-divider"><span class="chapter-divider-label">${esc(sec.chapter)}</span><span class="chapter-divider-line" aria-hidden="true"></span></div>`
+              : "";
+            lastChapter = sec.chapter || lastChapter;
+            const ep = `sections.${idx}.summary`;
+            const isEd = state.editingPath === ep;
+            const secNum = String(sec.number).padStart(2, "0");
+            const footPills = [
+              ...(sec.clause_ids || []).map((cid) => renderClausePill(cid, { label: sec.title })),
+              ...(sec.statutes || []).map(renderStatutePill),
+            ].join("");
+
+            return `
+              ${chDivider}
+              <article class="section-card">
+                <div class="section-card-head">
+                  <div class="section-num-title">
+                    <span class="section-num">${esc(secNum)}</span>
+                    <h3 class="section-title">${esc(sec.title)}</h3>
+                  </div>
+                  ${isEd ? "" : `<button type="button" class="btn-edit" data-edit-path="${esc(ep)}">✎ Modifier</button>`}
+                </div>
+                ${isEd ? renderEditor(ep, sec.summary) : `<p class="section-summary">${esc(sec.summary)}</p>`}
+                ${(sec.key_points || []).length ? `<ul class="key-points">${sec.key_points.map((kp) => `<li>${esc(kp)}</li>`).join("")}</ul>` : ""}
+                ${footPills ? `<div class="section-card-foot">${footPills}</div>` : ""}
+              </article>`;
+          }).join("");
+        }
+
+        // 7. Unresolved Notes & Verified Statutory Index
+        const jur = ir.jurisdiction || "CH";
+        const notes = ir.unresolved_notes || [];
+        const statutes = ir.statutes || [];
+        if (notes.length || statutes.length || jur !== "CONTRACT_ONLY") {
+          const title = notes.length
+            ? "Points ouverts &amp; base légale vérifiée"
+            : jur === "CONTRACT_ONLY"
+              ? "Références légales"
+              : "Base légale vérifiée";
+          const badge = jur === "CONTRACT_ONLY" ? "Contrat seul" : `${statutes.length} article(s)`;
+          html += renderSectionDivider(title, badge);
+
+          if (notes.length) {
+            html += `<div class="notice-amber"><strong>Éléments non fixés dans le contrat :</strong><ul>${notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul></div>`;
+          }
+
+          html += `
+            <div class="statute-index-card">
+              <div class="eyebrow" style="margin-bottom:8px;">
+                ${jur === "CONTRACT_ONLY"
+                  ? "Mode Contrat seul — aucune loi externe injectée"
+                  : `Articles vérifiés (${statutes.length}) — cliquez pour consulter le texte officiel Fedlex`}
+              </div>
+              <div class="pill-row">
+                ${statutes.length ? statutes.map(renderStatutePill).join("") : `<span style="font-size:12.5px; color:var(--ink-soft);">Aucun article externe rattaché.</span>`}
+              </div>
+            </div>`;
+        }
+
+        $("brief-root").innerHTML = html;
+      }
+
+      /* ── Slide-Over Drawers (Statute & Audit) ─────────────────────────── */
+      function closeDrawers() {
+        $("statute-drawer").classList.remove("is-open");
+        $("audit-drawer").classList.remove("is-open");
+        $("drawer-backdrop").classList.remove("is-open");
+      }
+
+      async function openStatuteViewer(code, article, fallbackLabel) {
+        $("audit-drawer").classList.remove("is-open");
+        $("statute-drawer-title").textContent = fallbackLabel || `${code} art. ${article}`;
+        $("statute-drawer-body").innerHTML = `<div class="empty-state">Chargement depuis SQLite Fedlex…</div>`;
+        $("statute-drawer").classList.add("is-open");
+        $("drawer-backdrop").classList.add("is-open");
+        try {
+          const res = await fetch(`/api/corpus/article?code=${encodeURIComponent(code)}&article=${encodeURIComponent(article)}`);
+          const d = await res.json();
+          if (!res.ok) throw new Error(d.error || "Article introuvable");
+          $("statute-drawer-title").textContent = d.label || `${d.short_code} art. ${d.article}`;
+          $("statute-drawer-body").innerHTML = `
+            <div class="statute-full-card">
+              <div class="statute-meta-grid">
+                <span class="pill pill-statute" style="cursor:default;">✓ Vérifié · Fedlex CH</span>
+                <span class="pill pill-clause" style="cursor:default;">RS ${esc(d.rs_number || "—")}</span>
+                <span class="meta-tag">État au ${esc(d.version_date || "—")}</span>
+              </div>
+              <div style="font-size:12px; color:var(--ink-soft); margin-bottom:4px;">${esc(d.code)}</div>
+              <h3 style="margin:0 0 12px; font-size:15.5px; color:var(--ink);">Art. ${esc(d.article)}${d.heading ? ` · ${esc(d.heading)}` : ""}</h3>
+              <div class="statute-body-text">${esc(d.text)}</div>
+              ${d.official_url ? `<a class="btn" href="${esc(d.official_url)}" target="_blank" rel="noopener noreferrer">Consulter sur fedlex.admin.ch ↗</a>` : ""}
+            </div>`;
+        } catch (err) {
+          $("statute-drawer-body").innerHTML = `<div class="notice-amber">Impossible de charger l'article : ${esc(err.message)}</div>`;
+        }
+      }
+
+      function renderAuditDrawer() {
+        const a = state.ir.audit || {};
+        const edits = a.edits || [];
+        $("audit-drawer-body").innerHTML = `
+          <div class="audit-meta">
+            <div class="audit-row"><span>Empreinte SHA-256</span><strong style="font-family:var(--font-mono); word-break:break-all;">${esc(a.document_sha256 || "—")}</strong></div>
+            <div class="audit-row"><span>Corpus légal</span><strong>${esc(a.corpus_version || "—")}</strong></div>
+            <div class="audit-row"><span>Modèle / mode</span><strong>${esc(a.model || "—")} · ${esc(a.execution_mode || "—")}</strong></div>
+            <div class="audit-row"><span>Citations vérifiées</span><strong style="color:var(--green);">${a.verified_contract_claims || 0} vérifiées · ${a.unbound_claims || 0} non liées</strong></div>
+            <div class="audit-row"><span>Articles Fedlex</span><strong style="color:var(--green);">${a.verified_statutes || 0} articles vérifiés</strong></div>
+          </div>
+
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:12px;">
+            <strong style="font-size:12.5px; color:var(--ink);">Historique immuable (${edits.length})</strong>
+            ${edits.length ? `<button type="button" id="btn-reset-ir" class="btn btn-sm">Réinitialiser l'original</button>` : ""}
+          </div>
+
+          ${edits.length ? [...edits].reverse().map((ed) => `
+            <div class="audit-entry">
+              <div style="display:flex; justify-content:space-between; color:var(--ink-soft);"><strong>${esc(ed.reviewer)}</strong><span style="font-family:var(--font-mono); font-size:11px;">${esc(ed.ts)}</span></div>
+              <div style="font-family:var(--font-mono); font-size:11.5px; margin-top:3px; color:var(--ink);">${esc(ed.path)}</div>
+              <div class="diff-old">${esc(typeof ed.old_value === "string" ? ed.old_value : JSON.stringify(ed.old_value))}</div>
+              <div class="diff-new">${esc(typeof ed.new_value === "string" ? ed.new_value : JSON.stringify(ed.new_value))}</div>
+            </div>`).join("") : `<div class="card empty-state">Aucune modification d'avocat enregistrée.<br/>Cliquez sur « ✎ Modifier » dans la synthèse pour créer une entrée d'audit immuable.</div>`}`;
+
+        const resetBtn = $("btn-reset-ir");
+        if (resetBtn) {
+          resetBtn.addEventListener("click", async () => {
+            if (!window.confirm("Restaurer le ContractIR d'origine et effacer les révisions locales ?")) return;
+            try {
+              const res = await fetch("/api/ir/reset", { method: "POST" });
+              if (!res.ok) throw new Error("Échec de la réinitialisation");
+              state.ir = await res.json();
+              state.editingPath = null;
+              renderAll();
+              invalidatePdfPreview();
+              renderAuditDrawer();
+              loadSamplesList();
+              showToast("ContractIR original restauré.", "info");
+            } catch (err) {
+              showToast(err.message, "error");
+            }
+          });
+        }
+      }
+
+      function openAuditDrawer() {
+        $("statute-drawer").classList.remove("is-open");
+        renderAuditDrawer();
+        $("audit-drawer").classList.add("is-open");
+        $("drawer-backdrop").classList.add("is-open");
+      }
+
+      /* ── Original File Viewer & Tabs ──────────────────────────────────── */
+      function fmtBytes(n) {
+        const b = Number(n || 0);
+        if (b < 1024) return `${b} o`;
+        if (b < 1048576) return `${(b / 1024).toFixed(1)} Ko`;
+        return `${(b / 1048576).toFixed(2)} Mo`;
+      }
+
+      async function renderSourceFilePanel() {
+        const body = $("source-viewer-body");
+        if (!body) return;
+        const meta = state.sourceMeta;
+        const url = `/api/source?v=${encodeURIComponent(state.sourceVersion)}`;
+        if (!meta) { body.innerHTML = `<div class="empty-state">Chargement du fichier original…</div>`; return; }
+        const base = String(meta.content_type || "").split(";")[0].trim().toLowerCase();
+        if (base === "application/pdf") {
+          body.innerHTML = `<iframe class="iframe-fill" src="${esc(url)}" title="${esc(meta.filename || "PDF original")}"></iframe>`;
+          return;
+        }
+        if (base === "text/plain" || base === "text/markdown") {
+          body.innerHTML = `<div class="empty-state">Chargement du texte source…</div>`;
+          try {
+            const res = await fetch(url);
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            body.innerHTML = `<div class="source-pre-wrap"><pre class="source-pre">${esc(await res.text())}</pre></div>`;
+          } catch (err) {
+            body.innerHTML = `<div class="notice-amber" style="margin:16px;">Impossible de charger le texte source : ${esc(err.message)}</div>`;
+          }
+          return;
+        }
+        body.innerHTML = `
+          <div class="source-binary-card">
+            <div style="font-weight:700; font-size:14px;">${esc(meta.filename || "Document source")}</div>
+            <p style="margin:0; color:var(--ink-muted); font-size:13px;">
+              Ce format (${esc(base || "binaire")}) ne s'affiche pas directement en aperçu web. Ouvrez-le dans une nouvelle fenêtre ou téléchargez-le.
+            </p>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <a class="btn btn-primary" href="${esc(url)}" target="_blank" rel="noopener noreferrer">↗ Ouvrir dans une nouvelle fenêtre</a>
+              <a class="btn" href="/api/source?download=1&v=${encodeURIComponent(state.sourceVersion)}">↓ Télécharger l'original</a>
+            </div>
+          </div>`;
+      }
+
+      async function refreshSourceMeta() {
+        try {
+          const res = await fetch("/api/source/meta");
+          if (!res.ok) return;
+          const m = await res.json();
+          state.sourceMeta = m;
+          state.sourceVersion = nextVer();
+          const href = `/api/source?v=${encodeURIComponent(state.sourceVersion)}`;
+          $("link-open-source").href = href;
+          $("link-open-source").title = `Ouvrir ${m.filename || "le fichier original"} dans un nouvel onglet`;
+          $("source-link-newtab").href = href;
+          $("source-link-download").href = `/api/source?download=1&v=${encodeURIComponent(state.sourceVersion)}`;
+          $("source-file-name").textContent = m.filename || "Document source";
+          const originTag = m.is_original_file ? "Original" : "Reconstitué";
+          $("source-file-badge").textContent = `${originTag} · ${fmtBytes(m.size_bytes)}`;
+          if (state.leftTab === "source") renderSourceFilePanel();
+        } catch (_) {}
+      }
+
+      function setLeftTab(tab) {
+        state.leftTab = tab === "fedlex" ? "fedlex" : tab === "source" ? "source" : "contract";
+        ["contract", "source", "fedlex"].forEach((k) => {
+          const active = state.leftTab === k;
+          $(`tab-${k}`).classList.toggle("is-active", active);
+          $(`tab-${k}`).setAttribute("aria-selected", String(active));
+          $(`panel-${k}`).classList.toggle("hidden", !active);
+        });
+        if (state.leftTab === "source") renderSourceFilePanel();
+      }
+
+      function invalidatePdfPreview() {
+        state.pdfVersion = nextVer();
+        const frame = $("typst-pdf-frame");
+        if (frame && (state.rightTab === "pdf" || frame.getAttribute("src"))) {
+          frame.src = `/api/export/typst?v=${encodeURIComponent(state.pdfVersion)}`;
+          state.pdfLoadedVersion = state.pdfVersion;
+        }
+      }
+
+      function setRightTab(tab) {
+        state.rightTab = tab === "pdf" ? "pdf" : "brief";
+        const isBrief = state.rightTab === "brief";
+        $("tab-brief").classList.toggle("is-active", isBrief);
+        $("tab-brief").setAttribute("aria-selected", String(isBrief));
+        $("tab-pdf").classList.toggle("is-active", !isBrief);
+        $("tab-pdf").setAttribute("aria-selected", String(!isBrief));
+        $("brief-scroll").classList.toggle("hidden", !isBrief);
+        $("panel-pdf").classList.toggle("hidden", isBrief);
+        if (!isBrief) {
+          const frame = $("typst-pdf-frame");
+          if (state.pdfLoadedVersion !== state.pdfVersion || !frame.getAttribute("src")) {
+            frame.src = `/api/export/typst?v=${encodeURIComponent(state.pdfVersion)}`;
+            state.pdfLoadedVersion = state.pdfVersion;
+          }
+        }
+      }
+
+      /* ── Fedlex Live Search ───────────────────────────────────────────── */
+      async function runFedlexSearch(q) {
+        const query = (q || "").trim();
+        if (!query) {
+          $("fedlex-results").innerHTML = `<div class="empty-state">Saisissez une requête (ex. CO 404, LPD 9, dol, peine conventionnelle).</div>`;
+          return;
+        }
+        $("fedlex-results").innerHTML = `<div class="empty-state">Recherche dans Fedlex CH…</div>`;
+        try {
+          let url = `/api/corpus/search?q=${encodeURIComponent(query)}&limit=12`;
+          if (state.selectedCode) url += `&code=${encodeURIComponent(state.selectedCode)}`;
+          const res = await fetch(url);
+          const data = await res.json();
+          if (!res.ok) throw new Error(data.error || "Erreur de recherche");
+          if (!data.results || !data.results.length) {
+            $("fedlex-results").innerHTML = `<div class="card empty-state">Aucun article trouvé pour « ${esc(query)} ».</div>`;
+            return;
+          }
+          $("fedlex-results").innerHTML = data.results.map((r) => `
+            <article class="fedlex-card">
+              <div class="fedlex-row-head">
+                <span class="fedlex-label">${esc(r.label || `${r.short_code} art. ${r.article}`)}</span>
+                <span class="fedlex-meta">RS ${esc(r.rs_number || "—")} · ${esc(r.version_date || "—")}</span>
+              </div>
+              ${r.heading ? `<div class="fedlex-heading">${esc(r.heading)}</div>` : ""}
+              <p class="fedlex-snippet">${esc((r.text || "").length > 260 ? r.text.slice(0, 260) + "…" : r.text)}</p>
+              <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+                <button type="button" class="btn btn-sm" data-statute-code="${esc(r.code)}" data-statute-article="${esc(r.article)}" data-statute-label="${esc(r.label)}">Lire l'article complet</button>
+                ${r.official_url ? `<a class="btn btn-sm" href="${esc(r.official_url)}" target="_blank" rel="noopener noreferrer">fedlex.admin.ch ↗</a>` : ""}
+              </div>
+            </article>`).join("");
+        } catch (err) {
+          $("fedlex-results").innerHTML = `<div class="notice-amber">${esc(err.message)}</div>`;
+        }
+      }
+
+      /* ── Export PDF & Analyze Modal ───────────────────────────────────── */
+      async function handleExportPdf() {
+        const btn = $("btn-export-pdf");
+        try {
+          btn.disabled = true;
+          const res = await fetch(`/api/export/typst?download=1&v=${encodeURIComponent(state.pdfVersion)}`);
+          const contentType = res.headers.get("Content-Type") || "";
+          if (!res.ok || !contentType.includes("application/pdf")) {
+            const errData = contentType.includes("json") ? await res.json() : {};
+            throw new Error(errData.error || "Export PDF Typst indisponible");
+          }
+          const m = (res.headers.get("Content-Disposition") || "").match(/filename="?([^";]+)"?/i);
+          const fn = m ? m[1] : `${(state.ir && state.ir.doc_id) || "contract"}_brief.pdf`;
+          const blobUrl = URL.createObjectURL(await res.blob());
+          const a = document.createElement("a");
+          a.href = blobUrl; a.download = fn;
+          document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(blobUrl), 10000);
+          showToast(`PDF exporté : ${fn}`, "success");
+        } catch (err) {
+          showToast(err.message, "error");
+        } finally {
+          btn.disabled = false;
+        }
+      }
+
+      function arrayBufferToBase64(buf) {
+        const bytes = new Uint8Array(buf);
+        const parts = [];
+        for (let i = 0; i < bytes.length; i += 8192) {
+          parts.push(String.fromCharCode.apply(null, bytes.subarray(i, i + 8192)));
+        }
+        return btoa(parts.join(""));
+      }
+
+      function setAnalyzeError(msg) {
+        const box = $("analyze-error");
+        box.textContent = msg || "";
+        box.classList.toggle("hidden", !msg);
+      }
+
+      function updateAnalyzeSummary() {
+        const s = $("analyze-source-summary");
+        if (state.pendingFile) {
+          s.textContent = `Source : ${state.pendingFile.filename} (${fmtBytes(state.pendingFile.size)})`;
+          return;
+        }
+        const len = ($("analyze-text-input").value || "").trim().length;
+        s.textContent = len ? `Source : texte collé (${len} caractères)` : "Aucune source sélectionnée";
+      }
+
+      function clearPendingFile() {
+        state.pendingFile = null;
+        $("analyze-file-input").value = "";
+        $("analyze-file-chip").classList.add("hidden");
+        $("analyze-file-label").textContent = "";
+        updateAnalyzeSummary();
+      }
+
+      function readContractFile(file) {
+        if (!file) return;
+        setAnalyzeError("");
+        const ext = (file.name.split(".").pop() || "").toLowerCase();
+        if (!["pdf", "docx", "txt", "md"].includes(ext)) {
+          setAnalyzeError("Format non pris en charge (.pdf, .docx, .txt, .md).");
+          return;
+        }
+        if (file.size > 15 * 1024 * 1024) {
+          setAnalyzeError("Le fichier dépasse la limite de 15 Mo.");
+          return;
+        }
+        const r = new FileReader();
+        r.onload = () => {
+          state.pendingFile = { filename: file.name, size: file.size, content_b64: arrayBufferToBase64(r.result) };
+          $("analyze-file-label").textContent = `${file.name} · ${fmtBytes(file.size)}`;
+          $("analyze-file-chip").classList.remove("hidden");
+          updateAnalyzeSummary();
+        };
+        r.onerror = () => setAnalyzeError("Lecture du fichier local impossible.");
+        r.readAsArrayBuffer(file);
+      }
+
+      function closeAnalyzeModal(force = false) {
+        if (state.isAnalyzing && !force) return;
+        $("analyze-modal-backdrop").classList.remove("is-open");
+      }
+
+      function setAnalyzeLoading(on) {
+        state.isAnalyzing = on;
+        $("analyze-loading").classList.toggle("hidden", !on);
+        $("btn-submit-analyze").disabled = on;
+        $("btn-cancel-analyze").disabled = on;
+        $("btn-close-analyze").disabled = on;
+      }
+
+      async function submitAnalyze(e) {
+        e.preventDefault();
+        if (state.isAnalyzing) return;
+        setAnalyzeError("");
+        const pasted = ($("analyze-text-input").value || "").trim();
+        if (!state.pendingFile && !pasted) {
+          setAnalyzeError("Déposez un fichier contrat ou collez le texte avant de lancer l'analyse.");
+          $("analyze-text-input").focus();
+          return;
+        }
+        const body = {
+          filename: state.pendingFile ? state.pendingFile.filename : "contrat_colle.txt",
+          jurisdiction: $("analyze-jurisdiction").value || "CH",
+          model: ($("analyze-model").value || "").trim() || "gemma4:31b-cloud",
+          anonymize: Boolean($("analyze-anonymize").checked),
+        };
+        if (state.pendingFile) body.content_b64 = state.pendingFile.content_b64;
+        else body.text = $("analyze-text-input").value;
+
+        try {
+          setAnalyzeLoading(true);
+          const res = await fetch("/api/analyze", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+          const payload = await res.json();
+          if (!res.ok) throw new Error(payload.error || `Échec de l'analyse (HTTP ${res.status})`);
+          state.ir = payload;
+          state.activeHighlight = null;
+          state.editingPath = null;
+          clearPendingFile();
+          $("analyze-text-input").value = "";
+          updateAnalyzeSummary();
+          closeAnalyzeModal(true);
+          renderAll();
+          invalidatePdfPreview();
+          await Promise.all([loadSamplesList(), refreshSourceMeta()]);
+          $("panel-contract").scrollTop = 0;
+          $("brief-scroll").scrollTop = 0;
+          showToast(`Contrat analysé et vérifié : ${payload.title}`, "success");
+        } catch (err) {
+          setAnalyzeError(err.message);
+          showToast(err.message, "error");
+        } finally {
+          setAnalyzeLoading(false);
+        }
+      }
+
+      /* ── Render All & Global Event Wiring ─────────────────────────────── */
+      function renderAll() {
+        renderTopbar();
+        renderSampleSwitcher();
+        renderSourceContract();
+        renderBrief();
+        if ($("audit-drawer").classList.contains("is-open")) renderAuditDrawer();
+      }
+
+      function wireEvents() {
+        $("tab-contract").addEventListener("click", () => setLeftTab("contract"));
+        $("tab-source").addEventListener("click", () => setLeftTab("source"));
+        $("tab-fedlex").addEventListener("click", () => { setLeftTab("fedlex"); $("fedlex-input").focus(); });
+
+        $("tab-brief").addEventListener("click", () => setRightTab("brief"));
+        $("tab-pdf").addEventListener("click", () => setRightTab("pdf"));
+        $("btn-refresh-pdf").addEventListener("click", () => {
+          state.pdfVersion = nextVer();
+          $("typst-pdf-frame").src = `/api/export/typst?v=${encodeURIComponent(state.pdfVersion)}`;
+          state.pdfLoadedVersion = state.pdfVersion;
+        });
+
+        $("sample-select").addEventListener("change", (e) => {
+          if (e.target.value && e.target.value !== state.activeSampleId) loadSample(e.target.value);
+        });
+        $("status-select").addEventListener("change", async (e) => {
+          try { await submitEdit("status", e.target.value, state.reviewer); }
+          catch (err) { showToast(err.message, "error"); renderTopbar(); }
+        });
+
+        $("health-summary").addEventListener("click", openAuditDrawer);
+        $("btn-open-audit").addEventListener("click", openAuditDrawer);
+        $("btn-close-statute").addEventListener("click", closeDrawers);
+        $("btn-close-audit").addEventListener("click", closeDrawers);
+        $("drawer-backdrop").addEventListener("click", closeDrawers);
+        $("btn-export-pdf").addEventListener("click", handleExportPdf);
+
+        $("btn-open-analyze").addEventListener("click", () => {
+          closeDrawers();
+          setAnalyzeError("");
+          updateAnalyzeSummary();
+          $("analyze-modal-backdrop").classList.add("is-open");
+        });
+        $("btn-close-analyze").addEventListener("click", () => closeAnalyzeModal());
+        $("btn-cancel-analyze").addEventListener("click", () => closeAnalyzeModal());
+        $("analyze-modal-backdrop").addEventListener("click", (e) => {
+          if (e.target === $("analyze-modal-backdrop")) closeAnalyzeModal();
+        });
+
+        const dz = $("analyze-dropzone");
+        const fi = $("analyze-file-input");
+        dz.addEventListener("click", () => fi.click());
+        dz.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            fi.click();
+          }
+        });
+        dz.addEventListener("dragover", (e) => { e.preventDefault(); dz.classList.add("is-dragover"); });
+        dz.addEventListener("dragleave", () => dz.classList.remove("is-dragover"));
+        dz.addEventListener("drop", (e) => {
+          e.preventDefault();
+          dz.classList.remove("is-dragover");
+          if (e.dataTransfer && e.dataTransfer.files[0]) readContractFile(e.dataTransfer.files[0]);
+        });
+        fi.addEventListener("change", (e) => { if (e.target.files[0]) readContractFile(e.target.files[0]); });
+        $("btn-clear-analyze-file").addEventListener("click", clearPendingFile);
+        $("analyze-text-input").addEventListener("input", () => {
+          if (state.pendingFile) clearPendingFile();
+          else updateAnalyzeSummary();
+        });
+        $("analyze-form").addEventListener("submit", submitAnalyze);
+
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape") { closeDrawers(); closeAnalyzeModal(); }
+        });
+
+        // Fedlex Search (submit + 260ms live debounce + code filter)
+        $("fedlex-search-form").addEventListener("submit", (e) => {
+          e.preventDefault();
+          runFedlexSearch($("fedlex-input").value);
+        });
+
+        let debounceTimer = null;
+        $("fedlex-input").addEventListener("input", () => {
+          clearTimeout(debounceTimer);
+          const val = $("fedlex-input").value;
+          debounceTimer = setTimeout(() => {
+            if (val.trim().length >= 2) runFedlexSearch(val);
+          }, 260);
+        });
+
+        $("code-filters").addEventListener("click", (e) => {
+          const btn = e.target.closest("[data-code]");
+          if (!btn) return;
+          state.selectedCode = btn.dataset.code || "";
+          $("code-filters").querySelectorAll("[data-code]").forEach((c) => c.classList.toggle("is-active", c === btn));
+          if ($("fedlex-input").value.trim()) runFedlexSearch($("fedlex-input").value);
+        });
+
+        // Document-wide click delegation
+        document.body.addEventListener("click", async (e) => {
+          const sugBtn = e.target.closest("[data-q]");
+          if (sugBtn) {
+            $("fedlex-input").value = sugBtn.dataset.q || "";
+            runFedlexSearch(sugBtn.dataset.q || "");
+            return;
+          }
+
+          if (e.target.closest('[data-action="clear-hl"]')) {
+            state.activeHighlight = null;
+            renderSourceContract();
+            return;
+          }
+
+          const clBtn = e.target.closest("[data-clause-id]");
+          if (clBtn) {
+            focusClause(clBtn.dataset.clauseId, clBtn.dataset.quote, clBtn.dataset.claimLabel, clBtn.dataset.claimState);
+            return;
+          }
+
+          const stBtn = e.target.closest("[data-statute-code]");
+          if (stBtn) {
+            openStatuteViewer(stBtn.dataset.statuteCode, stBtn.dataset.statuteArticle, stBtn.dataset.statuteLabel);
+            return;
+          }
+
+          const edBtn = e.target.closest("[data-edit-path]");
+          if (edBtn) {
+            state.editingPath = edBtn.dataset.editPath;
+            renderBrief();
+            const ta = $("inline-edit-textarea");
+            if (ta) ta.focus();
+            return;
+          }
+
+          if (e.target.closest('[data-action="cancel-edit"]')) {
+            state.editingPath = null;
+            renderBrief();
+            return;
+          }
+
+          const saveBtn = e.target.closest('[data-action="save-edit"]');
+          if (saveBtn) {
+            const ta = $("inline-edit-textarea");
+            if (!ta) return;
+            const nextVal = ta.value.trim();
+            const origVal = String(ta.dataset.original || "").trim();
+            if (nextVal === origVal) {
+              state.editingPath = null;
+              renderBrief();
+              showToast("Aucune modification détectée.", "info");
+              return;
+            }
+            const revInput = $("inline-edit-reviewer");
+            try {
+              saveBtn.disabled = true;
+              await submitEdit(saveBtn.dataset.path, nextVal, revInput ? revInput.value : state.reviewer);
+            } catch (err) {
+              saveBtn.disabled = false;
+              showToast(err.message, "error");
+            }
+          }
+        });
+      }
+
+      async function boot() {
+        wireEvents();
+        try {
+          const [irRes, samplesRes] = await Promise.all([fetch("/api/ir"), fetch("/api/samples")]);
+          if (!irRes.ok) throw new Error(`HTTP ${irRes.status}`);
+          state.ir = await irRes.json();
+          if (samplesRes.ok) {
+            const sPayload = await samplesRes.json();
+            state.samples = sPayload.samples || [];
+            state.activeSampleId = sPayload.active_id || "";
+          }
+          renderAll();
+          refreshSourceMeta();
+        } catch (err) {
+          $("brief-root").innerHTML = `<div class="notice-amber">Erreur de chargement du ContractIR : ${esc(err.message)}</div>`;
+          showToast(err.message, "error");
+        }
+      }
+
+      boot();
+    })();
+  </script>
+</body>
+</html>

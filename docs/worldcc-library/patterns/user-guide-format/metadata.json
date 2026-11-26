@@ -1,0 +1,41 @@
+{
+  "kind": "patterns",
+  "slug": "user-guide-format",
+  "title": "User guide format",
+  "url": "https://contract-design.worldcc.foundation/user-guide-format?",
+  "families": [
+    "emphasis",
+    "explainers",
+    "layering",
+    "navigation",
+    "organizing",
+    "tone-of-voice"
+  ],
+  "images": [
+    {
+      "file": "01-20221027113333-blobid1666870409857.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221027113333-blobid1666870409857.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20191014190739-airbus-userguide.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20191014190739-airbus_userguide.png",
+      "alt": "",
+      "example": "2",
+      "title": "CNOOC International RFP: guides for invoicing, reporting, and costing",
+      "description": "Action-oriented clauses are collected into user guides for invoicing, reporting, and costing. They employ user guide conventions such as skimmable headings, visualisations, icons and simple language. Waller et al. / Journal of Strategic Contracting and Negotiation",
+      "source": "Waller",
+      "rights": "© 2016 Waller, R., Waller, J., Haapio, H., Crag, G., & Morriseau, S. Used with permission."
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library",
+    "https://contract-design.worldcc.foundation/library/layout",
+    "https://contract-design.worldcc.foundation/skimmable-headings?"
+  ]
+}

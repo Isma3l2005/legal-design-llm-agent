@@ -1,0 +1,355 @@
+{
+  "schema_version": "2.0.0",
+  "doc_id": "sous-traitance-donnees-eur-03",
+  "language": "fr",
+  "jurisdiction": "CONTRACT_ONLY",
+  "governing_law": "",
+  "forum": "",
+  "title": "Contrat de sous-traitance et de conservation des données",
+  "reader_question": "Quelles mesures de sécurité cumulatives, quels délais de conservation (3 ans post-fin) et quelles options de sortie encadrent les données d'assistance facturées 950 € HT/mois ?",
+  "executive_answer": "Contrat de sous-traitance (950 € HT/mois du 1er février 2027 au 31 janvier 2028) imposant quatre garanties cumulatives de sécurité sans ordre imposé, une alerte sous 24 heures en cas d'incident, une conservation de 3 ans après la fin effective et un choix exclusif du Client 30 jours calendaires avant échéance — sans aucune opération par défaut.",
+  "status": "review_ready",
+  "template_placeholders": 0,
+  "parties": [
+    {
+      "role": "Client",
+      "legal_name": "Lanterne Services",
+      "domicile": "",
+      "clause_id": "",
+      "quote": "Entre Lanterne Services, ci-après « le Client »"
+    },
+    {
+      "role": "Sous-traitant",
+      "legal_name": "Orbite Archives",
+      "domicile": "",
+      "clause_id": "",
+      "quote": "et Orbite Archives, ci-après « le Sous-traitant »"
+    }
+  ],
+  "clauses": [
+    {
+      "id": "C1",
+      "number": "1",
+      "title": "OBJET",
+      "text": "Le Sous-traitant héberge l’historique des demandes d’assistance des utilisateurs du Client et assure la restauration des copies de sauvegarde sur instruction du Client. Le service porte sur les identifiants internes des utilisateurs, leurs coordonnées professionnelles et le contenu des demandes d’assistance. Le Sous-traitant utilise ces données uniquement pour fournir le service décrit au présent article.",
+      "char_start": 260,
+      "char_end": 688,
+      "page": 1
+    },
+    {
+      "id": "C2",
+      "number": "2",
+      "title": "INSTRUCTIONS",
+      "text": "Le Client désigne les interlocuteurs habilités à transmettre des instructions écrites. Le Sous-traitant tient un registre des instructions reçues et signale au Client celles qui sont ambiguës. Le Client reste chargé de décider du sort final des données dans les conditions de l’article 7.",
+      "char_start": 688,
+      "char_end": 1003,
+      "page": 1
+    },
+    {
+      "id": "C3",
+      "number": "3",
+      "title": "GARANTIES DE SÉCURITÉ",
+      "text": "Le Sous-traitant applique les quatre garanties cumulatives suivantes pendant toute la période où il conserve des données, y compris après la fin du contrat :\n\na) tenir à jour la liste nominative des personnes habilitées et retirer les droits lors d’un changement de fonction ;\nb) chiffrer les copies de sauvegarde et en séparer les clés de chiffrement ;\nc) conserver les documents papier éventuels dans une armoire fermée et limiter leur accès aux personnes habilitées ;\nd) examiner les journaux d’accès tous les trimestres et consigner les anomalies et leurs suites.\n\nCes garanties s’appliquent sans ordre de mise en œuvre imposé par le contrat.",
+      "char_start": 1003,
+      "char_end": 1685,
+      "page": 1
+    },
+    {
+      "id": "C4",
+      "number": "4",
+      "title": "INCIDENTS",
+      "text": "Le Sous-traitant informe le Client dans les vingt-quatre heures suivant la constatation d’un incident qui affecte les données. Si l’enquête est en cours à l’échéance, il transmet les faits connus et complète son rapport au fur et à mesure. Il conserve les éléments nécessaires à l’analyse de l’incident.",
+      "char_start": 1685,
+      "char_end": 2012,
+      "page": 1
+    },
+    {
+      "id": "C5",
+      "number": "5",
+      "title": "PRIX ET DURÉE DU CONTRAT",
+      "text": "Le prix est de 950 € HT par mois. Le contrat prend effet le 1er février 2027 et prend fin le 31 janvier 2028, sauf prolongation écrite. Toute prolongation déplace la date de fin effective utilisée à l’article 6.",
+      "char_start": 2012,
+      "char_end": 2262,
+      "page": 1
+    },
+    {
+      "id": "C6",
+      "number": "6",
+      "title": "CONSERVATION",
+      "text": "Sauf instruction écrite convenue par avenant, le Sous-traitant conserve les données pendant le contrat, puis durant trois ans après sa date de fin effective. Le délai de trois ans court à compter de cette fin effective, y compris en cas de prolongation. Les garanties de l’article 3 restent applicables pendant cette période.",
+      "char_start": 2262,
+      "char_end": 2614,
+      "page": 1
+    },
+    {
+      "id": "C7",
+      "number": "7",
+      "title": "SORT FINAL DES DONNÉES",
+      "text": "À l’expiration de la période de conservation, le Sous-traitant exécute l’une des trois instructions écrites suivantes du Client : supprimer les données, les anonymiser, ou les remettre au destinataire désigné par le Client. Ces trois opérations constituent des alternatives pour le même lot de données.\n\nLe Client transmet son choix au plus tard trente jours calendaires avant l’expiration de la période de conservation. En l’absence de choix écrit, le Sous-traitant signale la situation au Client et escalade le dossier auprès des deux référents contractuels. Le contrat ne prévoit aucune opération par défaut.",
+      "char_start": 2614,
+      "char_end": 3262,
+      "page": 1
+    },
+    {
+      "id": "C8",
+      "number": "8",
+      "title": "SUIVI ET MODIFICATIONS",
+      "text": "Le Sous-traitant remet un compte rendu annuel des contrôles effectués. Tout changement des catégories de données ou des durées convenues est consigné dans un avenant signé par les deux parties.\n\nFait le 20 janvier 2027 en deux exemplaires.\nPour le Client : [signature fictive]\nPour le Sous-traitant : [signature fictive]",
+      "char_start": 3262,
+      "char_end": 3617,
+      "page": 1
+    }
+  ],
+  "money_terms": [
+    {
+      "label": "Redevance mensuelle",
+      "amount_display": "950 EUR",
+      "kind": "amount",
+      "currency": "EUR",
+      "tax_basis": "HT",
+      "note": "Tarif mensuel d'hébergement et restauration",
+      "trigger": "Période du 1er février 2027 au 31 janvier 2028",
+      "clause_id": "C5",
+      "quote": "Le prix est de 950 € HT par mois.",
+      "state": "verified_contract"
+    }
+  ],
+  "time_terms": [
+    {
+      "label": "Notification d'incident",
+      "value_display": "24 heures",
+      "kind": "deadline",
+      "trigger_event": "Constatation d'un incident affectant les données",
+      "note": "Compléments transmis au fur et à mesure",
+      "resolved": true,
+      "clause_id": "C4",
+      "quote": "Le Sous-traitant informe le Client dans les vingt-quatre heures suivant la constatation d’un incident qui affecte les données.",
+      "state": "verified_contract"
+    },
+    {
+      "label": "Conservation post-contractuelle",
+      "value_display": "3 ans post-fin",
+      "kind": "duration",
+      "trigger_event": "Date de fin effective (inclut prolongations)",
+      "note": "Les 4 garanties de sécurité restent actives",
+      "resolved": true,
+      "clause_id": "C6",
+      "quote": "le Sous-traitant conserve les données pendant le contrat, puis durant trois ans après sa date de fin effective.",
+      "state": "verified_contract"
+    },
+    {
+      "label": "Choix du sort final",
+      "value_display": "30 jours calendaires",
+      "kind": "deadline",
+      "trigger_event": "Avant l'expiration de la période de conservation",
+      "note": "Supprimer, anonymiser ou remettre",
+      "resolved": true,
+      "clause_id": "C7",
+      "quote": "Le Client transmet son choix au plus tard trente jours calendaires avant l’expiration de la période de conservation.",
+      "state": "verified_contract"
+    },
+    {
+      "label": "Revue des journaux d'accès",
+      "value_display": "Tous les trimestres",
+      "kind": "milestone",
+      "trigger_event": "Suivi périodique de sécurité",
+      "note": "Consignation écrite des anomalies",
+      "resolved": true,
+      "clause_id": "C3",
+      "quote": "examiner les journaux d’accès tous les trimestres et consigner les anomalies et leurs suites.",
+      "state": "verified_contract"
+    }
+  ],
+  "decision_gates": [
+    {
+      "title": "Sort final des données à l'expiration (art. 7)",
+      "question": "Le Client notifie-t-il son choix 30 jours calendaires avant l'expiration ?",
+      "if_true": "Le Sous-traitant exécute l'option choisie : suppression, anonymisation ou remise au destinataire désigné.",
+      "if_false": "Signalement immédiat au Client et escalade auprès des deux référents contractuels.",
+      "silence_rule": "Le contrat ne prévoit aucune opération par défaut.",
+      "exception": "Toute modification des catégories ou durées exige un avenant écrit (art. 8).",
+      "clause_id": "C7",
+      "quote": "Le Client transmet son choix au plus tard trente jours calendaires avant l’expiration de la période de conservation. En l’absence de choix écrit, le Sous-traitant signale la situation au Client et escalade le dossier auprès des deux référents contractuels. Le contrat ne prévoit aucune opération par défaut.",
+      "state": "verified_contract"
+    }
+  ],
+  "obligations": [
+    {
+      "actor": "Sous-traitant",
+      "topic": "Hébergement et restauration sur instruction",
+      "action": "Héberger l'historique d'assistance et restaurer les copies uniquement pour fournir le service.",
+      "deadline": "Pendant toute la durée du contrat",
+      "remedy_on_breach": "",
+      "clause_id": "C1",
+      "quote": "Le Sous-traitant héberge l’historique des demandes d’assistance des utilisateurs du Client et assure la restauration des copies de sauvegarde sur instruction du Client.",
+      "statutes": [],
+      "state": "verified_contract"
+    },
+    {
+      "actor": "Sous-traitant",
+      "topic": "Quatre garanties de sécurité cumulatives",
+      "action": "Liste nominative à jour, chiffrement avec séparation des clés, armoire fermée et revue trimestrielle des journaux.",
+      "deadline": "En continu et durant 3 ans post-fin",
+      "remedy_on_breach": "",
+      "clause_id": "C3",
+      "quote": "Le Sous-traitant applique les quatre garanties cumulatives suivantes pendant toute la période où il conserve des données, y compris après la fin du contrat",
+      "statutes": [],
+      "state": "verified_contract"
+    },
+    {
+      "actor": "Sous-traitant",
+      "topic": "Alerte d'incident et conservation des preuves",
+      "action": "Informer le Client avec les faits connus et conserver les éléments d'analyse nécessaires.",
+      "deadline": "Dans les vingt-quatre heures",
+      "remedy_on_breach": "",
+      "clause_id": "C4",
+      "quote": "Le Sous-traitant informe le Client dans les vingt-quatre heures suivant la constatation d’un incident qui affecte les données.",
+      "statutes": [],
+      "state": "verified_contract"
+    },
+    {
+      "actor": "Client",
+      "topic": "Désignation des interlocuteurs et sort final",
+      "action": "Désigner les personnes habilitées et choisir suppression, anonymisation ou remise en fin de conservation.",
+      "deadline": "Au plus tard 30 jours calendaires avant expiration",
+      "remedy_on_breach": "",
+      "clause_id": "C7",
+      "quote": "À l’expiration de la période de conservation, le Sous-traitant exécute l’une des trois instructions écrites suivantes du Client : supprimer les données, les anonymiser, ou les remettre au destinataire désigné par le Client.",
+      "statutes": [],
+      "state": "verified_contract"
+    }
+  ],
+  "risks": [
+    {
+      "label": "Absence d'instruction finale → blocage",
+      "severity": "high",
+      "detail": "Aucune suppression automatique : l'absence de choix écrit sous 30 jours calendaires impose une escalade contractuelle.",
+      "deadline": "30 jours calendaires avant expiration",
+      "clause_id": "C7"
+    },
+    {
+      "label": "Incident de données : préavis 24 heures",
+      "severity": "medium",
+      "detail": "Alerte obligatoire sous 24 heures même si l'enquête technique demeure en cours.",
+      "deadline": "24 heures",
+      "clause_id": "C4"
+    }
+  ],
+  "sections": [
+    {
+      "id": "S1",
+      "number": 1,
+      "chapter": "01 · Périmètre & instructions",
+      "title": "Objet et finalité exclusive",
+      "summary": "Hébergement et restauration sur instruction des demandes d'assistance (identifiants, coordonnées pro, contenu) sans réutilisation tierce.",
+      "key_points": [
+        "Usage strictement limité au service convenu",
+        "Restauration sur instruction du Client"
+      ],
+      "clause_ids": [
+        "C1"
+      ],
+      "statutes": [],
+      "unbound_notes": []
+    },
+    {
+      "id": "S2",
+      "number": 2,
+      "chapter": "01 · Périmètre & instructions",
+      "title": "Gouvernance des instructions écrites",
+      "summary": "Interlocuteurs habilités désignés par le Client ; tenue d'un registre des instructions et signalement des demandes ambiguës.",
+      "key_points": [
+        "Registre d'instructions tenu par Orbite Archives",
+        "Escalade des instructions ambiguës"
+      ],
+      "clause_ids": [
+        "C2"
+      ],
+      "statutes": [],
+      "unbound_notes": []
+    },
+    {
+      "id": "S3",
+      "number": 3,
+      "chapter": "02 · Sécurité & incidents",
+      "title": "Quatre garanties cumulatives de sécurité",
+      "summary": "Gestion nominative des accès, sauvegardes chiffrées à clés séparées, archivage papier sécurisé et revue trimestrielle des journaux d'accès.",
+      "key_points": [
+        "Garanties cumulatives sans ordre de priorité imposé",
+        "Revue trimestrielle des anomalies"
+      ],
+      "clause_ids": [
+        "C3"
+      ],
+      "statutes": [],
+      "unbound_notes": []
+    },
+    {
+      "id": "S4",
+      "number": 4,
+      "chapter": "02 · Sécurité & incidents",
+      "title": "Signalement d'incident sous 24 heures",
+      "summary": "Notification sous vingt-quatre heures avec rapport progressif si l'investigation se poursuit et conservation des traces.",
+      "key_points": [
+        "Alerte initiale sous 24 h",
+        "Conservation des preuves d'analyse"
+      ],
+      "clause_ids": [
+        "C4"
+      ],
+      "statutes": [],
+      "unbound_notes": []
+    },
+    {
+      "id": "S5",
+      "number": 5,
+      "chapter": "03 · Prix, durée & sortie",
+      "title": "Redevance mensuelle (950 € HT) et durée",
+      "summary": "Facturation de 950 € HT/mois entre le 1er février 2027 et le 31 janvier 2028, prorogeable par écrit avec report corrélatif de l'article 6.",
+      "key_points": [
+        "950 € HT / mois",
+        "Prolongation écrite décale la fin effective"
+      ],
+      "clause_ids": [
+        "C5"
+      ],
+      "statutes": [],
+      "unbound_notes": []
+    },
+    {
+      "id": "S6",
+      "number": 6,
+      "chapter": "03 · Prix, durée & sortie",
+      "title": "Conservation 3 ans, sort final et avenant",
+      "summary": "Conservation 3 ans après la fin effective sous garanties de l'art. 3 ; choix écrit du Client 30 jours calendaires avant terme et contrôle annuel.",
+      "key_points": [
+        "3 ans post-contrat sous sécurité complète",
+        "Trois options exclusives sans opération par défaut",
+        "Compte rendu annuel et modifications par avenant signé"
+      ],
+      "clause_ids": [
+        "C6",
+        "C7",
+        "C8"
+      ],
+      "statutes": [],
+      "unbound_notes": []
+    }
+  ],
+  "statutes": [],
+  "unresolved_notes": [
+    "Droit applicable et juridiction compétente non mentionnés dans ce contrat (analyse strictement contractuelle)."
+  ],
+  "audit": {
+    "document_sha256": "63f31fcae1285c94",
+    "model": "replay-verified",
+    "execution_mode": "replay",
+    "jurisdiction": "CONTRACT_ONLY",
+    "corpus_version": "Analyse contractuelle sans corpus légal externe",
+    "verified_contract_claims": 10,
+    "verified_statutes": 0,
+    "unbound_claims": 0,
+    "template_placeholders": 0,
+    "edits": []
+  }
+}

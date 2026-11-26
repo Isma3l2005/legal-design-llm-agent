@@ -1,0 +1,46 @@
+{
+  "kind": "patterns",
+  "slug": "flowchart",
+  "title": "Flowchart",
+  "url": "https://contract-design.worldcc.foundation/flowchart?",
+  "families": [
+    "explainers",
+    "summarizing",
+    "visuals"
+  ],
+  "images": [
+    {
+      "file": "01-20221026130804-blobid1666789681177.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026130804-blobid1666789681177.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20190301123912-s-flowchart.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190301123912-S_flowchart.png",
+      "alt": "",
+      "example": "2",
+      "title": "Using flowcharts in visual contract guides",
+      "description": "This flowchart, used in a visual guide explaining the Finnish public procurement terms (JYSE 2009 SERVICES), illustrates a price change procedure and the preconditions for requesting a price change. Different outcomes are set out, and color-coding indicates whether disagreements may escalate into contract termination. Each block of text in the flowchart cross-references the contract clauses, so that the diagram and text can be used together to further understanding.",
+      "source": "https://stefaniapassera.com/portfolio/jyse-visual-guide/",
+      "rights": "© 2013 Aalto University & Suomen Kuntaliitto ry (The Association of Finnish Local and Regional Authorities). Designer: Stefania Passera"
+    },
+    {
+      "file": "03-20190220112711-flowchart.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190220112711-flowchart.png",
+      "alt": "",
+      "example": "3",
+      "title": "Coffin Mew's Terms of Business",
+      "description": "Under the laws of England and Wales, clients have the right to be notified of their rights and the process to escalate their complaint to the Legal Ombudsman. Law firms need to include this information clearly in their terms of business. Coffin Mew added a flowchart in the \"Complaints\" clause of their terms of business. The flowchart explains the complaint process in a clearer and more actionable way, transforming an exercise in compliance into an opportunity to create a better customer experience. Stefania Passera",
+      "source": "",
+      "rights": "© 2016 Coffin Mew LLP. Used with Permission. Designer: Stefania Passera"
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library"
+  ]
+}

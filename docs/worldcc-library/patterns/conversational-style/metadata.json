@@ -1,0 +1,54 @@
+{
+  "kind": "patterns",
+  "slug": "conversational-style",
+  "title": "Conversational style",
+  "url": "https://contract-design.worldcc.foundation/conversational-style?",
+  "families": [
+    "tone-of-voice"
+  ],
+  "images": [
+    {
+      "file": "01-20221026120352-blobid1666785830100.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026120352-blobid1666785830100.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20190220111228-buzz-metallica.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190220111228-buzz_metallica.png",
+      "alt": "",
+      "example": "2",
+      "title": "Juro's privacy policy",
+      "description": "Juro's privacy policy conveys a conversational tone of voice by using \"we\" and \"you\" to identify the parties, short sentences, and everyday language. Juro's Privacy Policy Stefania Passera",
+      "source": "Juro's",
+      "rights": "© 2018 Juro Ltd. Used with permission. Designer: Stefania Passera"
+    },
+    {
+      "file": "03-20190220123220-juro-faq.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20190220123220-juro_FAQ.png",
+      "alt": "",
+      "example": "3",
+      "title": "Retrofit works for home-owners",
+      "description": "This contract is for small scale retrofit works by a cooperative company for individual home-owners. The conversational style is intended to ensure the client reads and understands the terms on which the consultant will be acting, without putting the client off by being too legal or formal. It reflects the tone of voice of the cooperative and is consistent with their marketing materials. Sarah Fox , 500 Words Ltd . Used with permission. Layout & content (except logo): Sarah Fox",
+      "source": "",
+      "rights": "© 2019 Sarah"
+    },
+    {
+      "file": "04-20191015072334-carbon-coop-consumer-appointment-2.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20191015072334-Carbon%20Coop%20Consumer%20Appointment-2.png",
+      "alt": "",
+      "example": "4",
+      "title": "Conversational tone in a B2B construction contract",
+      "description": "All the content (including the legal conditions) for this short form construction contract were written in 'you' and 'we' style. This had been adopted and used with previous consumer contracts from the same trade association. It was extended to the business to business contracts for consistency. It was carefully structured and phrased to minimise confusion between 'we' (singular) meaning the contractor, and 'we' (plural) meaning both parties. The client was the UK's largest construction trade association and the contracts are available only to members (2019). Federation of Master Builders . Used with permission. Layout: Robert Hempsall . Content: Sarah Fox and Federation of Master Builders",
+      "source": "",
+      "rights": "© 2018 Federation of Master Builders"
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library"
+  ]
+}

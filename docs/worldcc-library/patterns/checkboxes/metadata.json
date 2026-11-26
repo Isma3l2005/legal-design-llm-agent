@@ -1,0 +1,36 @@
+{
+  "kind": "patterns",
+  "slug": "checkboxes",
+  "title": "Checkboxes",
+  "url": "https://contract-design.worldcc.foundation/checkboxes?",
+  "families": [
+    "emphasis",
+    "layout",
+    "visuals"
+  ],
+  "images": [
+    {
+      "file": "01-20221026111742-blobid1666783059784.png",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20221026111742-blobid1666783059784.png",
+      "alt": "",
+      "example": "",
+      "title": "",
+      "description": "",
+      "source": "",
+      "rights": ""
+    },
+    {
+      "file": "02-20220825113732-blobid1661427449247.jpg",
+      "url": "https://contract-design-library.s3.eu-central-1.amazonaws.com/files/20220825113732-blobid1661427449247.jpg",
+      "alt": "",
+      "example": "2",
+      "title": "Ecovadis Service Agreement",
+      "description": "Clients can simply click a checkbox to choose their favorite option for invoicing. Design: Stefania Passera.",
+      "source": "",
+      "rights": "© Ecovadis. Used with permission."
+    }
+  ],
+  "source_links": [
+    "https://contract-design.worldcc.foundation/library"
+  ]
+}

@@ -1,0 +1,184 @@
+{
+ "mode": "contract",
+ "title": "ACCORD DE TRAITEMENT DES DONNÉES — ARTICLE 9",
+ "summary": "Le Sous-traitant met en oeuvre quatre garanties cumulatives. Les données sont conservées pendant le contrat et trois ans après son terme, puis supprimées, anonymisées ou transférées.",
+ "sections": [
+  {
+   "title": "9.1 Quatre garanties cumulatives",
+   "text": "La définition des rôles et responsabilités est une garantie du Sous-traitant.",
+   "key_points": [
+    "La définition des rôles et responsabilités est une garantie ",
+    "Les mesures techniques et organisationnelles sont proportion",
+    "Le stockage et l'accès aux documents sont limités aux person",
+    "La surveillance des restrictions d'usage et des accès est as"
+   ],
+   "claims": [
+    {
+     "text": "La définition des rôles et responsabilités est une garantie du Sous-traitant.",
+     "quote": "a) la définition des rôles et des responsabilités de chaque partie ;",
+     "sources": [
+      "C1"
+     ],
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 9.1 a)"
+     ]
+    },
+    {
+     "text": "Les mesures techniques et organisationnelles sont proportionnées au risque.",
+     "quote": "b) des mesures techniques et organisationnelles proportionnées au risque ;",
+     "sources": [
+      "C1"
+     ],
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 9.1 b)"
+     ]
+    },
+    {
+     "text": "Le stockage et l'accès aux documents sont limités aux personnes habilitées.",
+     "quote": "c) des règles de stockage et d'accès limitées aux personnes habilitées ;",
+     "sources": [
+      "C1"
+     ],
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 9.1 c)"
+     ]
+    },
+    {
+     "text": "La surveillance des restrictions d'usage et des accès est assurée.",
+     "quote": "d) une surveillance des restrictions d'usage et des accès.",
+     "sources": [
+      "C1"
+     ],
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 9.1 d)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "9.2 Durée de conservation",
+   "text": "Les données sont conservées pendant le contrat et trois ans après son terme.",
+   "key_points": [
+    "Les données sont conservées pendant le contrat et trois ans "
+   ],
+   "claims": [
+    {
+     "text": "Les données sont conservées pendant le contrat et trois ans après son terme.",
+     "quote": "Les données sont conservées pendant toute la durée du contrat et trois ans après son terme.",
+     "sources": [
+      "C1"
+     ],
+     "kind": "duree",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 9.2"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "9.3 Fin de la conservation",
+   "text": "À la fin de la conservation, le Responsable choisit entre suppression, anonymisation ou transfert.",
+   "key_points": [
+    "À la fin de la conservation, le Responsable choisit entre su"
+   ],
+   "claims": [
+    {
+     "text": "À la fin de la conservation, le Responsable choisit entre suppression, anonymisation ou transfert.",
+     "quote": "À la fin de la période de conservation, le Responsable choisit par écrit entre trois alternatives : la suppression définitive, l'anonymisation irréversible, ou le transfert vers un destinataire désigné.",
+     "sources": [
+      "C1"
+     ],
+     "kind": "obligation",
+     "supported": true,
+     "cited": [
+      "Contrat · Clause 9.3"
+     ]
+    }
+   ]
+  }
+ ],
+ "risk_chips": [],
+ "overview_flowchart": {
+  "nodes": [],
+  "edges": []
+ },
+ "visuals": [],
+ "citations": [],
+ "grounding": {
+  "claims_total": 6,
+  "claims_supported": 6,
+  "claims_unsupported": 0,
+  "claims_unsourced": 0,
+  "claims_rebound_clause": 0,
+  "claims_rebound_law": 0,
+  "claims_downgraded": 0,
+  "score": 1.0
+ },
+ "_lang": "fr",
+ "number_warnings": [],
+ "retrieved_articles": [],
+ "relationships": {
+  "requirements": {
+   "title": "Quatre garanties cumulatives",
+   "items": [
+    {
+     "label": "Rôles et responsabilités",
+     "detail": "Chaque partie connaît son rôle et ses responsabilités.",
+     "ref": "Cl. 9.1 a)",
+     "icon": "roles"
+    },
+    {
+     "label": "Mesures proportionnées",
+     "detail": "Mesures techniques et organisationnelles adaptées au risque.",
+     "ref": "Cl. 9.1 b)",
+     "icon": "shield"
+    },
+    {
+     "label": "Stockage et accès",
+     "detail": "Accès limité aux personnes habilitées.",
+     "ref": "Cl. 9.1 c)",
+     "icon": "database"
+    },
+    {
+     "label": "Surveillance",
+     "detail": "Contrôle des restrictions d'usage et des accès.",
+     "ref": "Cl. 9.1 d)",
+     "icon": "eye"
+    }
+   ]
+  },
+  "alternatives": {
+   "title": "À la fin de la conservation",
+   "items": [
+    {
+     "label": "Suppression",
+     "detail": "Effacement définitif des données.",
+     "ref": "Cl. 9.3",
+     "icon": "trash"
+    },
+    {
+     "label": "Anonymisation",
+     "detail": "Anonymisation irréversible.",
+     "ref": "Cl. 9.3",
+     "icon": "mask"
+    },
+    {
+     "label": "Transfert",
+     "detail": "Remise à un destinataire désigné.",
+     "ref": "Cl. 9.3",
+     "icon": "arrow"
+    }
+   ]
+  }
+ },
+ "example_note": "Synthetic DPA Article 9 fixture written for layout tests; not a real contract."
+}
