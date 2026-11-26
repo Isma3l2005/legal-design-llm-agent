@@ -4,6 +4,22 @@ Pipeline d'analyse contractuelle vérifiable, d'ancrage légal fédéral suisse 
 
 ---
 
+## Aperçu
+
+### Espace de revue Avocat (Split-Pane)
+Texte source ancré par clause et recherche Fedlex FTS5 à gauche, synthèse éditable vérifiée, journal d'audit immuable et aperçu PDF Typst en direct à droite.
+
+![Interface web Legal Design v2 — Espace de revue split-pane](docs/assets/web_interface.png)
+
+### Exemple de rendu éditorial A4 (Typst)
+Extrait (page 1) du dossier généré pour un contrat de mandat suisse en CHF (`v2/samples/mandat_suisse_ir.json`), avec chiffres clés, délais et ancrages légaux vérifiés.
+
+<p align="center">
+  <img src="docs/assets/sample_result_p1.png" alt="Exemple de rendu PDF A4 Typst — Mandat suisse" width="720" />
+</p>
+
+---
+
 ## Architecture v2
 
 | Composant | Rôle | Fichier clé |
